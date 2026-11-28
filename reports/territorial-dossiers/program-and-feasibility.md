@@ -1,6 +1,6 @@
 # Programma dei dossier territoriali — evidenze verificate
 
-Esito **PASS**; catalogo `de9b6b8d361ec87e8a03601d170ab69187eb03c6238e2347f5f622bca9a0211a`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
+Esito **PASS**; catalogo `234724c8f54a1ab23580d2efef45e7b43f8d2ce0e45f02a2254fdedcfde3e707`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
 
 Le 20 domande A6 originarie sono riusate per riferimento, senza riscriverle. Le domande centrali orientano un programma amministrativo: i risultati di contesto non risolvono automaticamente bisogni, efficacia o causalità.
 
@@ -713,7 +713,7 @@ Che cosa sappiamo della transizione energetica e dei suoi costi per le famiglie?
 
 | Richiesta | Operazione / vista | Periodi / unità | Risposta | Verifica |
 |---|---|---|---|---|
-| energy_ev_046018 | compare / evPoints / total | 2026 / per1000 | 046018: 0.46; 046033: 0.79 | PASS |
+| energy_ev_046018 | compare / evPoints / total | 2025-10-01 / per1000 | 046018: 0.4131851987879901; 046033: 0.9063941990771259 | PASS |
 | energy_ev_series_refused | series / evPoints / total |  /  | energy_ev_history_not_frozen | PASS |
 | energy_fuel_total_046018 | compare / fuelPrices / total | 2026-11-27 / eurliter | 046018: 1.92; 046033: 1.919 | PASS |
 | energy_fuel_fuel:benzina_series | series / fuelPrices / fuel:benzina | 2026-08-14, 2026-08-27, 2026-08-28, 2026-10-03, 2026-10-10, 2026-11-12, 2026-11-27 / eurliter | 046018: 1.987; 046018: 2.018; 046018: 2.018; 046018: 2.097; 046018: 2.077; 046018: 1.949; 046018: 1.92 | PASS |
@@ -722,7 +722,7 @@ Che cosa sappiamo della transizione energetica e dei suoi costi per le famiglie?
 | mef_incomeDistribution_macro_0_pooled | weighted_ratio / incomeDistribution / macro:0 | 2024 / percent | 046005: 37.207501720578115; 046013: 33.40779853777417; 046018: 34.4734529935986; 046024: 37.160751565762006; 046028: 36.95273360923546; 046030: 40.49665711556829; 046033: 34.64680229340536 | PASS |
 | mef_incomeDistribution_absolute_change_refused | absolute_change / incomeDistribution / total |  /  | mef_temporal_change_not_reviewed | PASS |
 
-**Fonti effettivamente lette:** https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv; https://www.piattaformaunicanazionale.it/idr; https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip?d=1615465800
+**Fonti effettivamente lette:** https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv; https://www.piattaformaunicanazionale.it/territory-idr; https://www1.finanze.gov.it/finanze/analisi_stat/public/v_4_0_0/contenuti/Redditi_e_principali_variabili_IRPEF_su_base_comunale_CSV_2024.zip?d=1615465800
 
 Un PASS delle richieste di contesto non rende determinabile la domanda decisionale centrale. I perimetri territoriali/temporali eseguiti restano quelli espliciti delle query.
 

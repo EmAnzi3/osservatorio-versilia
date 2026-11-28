@@ -11,7 +11,8 @@ import semantic_query_energy_adapters as a
 
 # Independently reviewed published thousandths / hundredths, not engine answers.
 CURRENT={'046005':(1938,2199),'046013':(1909,2194),'046018':(1920,2188),'046024':(1920,2189),'046028':(1947,2197),'046030':(None,None),'046033':(1919,2194)}
-EV={'046005':54,'046013':595,'046018':46,'046024':132,'046028':24,'046030':72,'046033':79}
+# PUN public layer at 1 Oct 2025 (points read independently in the browser) / residents at 1 Jan 2026.
+EV={'046005':(23,31763),'046013':(27,6550),'046018':(9,21782),'046024':(26,22678),'046028':(5,12284),'046030':(6,2783),'046033':(55,60680)}
 MASS_DAILY=[('2026-08-14',1987,2088),('2026-08-27',2018,2147),('2026-08-28',2018,2147),('2026-10-03',2097,2299),('2026-10-10',2077,2277),('2026-11-12',1949,2199),('2026-11-27',1920,2188)]
 MASS_MONTHLY=[('2022-01',1764,1637,31),('2022-03',1994,1964,29),('2026-09',2112,2266,29)]
 
@@ -54,8 +55,8 @@ def regressions(path):
     assert (cells,nulls)==(896,128)
     r=e.query(query('evPoints'));assert r['status']=='computed',r
     for o in r['observations']:
-        assert o['value']==EV[o['geography']]/100 and o['period']=='2026'
-        assert not o['nativeComponentsAvailable'] and not o['nativeRecordReplayAvailable']
+        assert math.isclose(o['value'],EV[o['geography']][0]/EV[o['geography']][1]*1000,rel_tol=0,abs_tol=1e-12) and o['period']=='2025-10-01'
+        assert o['nativeComponentsAvailable'] and not o['nativeRecordReplayAvailable'] and o['evidence'][1]['nativeFields']['points']==EV[o['geography']][0]
         assert pointer(e.catalog,o['evidence'][0]['valuePointer'])==o['value']
     assert e.query(query('evPoints',op='rank'))['status']=='computed'
     rejected(e,query('evPoints',op='series'),'energy_ev_history_not_frozen')

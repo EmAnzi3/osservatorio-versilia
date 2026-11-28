@@ -1,4 +1,4 @@
-"""Separate frozen fuel statistics; published EV density with unresolved components."""
+"""Separate frozen fuel statistics; EV density from the frozen PUN public-layer snapshot."""
 from a6_pins import Pin as _pin
 import calendar
 import math
@@ -16,16 +16,18 @@ FUEL_NOTES=['fuel_snapshot_median_not_monthly_mean_of_daily_medians',
             'fuel_normalized_summary_replay_not_original_csv_tar_or_station_records',
             'fuel_mean_of_municipal_medians_not_versilia_station_median',
             'fuel_stazzema_missing_price_not_zero_or_all_future_absence']
-EV_NOTES=['ev_published_rounded_density_only_no_native_point_count_reconstruction',
-          'ev_point_connector_station_identity_and_exact_reference_date_unresolved',
-          'ev_generic_commuting_caveat_not_ev_reference_evidence',
+EV_NOTES=['ev_pun_public_layer_count_per_municipality_population_1_jan_2026',
+          'ev_point_is_single_charging_connector_not_station_or_location',
+          'ev_no_municipal_history_at_source_national_history_only',
           'ev_no_power_accessibility_availability_or_charging_quality_inference']
+EV_PERIOD='2025-10-01'
+EV_SNAPSHOT='data/source-snapshots/pun-punti-ricarica-2025-10-01.json'
 
 
 def token(key,period):
     p=str(period)
     if key=='evPoints':
-        if p!='2026':raise ValueError('energy_period_not_frozen')
+        if p!=EV_PERIOD:raise ValueError('energy_period_not_frozen')
     elif not re.fullmatch(r'\d{4}-\d{2}(?:-\d{2})?',p):raise ValueError('energy_period_not_frozen')
     return p
 
@@ -56,10 +58,10 @@ def public_definition(metric):
 def context(metric,key,dim):
     if dim not in dimensions(key):raise ValueError('energy_dimension_not_reviewed')
     if fingerprint(public_definition(metric))!=PUBLIC_HASHES[key]:raise ValueError('energy_public_definition_or_values_changed')
-    if key=='evPoints':return dict(unit='per1000',population='published public active charging-point density; point/connector identity not certified from native rows',
-        definition='published rounded density per 1000 residents; components not frozen',method='public catalog replay only; exact source and denominator dates unresolved',
-        frequency='snapshot_year_only',periodBasis='public year 2026; exact observation and population-reference dates not frozen',
-        nativeComponentsAvailable=False,nativeRecordReplayAvailable=False,normalizedRecordReplayAvailable=False,adapter='energy/ev_published_density/v1')
+    if key=='evPoints':return dict(unit='per1000',population='public charging points per municipality in the PUN public layer; residents at 1 January 2026',
+        definition='charging points / residents at 1 January 2026 x 1000',method='PUN public layer count frozen in snapshot; denominator from the public population indicator',
+        frequency='irregular_snapshot',periodBasis='PUN reference date '+EV_PERIOD+' (last national history date, totals reconciled)',
+        nativeComponentsAvailable=True,nativeRecordReplayAvailable=False,normalizedRecordReplayAvailable=True,adapter='energy/ev_pun_density/v2')
     mode,fuel=resolve(dim)
     return dict(unit='eurliter',population='self-service '+fuel+' reported at active MIMIT municipal stations; changing reporting universe',
         definition='mean of available daily municipal medians' if mode=='monthly' else 'municipal station-price median on selected snapshot date',
@@ -98,7 +100,7 @@ def validated(engine,mode):
 
 
 def default_period(engine,key,dim):
-    if key=='evPoints':return '2026'
+    if key=='evPoints':return EV_PERIOD
     snap,ref=validated(engine,resolve(dim)[0]);return snap['points'][-1]['referenceDate']
 
 
@@ -111,8 +113,13 @@ def observation(engine,key,index,dim,period,historical):
     if len(engine._catalog['towns'])!=7 or {t['code']:t['name'] for t in engine._catalog['towns']}!=TOWNS:raise ValueError('energy_municipal_identity_changed')
     base=dict(ctx,metric=key,dimension=dim,geography=row['code'],period=period,source=metric['sourceUrl'],notApplicable=False)
     if key=='evPoints':
-        if period!='2026':raise ValueError('energy_period_not_frozen')
-        evidence=[dict(kind='catalog_snapshot',path=engine.catalog_path,sha256=engine.catalog_hash,valuePointer=f'/metrics/{key}/rows/{index}/value')]
+        if period!=EV_PERIOD:raise ValueError('energy_period_not_frozen')
+        snap,ref=engine.file(EV_SNAPSHOT)
+        if (ref.get('sha256'),fingerprint(snap))!=(_pin('energy#7'),_pin('energy#8')) or snap.get('qualityGate',{}).get('status')!='PASS':raise ValueError('energy_frozen_ev_input_changed')
+        t=snap['towns'][row['code']]
+        if row.get('count')!=t['points'] or row['value']!=t['per1000'] or snap['referenceDate']!=EV_PERIOD:raise ValueError('energy_ev_public_summary_not_reconciled')
+        evidence=[dict(kind='catalog_snapshot',path=engine.catalog_path,sha256=engine.catalog_hash,valuePointer=f'/metrics/{key}/rows/{index}/value'),
+                  dict(ref,kind='source_snapshot',recordPointer=f'/towns/{row["code"]}',nativeFields=dict(points=t['points'],population=t['population']))]
         return dict(base,value=row['value'],evidence=evidence,provenance=evidence,dataUnavailable=False,missingReason=None),EV_NOTES[:]
     mode,fuel=resolve(dim);snap,ref=validated(engine,mode)
     match=[i for i,p in enumerate(snap['points']) if p['referenceDate']==period]

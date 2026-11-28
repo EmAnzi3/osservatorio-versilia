@@ -305,7 +305,7 @@
       "kind": "year",
       "url": "https://www.piattaformaunicanazionale.it/idr",
       "expect": "Piattaforma Unica Nazionale",
-      "hint": "registro continuo PUN dei punti di ricarica (API pubblica con token, nessuna data alla fonte): l'istantanea pubblicata deve essere dell'anno in corso"
+      "hint": "registro continuo PUN: conteggi per Comune nel livello pubblico ArcGIS Comuni_Italiani, data = ultima data dello storico nazionale (aggiornatore pun-ev-points); l'istantanea va riletta ogni anno"
     },
     "rgs_conto_annuale_successivo": {
       "mode": "next",

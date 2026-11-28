@@ -1608,7 +1608,7 @@ def mobilita(engine: Engine) -> dict:
     # 04 — ricarica elettrica
     ev = m['ev']
     ev_text = (
-        f'Nel {ev.period} i punti di ricarica pubblici per auto elettriche vanno da {num(lo("ev")[1], 2)} ogni 1.000 '
+        f'Al {period_label(ev.period)} i punti di ricarica pubblici per auto elettriche vanno da {num(lo("ev")[1], 2)} ogni 1.000 '
         f'abitanti a {nm(lo("ev")[0])} a <b>{num(hi("ev")[1], 2)} a {nm(hi("ev")[0])}</b>.')
     towns4 = {c: f'<b>{esc(nm(c))}</b>: {num(ev.values[c], 2)} punti di ricarica pubblici ogni 1.000 abitanti.'
               for c in codes}

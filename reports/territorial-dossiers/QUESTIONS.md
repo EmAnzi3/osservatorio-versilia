@@ -1854,13 +1854,13 @@ Associazione descrittiva e contesto non provano causalità o effetto di politica
 
 Richiesta `energy_ev_046018` — `compare`; esito `computed`.
 
-**Risultati:** Massarosa 2026: 0,5 per1000; Viareggio 2026: 0,8 per1000
+**Risultati:** Massarosa 2025-10-01: 0,4 per1000; Viareggio 2025-10-01: 0,9 per1000
 
-**Universi e definizioni:** published public active charging-point density; point/connector identity not certified from native rows — published rounded density per 1000 residents; components not frozen
+**Universi e definizioni:** public charging points per municipality in the PUN public layer; residents at 1 January 2026 — charging points / residents at 1 January 2026 x 1000
 
-**Fonti:** [https://www.piattaformaunicanazionale.it/idr](https://www.piattaformaunicanazionale.it/idr)
+**Fonti:** [https://www.piattaformaunicanazionale.it/territory-idr](https://www.piattaformaunicanazionale.it/territory-idr)
 
-**Avvertenze:** ev_generic_commuting_caveat_not_ev_reference_evidence, ev_no_power_accessibility_availability_or_charging_quality_inference, ev_point_connector_station_identity_and_exact_reference_date_unresolved, ev_published_rounded_density_only_no_native_point_count_reconstruction
+**Avvertenze:** ev_no_municipal_history_at_source_national_history_only, ev_no_power_accessibility_availability_or_charging_quality_inference, ev_point_is_single_charging_connector_not_station_or_location, ev_pun_public_layer_count_per_municipality_population_1_jan_2026
 
 **Componente della risposta**
 
@@ -1892,13 +1892,13 @@ Nessuna richiesta del catalogo attuale misura le variabili necessarie. Le eventu
 
 Richiesta `energy_ev_046018` — `compare`; esito `computed`.
 
-**Risultati:** Massarosa 2026: 0,5 per1000; Viareggio 2026: 0,8 per1000
+**Risultati:** Massarosa 2025-10-01: 0,4 per1000; Viareggio 2025-10-01: 0,9 per1000
 
-**Universi e definizioni:** published public active charging-point density; point/connector identity not certified from native rows — published rounded density per 1000 residents; components not frozen
+**Universi e definizioni:** public charging points per municipality in the PUN public layer; residents at 1 January 2026 — charging points / residents at 1 January 2026 x 1000
 
-**Fonti:** [https://www.piattaformaunicanazionale.it/idr](https://www.piattaformaunicanazionale.it/idr)
+**Fonti:** [https://www.piattaformaunicanazionale.it/territory-idr](https://www.piattaformaunicanazionale.it/territory-idr)
 
-**Avvertenze:** ev_generic_commuting_caveat_not_ev_reference_evidence, ev_no_power_accessibility_availability_or_charging_quality_inference, ev_point_connector_station_identity_and_exact_reference_date_unresolved, ev_published_rounded_density_only_no_native_point_count_reconstruction
+**Avvertenze:** ev_no_municipal_history_at_source_national_history_only, ev_no_power_accessibility_availability_or_charging_quality_inference, ev_point_is_single_charging_connector_not_station_or_location, ev_pun_public_layer_count_per_municipality_population_1_jan_2026
 
 **Solo contesto**
 
