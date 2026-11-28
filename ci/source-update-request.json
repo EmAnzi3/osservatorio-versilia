@@ -6,13 +6,7 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [
-    {
-      "name": "istat-istr-lav-pen-scan-4",
-      "url": "https://esploradati.istat.it/databrowser/DWL/PERMPOP/MUN/DCSS_ISTR_LAV_PEN_2%20-%20Istruzione%2C%20lavoro%20e%20spostamenti%20per%20studio%20o%20lavoro%20-%20intero%20ds.csv.zip",
-      "match": "^\"[^\"]*\"\\|\"(Massarosa|Toscana)\"\\|\"RP_COM_DAY\"\\|[^|]*\\|\"T\"\\|"
-    }
-  ],
+  "sourceProbe": [],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -46,5 +40,11 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto4-pendolari-3"
+  "pass": "lotto4-tpl-1",
+  "tplGtfs": [
+    {
+      "date": "2026-12-02",
+      "label": "mercoledì feriale di dicembre, con le scuole aperte"
+    }
+  ]
 }
