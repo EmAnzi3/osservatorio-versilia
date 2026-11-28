@@ -21,6 +21,7 @@ SNAPSHOT = "data/source-snapshots/pun-punti-ricarica-{date}.json"
 METRIC = "evPoints"
 BASE = "https://services-eu1.arcgis.com/iIOeNeT2w8BczYEP/arcgis/rest/services/{layer}/FeatureServer/0"
 PAGE = "https://www.piattaformaunicanazionale.it/territory-idr"
+SOURCE_URL = "https://www.piattaformaunicanazionale.it/idr"  # indirizzo del profilo fonte nel registro
 POPULATION = "data/source-snapshots/a3-istat-demography-benchmark-2026.json"
 TOWNS = {"046005": "Camaiore", "046013": "Forte dei Marmi", "046018": "Massarosa", "046024": "Pietrasanta",
          "046028": "Seravezza", "046030": "Stazzema", "046033": "Viareggio"}
@@ -111,7 +112,7 @@ def apply(metric: dict[str, Any], snap: dict[str, Any], path: str) -> None:
     metric["aggregate"]["value"] = points / pop * 1000
     metric["aggregate"]["note"] = (f"{pts(points)} punti di ricarica dei sette Comuni ogni 1.000 residenti complessivi; non è la media dei sette rapporti.")
     metric["meta"]["year"] = label(ref)
-    metric["sourceUrl"] = snap["page"]
+    metric["sourceUrl"] = SOURCE_URL
     metric["method"]["formula"] = "punti di ricarica pubblici del Comune (PUN) / residenti al 1° gennaio 2026 × 1.000"
     metric["method"]["caveat"] = (f"Conteggio della Piattaforma Unica Nazionale al {label(ref)} (livello pubblico per Comune). Lo storico PUN è "
                                   "solo nazionale: una serie comunale non esiste alla fonte. Un punto di ricarica è una singola presa utilizzabile.")

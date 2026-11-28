@@ -1858,7 +1858,7 @@ Richiesta `energy_ev_046018` — `compare`; esito `computed`.
 
 **Universi e definizioni:** public charging points per municipality in the PUN public layer; residents at 1 January 2026 — charging points / residents at 1 January 2026 x 1000
 
-**Fonti:** [https://www.piattaformaunicanazionale.it/territory-idr](https://www.piattaformaunicanazionale.it/territory-idr)
+**Fonti:** [https://www.piattaformaunicanazionale.it/idr](https://www.piattaformaunicanazionale.it/idr)
 
 **Avvertenze:** ev_no_municipal_history_at_source_national_history_only, ev_no_power_accessibility_availability_or_charging_quality_inference, ev_point_is_single_charging_connector_not_station_or_location, ev_pun_public_layer_count_per_municipality_population_1_jan_2026
 
@@ -1896,7 +1896,7 @@ Richiesta `energy_ev_046018` — `compare`; esito `computed`.
 
 **Universi e definizioni:** public charging points per municipality in the PUN public layer; residents at 1 January 2026 — charging points / residents at 1 January 2026 x 1000
 
-**Fonti:** [https://www.piattaformaunicanazionale.it/territory-idr](https://www.piattaformaunicanazionale.it/territory-idr)
+**Fonti:** [https://www.piattaformaunicanazionale.it/idr](https://www.piattaformaunicanazionale.it/idr)
 
 **Avvertenze:** ev_no_municipal_history_at_source_national_history_only, ev_no_power_accessibility_availability_or_charging_quality_inference, ev_point_is_single_charging_connector_not_station_or_location, ev_pun_public_layer_count_per_municipality_population_1_jan_2026
 
