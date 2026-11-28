@@ -321,6 +321,20 @@ for metric_id in ("ftthReachedHouseholds", "ftthUnreachedHouseholds"):
                 "dimensione dei territori. La lettura confrontabile è la quota di famiglie raggiunte, pubblicata con il confronto "
                 "Toscana/Italia negli indicatori di copertura FTTH DESI ed entro 20 m.", AGCOM_REPORT_REF)
 
+# Occupati che lavorano fuori dal Comune, confronto Toscana/Italia (decisione di Ema, 28/11/2026: classificare). Letto tutto
+# il file Istat DCSS_ISTR_LAV_PEN_2 (17.683.842 righe): gli spostamenti giornalieri (RP_COM_DAY) esistono solo per il
+# 2018 e il 2019. Il 2021 pubblicato non torna né da quel file (Massarosa 2019: 5.453 / 7.733 = 70,5% per lavoro) né dalla
+# matrice di pendolarismo 2021 (uscite / (interni + uscite) = 71,4% contro 62,9%). Senza la regola dei valori comunali
+# un confronto omogeneo non si può costruire; uno del 2018/2019 o dalla matrice non sarebbe equivalente.
+COMMUTING_FILE_REF = ("https://esploradati.istat.it/databrowser/DWL/PERMPOP/MUN/DCSS_ISTR_LAV_PEN_2%20-%20Istruzione%2C%20lavoro"
+                      "%20e%20spostamenti%20per%20studio%20o%20lavoro%20-%20intero%20ds.csv.zip")
+(_revise_metric if "benchmark_toscana_italia" in METRIC_EVIDENCE.get("outsideMunicipality", {}) else _add_metric)(
+    "outsideMunicipality", "benchmark_toscana_italia", UNAVAILABLE,
+    "Il file censuario Istat completo (17.683.842 righe) pubblica gli spostamenti giornalieri per Comune, Toscana e Italia "
+    "solo per il 2018 e il 2019; le quote 2021 pubblicate non si riproducono né da quei due anni né dalla matrice di "
+    "pendolarismo 2021 (Massarosa 71,4% contro 62,9%). Un confronto con la stessa regola dei valori comunali non è "
+    "costruibile dalle fonti pubbliche.", COMMUTING_FILE_REF)
+
 def main() -> None:
     ns["main"]()
 
