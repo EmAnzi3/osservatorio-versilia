@@ -1590,6 +1590,108 @@ def pun_ev_points_cases() -> None:
         raise AssertionError("totali PUN incoerenti accettati")
 
 
+def tpl_gtfs_cases() -> None:
+    """TPL GTFS: calendario della giornata, join spaziale ai confini Istat, corse/punti/ampiezza per Comune, confronto Toscana
+    sui 273 Comuni, controllo del metodo sul file ferroviario invariato e materializzazione dei tre indicatori."""
+    import io as _io
+    import struct as _struct
+    import zipfile as _zip
+    from datetime import date as _date
+    import gtfs_tpl as gt
+    import materialize_mobilita_tpl_v119 as tpl
+
+    codes = list(gt.TOWNS) + [f"0{k:05d}" for k in range(266)]
+    centers = [(43.0 + 0.01 * k, 10.5) for k in range(273)]
+    squares = []
+    for lat, lon in centers:
+        x, y = gt.utm32(lat, lon)
+        squares.append([(x - 300, y - 300), (x - 300, y + 300), (x + 300, y + 300), (x + 300, y - 300), (x - 300, y - 300)])
+    shp = bytearray(100)
+    for i, ring in enumerate(squares + [squares[0]]):  # l'ultimo poligono è fuori regione (COD_REG 8)
+        xs, ys = [p[0] for p in ring], [p[1] for p in ring]
+        body = _struct.pack("<i4d2i", 5, min(xs), min(ys), max(xs), max(ys), 1, len(ring)) + _struct.pack("<i", 0)
+        body += b"".join(_struct.pack("<2d", *p) for p in ring)
+        shp += _struct.pack(">2i", i + 1, len(body) // 2) + body
+    fields = [("COD_REG", "N", 2), ("PRO_COM_T", "C", 6)]
+    recs = [(9, c) for c in codes] + [(8, "999999")]
+    rlen = 1 + sum(f[2] for f in fields)
+    dbf = bytearray(_struct.pack("<4xIHH20x", len(recs), 32 + 32 * len(fields) + 1, rlen))
+    for name, typ, size in fields:
+        dbf += name.encode().ljust(11, b"\0") + typ.encode() + b"\0" * 4 + bytes([size]) + b"\0" * 15
+    dbf += b"\x0d"
+    for reg, code in recs:
+        dbf += b" " + str(reg).rjust(2).encode() + code.encode()
+    zb = _io.BytesIO()
+    with _zip.ZipFile(zb, "w") as z:
+        z.writestr("Limiti01012026_g/Com01012026_g/Com01012026_g_WGS84.shp", bytes(shp))
+        z.writestr("Limiti01012026_g/Com01012026_g/Com01012026_g_WGS84.dbf", bytes(dbf))
+    boundaries = zb.getvalue()
+
+    def feed(stops, trips, times, cal):
+        b = _io.BytesIO()
+        with _zip.ZipFile(b, "w") as z:
+            z.writestr("stops.txt", "stop_id,stop_lat,stop_lon,location_type\n" + "\n".join(stops))
+            z.writestr("trips.txt", "route_id,service_id,trip_id\n" + "\n".join(trips))
+            z.writestr("stop_times.txt", "trip_id,arrival_time,departure_time,stop_id,pickup_type,drop_off_type\n" + "\n".join(times))
+            z.writestr("calendar.txt", "service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date\n" + "\n".join(cal))
+        return b.getvalue()
+
+    stops = [f"S{k},{lat},{lon}," for k, (lat, lon) in enumerate(centers)] + ["X,45.9,8.0,"]
+    bus_trips, bus_times = [], []
+    for k in range(260):  # 260 Comuni con servizio bus; i Comuni 260-272 senza servizio
+        for n in range(2):
+            bus_trips.append(f"R{k},WED,B{k}_{n}")
+            bus_times.append(f"B{k}_{n},{6 + n:02d}:00:00,{6 + n:02d}:00:00,S{k},0,0")
+            bus_times.append(f"B{k}_{n},{24 + n:02d}:30:00,{24 + n:02d}:30:00,S{k},1,0")  # solo discesa: non conta per l'ampiezza
+    bus_trips.append("R0,SUN,BS")
+    bus_times.append("BS,05:00:00,05:00:00,S0,0,0")  # servizio festivo: fuori giornata
+    bus = feed(stops, bus_trips, bus_times, ["WED,0,0,1,0,0,0,0,20261125,20261215", "SUN,0,0,0,0,0,0,1,20261125,20261215"])
+    rail = feed(stops, ["T,ALL,R1", "T,ALL,R2"], ["R1,05:10:00,05:10:00,S2,0,0", "R1,05:20:00,05:20:00,S6,0,0", "R2,22:00:00,22:00:00,S2,0,0"],
+                ["ALL,1,1,1,1,1,1,1,20260101,20261212"])
+    files = {gt.BOUNDARIES_URL: boundaries, gt.BUS_URL: bus, gt.RAIL_URL: rail}
+    pop = {c: 2000 for c in gt.TOWNS}
+    import hashlib as _h
+    previous = {"referenceDate": "2026-08-26", "rules": {"trip": "r"}, "derivation": {"metricKeys": list(tpl.TPL_KEYS)},
+                "sources": {"GTFS Trenitalia": {"sha256": _h.sha256(rail).hexdigest()}},
+                "raw": {name: {"railTrips": {"046018": 2, "046033": 1}.get(code, 0)} for code, name in gt.TOWNS.items()}}
+    snap = gt.build_snapshot(files.__getitem__, _date(2026, 12, 2), "mercoledì feriale di dicembre", pop, 3_000_000, previous)
+    mas, via = snap["raw"]["Massarosa"], snap["raw"]["Viareggio"]
+    assert (mas["trips"], mas["busTrips"], mas["railTrips"], mas["activeAccessPoints"], mas["routes"]) == (4, 2, 2, 2, 2), mas
+    assert (mas["first"], mas["last"], mas["serviceSpanHours"], mas["lastDisplay"]) == ("05:10:00", "22:00:00", 16.83, "22:00"), mas
+    assert via["first"] == "05:20:00" and via["serviceSpanHours"] == 1.67 and mas["tripsPer1000"] == 2.0, via
+    assert snap["raw"]["Camaiore"]["serviceSpanHours"] == 1.0 and "riprodotte 7/7" in snap["methodCheck"]
+    t = snap["tuscany"]
+    assert (t["served"], t["trips"], t["accessPoints"]) == (260, 523, 262) and t["tripsMean"] == 523 / 273, t
+    assert abs(t["serviceSpanMean"] - (258 + 16.83 + 1.67) / 260) < 1e-12, t
+    previous["raw"]["Massarosa"]["railTrips"] = 3
+    try:
+        gt.build_snapshot(files.__getitem__, _date(2026, 12, 2), "x", pop, 3_000_000, previous)
+    except gt.GtfsError as error:
+        assert "metodo non riprodotto" in str(error), error
+    else:
+        raise AssertionError("metodo ferroviario non riprodotto accettato")
+    try:
+        gt.build_snapshot(files.__getitem__, _date(2026, 12, 20), "x", pop, 3_000_000, None)
+    except gt.GtfsError as error:
+        assert "fuori dalla finestra" in str(error), error
+    else:
+        raise AssertionError("giornata fuori dal calendario accettata")
+
+    site = json.loads((ROOT / "data/site-data.json").read_text(encoding="utf-8"))
+    tpl.apply_snapshot(site, snap)
+    trips = site["metrics"]["scheduledTplTripsPer1000"]
+    assert trips["meta"]["year"] == "2 dicembre 2026" and trips["method"]["snapshot"] == "data/source-snapshots/mobilita-tpl-2026-12-02.json"
+    assert trips["meta"]["benchmark"]["tuscany"] == 523 / 273 and trips["meta"]["benchmark"]["normalized"]["tuscany"] == 523 / 3_000_000 * 1000
+    assert site["details"]["046018"]["mobility"]["tpl"]["trips"] == 4 and "dicembre" in trips["method"]["caveat"]
+    snap["tuscany"]["tripsMean"] += 1
+    try:
+        tpl.validate_snapshot(snap, site["towns"])
+    except RuntimeError:
+        pass
+    else:
+        raise AssertionError("confronto Toscana incoerente accettato")
+
+
 def irpef_history_cases() -> None:
     """Addizionale IRPEF: elenchi MEF annuali, varianti di scrittura uniformate, anni consecutivi, ultimo anno = pubblicato."""
     import irpef_history as ih
@@ -2165,6 +2267,7 @@ def main() -> None:
     ftth_history_cases()
     fuel_benchmark_cases()
     pun_ev_points_cases()
+    tpl_gtfs_cases()
     fiscal_recovery_history_cases()
     openbdap_debt_cases()
     omi_history_cases()

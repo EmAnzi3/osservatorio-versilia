@@ -1163,6 +1163,38 @@ def update_pun_ev_points(dry_run: bool, fetch=None) -> Changes:
     return changes
 
 
+# ------------------------------------------------------------------ TPL: GTFS regionali di una giornata di servizio
+
+def update_tpl_gtfs(dry_run: bool, day: str, label: str, fetch=None) -> Changes:
+    """Ricalcolo dei tre indicatori TPL su una nuova giornata, con il confronto Toscana sugli stessi file."""
+    import gtfs_tpl as gt
+    import materialize_mobilita_tpl_v119 as tpl
+    from datetime import date as _date
+
+    site = load(SITE)
+    pop = {r["code"]: dict(zip(map(str, r["series"]["years"]), r["series"]["values"]))["2026"] for r in site["metrics"]["population"]["rows"]}
+    tus_pop = load(ROOT / "data/source-snapshots/a3-istat-demography-benchmark-2026.json")["components"]["tuscany"]["ageDistribution"]["population"]
+    previous_ref = site["metrics"][tpl.TPL_KEYS[0]]["method"]["snapshot"]
+    previous = load(ROOT / previous_ref)
+    try:
+        snapshot = gt.build_snapshot(fetch or probes.http_fetch, _date.fromisoformat(day), label, pop, tus_pop, previous)
+        snapshot["previousSnapshot"] = previous_ref
+        snapshot["acquisitionEvidence"] = {"script": f"scripts/update_source_data.py tpl-gtfs --date {day}", "where": _where()}
+        before = {k: [r["value"] for r in site["metrics"][k]["rows"]] for k in tpl.TPL_KEYS}
+        tpl.apply_snapshot(site, snapshot)
+    except (gt.GtfsError, RuntimeError, KeyError, ValueError, probes.ProbeError) as error:
+        raise UpdateError(f"TPL GTFS {day}: {error}") from error
+    changes = Changes()
+    for key in tpl.TPL_KEYS:
+        for row, old in zip(site["metrics"][key]["rows"], before[key]):
+            changes.note(f"{key} {row['town']}", old, row["value"])
+        changes.note(f"{key} Toscana", None, site["metrics"][key]["meta"]["benchmark"]["tuscany"])
+    if not dry_run:
+        save(ROOT / gt.SNAPSHOT.format(date=day), snapshot)
+        save(SITE, site)
+    return changes
+
+
 # ------------------------------------------------------------------ RGS: personale comunale (serie e confronto)
 
 def update_rgs_staff_history(dry_run: bool, fetch=None) -> Changes:
@@ -2187,6 +2219,8 @@ def main() -> int:
     sub.add_parser("mef-income-distribution-benchmark", help="confronto Toscana/Italia delle fasce di reddito (file comunale MEF)").add_argument("--dry-run", action="store_true")
     sub.add_parser("rgs-staff-history", help="serie e confronto Toscana/Italia del personale comunale (RGS Conto annuale)").add_argument("--dry-run", action="store_true")
     sub.add_parser("agcom-ftth-history", help="serie trimestrale dei quattro indicatori FTTH (edizioni della Broadband Map AGCOM)").add_argument("--dry-run", action="store_true")
+    tg = sub.add_parser("tpl-gtfs", help="indicatori TPL su una nuova giornata di servizio, con confronto Toscana (GTFS regionali)")
+    tg.add_argument("--date", required=True); tg.add_argument("--label", required=True); tg.add_argument("--dry-run", action="store_true")
     sub.add_parser("pun-ev-points", help="punti di ricarica per Comune e confronto Toscana/Italia (livelli pubblici PUN)").add_argument("--dry-run", action="store_true")
     irh_p = sub.add_parser("mef-irpef-history", help="serie dell'addizionale comunale IRPEF negli scenari di reddito (elenchi MEF)")
     irh_p.add_argument("--dry-run", action="store_true")
@@ -2247,6 +2281,8 @@ def main() -> int:
             update_rgs_staff_history(args.dry_run).report("Personale comunale:")
         elif args.updater == "agcom-ftth-history":
             update_ftth_history(args.dry_run).report("Serie FTTH:")
+        elif args.updater == "tpl-gtfs":
+            update_tpl_gtfs(args.dry_run, args.date, args.label).report("TPL GTFS:")
         elif args.updater == "pun-ev-points":
             update_pun_ev_points(args.dry_run).report("Punti di ricarica PUN:")
         elif args.updater == "mef-irpef-history":
