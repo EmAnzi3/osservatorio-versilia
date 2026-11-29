@@ -174,13 +174,14 @@ def apply_benchmark(key: str, metric: dict[str, Any], snapshot: dict[str, Any], 
         raise SchoolSitesError("confronto di un altro anno")
     t, i = snapshot["tuscany"], snapshot["italy"]
     metric["meta"]["benchmark"] = {
-        "year": snapshot["schoolYear"], "tuscany": t["meanPerMunicipality"], "italy": i["meanPerMunicipality"],
+        # solo ogni 1.000 residenti: la lettura assoluta della Versilia è la somma dei 7 Comuni, non confrontabile
+        "year": snapshot["schoolYear"], "tuscany": None, "italy": None,
         "normalized": {"tuscany": t["per1000"], "italy": i["per1000"]},
         "source": "Ministero dell'Istruzione e del Merito — Anagrafe scuole statali, stesso file dei Comuni; Istat POSAS",
         "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/?area=Scuole", "sourceSnapshot": path,
-        "note": (f"Stesso file dell'a.s. {snapshot['schoolYear']}. Valore assoluto: media delle sedi per Comune "
-                 f"(Toscana {t['sites']:,} sedi in {t['municipalities']} Comuni), come la media dei 7 Comuni. Ogni 1.000 residenti al "
-                 f"1° gennaio {snapshot['year']}: Toscana {t['sites']:,} / {t['residents']:,}; Italia {i['sites']:,} / {i['residents']:,}, "
+        "note": (f"Stesso file dell'a.s. {snapshot['schoolYear']}, sedi ogni 1.000 residenti al 1° gennaio {snapshot['year']}: "
+                 f"Toscana {t['sites']:,} / {t['residents']:,}; Italia {i['sites']:,} / {i['residents']:,}, "
                  "senza Trentino-Alto Adige e Valle d'Aosta, le cui scuole non sono nell'anagrafe statale MIM "
-                 f"(copertura {i['coverage'] * 100:.1f}% dei residenti).").replace(",", "."),
+                 f"(copertura {i['coverage'] * 100:.1f}% dei residenti). Nessun confronto sul numero assoluto: la Versilia "
+                 "è la somma di sette Comuni.").replace(",", "."),
     }

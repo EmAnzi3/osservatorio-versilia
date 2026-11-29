@@ -150,6 +150,7 @@ def apply(metrics: dict[str, dict[str, Any]], snapshot: dict[str, Any], path: st
                                                 "values": [v for v in values if v is not None]} for g, values in enumerate(series)}
         row["series"] = dict(row["componentSeries"]["part-0"])
     metric["meta"].setdefault("sourceMeta", {})["historySnapshot"] = path
+    metric["meta"]["historyShareOf"] = "dichiaranti"
     masked = sorted({f"{TOWNS[c]} {y}" for c, t in snapshot["towns"].items() for y, d in t.items() if d["shares"] is None})
     note = (f"Serie {years[0]}–{years[-1]} dai file comunali MEF di ciascun anno, con le stesse classi e la stessa regola; "
             "le fasce sono in euro correnti, quindi risentono anche dell'inflazione.")

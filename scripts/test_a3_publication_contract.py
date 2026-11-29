@@ -57,7 +57,20 @@ def check_demographic_component_guards(data: dict, runtime: str) -> None:
     print("A3 demographic publication guards: component-only route and 13 negative cases PASS.")
 
 
+def check_normalized_only_benchmark() -> None:
+    """Confronto solo ogni N residenti: valido se la lettura normalizzata è completa e quella assoluta è nulla."""
+    base = {"year": "2023", "source": "s", "url": "u", "tuscany": None, "italy": None, "normalized": {"tuscany": 32.6, "italy": 36.1}}
+    assert publication._valid_meta_benchmark({"meta": {"benchmark": base}})
+    for label, broken in (("normalizzato senza Toscana", {**base, "normalized": {"tuscany": None, "italy": 36.1}}),
+                          ("Italia non numerica", {**base, "normalized": {"tuscany": 32.6, "italy": "x"}}),
+                          ("nessuna lettura", {**base, "normalized": None}),
+                          ("assoluto parziale", {**base, "italy": 0.2})):
+        assert not publication._valid_meta_benchmark({"meta": {"benchmark": broken}}), label
+    print("A3 publication: confronto solo normalizzato accettato, 4 casi negativi PASS.")
+
+
 def main() -> None:
+    check_normalized_only_benchmark()
     data = publication.load(DATA)
     check_demographic_component_guards(data, publication._runtime_corpus(DIST))
     registry = publication.load(REGISTRY)

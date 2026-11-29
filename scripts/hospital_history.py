@@ -169,11 +169,11 @@ def apply_benchmark(key: str, metric: dict[str, Any], snapshot: dict[str, Any], 
         raise HospitalError("confronto di un altro anno")
     t, i = b["tuscany"], b["italy"]
     metric["meta"]["benchmark"] = {
-        "year": "2023", "tuscany": t["meanFacilitiesPerMunicipality"], "italy": i["meanFacilitiesPerMunicipality"],
+        # solo ogni 10.000 residenti: la lettura assoluta della Versilia è la somma dei 7 Comuni, non confrontabile
+        "year": "2023", "tuscany": None, "italy": None,
         "normalized": {"tuscany": t["bedsPer10000"], "italy": i["bedsPer10000"]},
         "source": "Ministero della Salute — stessi file dei Comuni; Istat POSAS", "url": snapshot["sourceUrl"], "sourceSnapshot": path,
-        "note": (f"Stessi file e stessa regola dei Comuni, anno 2023. Valore assoluto: media degli stabilimenti per Comune "
-                 f"(Toscana {t['facilities']} in {t['municipalities']} Comuni, Italia {i['facilities']:,} in {i['municipalities']:,}), "
-                 f"come la media dei 7 Comuni. Posti letto ogni 10.000 residenti al 1° gennaio 2024: Toscana {t['beds']:,} / "
-                 f"{t['residents']:,}, Italia {i['beds']:,} / {i['residents']:,}.").replace(",", "."),
+        "note": (f"Stessi file e stessa regola dei Comuni, anno 2023: posti letto ogni 10.000 residenti al 1° gennaio 2024, "
+                 f"Toscana {t['beds']:,} / {t['residents']:,}, Italia {i['beds']:,} / {i['residents']:,}. Nessun confronto sul numero "
+                 "di stabilimenti: la Versilia è la somma di sette Comuni.").replace(",", "."),
     }

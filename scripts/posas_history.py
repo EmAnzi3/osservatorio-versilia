@@ -176,5 +176,6 @@ def apply(metrics: dict[str, dict[str, Any]], snapshot: dict[str, Any], path: st
             raise PosasError(f"{row['town']}: fascia del valore principale non univoca")
         row["series"] = dict(row["componentSeries"][f"part-{main[0]}"])
     metric["meta"].setdefault("sourceMeta", {})["historySnapshot"] = path
+    metric["meta"]["historyShareOf"] = "residenti"
     metric["method"]["historyNote"] = (f"Serie {years[0]}–{years[-1]} dai file Istat POSAS di ciascun anno (residenti al 1° gennaio), "
                                        "stesse otto fasce e stessa regola.")

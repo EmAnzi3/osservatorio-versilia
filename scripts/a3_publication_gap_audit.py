@@ -145,9 +145,14 @@ def _valid_meta_benchmark(metric: dict[str, Any]) -> bool:
     benchmark = meta.get("benchmark")
     if not isinstance(benchmark, dict):
         return False
-    if not _finite(benchmark.get("tuscany")):
+    # Un confronto può esistere solo sulla lettura ogni N residenti (`normalized`): quando la lettura assoluta
+    # della Versilia è una somma di Comuni, una media regionale per Comune non è confrontabile e resta nulla.
+    scale = benchmark
+    if benchmark.get("tuscany") is None and benchmark.get("italy") is None and isinstance(benchmark.get("normalized"), dict):
+        scale = benchmark["normalized"]
+    if not _finite(scale.get("tuscany")):
         return False
-    italy = benchmark.get("italy")
+    italy = scale.get("italy")
     if italy is not None and not _finite(italy):
         return False
     return all(str(benchmark.get(key) or "").strip() for key in ("year", "source", "url"))
