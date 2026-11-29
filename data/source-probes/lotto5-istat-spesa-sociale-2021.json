@@ -1,0 +1,10 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-29T13:26:30Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "\\.(xlsx|xls|zip|csv)",
+ "result": {
+  "url": "https://www.istat.it/tavole-di-dati/interventi-e-servizi-sociali-dei-comuni-singoli-o-associati-anno-2021/",
+  "error": "HTTPError: HTTP Error 404: Not Found"
+ }
+}
