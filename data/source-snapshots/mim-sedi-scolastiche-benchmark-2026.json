@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "year": "2026",
+  "schoolYear": "2026/27",
+  "sourceFile": "SCUANAGRAFESTAT20262720260901.csv",
+  "sha256": "d27524bad636b07932f0abcc78336f5b0b7be7d93f47729c4b72e875694ae818",
+  "populationSnapshot": "data/source-snapshots/istat-posas-eta-serie.json",
+  "rule": "Codici scuola statali univoci; valore assoluto = media per Comune (come la media dei 7 Comuni), ogni 1.000 = sedi / residenti al 1° gennaio dell'anno di inizio × 1.000.",
+  "tuscany": {
+    "sites": 3200,
+    "residents": 3659222,
+    "municipalities": 273,
+    "meanPerMunicipality": 11.72161172161172,
+    "per1000": 0.8745028314761991
+  },
+  "italy": {
+    "sites": 50273,
+    "residents": 57729456,
+    "municipalities": 7540,
+    "excludedProvinces": [
+      "007",
+      "021",
+      "022"
+    ],
+    "coverage": 0.9794144251103798,
+    "meanPerMunicipality": 6.667506631299735,
+    "per1000": 0.870837930639776
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "note": "conteggi dell'anno pubblicato identici; Trentino-Alto Adige e Valle d'Aosta senza sedi e fuori dal denominatore."
+  },
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py mim-school-sites-history",
+    "where": "runner GitHub Actions"
+  }
+}

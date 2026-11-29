@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "version": "mim-sedi-scolastiche-serie-2015-2026-v1",
+  "retrieved": "2026-11-29",
+  "publisher": "Ministero dell'Istruzione e del Merito — Anagrafe scuole statali",
+  "rule": "CODICESCUOLA univoci dell'anagrafe statale; Comune da REGIONE=TOSCANA, PROVINCIA=LUCCA, DESCRIZIONECOMUNE; paritarie escluse.",
+  "years": [
+    "2015/16",
+    "2016/17",
+    "2017/18",
+    "2018/19",
+    "2019/20",
+    "2020/21",
+    "2021/22",
+    "2022/23",
+    "2023/24",
+    "2024/25",
+    "2025/26",
+    "2026/27"
+  ],
+  "files": {
+    "2015/16": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20151620160831.csv",
+      "sha256": "c03a43f9bd69959839e6c668a0b145cebf03a717a6ca7476160f747f88db7411",
+      "bytes": 13482294
+    },
+    "2016/17": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20161720170831.csv",
+      "sha256": "84dd542188ab65e9400e4210f60e06b947c0c00b0ff1bc028da75a5797322d8a",
+      "bytes": 13118754
+    },
+    "2017/18": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20171820170901.csv",
+      "sha256": "688b01836fde0e8ebb38c8759181dd778af4b4892f8f0b8fcaab49af5fbd0d5c",
+      "bytes": 13160993
+    },
+    "2018/19": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20181920190831.csv",
+      "sha256": "795989900b674e6eaf4acba5ed8e3a8149e96c011c129c9abb3892db109af912",
+      "bytes": 13192404
+    },
+    "2019/20": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20192020200831.csv",
+      "sha256": "9f51065ddffc8e242c2960d561e20a86b3578b0b9a26f65ce1e5c16b41c373ab",
+      "bytes": 13215591
+    },
+    "2020/21": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20202120210831.csv",
+      "sha256": "e8593f41ed799a9114a095a0c9b3e5d3067ec2b3526b4209766cded977b36923",
+      "bytes": 13244950
+    },
+    "2021/22": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20212220220831.csv",
+      "sha256": "d8d6edbaa4e8e486c98d1097a7545aaedcc8164f38d3c38599f876534844f255",
+      "bytes": 13253356
+    },
+    "2022/23": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20222320230831.csv",
+      "sha256": "85d463505bba9e3e98acd62a34efa10a32ac5aca9912db406b38738b1bba6569",
+      "bytes": 13249087
+    },
+    "2023/24": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20232420240831.csv",
+      "sha256": "21455ecb7b7bb337da15ee7350802e27992635c92d06b894780ef5e5f926fc7d",
+      "bytes": 13235040
+    },
+    "2024/25": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20242520250831.csv",
+      "sha256": "91fac2ac891aa111ad448123e33a0118a854ce58237f985d21b1d7424f0be6fa",
+      "bytes": 13178615
+    },
+    "2025/26": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/SCUANAGRAFESTAT20252620250901.csv",
+      "sha256": "15cc3040ecdb004794a1e35e161784c924355d67294c750bd614e9176b92a42d",
+      "bytes": 13204317
+    },
+    "2026/27": {
+      "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/leaf/SCUANAGRAFESTAT20262720260901.csv",
+      "sha256": "d27524bad636b07932f0abcc78336f5b0b7be7d93f47729c4b72e875694ae818",
+      "bytes": 13069213
+    }
+  },
+  "counts": {
+    "046018": [
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22,
+      22
+    ],
+    "046033": [
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      53,
+      52,
+      52,
+      52,
+      49,
+      48
+    ],
+    "046005": [
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "046024": [
+      24,
+      22,
+      22,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24,
+      24
+    ],
+    "046028": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      13,
+      13
+    ],
+    "046013": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "046030": [
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      6,
+      6,
+      6
+    ]
+  },
+  "scopes": {
+    "2015/16": {
+      "tuscany": 3201,
+      "italy": 51122,
+      "regions": {
+        "ABRUZZO": 1487,
+        "BASILICATA": 821,
+        "CALABRIA": 2988,
+        "CAMPANIA": 5626,
+        "EMILIA ROMAGNA": 3007,
+        "FRIULI-VENEZIA G.": 1148,
+        "LAZIO": 4007,
+        "LIGURIA": 1252,
+        "LOMBARDIA": 6486,
+        "MARCHE": 1589,
+        "MOLISE": 480,
+        "PIEMONTE": 3879,
+        "PUGLIA": 3416,
+        "SARDEGNA": 1872,
+        "SICILIA": 5260,
+        "TOSCANA": 3201,
+        "UMBRIA": 1009,
+        "VENETO": 3594
+      }
+    },
+    "2016/17": {
+      "tuscany": 3202,
+      "italy": 51112,
+      "regions": {
+        "ABRUZZO": 1472,
+        "BASILICATA": 824,
+        "CALABRIA": 2944,
+        "CAMPANIA": 5644,
+        "EMILIA ROMAGNA": 3022,
+        "FRIULI-VENEZIA G.": 1146,
+        "LAZIO": 4011,
+        "LIGURIA": 1249,
+        "LOMBARDIA": 6492,
+        "MARCHE": 1587,
+        "MOLISE": 479,
+        "PIEMONTE": 3885,
+        "PUGLIA": 3417,
+        "SARDEGNA": 1878,
+        "SICILIA": 5266,
+        "TOSCANA": 3202,
+        "UMBRIA": 1009,
+        "VENETO": 3585
+      }
+    },
+    "2017/18": {
+      "tuscany": 3233,
+      "italy": 51216,
+      "regions": {
+        "ABRUZZO": 1455,
+        "BASILICATA": 823,
+        "CALABRIA": 2945,
+        "CAMPANIA": 5664,
+        "EMILIA ROMAGNA": 3026,
+        "FRIULI-VENEZIA G.": 1146,
+        "LAZIO": 4028,
+        "LIGURIA": 1255,
+        "LOMBARDIA": 6494,
+        "MARCHE": 1585,
+        "MOLISE": 482,
+        "PIEMONTE": 3902,
+        "PUGLIA": 3433,
+        "SARDEGNA": 1891,
+        "SICILIA": 5268,
+        "TOSCANA": 3233,
+        "UMBRIA": 1005,
+        "VENETO": 3581
+      }
+    },
+    "2018/19": {
+      "tuscany": 3263,
+      "italy": 51194,
+      "regions": {
+        "ABRUZZO": 1445,
+        "BASILICATA": 830,
+        "CALABRIA": 2931,
+        "CAMPANIA": 5672,
+        "EMILIA ROMAGNA": 3034,
+        "FRIULI-VENEZIA G.": 1150,
+        "LAZIO": 4037,
+        "LIGURIA": 1259,
+        "LOMBARDIA": 6505,
+        "MARCHE": 1589,
+        "MOLISE": 482,
+        "PIEMONTE": 3915,
+        "PUGLIA": 3383,
+        "SARDEGNA": 1901,
+        "SICILIA": 5269,
+        "TOSCANA": 3263,
+        "UMBRIA": 967,
+        "VENETO": 3562
+      }
+    },
+    "2019/20": {
+      "tuscany": 3261,
+      "italy": 51164,
+      "regions": {
+        "ABRUZZO": 1447,
+        "BASILICATA": 828,
+        "CALABRIA": 2939,
+        "CAMPANIA": 5702,
+        "EMILIA ROMAGNA": 3032,
+        "FRIULI-VENEZIA G.": 1147,
+        "LAZIO": 4048,
+        "LIGURIA": 1268,
+        "LOMBARDIA": 6509,
+        "MARCHE": 1595,
+        "MOLISE": 483,
+        "PIEMONTE": 3912,
+        "PUGLIA": 3326,
+        "SARDEGNA": 1896,
+        "SICILIA": 5240,
+        "TOSCANA": 3261,
+        "UMBRIA": 969,
+        "VENETO": 3562
+      }
+    },
+    "2020/21": {
+      "tuscany": 3246,
+      "italy": 51174,
+      "regions": {
+        "ABRUZZO": 1449,
+        "BASILICATA": 828,
+        "CALABRIA": 2927,
+        "CAMPANIA": 5718,
+        "EMILIA ROMAGNA": 3031,
+        "FRIULI-VENEZIA G.": 1148,
+        "LAZIO": 4052,
+        "LIGURIA": 1277,
+        "LOMBARDIA": 6496,
+        "MARCHE": 1595,
+        "MOLISE": 479,
+        "PIEMONTE": 3927,
+        "PUGLIA": 3314,
+        "SARDEGNA": 1919,
+        "SICILIA": 5244,
+        "TOSCANA": 3246,
+        "UMBRIA": 966,
+        "VENETO": 3558
+      }
+    },
+    "2021/22": {
+      "tuscany": 3252,
+      "italy": 51185,
+      "regions": {
+        "ABRUZZO": 1446,
+        "BASILICATA": 830,
+        "CALABRIA": 2927,
+        "CAMPANIA": 5702,
+        "EMILIA ROMAGNA": 3034,
+        "FRIULI-VENEZIA G.": 1144,
+        "LAZIO": 4061,
+        "LIGURIA": 1278,
+        "LOMBARDIA": 6494,
+        "MARCHE": 1585,
+        "MOLISE": 476,
+        "PIEMONTE": 3937,
+        "PUGLIA": 3303,
+        "SARDEGNA": 1923,
+        "SICILIA": 5265,
+        "TOSCANA": 3252,
+        "UMBRIA": 970,
+        "VENETO": 3558
+      }
+    },
+    "2022/23": {
+      "tuscany": 3254,
+      "italy": 51157,
+      "regions": {
+        "ABRUZZO": 1445,
+        "BASILICATA": 837,
+        "CALABRIA": 2922,
+        "CAMPANIA": 5701,
+        "EMILIA ROMAGNA": 3032,
+        "FRIULI-VENEZIA G.": 1148,
+        "LAZIO": 4073,
+        "LIGURIA": 1283,
+        "LOMBARDIA": 6491,
+        "MARCHE": 1586,
+        "MOLISE": 471,
+        "PIEMONTE": 3937,
+        "PUGLIA": 3230,
+        "SARDEGNA": 1937,
+        "SICILIA": 5280,
+        "TOSCANA": 3254,
+        "UMBRIA": 969,
+        "VENETO": 3561
+      }
+    },
+    "2023/24": {
+      "tuscany": 3231,
+      "italy": 51077,
+      "regions": {
+        "ABRUZZO": 1442,
+        "BASILICATA": 837,
+        "CALABRIA": 2921,
+        "CAMPANIA": 5663,
+        "EMILIA ROMAGNA": 3024,
+        "FRIULI-VENEZIA G.": 1142,
+        "LAZIO": 4086,
+        "LIGURIA": 1285,
+        "LOMBARDIA": 6498,
+        "MARCHE": 1582,
+        "MOLISE": 468,
+        "PIEMONTE": 3922,
+        "PUGLIA": 3227,
+        "SARDEGNA": 1926,
+        "SICILIA": 5294,
+        "TOSCANA": 3231,
+        "UMBRIA": 970,
+        "VENETO": 3559
+      }
+    },
+    "2024/25": {
+      "tuscany": 3225,
+      "italy": 50515,
+      "regions": {
+        "ABRUZZO": 1432,
+        "BASILICATA": 810,
+        "CALABRIA": 2843,
+        "CAMPANIA": 5553,
+        "EMILIA ROMAGNA": 3025,
+        "FRIULI-VENEZIA G.": 1133,
+        "LAZIO": 4056,
+        "LIGURIA": 1269,
+        "LOMBARDIA": 6466,
+        "MARCHE": 1567,
+        "MOLISE": 469,
+        "PIEMONTE": 3878,
+        "PUGLIA": 3198,
+        "SARDEGNA": 1888,
+        "SICILIA": 5240,
+        "TOSCANA": 3225,
+        "UMBRIA": 963,
+        "VENETO": 3500
+      }
+    },
+    "2025/26": {
+      "tuscany": 3226,
+      "italy": 50350,
+      "regions": {
+        "ABRUZZO": 1433,
+        "BASILICATA": 788,
+        "CALABRIA": 2835,
+        "CAMPANIA": 5556,
+        "EMILIA ROMAGNA": 3029,
+        "FRIULI-VENEZIA G.": 1127,
+        "LAZIO": 4029,
+        "LIGURIA": 1265,
+        "LOMBARDIA": 6453,
+        "MARCHE": 1560,
+        "MOLISE": 463,
+        "PIEMONTE": 3870,
+        "PUGLIA": 3191,
+        "SARDEGNA": 1882,
+        "SICILIA": 5191,
+        "TOSCANA": 3226,
+        "UMBRIA": 962,
+        "VENETO": 3490
+      }
+    },
+    "2026/27": {
+      "tuscany": 3200,
+      "italy": 50273,
+      "regions": {
+        "ABRUZZO": 1439,
+        "BASILICATA": 784,
+        "CALABRIA": 2838,
+        "CAMPANIA": 5510,
+        "EMILIA ROMAGNA": 3022,
+        "FRIULI-VENEZIA G.": 1123,
+        "LAZIO": 4036,
+        "LIGURIA": 1267,
+        "LOMBARDIA": 6457,
+        "MARCHE": 1561,
+        "MOLISE": 462,
+        "PIEMONTE": 3854,
+        "PUGLIA": 3201,
+        "SARDEGNA": 1875,
+        "SICILIA": 5188,
+        "TOSCANA": 3200,
+        "UMBRIA": 968,
+        "VENETO": 3488
+      }
+    }
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "note": "a.s. 2026/27 identico ai conteggi pubblicati per i 7 Comuni, la Toscana e l'Italia."
+  },
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py mim-school-sites-history",
+    "where": "runner GitHub Actions"
+  }
+}
