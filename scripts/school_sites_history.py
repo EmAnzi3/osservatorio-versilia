@@ -168,6 +168,11 @@ def apply(metrics: dict[str, dict[str, Any]], snapshot: dict[str, Any], path: st
                                        "(codici scuola statali univoci).")
 
 
+def _it(n: int) -> str:
+    """Intero con il punto delle migliaia."""
+    return f"{n:,}".replace(",", ".")
+
+
 def apply_benchmark(key: str, metric: dict[str, Any], snapshot: dict[str, Any], path: str) -> None:
     """Valore assoluto: media per Comune (come la media dei 7 Comuni); ogni 1.000 residenti: rapporto aggregato."""
     if snapshot["year"] != str(metric["meta"]["year"]):
@@ -180,8 +185,8 @@ def apply_benchmark(key: str, metric: dict[str, Any], snapshot: dict[str, Any], 
         "source": "Ministero dell'Istruzione e del Merito — Anagrafe scuole statali, stesso file dei Comuni; Istat POSAS",
         "url": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/?area=Scuole", "sourceSnapshot": path,
         "note": (f"Stesso file dell'a.s. {snapshot['schoolYear']}, sedi ogni 1.000 residenti al 1° gennaio {snapshot['year']}: "
-                 f"Toscana {t['sites']:,} / {t['residents']:,}; Italia {i['sites']:,} / {i['residents']:,}, "
+                 f"Toscana {_it(t['sites'])} / {_it(t['residents'])}; Italia {_it(i['sites'])} / {_it(i['residents'])}, "
                  "senza Trentino-Alto Adige e Valle d'Aosta, le cui scuole non sono nell'anagrafe statale MIM "
-                 f"(copertura {i['coverage'] * 100:.1f}% dei residenti). Nessun confronto sul numero assoluto: la Versilia "
-                 "è la somma di sette Comuni.").replace(",", "."),
+                 f"(copertura {str(round(i['coverage'] * 100, 1)).replace('.', ',')}% dei residenti). Nessun confronto sul numero assoluto: la Versilia "
+                 "è la somma di sette Comuni."),
     }

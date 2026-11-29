@@ -163,6 +163,11 @@ METRICS = (METRIC,)
 BENCHMARK = SNAPSHOT  # il confronto è nello stesso snapshot (anno 2023)
 
 
+def _it(n: int) -> str:
+    """Intero con il punto delle migliaia."""
+    return f"{n:,}".replace(",", ".")
+
+
 def apply_benchmark(key: str, metric: dict[str, Any], snapshot: dict[str, Any], path: str) -> None:
     b = snapshot["benchmark"]
     if b["year"] != str(metric["meta"]["year"]):
@@ -174,6 +179,6 @@ def apply_benchmark(key: str, metric: dict[str, Any], snapshot: dict[str, Any], 
         "normalized": {"tuscany": t["bedsPer10000"], "italy": i["bedsPer10000"]},
         "source": "Ministero della Salute — stessi file dei Comuni; Istat POSAS", "url": snapshot["sourceUrl"], "sourceSnapshot": path,
         "note": (f"Stessi file e stessa regola dei Comuni, anno 2023: posti letto ogni 10.000 residenti al 1° gennaio 2024, "
-                 f"Toscana {t['beds']:,} / {t['residents']:,}, Italia {i['beds']:,} / {i['residents']:,}. Nessun confronto sul numero "
-                 "di stabilimenti: la Versilia è la somma di sette Comuni.").replace(",", "."),
+                 f"Toscana {_it(t['beds'])} / {_it(t['residents'])}, Italia {_it(i['beds'])} / {_it(i['residents'])}. Nessun confronto sul numero "
+                 "di stabilimenti: la Versilia è la somma di sette Comuni."),
     }
