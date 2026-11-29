@@ -40,7 +40,7 @@ def regressions(path):
         assert sum(r['fase_avanzamento_da_regis']=='5. conclusione' for r in rows)==concluded
     vr=[r for r in snap['records'] if r['soggetto_attuatore']=='COMUNE DI VIAREGGIO']
     assert sum(r['fase_avanzamento_da_monitoraggio_progetti']=='5. conclusione' for r in vr)==19
-    assert ANCHORS['046033'][2]==18
+    assert ANCHORS['046033'][2]==19  # al 19/11 macrofase ReGiS e monitoraggio coincidono (al 25/9: 18 contro 19)
     assert sum(r['codistat']!='046033' for r in vr)==6
     assert any(r['codistat']=='052031' and r['soggetto_attuatore']=='COMUNE DI STAZZEMA' for r in snap['records'])
     assert sum(r['data_fine_effettiva_chiusura_intervento'] not in ('','0001-01-01') for r in snap['records'])==1
