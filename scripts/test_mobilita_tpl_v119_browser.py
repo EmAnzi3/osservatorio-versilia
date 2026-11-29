@@ -281,7 +281,7 @@ def main() -> None:
         assert "Media dei 7 Comuni" in position_text
         assert "859" not in position_text
         assert "sopra" in position_text.lower()
-        assert "+77" in position_text.replace("−", "-")
+        assert "+76,8%" in position_text.replace("−", "-")
         deep = page.locator(".tpl-town-deep-dive")
         assert deep.count() == 1
         assert "Trasporto pubblico programmato" in deep.inner_text()
@@ -330,14 +330,14 @@ def main() -> None:
         assert town_detail.count() == 1
         town_detail.locator("summary").click()
         assert_town_tpl_detail(town_detail, {
-            "Corse programmate": "106",
-            "Bus": "86",
+            "Corse programmate": "156",
+            "Bus": "136",
             "Ferrovia": "20",
-            "Punti di accesso GTFS": "131",
-            "Route GTFS attive": "6",
-            "Finestra di servizio": "05:52–21:34",
+            "Punti di accesso GTFS": "149",
+            "Route GTFS attive": "8",
+            "Finestra di servizio": "05:52–20:44",
         })
-        assert "15,71 h" in town_detail.locator(".tpl-town-service-span").inner_text()
+        assert "14,88 h" in town_detail.locator(".tpl-town-service-span").inner_text()
         assert "Mostra origini e destinazioni" not in page.locator("#town-topic").inner_text()
         screenshot(page, shots, "06-massarosa-tpl-mobile.png")
         screenshot_locator(town_detail, shots, "06b-massarosa-dettaglio-tpl-mobile.png")
