@@ -551,6 +551,7 @@
     "https://www.ars.toscana.it/banche-dati/dati-sintesi-sintcomuni-la-salute-dei-comuni-i-dati-della-popolazione-residente-nei-comuni?dettaglio=ric_geo_comuni&par_top_geografia=090&provenienza=piuvisti": "ars-toscana-mixed",
     "https://www.dati.salute.gov.it/": "health-ministry-annual",
     "https://www.salute.gov.it/new/it/banche-dati/elenco-aziende-sanitarie-locali-e-strutture-di-ricovero/?tema=Statistiche+sanitarie": "health-ministry-annual",
+    "https://www.dati.salute.gov.it/it/dataset/posti-letto-stabilimento-ospedaliero-e-disciplina-2023/": "health-ministry-annual",
     "https://www.isprambiente.gov.it/it/attivita/suolo-e-territorio/suolo/il-consumo-di-suolo/i-dati-sul-consumo-di-suolo": "ispra-environment-annual",
     "https://www.catasto-rifiuti.isprambiente.it/index.php?pg=findComune": "ispra-environment-annual",
     "https://www.isprambiente.gov.it/it/banche-dati/banche-dati-folder/suolo-e-territorio/rischi-geologici-e-naturali": "ispra-hazards-irregular",
