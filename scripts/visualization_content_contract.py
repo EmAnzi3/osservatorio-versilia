@@ -275,8 +275,15 @@ def validate_visualization_content_contract(
                 if benchmark.get(field) in (None, "")
             ]
             assert not missing_fields, f"Benchmark incompleto {metric_id}: {missing_fields}"
+            # Confronto solo sulla lettura ogni N residenti: Toscana/Italia grezzi restano nulli e i valori
+            # stanno in `normalized`, che allora deve averne almeno uno numerico.
+            scale = benchmark
+            if all(benchmark.get(field) is None for field in benchmark_value_fields) and isinstance(
+                benchmark.get("normalized"), dict
+            ):
+                scale = benchmark["normalized"]
             assert any(
-                _finite(benchmark.get(field))
+                _finite(scale.get(field))
                 for field in benchmark_value_fields
             ), f"Benchmark senza valore numerico Toscana/Italia: {metric_id}"
             summary["benchmarkMetrics"] += 1
