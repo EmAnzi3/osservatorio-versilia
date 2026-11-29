@@ -35,6 +35,9 @@ FILES = {
 SNAPSHOT = "data/source-snapshots/toscana-prima-infanzia-serie.json"
 METRIC = "earlyChildhoodPotentialCapacityRate"
 TOWNS = ("046005", "046013", "046018", "046024", "046028", "046030", "046033")
+# Nei file fino al 2022/23 manca il codice Istat: il Comune si riconosce dal nome (stessa riga comunale).
+NAMES = {"camaiore": "046005", "forte dei marmi": "046013", "massarosa": "046018", "pietrasanta": "046024",
+         "seravezza": "046028", "stazzema": "046030", "viareggio": "046033"}
 
 
 class InfancyError(RuntimeError):
@@ -97,7 +100,14 @@ def year_components(raw: bytes, start: int) -> dict[str, dict[str, int]]:
         if len(found) != 1:
             raise YearUnusable(f"colonna {what}: {found or 'assente'}")
         return found[0]
-    code_h = col(lambda h: h in ("codice istat", "cod istat", "codice istat comune"), "codice Istat")
+    codes = [h for h in headers if norm(h) in ("codice istat", "cod istat", "codice istat comune")]
+    names = [h for h in headers if norm(h) in ("comune", "denominazione comune", "nome comune")]
+    if len(codes) == 1:
+        code_h, by_name = codes[0], False
+    elif not codes and len(names) == 1:
+        code_h, by_name = names[0], True
+    else:
+        raise YearUnusable(f"colonna codice Istat o Comune: {codes or names or 'assente'}")
     cap_h = col(lambda h: "ricettivita potenziale" in h and h.startswith("totale"), "ricettività potenziale")
     # «Totale 3-36 mesi» dal 2024/25, «Popolazione 3-36 mesi» negli anni precedenti: stessa grandezza (residenti 3–36 mesi).
     kids_h = col(lambda h: "3-36" in h.replace(" ", "") and h.startswith(("totale", "popolazione")) and "ricettivita" not in h, "bambini 3-36 mesi")
@@ -107,7 +117,10 @@ def year_components(raw: bytes, start: int) -> dict[str, dict[str, int]]:
     out: dict[str, dict[str, int]] = {}
     no_service_towns: list[str] = []
     for row in reader:
-        code = re.sub(r"\D", "", str(row.get(code_h) or "")).zfill(6) if str(row.get(code_h) or "").strip() else ""
+        if by_name:
+            code = NAMES.get(norm(row.get(code_h)), "")
+        else:
+            code = re.sub(r"\D", "", str(row.get(code_h) or "")).zfill(6) if str(row.get(code_h) or "").strip() else ""
         if code not in TOWNS:
             continue
         if year_h and norm(row.get(year_h)).replace("/", "-") not in (f"{start}-{(start + 1) % 100:02d}", f"{start}-{start + 1}"):
@@ -128,6 +141,7 @@ def year_components(raw: bytes, start: int) -> dict[str, dict[str, int]]:
         raise YearUnusable(f"Comuni trovati {sorted(out)}")
     for code in no_service_towns:
         out[code]["noServices"] = True
+    out["_key"] = "nome del Comune" if by_name else "codice Istat"
     return out
 
 
@@ -144,7 +158,8 @@ def build_snapshot(fetcher: Callable[[str], bytes], current: dict[str, dict[str,
                 raise InfancyError(f"anno corrente {label(last)} non leggibile: {why}")
             stopped = {"schoolYear": label(start), "reason": str(why)}
             break
-        years[start] = {"url": FILES[start], "sha256": hashlib.sha256(raw).hexdigest(), "towns": towns}
+        years[start] = {"url": FILES[start], "sha256": hashlib.sha256(raw).hexdigest(), "towns": towns,
+                        "townKey": towns.pop("_key")}
     for code, pub in current.items():
         got = years[last]["towns"][code]
         if {k: got[k] for k in ("potentialCapacity", "children3to36Months")} != {"potentialCapacity": pub["potentialCapacity"], "children3to36Months": pub["children3to36Months"]}:
@@ -153,9 +168,10 @@ def build_snapshot(fetcher: Callable[[str], bytes], current: dict[str, dict[str,
     return {
         "schemaVersion": 1, "version": f"toscana-prima-infanzia-serie-{label(starts[0]).replace('/', '-')}-{label(last).replace('/', '-')}-v1",
         "retrieved": date.today().isoformat(), "publisher": "Regione Toscana — Servizi educativi per la prima infanzia", "sourceUrl": DATASET,
-        "schoolYears": [label(s) for s in starts],
+        "schoolYears": [label(s) for s in starts], "years": [label(s) for s in starts],
+        "townKey": {label(s): years[s]["townKey"] for s in starts},
         "rule": "Totale Ricettività potenziale / Totale 3-36 mesi × 100 dalle righe comunali di ciascun anno educativo; celle vuote mai trasformate in zero.",
-        "archives": {label(s): {k: v for k, v in years[s].items() if k != "towns"} for s in starts},
+        "archives": {label(s): {k: v for k, v in years[s].items() if k not in ("towns", "townKey")} for s in starts},
         "towns": {c: {label(s): years[s]["towns"][c] for s in starts} for c in TOWNS},
         "series": {c: [years[s]["towns"][c]["potentialCapacity"] / years[s]["towns"][c]["children3to36Months"] * 100 for s in starts] for c in TOWNS},
         "stoppedAt": stopped,

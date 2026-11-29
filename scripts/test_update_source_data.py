@@ -2,6 +2,7 @@
 """Aggiornatori dalla fonte: rifanno i valori pubblicati da file ufficiali ricostruiti e segnalano le revisioni."""
 from __future__ import annotations
 
+import hashlib
 import io
 import json
 import re
@@ -1032,6 +1033,110 @@ def infancy_history_cases() -> None:
         pass
     else:
         raise AssertionError("anno corrente con cella vuota accettato")
+    # file più vecchi senza codice Istat: riga comunale riconosciuta dal nome del Comune
+    names = {c: n for n, c in ih.NAMES.items()}
+    def fetch_names(url):
+        start = next(s for s, u in ih.FILES.items() if u == url)
+        body = csv_year(start).decode("cp1252")
+        if start > 2022:
+            return body.encode("cp1252")
+        lines = body.split("\n")
+        out = [lines[0].replace("CODICE ISTAT", "Comune")]
+        for line in lines[1:]:
+            cells = line.split(";")
+            cells[1] = names[cells[1].zfill(6)].title() if cells[1] else ""
+            out.append(";".join(cells))
+        return "\n".join(out).encode("cp1252")
+    snap = ih.build_snapshot(fetch_names, current)
+    assert snap["schoolYears"][0] == "2014/15" and snap["stoppedAt"] is None
+    assert snap["townKey"]["2022/23"] == "nome del Comune" and snap["townKey"]["2023/24"] == "codice Istat"
+    assert snap["series"]["046005"][0] == (50 - 6) / 200 * 100 and snap["years"] == snap["schoolYears"]
+
+
+def lotto5_history_cases() -> None:
+    """Lotto 5: fasce d'età POSAS, sedi scolastiche MIM e RSA con ultimo anno vincolato al pubblicato."""
+    import posas_history as po
+    import rsa_history as rh
+    import school_sites_history as sh
+
+    # POSAS: due Comuni toscani extra e un Comune lombardo; 2026 vincolato ai conteggi pubblicati
+    def posas_zip(year, shift=0, plain_total=True):
+        head = ["Codice comune", "Comune", "Età"] + (["Totale"] if plain_total else []) + ["Totale maschi", "Totale femmine"]
+        lines = [f"Popolazione residente al 1° gennaio {year}", ";".join(head)]
+        for code in po.TOWNS + ("048017", "015146"):
+            tot = 0
+            for age in (5, 17, 25, 40, 55, 70, 82, 90):
+                n = 10 + int(code[-2:]) + age + shift
+                tot += n
+                lines.append(";".join([code, "X", str(age)] + ([str(n)] if plain_total else []) + [str(n // 2), str(n - n // 2)]))
+            lines.append(";".join([code, "X", "999"] + ([str(tot)] if plain_total else []) + [str(tot // 2), str(tot - tot // 2)]))
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            z.writestr(f"POSAS_{year}.csv", "\n".join(lines))
+        return buf.getvalue()
+    expected = {c: [10 + int(c[-2:]) + a for a in (5, 17, 25, 40, 55, 70, 82, 90)] for c in po.TOWNS}
+    published = {c: dict(zip(po.BANDS, v)) for c, v in expected.items()}
+    snap = po.build_snapshot(lambda u: posas_zip(int(re.search(r"_(\d{4})_", u).group(1)), plain_total=int(re.search(r"_(\d{4})_", u).group(1)) > 2020), published)
+    assert snap["counts"]["046005"]["2019"] == expected["046005"] and snap["files"]["2026"]["municipalities"] == {"tuscany": 8, "italy": 9}
+    assert snap["residents"]["italy"]["2024"] == sum(sum(10 + int(c[-2:]) + a for a in (5, 17, 25, 40, 55, 70, 82, 90)) for c in po.TOWNS + ("048017", "015146"))
+    assert set(snap["provinces"]["2026"]) == {"046", "048", "015"}
+    try:
+        po.build_snapshot(lambda u: posas_zip(int(re.search(r"_(\d{4})_", u).group(1)), shift=1), published)
+    except po.PosasError:
+        pass
+    else:
+        raise AssertionError("POSAS 2026 diverso dal pubblicato accettato")
+    metric = {"meta": {"year": "2026"}, "method": {}, "rows": [
+        {"town": c, "code": c, "value": expected[c][2] / sum(expected[c]) * 100,
+         "parts": [{"label": b, "selectorLabel": b.replace("-", "–"), "value": n / sum(expected[c]) * 100, "count": n} for b, n in zip(po.BANDS, expected[c])]}
+        for c in po.TOWNS]}
+    po.apply({"ageDistribution": metric}, snap, po.SNAPSHOT)
+    row = metric["rows"][0]
+    assert row["series"] == row["componentSeries"]["part-2"] and row["series"]["years"] == list(range(2019, 2027))
+
+    # sedi scolastiche: anni da 2015/16, anno pubblicato con impronta e conteggi del file pubblicato
+    towns = {"046005": "CAMAIORE", "046033": "VIAREGGIO"}
+    def registry(year, extra=0):
+        rows = ["ANNOSCOLASTICO;REGIONE;PROVINCIA;CODICESCUOLA;DESCRIZIONECOMUNE"]
+        for i in range(3 + (year - 2015) // 4):
+            rows.append(f"{sh.tag(year)};TOSCANA;LUCCA;LU{year}C{i};CAMAIORE")
+        for i in range(5 + extra):
+            rows.append(f"{sh.tag(year)};TOSCANA;LUCCA;LU{year}V{i};VIAREGGIO")
+        rows.append(f"{sh.tag(year)};TOSCANA;FIRENZE;FI{year}X;FIRENZE")
+        rows.append(f"{sh.tag(year)};LOMBARDIA;MILANO;MI{year}X;MILANO")
+        return "\n".join(rows).encode()
+    students = {"archives": {sh.school_year(y): {"registry_state": {"url": f"{sh.LEAF}SCUANAGRAFESTAT{sh.tag(y)}{y + 1}0831.csv"}} for y in range(2015, 2025)}}
+    catalog = b"x SCUANAGRAFESTAT20252620250901.csv SCUANAGRAFESTAT20262720260901.csv"
+    body26 = registry(2026)
+    published = {"schoolYear": "2026/27", "sourceFile": "SCUANAGRAFESTAT20262720260901.csv", "sourceUrl": sh.LEAF + "leaf/SCUANAGRAFESTAT20262720260901.csv",
+                 "sha256": hashlib.sha256(body26).hexdigest(), "municipal": {"046005": 5, "046033": 5}, "tuscany": 11, "italy": 12, "rule": "r"}
+    posas = {"provinces": {"2026": {"046": {"total": 100000, "municipalities": 35}, "048": {"total": 900000, "municipalities": 41},
+                                    "015": {"total": 3000000, "municipalities": 133}, "021": {"total": 50000, "municipalities": 116}}},
+             "residents": {"tuscany": {"2026": 1000000}}}
+    def fetch(url):
+        year = int(re.search(r"STAT(\d{4})", url).group(1))
+        return body26 if year == 2026 else registry(year)
+    history, bench = sh.build_snapshots(fetch, catalog, students, published, towns, posas)
+    assert history["years"][0] == "2015/16" and history["counts"]["046005"][0] == 3 and history["counts"]["046005"][-1] == 5
+    assert bench["tuscany"]["per1000"] == 11 / 1000000 * 1000 and bench["italy"]["residents"] == 4000000 and bench["italy"]["municipalities"] == 209
+    assert bench["tuscany"]["meanPerMunicipality"] == 11 / 76
+    for wrong in ({**published, "tuscany": 10}, {**published, "sha256": "0" * 64}):
+        try:
+            sh.build_snapshots(fetch, catalog, students, wrong, towns, posas)
+        except sh.SchoolSitesError:
+            pass
+        else:
+            raise AssertionError("anno pubblicato diverso accettato")
+
+    # RSA: date «A 18/03/2022» ricondotta alla data, altre celle illeggibili rifiutate
+    rows = [["Firenze", rh.KIND, "RSA X", "IMPRESA", "A 18/03/2022", 1], ["Camaiore", rh.KIND, "RSA Y", None, "09/03/2022", 2]]
+    assert rh.repair_dates(rows) == [["Firenze", rh.KIND, "RSA X", "IMPRESA", "A 18/03/2022", 1]] and rows[0][4] == "18/03/2022"
+    try:
+        rh.repair_dates([["Firenze", rh.KIND, "RSA X", "I", "2022", 1]])
+    except rh.RsaHistoryError:
+        pass
+    else:
+        raise AssertionError("data illeggibile accettata")
 
 
 def asia_micro_units_history_cases() -> None:
@@ -2278,6 +2383,7 @@ def main() -> None:
     siope_cash_benchmarks_cases()
     irpef_benchmarks_cases()
     infancy_history_cases()
+    lotto5_history_cases()
     pharmacy_history_cases()
     imu_benchmark_cases()
     with tempfile.TemporaryDirectory() as tmp:

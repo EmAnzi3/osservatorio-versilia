@@ -6,7 +6,26 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [],
+  "sourceProbe": [
+    {
+      "name": "lotto5-istat-spesa-sociale-2022",
+      "url": "https://www.istat.it/wp-content/uploads/2025/09/Tavole_2022_spesa_comuni-1.xlsx"
+    },
+    {
+      "name": "lotto5-istat-spesa-sociale-2021",
+      "url": "https://www.istat.it/tavole-di-dati/interventi-e-servizi-sociali-dei-comuni-singoli-o-associati-anno-2021/",
+      "follow": "\\.(xlsx|xls|zip|csv)"
+    },
+    {
+      "name": "lotto5-istat-sezioni-censimento",
+      "url": "https://www.istat.it/notizia/dati-per-sezioni-di-censimento/",
+      "follow": "\\.(xlsx|zip|csv)"
+    },
+    {
+      "name": "lotto5-istat-misura-comune-sociale",
+      "url": "https://www.istat.it/storage/misura-comune/10a-Servizi-sociali-per-tipologia-di-utenza.xlsx"
+    }
+  ],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -26,7 +45,7 @@
   "asiaMicroUnitsHistory": false,
   "siopeCashBenchmarks": [],
   "mefIrpefBenchmarks": [],
-  "toscanaInfancyHistory": false,
+  "toscanaInfancyHistory": true,
   "salutePharmaciesHistory": false,
   "mefImuBenchmark": [],
   "mefIrpefHistory": false,
@@ -40,6 +59,8 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto4-tpl-1",
-  "tplGtfs": []
+  "pass": "lotto5-1",
+  "tplGtfs": [],
+  "istatPosasHistory": true,
+  "mimSchoolSitesHistory": true
 }

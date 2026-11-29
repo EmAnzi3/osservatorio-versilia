@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "version": "toscana-rsa-accreditate-serie-2022-2025-v1",
+  "retrieved": "2026-11-29",
+  "publisher": "Regione Toscana — strutture del sistema sociale integrato accreditate",
+  "sourceUrl": "https://www.regione.toscana.it/-/elenco-strutture-del-sistema-sociale-integrato-accreditate",
+  "rule": "Tipologia «RSA - Residenza Sanitaria Assistenziale» dell'elenco al 31 dicembre; una struttura per Comune e denominazione.",
+  "years": [
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "lists": {
+    "2022": {
+      "url": "https://www.regione.toscana.it/documents/10180/170436377/Elenco%20strutture%20del%20sistema%20sociale%20integrato%20accreditate%20al%2031%20dicembre%202022.pdf/901dc4d8-dd9b-19d2-c7e9-7f6b2e6c0ea7",
+      "sha256": "b3186bf7ad7165427600e047c492667ce83819def099423b58ad41c556fd4a17",
+      "bytes": 170939,
+      "nativeRsaRows": 324,
+      "uniqueStructures": 323,
+      "recordsSha256": "715597e70fd130357e312846a992e7cd8b2593f29455142a8f8eae7877d87f69",
+      "repairedDates": [
+        [
+          "Firenze",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA MADRE FRANCESCA TARDUCCI",
+          "ISTITUTO SUORE FRANCESCANE DELL'IMMACOLAT",
+          "A 18/03/2022",
+          11
+        ]
+      ],
+      "versilia": [
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Casa dei nonni",
+          "C.RE.A. SOCIETA' COOPERATIVA SOCIALE",
+          "09/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "Residenza Alfieri",
+          "La Villa S.p.a.",
+          "02/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA LE CAMELIE",
+          "ALFASSI SRL",
+          "09/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA MARIA SRL",
+          "VILLA MARIA SRL",
+          "10/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "Villa Alfieri",
+          "La Villa S.p.a.",
+          "10/03/2022"
+        ],
+        [
+          "Pietrasanta",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Nuova Villa Laguidara e del Carmelo",
+          "PROGES - SOCIETA' COOPERATIVA SOCIALE",
+          "08/03/2022"
+        ],
+        [
+          "Pietrasanta",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Villa Ciocchetti",
+          "ASSOCIAZIONE DI CARITA' CROCE VERDE",
+          "09/03/2022"
+        ],
+        [
+          "Seravezza",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RESIDENZA SOCIO-SANITARIA \"PIO ISTITUTO CAMPANA\" - A.P.S.P.",
+          "RESIDENZA SOCIO-SANITARIA \"PIO ISTITUTO CAMPANA\" AZIENDA PUBBLICA DI SERVIZI ALLA PERSONA",
+          "09/03/2022"
+        ],
+        [
+          "Seravezza",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Villa San Lorenzo",
+          "CONSORZIO BLU SOCIETA' COOPERATIVA SOCIALE",
+          "11/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "CASA DI CURA PRIVATA E RSA M.D.BARBANTINI",
+          "SANTA CHIARA SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE SANTA CHIARA S.R.L.",
+          "11/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "CASA DI RIPOSO SACRO CUORE DI GESU'",
+          "ASSOCIAZIONE CARITATIVA CASA DI RIPOSO SACRO CUORE DI GESU' ONLUS",
+          "31/08/2021"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA TABARRACCI",
+          "icare srl uninominale",
+          "10/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA DEI FIORI RSA",
+          "VILLA DEI FIORI A.S.U.",
+          "14/03/2022"
+        ]
+      ]
+    },
+    "2023": {
+      "url": "https://www.regione.toscana.it/documents/10180/170436377/Elenco+strutture+del+sistema+sociale+integrato+accreditate+al+31+dicembre+2023.pdf/2b05d63f-11a7-3749-8327-0304923cee85?t=1718871896931",
+      "sha256": "e6c31cd971c8834002adbfa0aa1bf87a8f5d81c2d78e88848e95b963250ec98f",
+      "bytes": 172485,
+      "nativeRsaRows": 327,
+      "uniqueStructures": 326,
+      "recordsSha256": "f8cccaf89e61f9b295f8317b80f791456d5f9ddcb61d32c5612256518f2d3864",
+      "repairedDates": [],
+      "versilia": [
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Casa dei nonni",
+          "C.RE.A. SOCIETA' COOPERATIVA SOCIALE",
+          "09/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "Residenza Alfieri",
+          "La Villa S.p.a.",
+          "02/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA LE CAMELIE",
+          "ALFASSI SRL",
+          "09/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA MARIA SRL",
+          "VILLA MARIA SRL",
+          "10/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "Villa Alfieri",
+          "La Villa S.p.a.",
+          "10/03/2022"
+        ],
+        [
+          "Pietrasanta",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Nuova Villa Laguidara e del Carmelo",
+          "PROGES - SOCIETA' COOPERATIVA SOCIALE",
+          "08/03/2022"
+        ],
+        [
+          "Pietrasanta",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Villa Ciocchetti",
+          "ASSOCIAZIONE DI CARITA' CROCE VERDE",
+          "09/03/2022"
+        ],
+        [
+          "Seravezza",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RESIDENZA SOCIO-SANITARIA \"PIO ISTITUTO CAMPANA\" - A.P.S.P.",
+          "RESIDENZA SOCIO-SANITARIA \"PIO ISTITUTO CAMPANA\" AZIENDA PUBBLICA DI SERVIZI ALLA PERSONA",
+          "09/03/2022"
+        ],
+        [
+          "Seravezza",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Villa San Lorenzo",
+          "CONSORZIO BLU SOCIETA' COOPERATIVA SOCIALE",
+          "11/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "CASA DI CURA PRIVATA E RSA M.D.BARBANTINI",
+          "SANTA CHIARA SOCIETA' A RESPONSABILITA' LIMITATA ENUNCIABILE ANCHE SANTA CHIARA S.R.L.",
+          "11/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "CASA DI RIPOSO SACRO CUORE DI GESU'",
+          "ASSOCIAZIONE CARITATIVA CASA DI RIPOSO SACRO CUORE DI GESU' ONLUS",
+          "31/08/2021"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA TABARRACCI",
+          "icare srl uninominale",
+          "10/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA DEI FIORI RSA",
+          "VILLA DEI FIORI A.S.U.",
+          "14/03/2022"
+        ]
+      ]
+    },
+    "2024": {
+      "url": "https://www.regione.toscana.it/documents/10180/170436377/Elenco+strutture+del+sistema+sociale+integrato+accreditate+al+31+dicembre+2024.pdf/4da21e40-42d0-09a0-3638-ed16db196a21?t=1743687707205",
+      "sha256": "46f8ea66aecec4d4d02cae2b4c88740cf8cf722060db8fefde9a3d82211beeb7",
+      "bytes": 173294,
+      "nativeRsaRows": 330,
+      "uniqueStructures": 329,
+      "recordsSha256": "10efe7e854d5be7461cc2703b92a1acb4675574e2755a5ec0a0e21d8db0dfbec",
+      "repairedDates": [],
+      "versilia": [
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Casa dei nonni",
+          "C.RE.A. SOCIETA' COOPERATIVA SOCIALE",
+          "09/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "Residenza Alfieri",
+          "La Villa S.p.a.",
+          "02/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA LE CAMELIE",
+          "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+          "09/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA MARIA SRL",
+          "VILLA MARIA SRL",
+          "10/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "Villa Alfieri",
+          "La Villa S.p.a.",
+          "10/03/2022"
+        ],
+        [
+          "Pietrasanta",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Nuova Villa Laguidara e del Carmelo",
+          "PROGES - SOCIETA' COOPERATIVA SOCIALE",
+          "08/03/2022"
+        ],
+        [
+          "Pietrasanta",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Villa Ciocchetti",
+          "ASSOCIAZIONE DI CARITA' CROCE VERDE",
+          "09/03/2022"
+        ],
+        [
+          "Seravezza",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RESIDENZA SOCIO-SANITARIA \"PIO ISTITUTO CAMPANA\" - A.P.S.P.",
+          "RESIDENZA SOCIO-SANITARIA \"PIO ISTITUTO CAMPANA\" AZIENDA PUBBLICA DI SERVIZI ALLA PERSONA",
+          "09/03/2022"
+        ],
+        [
+          "Seravezza",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA Villa San Lorenzo",
+          "CONSORZIO BLU SOCIETA' COOPERATIVA SOCIALE",
+          "11/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "CASA DI CURA PRIVATA E RSA M.D.BARBANTINI",
+          "CONGREGAZIONE SUORE MINISTRE DEGLI INFERMI",
+          "11/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "CASA DI RIPOSO SACRO CUORE DI GESU'",
+          "ASSOCIAZIONE CARITATIVA CASA DI RIPOSO SACRO CUORE DI GESU' ONLUS",
+          "31/08/2021"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA TABARRACCI",
+          "icare srl uninominale",
+          "10/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA DEI FIORI RSA",
+          "SOLLIEVO BOLOGNA SOCIETA COOPERATIVA SOCIALE",
+          "14/03/2022"
+        ]
+      ]
+    },
+    "2025": {
+      "url": "https://www.regione.toscana.it/documents/d/guest/elenco-strutture-del-sistema-sociale-integrato-accreditate-al-31-dicembre-2025",
+      "sha256": "239e6f23dd97242d37fa088cec769d6aaefc1496346a9a424d2d993965e004cf",
+      "bytes": 167606,
+      "nativeRsaRows": 337,
+      "uniqueStructures": 336,
+      "recordsSha256": "2de57ccb1a4a5d8d0c844db13bce46e1d7c02c0614cecf9b0026054ed48ad042",
+      "repairedDates": [],
+      "versilia": [
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RESIDENZA ALFIERI",
+          "LA VILLA S.P.A.",
+          "02/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA CASA DEI NONNI",
+          "C.RE.A. SOCIETA' COOPERATIVA SOCIALE",
+          "09/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA ALFIERI",
+          "LA VILLA S.P.A.",
+          "10/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA LE CAMELIE",
+          "COOPERATIVA SOCIALE LA SALUTE SOCIETA' COOPERATIVA SOCIALE",
+          "09/03/2022"
+        ],
+        [
+          "Camaiore",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA MARIA SRL",
+          "VILLA MARIA SRL",
+          "10/03/2022"
+        ],
+        [
+          "Pietrasanta",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA NUOVA VILLA LAGUIDARA E DEL CARMELO",
+          "PROGES - SOCIETA' COOPERATIVA SOCIALE",
+          "08/03/2022"
+        ],
+        [
+          "Pietrasanta",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA VILLA CIOCCHETTI",
+          "ASSOCIAZIONE DI CARITA' CROCE VERDE",
+          "09/03/2022"
+        ],
+        [
+          "Seravezza",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RESIDENZA SOCIO-SANITARIA \"PIO ISTITUTO CAMPANA\" - A.P.S.P.",
+          "RESIDENZA SOCIO-SANITARIA \"PIO ISTITUTO CAMPANA\" AZIENDA PUBBLICA DI SERVIZI ALLA PERSONA",
+          "09/03/2022"
+        ],
+        [
+          "Seravezza",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA VILLA SAN LORENZO",
+          "CONSORZIO BLU SOCIETA' COOPERATIVA SOCIALE",
+          "11/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "CASA DI CURA PRIVATA E RSA M.D.BARBANTINI",
+          "CONGREGAZIONE SUORE MINISTRE DEGLI INFERMI",
+          "11/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "CASA DI RIPOSO SACRO CUORE DI GESU'",
+          "ASSOCIAZIONE CARITATIVA CASA DI RIPOSO SACRO CUORE DI GESU' ONLUS",
+          "31/08/2021"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "RSA TABARRACCI",
+          "ICARE SRL UNINOMINALE",
+          "10/03/2022"
+        ],
+        [
+          "Viareggio",
+          "RSA - Residenza Sanitaria Assistenziale",
+          "VILLA DEI FIORI RSA",
+          "SOLLIEVO BOLOGNA SOCIETA COOPERATIVA SOCIALE",
+          "14/03/2022"
+        ]
+      ]
+    }
+  },
+  "counts": {
+    "046005": [
+      5,
+      5,
+      5,
+      5
+    ],
+    "046013": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "046018": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "046024": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "046028": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "046030": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "046033": [
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "note": "elenco 2025 letto con impronta identica ai record pubblicati; 2025 identico ai conteggi dei 7 Comuni."
+  },
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py toscana-rsa-history",
+    "where": "fuori dalla CI"
+  }
+}
