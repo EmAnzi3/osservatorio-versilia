@@ -25,10 +25,10 @@ def main() -> int:
     deep = data["pnrrDeepDive"]
 
     concluded = metrics["pnrrConcluded"]["aggregate"]
-    expected_concluded = 78 / 101 * 100.0
+    expected_concluded = 81 / 101 * 100.0
     assert math.isclose(float(concluded["value"]), expected_concluded, abs_tol=1e-12)
-    assert concluded["label"] == "Versilia · 78 su 101"
-    assert "78 progetti su 101" in concluded["note"]
+    assert concluded["label"] == "Versilia · 81 su 101"
+    assert "81 progetti su 101" in concluded["note"]
     assert not math.isclose(float(concluded["value"]), 50.0, abs_tol=1e-12)
 
     population = sum(float(row["value"]) for row in metrics["population"]["rows"])

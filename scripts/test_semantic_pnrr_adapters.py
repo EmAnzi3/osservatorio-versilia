@@ -11,10 +11,10 @@ from test_semantic_query_engine import rejected
 import semantic_query_pnrr_adapters as a
 
 # Reviewed euro cents / project counts / phase-5 counts / POSAS residents.
-ANCHORS={'046005':(327051141,16,11,31763),'046013':(133764446,15,10,6550),
+ANCHORS={'046005':(327051141,16,11,31763),'046013':(133764446,15,11,6550),
          '046018':(596520814,11,10,21782),'046024':(947823798,12,10,22678),
-         '046028':(248548563,12,9,12284),'046030':(205550234,11,10,2783),
-         '046033':(1209051768,24,18,60680)}
+         '046028':(248548563,12,9,12284),'046030':(205550234,11,11,2783),
+         '046033':(1209051768,24,19,60680)}
 
 
 def query(key='pnrrFunding',dim='total',op='compare',**selection):
@@ -101,8 +101,8 @@ def regressions(path):
         target=g.root/a.PATH;target.parent.mkdir(parents=True);target.write_text('{}')
         rejected(g,query(),'pnrr_frozen_input_changed')
     assert sum(v[0] for v in ANCHORS.values())==3668310764
-    assert sum(v[1] for v in ANCHORS.values())==101 and sum(v[2] for v in ANCHORS.values())==78
-    assert not math.isclose(sum(float(wanted('pnrrConcluded','total',c)) for c in ANCHORS)/7,78/101*100,abs_tol=1e-3)
+    assert sum(v[1] for v in ANCHORS.values())==101 and sum(v[2] for v in ANCHORS.values())==81
+    assert not math.isclose(sum(float(wanted('pnrrConcluded','total',c)) for c in ANCHORS)/7,81/101*100,abs_tol=1e-3)
     print('PNRR PASS: 49 fixed observations, 28 components, four pooled ratios, separate 101-record normalized replay, phase differences, pointers and hostile input/cache guards')
 
 

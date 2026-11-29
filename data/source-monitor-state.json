@@ -2355,8 +2355,8 @@
       "endpointRole": "release_catalog",
       "acquisition": {
         "method": "validated_dated_snapshot",
-        "path": "data/source-snapshots/runts-public-2026-10-11.json",
-        "publishedReference": "2026-10-11",
+        "path": "data/source-snapshots/runts-public-2026-11-29.json",
+        "publishedReference": "2026-11-29",
         "rawSnapshot": "normalized_counts_with_official_excel_sha256",
         "materializer": "scripts/update_runts_public.py"
       },
@@ -8068,7 +8068,7 @@
       "periodVerifiedAt": ""
     },
     "thirdSector": {
-      "publishedPeriod": "2026-10-11",
+      "publishedPeriod": "2026-11-29",
       "checkedAt": "2026-11-05T13:17:29+00:00",
       "observedLatestPeriod": "",
       "status": "source_checked",
@@ -8104,58 +8104,52 @@
     },
     "pnrrFunding": {
       "publishedPeriod": "2026",
-      "checkedAt": "2026-11-05T13:17:29+00:00",
+      "checkedAt": "2026-11-29T09:51:00+00:00",
+      "periodVerifiedAt": "2026-11-29T09:51:00+00:00",
       "observedLatestPeriod": "2026",
       "status": "current",
-      "periodVerifiedAt": "2026-11-05T13:17:29+00:00",
       "verificationEvidence": {
-        "provider": "Regione Toscana — Open Data PNRR",
-        "url": "https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv",
-        "datasetUrl": "https://dati.toscana.it/dataset/regione-toscana-pnrr",
+        "type": "pnrr_toscana_snapshot",
+        "dataset": "https://dati.toscana.it/dataset/regione-toscana-pnrr",
+        "resource": "https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv",
+        "dataElaborationDate": "2026-11-19",
         "dataElaborationDates": [
-          "2026-10-23"
+          "2026-11-19"
         ],
-        "dataElaborationDate": "2026-10-23",
+        "sourceSnapshotSha256": "33acc612cbf1722af43f7eab1d56f9916d2bb2a19636a016c3cde1fba4f95317",
+        "selectedProjects": 101,
+        "concludedProjects": 81,
+        "fundingTotal": 36683107.64,
         "match7of7": true,
         "metric": "pnrrFunding",
-        "verdict": "match",
-        "recordsScanned": 45659,
-        "selectedProjects": 101
+        "datasetUrl": "https://dati.toscana.it/dataset/regione-toscana-pnrr",
+        "url": "https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv",
+        "verdict": "match"
       }
     },
     "pnrrConcluded": {
       "publishedPeriod": "2026",
-      "checkedAt": "2026-11-05T13:17:29+00:00",
+      "checkedAt": "2026-11-29T09:51:00+00:00",
+      "periodVerifiedAt": "2026-11-29T09:51:00+00:00",
       "observedLatestPeriod": "2026",
-      "status": "release_detected",
-      "periodVerifiedAt": "2026-11-05T13:17:29+00:00",
+      "status": "current",
       "verificationEvidence": {
-        "provider": "Regione Toscana — Open Data PNRR",
-        "url": "https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv",
-        "datasetUrl": "https://dati.toscana.it/dataset/regione-toscana-pnrr",
+        "type": "pnrr_toscana_snapshot",
+        "dataset": "https://dati.toscana.it/dataset/regione-toscana-pnrr",
+        "resource": "https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv",
+        "dataElaborationDate": "2026-11-19",
         "dataElaborationDates": [
-          "2026-10-23"
+          "2026-11-19"
         ],
-        "dataElaborationDate": "2026-10-23",
-        "match7of7": false,
+        "sourceSnapshotSha256": "33acc612cbf1722af43f7eab1d56f9916d2bb2a19636a016c3cde1fba4f95317",
+        "selectedProjects": 101,
+        "concludedProjects": 81,
+        "fundingTotal": 36683107.64,
+        "match7of7": true,
         "metric": "pnrrConcluded",
-        "verdict": "different_current_snapshot",
-        "recordsScanned": 45659,
-        "selectedProjects": 101
-      },
-      "releaseEvidence": {
-        "provider": "Regione Toscana — Open Data PNRR",
-        "url": "https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv",
         "datasetUrl": "https://dati.toscana.it/dataset/regione-toscana-pnrr",
-        "dataElaborationDates": [
-          "2026-10-23"
-        ],
-        "dataElaborationDate": "2026-10-23",
-        "match7of7": false,
-        "metric": "pnrrConcluded",
-        "verdict": "different_current_snapshot",
-        "recordsScanned": 45659,
-        "selectedProjects": 101
+        "url": "https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv",
+        "verdict": "match"
       }
     },
     "populationChange": {

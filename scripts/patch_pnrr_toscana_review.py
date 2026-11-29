@@ -49,7 +49,7 @@ def main() -> int:
     total_concluded = int(totals["concluded"])
     total_funding = float(totals["funding"])
 
-    if total_projects != 101 or total_concluded != 78:
+    if total_projects != 101 or total_concluded != 81:
         raise RuntimeError(
             f"Perimetro PNRR inatteso: {total_projects} progetti / {total_concluded} fase 5"
         )
@@ -86,10 +86,10 @@ def main() -> int:
     concluded.update(
         {
             "value": total_concluded / total_projects * 100.0,
-            "label": "Versilia · 78 su 101",
+            "label": f"Versilia · {total_concluded} su {total_projects}",
             "note": (
-                "78 progetti su 101 risultano nella macrofase ReGiS 5. conclusione "
-                "nella fotografia del 25 settembre 2026."
+                f"{total_concluded} progetti su {total_projects} risultano nella macrofase ReGiS 5. conclusione "
+                f"nella fotografia del {deep['snapshot']}."
             ),
         }
     )

@@ -2,7 +2,7 @@
 """Materializza la bozza PNRR Regione Toscana per il solo preview di PR.
 
 Lo script aggiorna la working copy, non scarica dati e non pubblica nulla. I valori
-sono la fotografia Regione Toscana del 25 settembre 2026 validata dal CSV ufficiale nel lotto del 4 ottobre. Serve a vedere il risultato nel preview prima di rendere
+sono la fotografia Regione Toscana del 19 novembre 2026 (decisione di Ema, 29/11/2026), ricalcolata dal CSV ufficiale con `pnrr_toscana_benchmark.py`. Serve a vedere il risultato nel preview prima di rendere
 canonico l'aggiornamento.
 """
 from __future__ import annotations
@@ -15,10 +15,10 @@ from typing import Any
 DATASET_URL = "https://dati.toscana.it/dataset/regione-toscana-pnrr"
 RESOURCE_URL = "https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv"
 SOURCE_LABEL = "Regione Toscana — Open Data PNRR"
-SNAPSHOT_LABEL = "25 settembre 2026"
-SNAPSHOT_DATE = "2026-09-25"
-AUDIT_CHECKED_AT = "2026-10-04T15:56:00+00:00"
-SNAPSHOT_SHA256 = "bee81f4fd82272700bf8a9caec36e4481fd0b08a9f7cb7fddf873e059a5b512f"
+SNAPSHOT_LABEL = "19 novembre 2026"
+SNAPSHOT_DATE = "2026-11-19"
+AUDIT_CHECKED_AT = "2026-11-29T09:51:00+00:00"
+SNAPSHOT_SHA256 = "33acc612cbf1722af43f7eab1d56f9916d2bb2a19636a016c3cde1fba4f95317"
 PROFILE_KEY = "regione-toscana-pnrr-monthly"
 
 # Fotografia validata: area PNRR o PNRR-PNC; PNC puro escluso; Comune soggetto
@@ -26,12 +26,12 @@ PROFILE_KEY = "regione-toscana-pnrr-monthly"
 # concluso = fase_avanzamento_da_regis == "5. conclusione".
 PNRR = {
     "046005": {"town": "Camaiore", "projects": 16, "concluded": 11, "funding": 3270511.41},
-    "046013": {"town": "Forte dei Marmi", "projects": 15, "concluded": 10, "funding": 1337644.46},
+    "046013": {"town": "Forte dei Marmi", "projects": 15, "concluded": 11, "funding": 1337644.46},
     "046018": {"town": "Massarosa", "projects": 11, "concluded": 10, "funding": 5965208.14},
     "046024": {"town": "Pietrasanta", "projects": 12, "concluded": 10, "funding": 9478237.98},
     "046028": {"town": "Seravezza", "projects": 12, "concluded": 9, "funding": 2485485.63},
-    "046030": {"town": "Stazzema", "projects": 11, "concluded": 10, "funding": 2055502.34},
-    "046033": {"town": "Viareggio", "projects": 24, "concluded": 18, "funding": 12090517.68},
+    "046030": {"town": "Stazzema", "projects": 11, "concluded": 11, "funding": 2055502.34},
+    "046033": {"town": "Viareggio", "projects": 24, "concluded": 19, "funding": 12090517.68},
 }
 
 # Opere fisiche individuate dal campo natura del dataset regionale e ricontrollate
@@ -150,7 +150,7 @@ def build_deep_dive() -> dict[str, Any]:
         "totals": {
             "projects": total_projects,
             "concluded": total_concluded,
-            "execution": 23,
+            "execution": total_projects - total_concluded,
             "contracting": 0,
             "funding": round(total_funding, 2),
         },
@@ -224,7 +224,7 @@ def patch_site_data(data: dict[str, Any]) -> None:
             "type": "Elaborazione Osservatorio su open data Regione Toscana",
             "formula": "somma importo_finanziato_pnrr / popolazione residente",
             "caveat": (
-                "Fotografia Regione Toscana 25 settembre 2026. Inclusi PNRR e PNRR-PNC con Comune "
+                f"Fotografia Regione Toscana {SNAPSHOT_LABEL}. Inclusi PNRR e PNRR-PNC con Comune "
                 "soggetto attuatore; escluso PNC puro; deduplicazione su id_progetto. Il valore è "
                 "finanziamento PNRR censito, non importo erogato o speso."
             ),
@@ -250,7 +250,7 @@ def patch_site_data(data: dict[str, Any]) -> None:
             "type": "Elaborazione Osservatorio su open data Regione Toscana / ReGiS",
             "formula": "progetti con fase_avanzamento_da_regis = 5. conclusione / progetti selezionati × 100",
             "caveat": (
-                "Fotografia Regione Toscana 25 settembre 2026. Inclusi PNRR e PNRR-PNC con Comune "
+                f"Fotografia Regione Toscana {SNAPSHOT_LABEL}. Inclusi PNRR e PNRR-PNC con Comune "
                 "soggetto attuatore; escluso PNC puro; deduplicazione su id_progetto. La fase ReGiS "
                 "è uno stato amministrativo di avanzamento e non equivale, da sola, a collaudo concluso."
             ),
@@ -294,9 +294,9 @@ def patch_monitor_state(state: dict[str, Any]) -> None:
         "dataElaborationDate": SNAPSHOT_DATE,
         "dataElaborationDates": [SNAPSHOT_DATE],
         "sourceSnapshotSha256": SNAPSHOT_SHA256,
-        "selectedProjects": 101,
-        "concludedProjects": 78,
-        "fundingTotal": 36683107.64,
+        "selectedProjects": sum(v["projects"] for v in PNRR.values()),
+        "concludedProjects": sum(v["concluded"] for v in PNRR.values()),
+        "fundingTotal": round(sum(v["funding"] for v in PNRR.values()), 2),
         "match7of7": True,
     }
     metrics = state.setdefault("metrics", {})

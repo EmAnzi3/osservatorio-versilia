@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = 'https://servizi.lavoro.gov.it/runts/it-it/Lista-enti'
-SNAPSHOT = 'data/source-snapshots/runts-public-2026-10-11.json'
+SNAPSHOT = 'data/source-snapshots/runts-public-2026-11-29.json'
 
 
 def apply(data, snapshot, snapshot_path=SNAPSHOT):
@@ -64,6 +64,24 @@ def apply(data, snapshot, snapshot_path=SNAPSHOT):
         formula=f'enti RUNTS con sede legale nel Comune / residenti Istat al {population_label} × 1.000',
         caveat=f'Fotografia del registro alla data {reference_label}. Conteggio per codice fiscale univoco e sede legale, in tutte le sezioni. La sede non misura attività o servizi effettivamente svolti nel territorio. Popolazione al {population_label}; nessuna variazione calcolata rispetto ai tassi 2025 non riconciliati.',
         coverage='7/7', sourceSnapshot=snapshot_path, referenceDate=reference.isoformat(), populationReference=population_reference)
+    # Confronto (decisione di Ema, 29/11/2026): stesso file e stessa regola, sede legale in Toscana / in Italia.
+    benchmarks = snapshot.get('benchmarks')
+    if benchmarks is not None:
+        for scope in ('tuscany', 'italy'):
+            b = benchmarks[scope]
+            if (type(b['count']) is not int or b['count'] <= 0 or type(b['population']) is not int or b['population'] <= 0
+                    or b['populationReference'] != population_reference
+                    or not math.isclose(b['per1000'], b['count'] / b['population'] * 1000, abs_tol=1e-12)):
+                raise ValueError('RUNTS benchmark invalid')
+        if not benchmarks['tuscany']['count'] < benchmarks['italy']['count'] or count > benchmarks['tuscany']['count']:
+            raise ValueError('RUNTS benchmark scope invalid')
+        t, i = benchmarks['tuscany'], benchmarks['italy']
+        it = lambda n: f'{n:,}'.replace(',', '.')
+        metric['meta']['benchmark'] = dict(year=reference.isoformat(), tuscany=t['per1000'], italy=i['per1000'],
+            source='RUNTS — stesso elenco dei Comuni; Istat POSAS', url=SOURCE, sourceSnapshot=snapshot_path,
+            note=(f'Stesso elenco del {reference_label} e stessa regola dei Comuni (codice fiscale univoco, sede legale, tutte le sezioni): '
+                  f'Toscana {it(t["count"])} enti / {it(t["population"])} residenti, Italia {it(i["count"])} / {it(i["population"])}, '
+                  f'residenti al {population_label}. Italia = tutte le sedi legali dell\'elenco.'))
     return result
 
 

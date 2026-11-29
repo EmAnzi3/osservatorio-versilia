@@ -939,8 +939,8 @@
       ],
       "acquisition": {
         "method": "validated_dated_snapshot",
-        "path": "data/source-snapshots/runts-public-2026-10-11.json",
-        "publishedReference": "2026-10-11",
+        "path": "data/source-snapshots/runts-public-2026-11-29.json",
+        "publishedReference": "2026-11-29",
         "rawSnapshot": "normalized_counts_with_official_excel_sha256",
         "materializer": "scripts/update_runts_public.py"
       },
@@ -1161,8 +1161,8 @@
       "role": "release_catalog",
       "acquisition": {
         "method": "validated_dated_snapshot",
-        "path": "data/source-snapshots/runts-public-2026-10-11.json",
-        "publishedReference": "2026-10-11",
+        "path": "data/source-snapshots/runts-public-2026-11-29.json",
+        "publishedReference": "2026-11-29",
         "rawSnapshot": "normalized_counts_with_official_excel_sha256",
         "materializer": "scripts/update_runts_public.py"
       },

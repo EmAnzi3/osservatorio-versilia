@@ -39098,11 +39098,20 @@
         "theme": "comunita",
         "label": "Enti del Terzo settore ogni 1.000 residenti",
         "shortLabel": "Terzo settore",
-        "description": "Enti con sede legale nel Comune iscritti al RUNTS alla data 11 ottobre 2026, ogni 1.000 residenti al 1° gennaio 2026.",
+        "description": "Enti con sede legale nel Comune iscritti al RUNTS alla data 29 novembre 2026, ogni 1.000 residenti al 1° gennaio 2026.",
         "unit": "per1000",
-        "year": "2026-10-11",
+        "year": "2026-11-29",
         "source": "Ministero del Lavoro — RUNTS",
-        "polarity": "neutral"
+        "polarity": "neutral",
+        "benchmark": {
+          "year": "2026-11-29",
+          "tuscany": 3.2914100319685438,
+          "italy": 2.6320080875658016,
+          "source": "RUNTS — stesso elenco dei Comuni; Istat POSAS",
+          "url": "https://servizi.lavoro.gov.it/runts/it-it/Lista-enti",
+          "sourceSnapshot": "data/source-snapshots/runts-public-2026-11-29.json",
+          "note": "Stesso elenco del 29 novembre 2026 e stessa regola dei Comuni (codice fiscale univoco, sede legale, tutte le sezioni): Toscana 12.044 enti / 3.659.222 residenti, Italia 155.138 / 58.942.828, residenti al 1° gennaio 2026. Italia = tutte le sedi legali dell'elenco."
+        }
       },
       "sourceUrl": "https://servizi.lavoro.gov.it/runts/it-it/Lista-enti",
       "rows": [
@@ -39123,12 +39132,12 @@
           "town": "Viareggio",
           "code": "046033",
           "slug": "viareggio",
-          "value": 2.8510217534607776,
-          "formatted": "2,85 ogni 1.000",
+          "value": 2.883981542518128,
+          "formatted": "2,88 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 2.8510217534607776,
-          "registeredEntities": 173,
+          "benchmarkValue": 2.883981542518128,
+          "registeredEntities": 175,
           "residentPopulation": 60680,
           "populationReference": "2026-01-01"
         },
@@ -39149,12 +39158,12 @@
           "town": "Pietrasanta",
           "code": "046024",
           "slug": "pietrasanta",
-          "value": 2.9544051503659934,
-          "formatted": "2,95 ogni 1.000",
+          "value": 2.998500749625187,
+          "formatted": "3,00 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 2.9544051503659934,
-          "registeredEntities": 67,
+          "benchmarkValue": 2.998500749625187,
+          "registeredEntities": 68,
           "residentPopulation": 22678,
           "populationReference": "2026-01-01"
         },
@@ -39199,18 +39208,18 @@
         }
       ],
       "aggregate": {
-        "value": 2.9333838001514003,
+        "value": 2.952308856926571,
         "label": "Densità Versilia",
-        "note": "465 enti con sede legale nei sette Comuni; 158.520 residenti al 1° gennaio 2026."
+        "note": "468 enti con sede legale nei sette Comuni; 158.520 residenti al 1° gennaio 2026."
       },
       "normalizedAggregate": null,
       "method": {
         "type": "Elaborazione Osservatorio su RUNTS e Istat",
         "formula": "enti RUNTS con sede legale nel Comune / residenti Istat al 1° gennaio 2026 × 1.000",
-        "caveat": "Fotografia del registro alla data 11 ottobre 2026. Conteggio per codice fiscale univoco e sede legale, in tutte le sezioni. La sede non misura attività o servizi effettivamente svolti nel territorio. Popolazione al 1° gennaio 2026; nessuna variazione calcolata rispetto ai tassi 2025 non riconciliati.",
+        "caveat": "Fotografia del registro alla data 29 novembre 2026. Conteggio per codice fiscale univoco e sede legale, in tutte le sezioni. La sede non misura attività o servizi effettivamente svolti nel territorio. Popolazione al 1° gennaio 2026; nessuna variazione calcolata rispetto ai tassi 2025 non riconciliati.",
         "coverage": "7/7",
-        "sourceSnapshot": "data/source-snapshots/runts-public-2026-10-11.json",
-        "referenceDate": "2026-10-11",
+        "sourceSnapshot": "data/source-snapshots/runts-public-2026-11-29.json",
+        "referenceDate": "2026-11-29",
         "populationReference": "2026-01-01"
       }
     },
@@ -40230,7 +40239,7 @@
       "method": {
         "type": "Elaborazione Osservatorio su open data Regione Toscana",
         "formula": "somma importo_finanziato_pnrr / popolazione residente",
-        "caveat": "Fotografia Regione Toscana 25 settembre 2026. Inclusi PNRR e PNRR-PNC con Comune soggetto attuatore; escluso PNC puro; deduplicazione su id_progetto. Il valore è finanziamento PNRR censito, non importo erogato o speso.",
+        "caveat": "Fotografia Regione Toscana 19 novembre 2026. Inclusi PNRR e PNRR-PNC con Comune soggetto attuatore; escluso PNC puro; deduplicazione su id_progetto. Il valore è finanziamento PNRR censito, non importo erogato o speso.",
         "coverage": "7/7"
       }
     },
@@ -40249,7 +40258,7 @@
         "comparisonDifference": "percentagePoints",
         "comparisonLabel": "quota Versilia",
         "comparisonOverline": "Rispetto alla quota Versilia",
-        "comparisonNote": "Il riferimento Versilia è la quota complessiva di progetti conclusi (78 su 101); non è la media semplice delle sette percentuali comunali."
+        "comparisonNote": "Il riferimento Versilia è la quota complessiva di progetti conclusi (81 su 101); non è la media semplice delle sette percentuali comunali."
       },
       "sourceUrl": "https://dati.toscana.it/dataset/regione-toscana-pnrr",
       "rows": [
@@ -40267,11 +40276,11 @@
           "town": "Viareggio",
           "code": "046033",
           "slug": "viareggio",
-          "value": 75.0,
-          "formatted": "75,0%",
+          "value": 79.16666666666666,
+          "formatted": "79,2%",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 75.0
+          "benchmarkValue": 79.16666666666666
         },
         {
           "town": "Camaiore",
@@ -40307,33 +40316,33 @@
           "town": "Forte dei Marmi",
           "code": "046013",
           "slug": "forte-dei-marmi",
-          "value": 66.66666666666666,
-          "formatted": "66,7%",
+          "value": 73.33333333333333,
+          "formatted": "73,3%",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 66.66666666666666
+          "benchmarkValue": 73.33333333333333
         },
         {
           "town": "Stazzema",
           "code": "046030",
           "slug": "stazzema",
-          "value": 90.9090909090909,
-          "formatted": "90,9%",
+          "value": 100.0,
+          "formatted": "100,0%",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 90.9090909090909
+          "benchmarkValue": 100.0
         }
       ],
       "aggregate": {
-        "value": 77.22772277227723,
-        "label": "Versilia · 78 su 101",
-        "note": "78 progetti su 101 risultano nella macrofase ReGiS 5. conclusione nella fotografia del 25 settembre 2026."
+        "value": 80.19801980198021,
+        "label": "Versilia · 81 su 101",
+        "note": "81 progetti su 101 risultano nella macrofase ReGiS 5. conclusione nella fotografia del 19 novembre 2026."
       },
       "normalizedAggregate": null,
       "method": {
         "type": "Elaborazione Osservatorio su open data Regione Toscana / ReGiS",
         "formula": "progetti con fase_avanzamento_da_regis = 5. conclusione / progetti selezionati × 100",
-        "caveat": "Fotografia Regione Toscana 25 settembre 2026. Inclusi PNRR e PNRR-PNC con Comune soggetto attuatore; escluso PNC puro; deduplicazione su id_progetto. La fase ReGiS è uno stato amministrativo di avanzamento e non equivale, da sola, a collaudo concluso.",
+        "caveat": "Fotografia Regione Toscana 19 novembre 2026. Inclusi PNRR e PNRR-PNC con Comune soggetto attuatore; escluso PNC puro; deduplicazione su id_progetto. La fase ReGiS è uno stato amministrativo di avanzamento e non equivale, da sola, a collaudo concluso.",
         "coverage": "7/7"
       }
     },
@@ -66845,8 +66854,8 @@
         "publicWorks": 48,
         "publicWorksValue": 34986393,
         "pnrrProjects": 24,
-        "pnrrConcluded": 18,
-        "pnrrInProgress": 6,
+        "pnrrConcluded": 19,
+        "pnrrInProgress": 5,
         "pnrrFunding": 12090517.68,
         "contracts": 29,
         "contractsValue": 845401,
@@ -70341,8 +70350,8 @@
         "publicWorks": 146,
         "publicWorksValue": 49613676,
         "pnrrProjects": 15,
-        "pnrrConcluded": 10,
-        "pnrrInProgress": 5,
+        "pnrrConcluded": 11,
+        "pnrrInProgress": 4,
         "pnrrFunding": 1337644.46,
         "contracts": 33,
         "contractsValue": 2203520,
@@ -71027,8 +71036,8 @@
         "publicWorks": 99,
         "publicWorksValue": 11228401,
         "pnrrProjects": 11,
-        "pnrrConcluded": 10,
-        "pnrrInProgress": 1,
+        "pnrrConcluded": 11,
+        "pnrrInProgress": 0,
         "pnrrFunding": 2055502.34,
         "contracts": 3,
         "contractsValue": 58611,
@@ -71829,15 +71838,15 @@
   },
   "pnrrDeepDive": {
     "title": "Dentro il PNRR",
-    "snapshot": "25 settembre 2026",
-    "snapshotDate": "2026-09-25",
+    "snapshot": "19 novembre 2026",
+    "snapshotDate": "2026-11-19",
     "source": "Regione Toscana — Open Data PNRR",
     "sourceUrl": "https://dati.toscana.it/dataset/regione-toscana-pnrr",
     "methodNote": "Perimetro: area PNRR o PNRR-PNC, PNC puro escluso, uno dei sette Comuni come soggetto attuatore, deduplicazione su id_progetto. La macrofase ReGiS 5. conclusione non equivale automaticamente a opera collaudata.",
     "totals": {
       "projects": 101,
-      "concluded": 78,
-      "execution": 23,
+      "concluded": 81,
+      "execution": 20,
       "contracting": 0,
       "funding": 36683107.64
     },
@@ -71854,8 +71863,8 @@
         "code": "046013",
         "town": "Forte dei Marmi",
         "projects": 15,
-        "concluded": 10,
-        "concludedPercent": 66.66666666666666,
+        "concluded": 11,
+        "concludedPercent": 73.33333333333333,
         "funding": 1337644.46
       },
       {
@@ -71886,16 +71895,16 @@
         "code": "046030",
         "town": "Stazzema",
         "projects": 11,
-        "concluded": 10,
-        "concludedPercent": 90.9090909090909,
+        "concluded": 11,
+        "concludedPercent": 100.0,
         "funding": 2055502.34
       },
       {
         "code": "046033",
         "town": "Viareggio",
         "projects": 24,
-        "concluded": 18,
-        "concludedPercent": 75.0,
+        "concluded": 19,
+        "concludedPercent": 79.16666666666666,
         "funding": 12090517.68
       }
     ],
