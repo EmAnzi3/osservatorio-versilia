@@ -448,7 +448,7 @@ export default {
 "tpl_municipal_trip_memberships_not_unique_territorial_trips": "Una stessa corsa può attraversare più Comuni: i conteggi non si sommano.",
 "tpl_no_automatic_causal_or_policy_priority_inference": "I dati sul trasporto pubblico non indicano cause né priorità.",
 "tpl_normalized_residents_2026_not_passengers_or_population_served": "Il calcolo per residente usa la popolazione 2026, non i passeggeri né la popolazione servita.",
-"tpl_scheduled_summer_weekday_not_actual_service_reliability_capacity_or_passengers": "Sono corse programmate in un giorno feriale estivo, non il servizio reale, la puntualità o i passeggeri.",
+"tpl_scheduled_school_weekday_not_actual_service_reliability_capacity_or_passengers": "Sono corse programmate in un giorno feriale di scuola, non il servizio reale, la puntualità o i passeggeri.",
 "tpl_span_not_frequency_or_continuous_service": "L’ampiezza oraria non indica la frequenza né un servizio continuo.",
 "traditional_to_permanent_census_method_break": "Il passaggio dal censimento tradizionale a quello permanente interrompe la confrontabilità.",
 "turnout_electors_not_resident_population_or_valid_votes": "Gli elettori non coincidono con i residenti né con i voti validi.",

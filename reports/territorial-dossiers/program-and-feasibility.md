@@ -1,6 +1,6 @@
 # Programma dei dossier territoriali — evidenze verificate
 
-Esito **PASS**; catalogo `2c13352d2f371f95cda46112e63a6459948d8f06817c04a353b8f022b82e4cc3`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
+Esito **PASS**; catalogo `1ab914c6ae705ff9f83ac50589bdc36b797b42a5f8af6489d0f134d637e5f07b`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
 
 Le 20 domande A6 originarie sono riusate per riferimento, senza riscriverle. Le domande centrali orientano un programma amministrativo: i risultati di contesto non risolvono automaticamente bisogni, efficacia o causalità.
 
@@ -485,11 +485,11 @@ Come collegare spostamenti per lavoro e offerta di trasporto senza inventare la 
 | outside_pair_selfContainment_reverse | correlation / selfContainment / total |  /  | outside_pair_not_jointly_reviewed | PASS |
 | outside_046018 | compare / outsideMunicipality / total | 2021 / percent | 046018: 62.9; 046033: 31.8 | PASS |
 | outside_period_2020 | compare / outsideMunicipality / total |  /  | outside_only_census_2021_frozen | PASS |
-| tpl_scheduledTplTripsPer1000_total_046013 | compare / scheduledTplTripsPer1000 / total | 2026-08-26 / number | 046013: 110; 046018: 106 | PASS |
+| tpl_scheduledTplTripsPer1000_total_046013 | compare / scheduledTplTripsPer1000 / total | 2026-12-02 / number | 046013: 75; 046018: 156 | PASS |
 | tpl_scheduledTplTripsPer1000_total_series_refused | series / scheduledTplTripsPer1000 / total |  /  | tpl_single_service_day_no_history | PASS |
-| tpl_activeTplAccessPoints_total_046013 | compare / activeTplAccessPoints / total | 2026-08-26 / number | 046013: 31; 046018: 131 | PASS |
+| tpl_activeTplAccessPoints_total_046013 | compare / activeTplAccessPoints / total | 2026-12-02 / number | 046013: 32; 046018: 149 | PASS |
 | tpl_activeTplAccessPoints_total_series_refused | series / activeTplAccessPoints / total |  /  | tpl_single_service_day_no_history | PASS |
-| tpl_tplServiceSpan_total_046013 | compare / tplServiceSpan / total | 2026-08-26 / hours | 046013: 22.92; 046018: 15.71 | PASS |
+| tpl_tplServiceSpan_total_046013 | compare / tplServiceSpan / total | 2026-12-02 / hours | 046013: 14.03; 046018: 14.88 | PASS |
 | tpl_tplServiceSpan_total_series_refused | series / tplServiceSpan / total |  /  | tpl_single_service_day_no_history | PASS |
 | road_roadSafety_measure_incidents_current_046005 | compare / roadSafety / measure:incidents | 2024 / per1000 | 046005: 6.43682491836222; 046018: 4.35071328799432 | PASS |
 | road_roadSafety_measure_incidents_history_046018 | series / roadSafety / measure:incidents | 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 / per1000 | 046018: 3.47864867878247; 046018: 3.50223379655614; 046018: 4.02687600389114; 046018: 3.23094425483504; 046018: 3.66905155017428; 046018: 4.52540924938237; 046018: 3.07579304962585 | PASS |
@@ -497,7 +497,7 @@ Come collegare spostamenti per lavoro e offerta di trasporto senza inventare la 
 | road_roadSafety_measure_incidents_absolute_change_refused | absolute_change / roadSafety / measure:incidents |  /  | road_temporal_continuity_not_reviewed | PASS |
 | slow_slowMobilityRoutes_total_046005 | compare / slowMobilityRoutes / total | 2026-08-12 / count | 046005: 11; 046018: 5 | PASS |
 | slow_slowMobilityRoutes_series_refused | series / slowMobilityRoutes / total |  /  | slow_mobility_inventory_history_editorial_not_territorial_series | PASS |
-| tpl_scheduledTplTripsPer1000_total_046018 | compare / scheduledTplTripsPer1000 / total | 2026-08-26 / number | 046013: 110; 046018: 106 | PASS |
+| tpl_scheduledTplTripsPer1000_total_046018 | compare / scheduledTplTripsPer1000 / total | 2026-12-02 / number | 046013: 75; 046018: 156 | PASS |
 
 **Fonti effettivamente lette:** https://dati.toscana.it/dataset/rt-oraritb; https://esploradati.istat.it/databrowser/DWL/PERMPOP/MATPEN/matrix_pendoLAVORO_2021.zip; https://osservatorioversilia.it/percorsi/metodo.html; https://www.istat.it/statistiche-per-temi/censimenti/popolazione-e-abitazioni/risultati/; https://www.istat.it/storage/misura-comune/15a-Infrastrutture-e-mobilita-incidenti-stradali.xlsx
 

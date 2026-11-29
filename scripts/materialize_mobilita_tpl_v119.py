@@ -19,7 +19,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SITE_PATH = ROOT / "data" / "site-data.json"
 REGISTRY_PATH = ROOT / "data" / "source-registry.json"
-SNAPSHOT_REF = "data/source-snapshots/mobilita-tpl-2026-08-26.json"
+SNAPSHOT_REF = "data/source-snapshots/mobilita-tpl-2026-12-02.json"
 SNAPSHOT_PATH = ROOT / SNAPSHOT_REF
 SNAPSHOT_TEMPLATE = "data/source-snapshots/mobilita-tpl-{date}.json"
 MONTHS = ("gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre",

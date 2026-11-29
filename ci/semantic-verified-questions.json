@@ -57843,18 +57843,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              330,
+              373,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_046013",
@@ -57878,18 +57878,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              110,
+              75,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_046018",
@@ -57913,18 +57913,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              106,
+              156,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_046024",
@@ -57948,18 +57948,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              236,
+              258,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_046028",
@@ -57983,18 +57983,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              119,
+              144,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_046030",
@@ -58018,18 +58018,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              26,
+              32,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_046033",
@@ -58053,18 +58053,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              659,
+              608,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_rank",
@@ -58091,7 +58091,7 @@
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_date",
@@ -58103,7 +58103,7 @@
             "metric": "scheduledTplTripsPer1000",
             "dimension": "total",
             "periods": [
-              "2026-08-26"
+              "2026-12-02"
             ]
           }
         ]
@@ -58113,11 +58113,11 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_series_refused",
@@ -58140,7 +58140,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_absolute_change_refused",
@@ -58163,7 +58163,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_relative_change_refused",
@@ -58186,7 +58186,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_percentage_points_refused",
@@ -58209,7 +58209,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_trend_refused",
@@ -58232,7 +58232,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_weighted_ratio_refused",
@@ -58261,7 +58261,7 @@
           "tpl_pooling_not_reviewed_memberships_and_access_ids"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_anomaly_refused",
@@ -58290,7 +58290,7 @@
           "tpl_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_benchmark_gap_refused",
@@ -58311,10 +58311,10 @@
       "expected": {
         "status": "not_computable",
         "reasons": [
-          "tpl_geographic_benchmark_not_frozen"
+          "tpl_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_wrong_2026",
@@ -58337,7 +58337,7 @@
           "tpl_explicit_service_date_required"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_total_wrong_2026-08-27",
@@ -58360,7 +58360,7 @@
           "tpl_service_date_not_frozen"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_046005",
@@ -58384,18 +58384,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              5194723420331833,
-              500000000000000
+              733951452948399,
+              62500000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_046013",
@@ -58419,18 +58419,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              16793893129770993,
+              11450381679389313,
               1000000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_046018",
@@ -58454,18 +58454,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              1216600863097971,
+              1790469194747957,
               250000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_046024",
@@ -58489,18 +58489,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              1300820178146221,
-              125000000000000
+              2275332921774407,
+              200000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_046028",
@@ -58524,18 +58524,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              968739824161511,
-              100000000000000
+              11722565939433409,
+              1000000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_046030",
@@ -58559,18 +58559,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              583902263744161,
-              62500000000000
+              11498383039885017,
+              1000000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_046033",
@@ -58594,18 +58594,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              2172050098879367,
-              200000000000000
+              1001977587343441,
+              100000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_rank",
@@ -58624,7 +58624,7 @@
         "checks": [
           {
             "path": "/result/ranking/0/geography",
-            "value": "046013"
+            "value": "046005"
           },
           {
             "path": "/result/ranking/6/geography",
@@ -58632,7 +58632,7 @@
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_date",
@@ -58644,7 +58644,7 @@
             "metric": "scheduledTplTripsPer1000",
             "dimension": "view:normalized",
             "periods": [
-              "2026-08-26"
+              "2026-12-02"
             ]
           }
         ]
@@ -58654,11 +58654,11 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_series_refused",
@@ -58681,7 +58681,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_absolute_change_refused",
@@ -58704,7 +58704,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_relative_change_refused",
@@ -58727,7 +58727,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_percentage_points_refused",
@@ -58750,7 +58750,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_trend_refused",
@@ -58773,7 +58773,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_weighted_ratio_refused",
@@ -58802,7 +58802,7 @@
           "tpl_pooling_not_reviewed_memberships_and_access_ids"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_anomaly_refused",
@@ -58831,7 +58831,7 @@
           "tpl_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_benchmark_gap_refused",
@@ -58852,10 +58852,10 @@
       "expected": {
         "status": "not_computable",
         "reasons": [
-          "tpl_geographic_benchmark_not_frozen"
+          "tpl_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_wrong_2026",
@@ -58878,7 +58878,7 @@
           "tpl_explicit_service_date_required"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_view:normalized_wrong_2026-08-27",
@@ -58901,7 +58901,7 @@
           "tpl_service_date_not_frozen"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_046005",
@@ -58925,18 +58925,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              151,
+              155,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_046013",
@@ -58960,18 +58960,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              31,
+              32,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_046018",
@@ -58995,18 +58995,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              131,
+              149,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_046024",
@@ -59030,18 +59030,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              107,
+              131,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_046028",
@@ -59065,18 +59065,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              102,
+              104,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_046030",
@@ -59100,18 +59100,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              80,
+              71,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_046033",
@@ -59135,18 +59135,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              254,
+              217,
               1
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_rank",
@@ -59173,7 +59173,7 @@
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_date",
@@ -59185,7 +59185,7 @@
             "metric": "activeTplAccessPoints",
             "dimension": "total",
             "periods": [
-              "2026-08-26"
+              "2026-12-02"
             ]
           }
         ]
@@ -59195,11 +59195,11 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_series_refused",
@@ -59222,7 +59222,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_absolute_change_refused",
@@ -59245,7 +59245,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_relative_change_refused",
@@ -59268,7 +59268,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_percentage_points_refused",
@@ -59291,7 +59291,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_trend_refused",
@@ -59314,7 +59314,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_weighted_ratio_refused",
@@ -59343,7 +59343,7 @@
           "tpl_pooling_not_reviewed_memberships_and_access_ids"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_anomaly_refused",
@@ -59372,7 +59372,7 @@
           "tpl_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_benchmark_gap_refused",
@@ -59393,10 +59393,10 @@
       "expected": {
         "status": "not_computable",
         "reasons": [
-          "tpl_geographic_benchmark_not_frozen"
+          "tpl_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_wrong_2026",
@@ -59419,7 +59419,7 @@
           "tpl_explicit_service_date_required"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_total_wrong_2026-08-27",
@@ -59442,7 +59442,7 @@
           "tpl_service_date_not_frozen"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_046005",
@@ -59466,18 +59466,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              2376979504454869,
-              500000000000000
+              4879891697887479,
+              1000000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_046013",
@@ -59501,18 +59501,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              1183206106870229,
-              250000000000000
+              4885496183206107,
+              1000000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_046018",
@@ -59536,18 +59536,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              12028280231383711,
-              2000000000000000
+              1368102102653567,
+              200000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_046024",
@@ -59571,18 +59571,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              4718229120733751,
-              1000000000000000
+              1155304700590881,
+              200000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_046028",
@@ -59606,18 +59606,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              1660696841419733,
-              200000000000000
+              846629762292413,
+              100000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_046030",
@@ -59641,18 +59641,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              1437297879985627,
-              50000000000000
+              318900467121811,
+              12500000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_046033",
@@ -59676,18 +59676,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              2092946605141727,
-              500000000000000
+              17880685563612393,
+              5000000000000000
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_rank",
@@ -59714,7 +59714,7 @@
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_date",
@@ -59726,7 +59726,7 @@
             "metric": "activeTplAccessPoints",
             "dimension": "view:normalized",
             "periods": [
-              "2026-08-26"
+              "2026-12-02"
             ]
           }
         ]
@@ -59736,11 +59736,11 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_series_refused",
@@ -59763,7 +59763,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_absolute_change_refused",
@@ -59786,7 +59786,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_relative_change_refused",
@@ -59809,7 +59809,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_percentage_points_refused",
@@ -59832,7 +59832,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_trend_refused",
@@ -59855,7 +59855,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_weighted_ratio_refused",
@@ -59884,7 +59884,7 @@
           "tpl_pooling_not_reviewed_memberships_and_access_ids"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_anomaly_refused",
@@ -59913,7 +59913,7 @@
           "tpl_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_benchmark_gap_refused",
@@ -59934,10 +59934,10 @@
       "expected": {
         "status": "not_computable",
         "reasons": [
-          "tpl_geographic_benchmark_not_frozen"
+          "tpl_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_wrong_2026",
@@ -59960,7 +59960,7 @@
           "tpl_explicit_service_date_required"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_view:normalized_wrong_2026-08-27",
@@ -59983,7 +59983,7 @@
           "tpl_service_date_not_frozen"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_046005",
@@ -60007,18 +60007,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              1201,
-              50
+              438,
+              25
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_046013",
@@ -60042,18 +60042,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              573,
-              25
+              1403,
+              100
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_046018",
@@ -60077,18 +60077,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              1571,
-              100
+              372,
+              25
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_046024",
@@ -60112,18 +60112,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              243,
-              10
+              447,
+              25
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_046028",
@@ -60154,11 +60154,11 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_046030",
@@ -60182,18 +60182,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              697,
-              50
+              1331,
+              100
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_046033",
@@ -60217,18 +60217,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              2457,
+              1833,
               100
             ],
             "tolerance": 1e-09
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_rank",
@@ -60255,7 +60255,7 @@
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_date",
@@ -60267,7 +60267,7 @@
             "metric": "tplServiceSpan",
             "dimension": "total",
             "periods": [
-              "2026-08-26"
+              "2026-12-02"
             ]
           }
         ]
@@ -60277,11 +60277,11 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-08-26"
+            "value": "2026-12-02"
           }
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_series_refused",
@@ -60304,7 +60304,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_absolute_change_refused",
@@ -60327,7 +60327,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_relative_change_refused",
@@ -60350,7 +60350,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_percentage_points_refused",
@@ -60373,7 +60373,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_trend_refused",
@@ -60396,7 +60396,7 @@
           "tpl_single_service_day_no_history"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_weighted_ratio_refused",
@@ -60425,7 +60425,7 @@
           "tpl_pooling_not_reviewed_memberships_and_access_ids"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_anomaly_refused",
@@ -60454,7 +60454,7 @@
           "tpl_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_benchmark_gap_refused",
@@ -60475,10 +60475,10 @@
       "expected": {
         "status": "not_computable",
         "reasons": [
-          "tpl_geographic_benchmark_not_frozen"
+          "tpl_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_wrong_2026",
@@ -60501,7 +60501,7 @@
           "tpl_explicit_service_date_required"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_total_wrong_2026-08-27",
@@ -60524,7 +60524,7 @@
           "tpl_service_date_not_frozen"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_pair_False",
@@ -60549,7 +60549,7 @@
           "tpl_pair_not_jointly_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_scheduledTplTripsPer1000_pair_True",
@@ -60574,7 +60574,7 @@
           "tpl_pair_not_jointly_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_pair_False",
@@ -60599,7 +60599,7 @@
           "tpl_pair_not_jointly_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_activeTplAccessPoints_pair_True",
@@ -60624,7 +60624,7 @@
           "tpl_pair_not_jointly_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_pair_False",
@@ -60649,7 +60649,7 @@
           "tpl_pair_not_jointly_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "tpl_tplServiceSpan_pair_True",
@@ -60674,7 +60674,7 @@
           "tpl_pair_not_jointly_reviewed"
         ]
       },
-      "reference": "Snapshot comunale GTFS 26 agosto 2026 trascritto indipendentemente; non replay dei feed raw."
+      "reference": "Snapshot comunale GTFS 2 dicembre 2026 trascritto indipendentemente; non replay dei feed raw."
     },
     {
       "id": "erp_public_046005_2020",

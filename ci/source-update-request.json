@@ -41,10 +41,5 @@
   "agcomFtthHistory": false,
   "punEvPoints": false,
   "pass": "lotto4-tpl-1",
-  "tplGtfs": [
-    {
-      "date": "2026-12-02",
-      "label": "mercoledì feriale di dicembre, con le scuole aperte"
-    }
-  ]
+  "tplGtfs": []
 }

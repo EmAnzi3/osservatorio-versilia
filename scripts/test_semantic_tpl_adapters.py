@@ -8,13 +8,13 @@ import semantic_query_tpl_adapters as t
 # Reviewed municipal snapshot transcription, not materializer/adapter output.
 # trips, bus, rail, points, first seconds, last seconds, span, population.
 CELLS = {
-    '046005': (330, 298, 32, 151, 21000, 107470, 24.02, 31763),
-    '046013': (110, 110, 0, 31, 23336, 105844, 22.92, 6550),
-    '046018': (106, 86, 20, 131, 21120, 77674, 15.71, 21782),
-    '046024': (236, 182, 54, 107, 19380, 106860, 24.30, 22678),
-    '046028': (119, 65, 54, 102, 19140, 83520, 17.88, 12284),
-    '046030': (26, 26, 0, 80, 22232, 72422, 13.94, 2783),
-    '046033': (659, 549, 110, 254, 19800, 108240, 24.57, 60680),
+    '046005': (373, 341, 32, 155, 21000, 84060, 17.52, 31763),
+    '046013': (75, 75, 0, 32, 22800, 73320, 14.03, 6550),
+    '046018': (156, 136, 20, 149, 21120, 74686, 14.88, 21782),
+    '046024': (258, 204, 54, 131, 19380, 83760, 17.88, 22678),
+    '046028': (144, 90, 54, 104, 19140, 83520, 17.88, 12284),
+    '046030': (32, 32, 0, 71, 21336, 69262, 13.31, 2783),
+    '046033': (608, 496, 112, 217, 19800, 85800, 18.33, 60680),
 }
 
 
@@ -52,11 +52,11 @@ def regressions(path):
             rejected(e, query(key, op, dimension=dim, towns=['046018']), 'tpl_single_service_day_no_history')
         rejected(e, query(key, 'weighted_ratio', dimension=dim), 'tpl_pooling_not_reviewed_memberships_and_access_ids')
         rejected(e, query(key, 'anomaly', dimension=dim), 'tpl_peer_anomaly_not_reviewed')
-        rejected(e, dict(query(key, 'benchmark_gap', dimension=dim, towns=['046018']), benchmark='tuscany'), 'tpl_geographic_benchmark_not_frozen')
+        rejected(e, dict(query(key, 'benchmark_gap', dimension=dim, towns=['046018']), benchmark='tuscany'), 'tpl_geographic_benchmark_not_reviewed')
     for key in t.KEYS:
         for pair in ([dict(metric=key),dict(metric='population')],[dict(metric='population'),dict(metric=key)]):
             rejected(e, dict(operation='correlation', selectors=pair, axis='municipalities', method='pearson', purpose='descriptive'), 'tpl_pair_not_jointly_reviewed')
-        mutations = [lambda m:m['meta'].update(year='2026'), lambda m:m['meta'].update(unit='percent'), lambda m:m['meta'].update(polarity='positive'), lambda m:m.update(sourceUrl='https://example.com'), lambda m:m['method'].update(formula='different'), lambda m:m['rows'][0].update(value=False), lambda m:m['rows'][0].update(benchmarkValue=1), lambda m:m['rows'][0].update(town='Unknown'), lambda m:m['rows'][0].update(code='046005'), lambda m:m['rows'][0].update(dataUnavailable=True), lambda m:m['rows'][0].update(series=dict(years=[2026],values=[1])), lambda m:m['aggregate'].update(value=999), lambda m:m['aggregate'].update(label='Unique territorial trips'), lambda m:m['meta'].update(benchmark=dict(tuscany=1))]
+        mutations = [lambda m:m['meta'].update(year='2026'), lambda m:m['meta'].update(unit='percent'), lambda m:m['meta'].update(polarity='positive'), lambda m:m.update(sourceUrl='https://example.com'), lambda m:m['method'].update(formula='different'), lambda m:m['rows'][0].update(value=False), lambda m:m['rows'][0].update(benchmarkValue=1), lambda m:m['rows'][0].update(town='Unknown'), lambda m:m['rows'][0].update(code='046005'), lambda m:m['rows'][0].update(dataUnavailable=True), lambda m:m['rows'][0].update(series=dict(years=[2026],values=[1])), lambda m:m['aggregate'].update(value=999), lambda m:m['aggregate'].update(label='Unique territorial trips'), lambda m:m['meta']['benchmark'].update(tuscany=1)]
         if key != t.SPAN: mutations += [lambda m:m['rows'][0]['normalized'].update(value=1), lambda m:m['normalizedAggregate'].update(value=1)]
         for mutation in mutations:
             g = QueryEngine(path, layer='effective'); mutation(g._catalog['metrics'][key]); assert g.query(query(key))['status'] == 'not_computable'
@@ -66,7 +66,8 @@ def regressions(path):
     for mutate in [lambda m:m['meta'].update(year='2025'),lambda m:m['rows'][0].update(value=False),lambda m:m['rows'][0].update(code='046005')]:
         g=QueryEngine(path,layer='effective');mutate(g._catalog['metrics']['population']);assert g.query(query(t.TRIPS,dimension='view:normalized'))['status']=='not_computable'
     assert CELLS['046013'][2] == CELLS['046030'][2] == 0
-    assert CELLS['046033'][5] > 30*3600 and CELLS['046005'][6] > 24
+    # 2 dicembre 2026: nessuna partenza oltre la mezzanotte del giorno di servizio.
+    assert all(v[5] < 24*3600 for v in CELLS.values()) and CELLS['046033'][6] == max(v[6] for v in CELLS.values())
     print('TPL adapters PASS: 35 fixed public cells, 14 mode counts, 14 service-day seconds, explicit dates, denominators and adversarial guards')
 
 

@@ -720,8 +720,8 @@ Ogni esempio qui sotto è una richiesta realmente eseguita sul catalogo effettiv
 
 | Territorio | Periodo | Valore | Unità | Universo |
 |---|---|---:|---|---|
-| 046013 | 2026-08-26 | 110 | number | municipal scheduled trip memberships |
-| 046018 | 2026-08-26 | 106 | number | municipal scheduled trip memberships |
+| 046013 | 2026-12-02 | 75 | number | municipal scheduled trip memberships |
+| 046018 | 2026-12-02 | 156 | number | municipal scheduled trip memberships |
 
 **Fonte e metodo:** https://dati.toscana.it/dataset/rt-oraritb; normalized frozen GTFS municipal count.
 

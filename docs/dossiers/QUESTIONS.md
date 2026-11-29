@@ -1366,13 +1366,13 @@ Richiesta `outside_046018` — `compare`; esito `computed`.
 
 Richiesta `tpl_scheduledTplTripsPer1000_total_046018` — `compare`; esito `computed`.
 
-**Risultati:** Forte dei Marmi 2026-08-26: 110,0 number; Massarosa 2026-08-26: 106,0 number
+**Risultati:** Forte dei Marmi 2026-12-02: 75,0 number; Massarosa 2026-12-02: 156,0 number
 
 **Universi e definizioni:** municipal scheduled trip memberships — count of trips serving at least one usable geolocated access ID, deduplicated within municipality
 
 **Fonti:** [https://dati.toscana.it/dataset/rt-oraritb](https://dati.toscana.it/dataset/rt-oraritb)
 
-**Avvertenze:** tpl_feed_stop_ids_not_unique_physical_stops_or_walk_access, tpl_gtfs_calendar_spatial_join_and_raw_feeds_not_replayed, tpl_municipal_trip_memberships_not_unique_territorial_trips, tpl_no_automatic_causal_or_policy_priority_inference, tpl_scheduled_summer_weekday_not_actual_service_reliability_capacity_or_passengers, tpl_span_not_frequency_or_continuous_service
+**Avvertenze:** tpl_feed_stop_ids_not_unique_physical_stops_or_walk_access, tpl_gtfs_calendar_spatial_join_and_raw_feeds_not_replayed, tpl_municipal_trip_memberships_not_unique_territorial_trips, tpl_no_automatic_causal_or_policy_priority_inference, tpl_scheduled_school_weekday_not_actual_service_reliability_capacity_or_passengers, tpl_span_not_frequency_or_continuous_service
 
 #### mobilita-2 — partially_supported
 

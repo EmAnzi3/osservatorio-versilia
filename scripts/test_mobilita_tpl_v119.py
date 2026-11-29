@@ -21,14 +21,19 @@ from monthly_data_check import iter_metric_sources
 ROOT = Path(__file__).resolve().parents[1]
 SITE = json.loads((ROOT / "data" / "site-data.json").read_text(encoding="utf-8"))
 REGISTRY = json.loads((ROOT / "data" / "source-registry.json").read_text(encoding="utf-8"))
-SNAP = json.loads(
+SNAP_OLD = json.loads(
     (ROOT / "data" / "source-snapshots" / "mobilita-tpl-2026-08-26.json").read_text(encoding="utf-8")
+)
+# Lotto 4: il catalogo segue lo snapshot del 2 dicembre 2026 (giornata scolastica), con il confronto Toscana.
+SNAP = json.loads(
+    (ROOT / "data" / "source-snapshots" / "mobilita-tpl-2026-12-02.json").read_text(encoding="utf-8")
 )
 TRIPS = "scheduledTplTripsPer1000"
 ACCESS = "activeTplAccessPoints"
 SPAN = "tplServiceSpan"
 KEYS = [TRIPS, ACCESS, SPAN]
-EXPECTED = {
+# Snapshot storico del 26 agosto 2026 (v1.19), conservato e ancora verificato.
+EXPECTED_OLD = {
     "Camaiore": (330, 298, 32, 151, 19, "05:50:00", "29:51:10", 24.02),
     "Forte dei Marmi": (110, 110, 0, 31, 6, "06:28:56", "29:24:04", 22.92),
     "Massarosa": (106, 86, 20, 131, 6, "05:52:00", "21:34:34", 15.71),
@@ -37,9 +42,24 @@ EXPECTED = {
     "Stazzema": (26, 26, 0, 80, 1, "06:10:32", "20:07:02", 13.94),
     "Viareggio": (659, 549, 110, 254, 21, "05:30:00", "30:04:00", 24.57),
 }
-EXPECTED_HASHES = {
+# Trascrizione rivista dello snapshot del 2 dicembre 2026, non output del materializzatore.
+EXPECTED = {
+    "Camaiore": (373, 341, 32, 155, 19, "05:50:00", "23:21:00", 17.52),
+    "Forte dei Marmi": (75, 75, 0, 32, 4, "06:20:00", "20:22:00", 14.03),
+    "Massarosa": (156, 136, 20, 149, 8, "05:52:00", "20:44:46", 14.88),
+    "Pietrasanta": (258, 204, 54, 131, 14, "05:23:00", "23:16:00", 17.88),
+    "Seravezza": (144, 90, 54, 104, 8, "05:19:00", "23:12:00", 17.88),
+    "Stazzema": (32, 32, 0, 71, 1, "05:55:36", "19:14:22", 13.31),
+    "Viareggio": (608, 496, 112, 217, 20, "05:30:00", "23:50:00", 18.33),
+}
+EXPECTED_HASHES_OLD = {
     "Istat confini 2026": "b011a590656c3a3ebc297fba80726a376aa843b6f164641cf6a4a990021a81d6",
     "GTFS Autolinee Toscane": "799ece1cdfc517044fcd4cf6ff9366effceeab9fa15c8ee5cf9fd7f20b5ed3de",
+    "GTFS Trenitalia": "a262c5bdfccd98a5c7e7ae08eea8eecb3189222f34c1015f5d4608faf3efc152",
+}
+EXPECTED_HASHES = {
+    "Istat confini 2026": "b011a590656c3a3ebc297fba80726a376aa843b6f164641cf6a4a990021a81d6",
+    "GTFS Autolinee Toscane": "c105ee336daf6c8fd9b6565104017dcf15608201e52bdd5a4723bc8b97341569",
     "GTFS Trenitalia": "a262c5bdfccd98a5c7e7ae08eea8eecb3189222f34c1015f5d4608faf3efc152",
 }
 
@@ -62,14 +82,40 @@ def main() -> None:
     assert REGISTRY["expectedInlineMetricCount"] == EXPECTED_INLINE
     assert REGISTRY["expectedExternalMetricCount"] == EXPECTED_EXTERNAL
 
-    assert SNAP["snapshotVersion"] == "2026-08-26-v3"
+    assert SNAP_OLD["snapshotVersion"] == "2026-08-26-v3"
+    assert SNAP_OLD["status"] == "release-verified-7of7"
+    assert SNAP_OLD["referenceDate"] == "2026-08-26"
+    for source, digest in EXPECTED_HASHES_OLD.items():
+        assert SNAP_OLD["sources"][source]["sha256"] == digest
+    for town, (trips, bus, rail, points, routes, first, last, span) in EXPECTED_OLD.items():
+        raw = SNAP_OLD["raw"][town]
+        assert (raw["trips"], raw["busTrips"], raw["railTrips"], raw["activeAccessPoints"], raw["routes"]) == (
+            trips, bus, rail, points, routes)
+        assert (raw["first"], raw["last"]) == (first, last) and close(raw["serviceSpanHours"], span)
+
+    assert SNAP["snapshotVersion"] == "2026-12-02-v1"
     assert SNAP["status"] == "release-verified-7of7"
-    assert SNAP["referenceDate"] == "2026-08-26"
+    assert SNAP["referenceDate"] == "2026-12-02"
+    assert SNAP["referenceDay"] == "mercoledì feriale di dicembre, con le scuole aperte"
+    assert SNAP["previousSnapshot"] == "data/source-snapshots/mobilita-tpl-2026-08-26.json"
     assert SNAP["scope"]["coverage"] == "7/7"
     assert SNAP["derivation"]["metricKeys"] == KEYS
     assert set(SNAP["raw"]) == set(EXPECTED)
     for source, digest in EXPECTED_HASHES.items():
         assert SNAP["sources"][source]["sha256"] == digest
+    # Stesso file Trenitalia: il metodo riproduce 7/7 le corse ferroviarie del 26 agosto.
+    assert "7/7" in SNAP["methodCheck"]
+    tus = SNAP["tuscany"]
+    assert tus["municipalities"] == 273 and tus["served"] == 270 and tus["population"] == 3659222
+    assert (tus["trips"], tus["accessPoints"]) == (55926, 33271)
+    assert close(tus["tripsMean"], 55926 / 273) and close(tus["tripsPer1000"], 55926 / 3659222 * 1000)
+    assert close(tus["accessPointsMean"], 33271 / 273) and close(tus["accessPointsPer1000"], 33271 / 3659222 * 1000)
+    bench = SITE["metrics"][TRIPS]["meta"]["benchmark"]
+    assert close(bench["tuscany"], 55926 / 273) and bench["italy"] is None
+    assert close(bench["normalized"]["tuscany"], 55926 / 3659222 * 1000)
+    assert close(SITE["metrics"][ACCESS]["meta"]["benchmark"]["normalized"]["tuscany"], 33271 / 3659222 * 1000)
+    assert close(SITE["metrics"][SPAN]["meta"]["benchmark"]["tuscany"], tus["serviceSpanMean"])
+    assert "normalized" not in SITE["metrics"][SPAN]["meta"]["benchmark"]
 
     trip_rows = {row["town"]: row for row in SITE["metrics"][TRIPS]["rows"]}
     access_rows = {row["town"]: row for row in SITE["metrics"][ACCESS]["rows"]}
@@ -110,7 +156,7 @@ def main() -> None:
     access = SITE["metrics"][ACCESS]
     span = SITE["metrics"][SPAN]
 
-    assert trip_total == 1586 and point_total == 856
+    assert trip_total == 1646 and point_total == 859
     assert close(trips["aggregate"]["value"], trip_total / 7)
     assert trips["aggregate"]["value"] != trips["aggregate"]["totalValue"] == trip_total
     assert close(trips["normalizedAggregate"]["value"], trip_total / population * 1000)
@@ -123,7 +169,7 @@ def main() -> None:
     assert trips["normalizedAggregate"]["label"] == "Media ponderata dei 7 Comuni"
     assert access["normalizedAggregate"]["label"] == "Media ponderata dei 7 Comuni"
     viareggio_delta = (access_rows["Viareggio"]["value"] / access["aggregate"]["value"] - 1) * 100
-    assert close(viareggio_delta, 107.71028037383177)
+    assert close(viareggio_delta, (217 * 7 / 859 - 1) * 100)
 
     expected_urls = set(materializer.SOURCE_URLS.values())
     profile_id = "regione-toscana-gtfs-scheduled"
