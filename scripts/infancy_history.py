@@ -115,6 +115,10 @@ def year_components(raw: bytes, start: int) -> dict[str, dict[str, int]]:
         lambda h: "ricettivita" in h and "totale" in h and not any(k in h for k in ("nid", "spazi", "centri", "servizi", "domicil", "integrativ")),
         "ricettività potenziale totale")
     # «Totale 3-36 mesi» dal 2024/25, «Popolazione 3-36 mesi» negli anni precedenti: stessa grandezza (residenti 3–36 mesi).
+    estimated = [h for h in headers if "3-36" in norm(h).replace(" ", "") and norm(h).startswith(("pop ", "stima"))]
+    if estimated:
+        # 2022/23 «Pop 3-36 mesi» con decimali (stima), 2018/19 « stima 3-36 mesi» per ambito: non sono i residenti 3-36 mesi
+        raise YearUnusable(f"bambini 3-36 mesi stimati, non residenti contati: {estimated[0].strip()!r}")
     kids_h = col(lambda h: "3-36" in h.replace(" ", "") and h.startswith(("totale", "popolazione")) and "ricettivita" not in h, "bambini 3-36 mesi")
     year_h = next((h for h in headers if norm(h) == "anno educativo"), None)
     services_h = [h for h in headers if norm(h) == "totale servizi"]
@@ -198,6 +202,8 @@ def apply(metrics: dict[str, dict[str, Any]], snapshot: dict[str, Any], path: st
         row["series"] = {"years": list(years), "values": list(values)}
     metric["meta"].setdefault("sourceMeta", {})["historySnapshot"] = path
     note = (f" Serie dall'anno educativo {years[0]} al {years[-1]}, stessa regola su ciascun file regionale; dove il file lascia "
-            "vuoti i posti di un Comune senza alcun servizio (totale servizi e ricettività vuoti), i posti valgono zero.")
+            "vuoti i posti di un Comune senza alcun servizio (totale servizi e ricettività vuoti), i posti valgono zero. "
+            "Gli anni precedenti non sono confrontabili: nel 2022/23 i bambini 3-36 mesi sono una stima con decimali "
+            "e il file 2018/19 è per ambito territoriale, non per Comune.")
     if note.strip() not in metric["method"].get("caveat", ""):
         metric["method"]["caveat"] = (metric["method"].get("caveat", "").rstrip() + note).strip()

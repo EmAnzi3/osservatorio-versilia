@@ -25,6 +25,7 @@ BENCHMARK = "data/source-snapshots/mim-sedi-scolastiche-benchmark-{year}.json"
 PUBLISHED = "data/source-snapshots/mim-school-sites-{year}.json"
 STUDENTS = "data/source-snapshots/mim-alunni-serie.json"
 METRIC = "schoolSites"
+METRICS = (METRIC,)
 FIRST = 2015
 NOT_IN_REGISTRY = ("TRENTINO-ALTO ADIGE", "VALLE D'AOSTA")
 EXCLUDED_PROVINCES = {"007", "021", "022"}  # Valle d'Aosta, Bolzano, Trento (codici Istat di provincia)
@@ -167,7 +168,7 @@ def apply(metrics: dict[str, dict[str, Any]], snapshot: dict[str, Any], path: st
                                        "(codici scuola statali univoci).")
 
 
-def apply_benchmark(metric: dict[str, Any], snapshot: dict[str, Any], path: str) -> None:
+def apply_benchmark(key: str, metric: dict[str, Any], snapshot: dict[str, Any], path: str) -> None:
     """Valore assoluto: media per Comune (come la media dei 7 Comuni); ogni 1.000 residenti: rapporto aggregato."""
     if snapshot["year"] != str(metric["meta"]["year"]):
         raise SchoolSitesError("confronto di un altro anno")

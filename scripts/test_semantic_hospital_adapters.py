@@ -6,8 +6,10 @@ from test_semantic_query_engine import rejected
 import semantic_query_hospital_adapters as h
 
 COUNTS = {'046005':1,'046013':1,'046018':0,'046024':0,'046028':0,'046030':0,'046033':1}
-RATES = {'046005':131.91449170418412,'046013':210.68702290076337,'046018':0,
-         '046024':0,'046028':0,'046030':0,'046033':5.273566249176005}
+# Posti letto 2023 trascritti dal file ministeriale «Posti letto per stabilimento ospedaliero e disciplina 2023»
+# (Camaiore 419, Forte dei Marmi 138, Viareggio 32), residenti al 1° gennaio 2024 della serie pubblicata.
+RATES = {'046005':419/31864*10000,'046013':138/6777*10000,'046018':0,
+         '046024':0,'046028':0,'046030':0,'046033':32/60755*10000}
 
 
 def query(dim='total', op='compare', **selection):
@@ -20,7 +22,7 @@ def regressions(path):
         r=e.query(query(dim));assert r['status']=='computed',r
         for o in r['observations']:
             assert math.isclose(o['value'],expected[o['geography']],rel_tol=0,abs_tol=1e-10)
-            assert o['period']=='2025' and not o['nativeComponentsAvailable']
+            assert o['period']=='2023' and not o['nativeComponentsAvailable']
             assert o['unit']==('number' if dim=='total' else 'per10k')
             assert pointer(e.catalog,o['provenance'][0]['valuePointer'])==o['value']
             assert not o['notApplicable'] and not o['dataUnavailable']
@@ -31,7 +33,7 @@ def regressions(path):
             rejected(e,query(dim,op),'hospital_single_public_snapshot_no_history')
         for op,reason in [('weighted_ratio','hospital_native_components_not_frozen_no_pooling'),('anomaly','hospital_peer_anomaly_not_reviewed'),('benchmark_gap','hospital_geographic_benchmark_not_frozen')]:
             rejected(e,dict(query(dim,op),**({'benchmark':'tuscany'} if op=='benchmark_gap' else {})),reason)
-        for period in ['2024','2026']:
+        for period in ['2024','2025','2026']:
             rejected(e,query(dim,periods=[period]),'hospital_period_not_frozen')
         for pair in [[dict(metric='hospitals',dimension=dim),dict(metric='population')],[dict(metric='population'),dict(metric='hospitals',dimension=dim)]]:
             rejected(e,dict(operation='correlation',selectors=pair,axis='municipalities',method='pearson',purpose='descriptive'),'hospital_pair_not_jointly_reviewed')

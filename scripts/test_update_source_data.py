@@ -1051,6 +1051,13 @@ def infancy_history_cases() -> None:
     assert snap["schoolYears"][0] == "2014/15" and snap["stoppedAt"] is None
     assert snap["townKey"]["2022/23"] == "nome del Comune" and snap["townKey"]["2023/24"] == "codice Istat"
     assert snap["series"]["046005"][0] == (50 - 6) / 200 * 100 and snap["years"] == snap["schoolYears"]
+    # 2022/23 con i bambini 3-36 mesi stimati («Pop 3-36 mesi», decimali): la serie si ferma lì
+    def fetch_estimated(url):
+        start = next(s for s, u in ih.FILES.items() if u == url)
+        body = csv_year(start).decode("cp1252")
+        return (body.replace("Popolazione 3-36 mesi", "Pop 3-36 mesi") if start == 2022 else body).encode("cp1252")
+    snap = ih.build_snapshot(fetch_estimated, current)
+    assert snap["schoolYears"] == ["2023/24", "2024/25"] and "stimati" in snap["stoppedAt"]["reason"]
 
 
 def lotto5_history_cases() -> None:
