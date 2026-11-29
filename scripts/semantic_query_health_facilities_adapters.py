@@ -123,7 +123,7 @@ def validated(engine, key):
         history = row.get('series')
         # Farmacie: nel catalogo sorgente nessuna serie; nel catalogo costruito esattamente quella ricostruita dallo
         # snapshot rivisto (sedi al 31/12, 2025 = conteggi pubblicati) sui residenti pubblicati al 1° gennaio dell'anno dopo.
-        if key == PHARMACY and history is not None and history != expected_history.get(code) or key == RSA and (history != expected_history.get(code, dict(years=[2025],values=[values[code]])) or not finite(history['values'][-1])):
+        if key == PHARMACY and history is not None and history != expected_history.get(code) or key == RSA and (history != expected_history.get(code, dict(years=[2025],values=[values[code]])) or not all(finite(v) for v in history['values'])):
             raise ValueError('health_facilities_history_changed')
         if row.get('normalized') is not None or row.get('ratioComponents') is not None:
             raise ValueError('health_facilities_unreviewed_components_changed')

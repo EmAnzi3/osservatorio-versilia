@@ -64,7 +64,7 @@ def regressions(path):
     rejected(e,dict(query(f.RSA,'benchmark_gap',towns=['046005']),benchmark='tuscany'),'health_facilities_rsa_absolute_regional_stock_not_municipal_rate')
     rejected(e,dict(query(f.PHARMACY,'benchmark_gap',towns=['046005']),benchmark='versilia'),'health_facilities_benchmark_scope_not_reviewed')
     for path in f.HASHES:
-        key=f.RSA if path in (f.RSA_FILE,f.RSA_LOCAL) else f.PHARMACY
+        key=f.RSA if path in (f.RSA_FILE,f.RSA_LOCAL,f.RSA_HISTORY) else f.PHARMACY
         for field in ('sha256','path'):
             g=QueryEngine(e.path,layer='effective');data,ref=g.file(path);ref[field]='changed'
             assert g.query(query(key))['status']=='not_computable'
