@@ -105,11 +105,20 @@ def main() -> None:
             ("Serie incompleta", lambda m: m["rows"][0].update(longSeries={"years": [2024, 2025]})),
             ("URL benchmark non valido", lambda m: m["meta"]["benchmark"].update(url="invalid")),
             ("Valore benchmark non finito", lambda m: m["meta"]["benchmark"].update(italy=float("inf"))),
+            ("Benchmark senza valori numerici", lambda m: m["meta"]["benchmark"].update(tuscany=None, italy=None)),
+            ("Benchmark senza valori numerici", lambda m: m["meta"]["benchmark"].update(tuscany=None, italy=None, normalized={"tuscany": None})),
+            ("Valore benchmark normalizzato non finito", lambda m: m["meta"]["benchmark"].update(tuscany=None, italy=None, normalized={"tuscany": float("nan")})),
         ]
         for needle, mutate in cases:
             bad = copy.deepcopy(payload)
             mutate(bad["metrics"]["population"])
             expect_failure(bad, path, contract, needle)
+
+        # confronto solo sulla lettura normalizzata (assoluti nulli): valido
+        normalized_only = copy.deepcopy(payload)
+        normalized_only["metrics"]["population"]["meta"]["benchmark"].update(tuscany=None, italy=None, normalized={"tuscany": 0.87, "italy": 0.87})
+        path.write_text(json.dumps(normalized_only), encoding="utf-8")
+        assert validate_semantic_model_contract(path, contract)["benchmarkMetrics"] == 1
 
         bad = copy.deepcopy(payload)
         bad["themes"]["other"] = {"label": "Altro", "metrics": ["population"]}
