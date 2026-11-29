@@ -1,6 +1,6 @@
 # Programma dei dossier territoriali — evidenze verificate
 
-Esito **PASS**; catalogo `1225e3dfaebd2f631fd33cb4c4e55131f6fe0604bf116f813feab0bcb9cd1f95`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
+Esito **PASS**; catalogo `b403bfb3ee2362001dd6661529eea8a23759e6d2e91e1d079d15ceb8d0e9c8d1`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
 
 Le 20 domande A6 originarie sono riusate per riferimento, senza riscriverle. Le domande centrali orientano un programma amministrativo: i risultati di contesto non risolvono automaticamente bisogni, efficacia o causalità.
 
@@ -337,8 +337,8 @@ Come collegare fragilità, accesso ai servizi e risorse senza dedurre gli esiti 
 | regional_disability064Per1000_absolute_change_refused | absolute_change / disability064Per1000 / total |  /  | regional_temporal_continuity_not_reviewed | PASS |
 | demography_citizenship | compare / foreignResidents / total | 2025 / percent | 046018: 4.723470604420801; 046033: 8.291266620475767 | PASS |
 | demography_stock_flow_refused | correlation / foreignResidents / total | 2024, 2025 / per1000, percent | paired_period_mismatch | PASS |
-| runts_total_046018 | compare / thirdSector / total | 2026-10-11 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
-| runts_pooled_subset | weighted_ratio / thirdSector / nativeRatio | 2026-10-11 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
+| runts_total_046018 | compare / thirdSector / total | 2026-11-29 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
+| runts_pooled_subset | weighted_ratio / thirdSector / nativeRatio | 2026-11-29 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
 | runts_total_series_refused | series / thirdSector / total |  /  | third_sector_legal_seat_history_not_frozen | PASS |
 
 **Fonti effettivamente lette:** https://demo.istat.it/; https://servizi.lavoro.gov.it/runts/it-it/Lista-enti; https://www.istat.it/comunicato-stampa/la-fragilita-dei-comuni-italiani-anno-2022/; https://www.istat.it/comunicato-stampa/la-spesa-dei-comuni-per-i-servizi-sociali-anno-2022/; https://www.istat.it/storage/misura-comune/10a-Servizi-sociali-per-tipologia-di-utenza.xlsx; https://www.istat.it/storage/misura-comune/10b-Servizi-sociali-per-abitante.xlsx; https://www.regione.toscana.it/it/statistiche/indicatori-comunali-per-le-politiche-locali
@@ -811,11 +811,11 @@ Quali investimenti sono osservati e quali risultati delle opere non sono ancora 
 
 | Richiesta | Operazione / vista | Periodi / unità | Risposta | Verifica |
 |---|---|---|---|---|
-| pnrr_pnrrFunding_total_046018 | compare / pnrrFunding / total | 2026-09-25 / currency_per_resident | 046018: 273.8595234597374; 046033: 199.25045616348055 | PASS |
-| pnrr_pnrrFunding_pooled_all | weighted_ratio / pnrrFunding / nativeRatio | 2026-09-25 / currency_per_resident | 046005: 102.96607404842112; 046013: 204.22052824427482; 046018: 273.8595234597374; 046024: 417.9485836493518; 046028: 202.3352027027027; 046030: 738.5922888968739; 046033: 199.25045616348055 | PASS |
+| pnrr_pnrrFunding_total_046018 | compare / pnrrFunding / total | 2026-11-19 / currency_per_resident | 046018: 273.8595234597374; 046033: 199.25045616348055 | PASS |
+| pnrr_pnrrFunding_pooled_all | weighted_ratio / pnrrFunding / nativeRatio | 2026-11-19 / currency_per_resident | 046005: 102.96607404842112; 046013: 204.22052824427482; 046018: 273.8595234597374; 046024: 417.9485836493518; 046028: 202.3352027027027; 046030: 738.5922888968739; 046033: 199.25045616348055 | PASS |
 | pnrr_pnrrFunding_total_series_refused | series / pnrrFunding / total |  /  | pnrr_portfolio_history_not_frozen | PASS |
-| pnrr_pnrrConcluded_total_046018 | compare / pnrrConcluded / total | 2026-09-25 / percent | 046018: 90.9090909090909; 046033: 75.0 | PASS |
-| pnrr_pnrrConcluded_pooled_all | weighted_ratio / pnrrConcluded / nativeRatio | 2026-09-25 / percent | 046005: 68.75; 046013: 66.66666666666666; 046018: 90.9090909090909; 046024: 83.33333333333334; 046028: 75.0; 046030: 90.9090909090909; 046033: 75.0 | PASS |
+| pnrr_pnrrConcluded_total_046018 | compare / pnrrConcluded / total | 2026-11-19 / percent | 046018: 90.9090909090909; 046033: 79.16666666666666 | PASS |
+| pnrr_pnrrConcluded_pooled_all | weighted_ratio / pnrrConcluded / nativeRatio | 2026-11-19 / percent | 046005: 68.75; 046013: 73.33333333333333; 046018: 90.9090909090909; 046024: 83.33333333333334; 046028: 75.0; 046030: 100.0; 046033: 79.16666666666666 | PASS |
 | pnrr_pnrrConcluded_total_series_refused | series / pnrrConcluded / total |  /  | pnrr_portfolio_history_not_frozen | PASS |
 | distinct_works_current | compare / publicWorks / total | 2026 / currency | 046018: 1409.3119089156185; 046033: 576.5720665787738 | PASS |
 | distinct_works_weight_refused | weighted_ratio / publicWorks / total | 2026 / currency | verified_ratio_adapter_required | PASS |
@@ -931,8 +931,8 @@ Quali forme di partecipazione e accesso culturale sono osservabili? **Risposta p
 | library_libraryWeeklyOpeningHours_history | series / libraryWeeklyOpeningHours / total | 2022, 2023, 2024 / hours | 046018: 7.0; 046018: None; 046018: None | PASS |
 | library_libraryWeeklyOpeningHours_tuscany | benchmark_gap / libraryWeeklyOpeningHours / total | 2024 / hours | 046005: 56.04; tuscany: 33.16 | PASS |
 | library_libraryWeeklyOpeningHours_strict | compare / libraryWeeklyOpeningHours / total | 2024 / hours | partial_coverage_requires_opt_in | PASS |
-| runts_total_046018 | compare / thirdSector / total | 2026-10-11 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
-| runts_pooled_subset | weighted_ratio / thirdSector / nativeRatio | 2026-10-11 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
+| runts_total_046018 | compare / thirdSector / total | 2026-11-29 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
+| runts_pooled_subset | weighted_ratio / thirdSector / nativeRatio | 2026-11-29 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
 | runts_total_series_refused | series / thirdSector / total |  /  | third_sector_legal_seat_history_not_frozen | PASS |
 | dossier_primary_cultureSportMissionExpenditurePerResident | compare / cultureSportMissionExpenditurePerResident / total | 2025 / currency | 046005: 103.85184468459411; 046013: 341.66930093009296; 046018: 29.380317343850315; 046024: 135.41357648507233; 046028: 49.28866892819643; 046030: 37.8754633471646; 046033: 68.28854465670263 | PASS |
 | slow_slowMobilityRoutes_total_046005 | compare / slowMobilityRoutes / total | 2026-08-12 / count | 046005: 11; 046018: 5 | PASS |

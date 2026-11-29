@@ -10,7 +10,7 @@ POPULATION_PERIOD = '2026-01-01'
 PATH = 'data/source-snapshots/pnrr-toscana-2026-11-19.json'
 HASH = _pin('pnrr#1')
 OBJECT_HASH = _pin('pnrr#2')
-PUBLIC_HASHES = {'pnrrFunding': [_pin('pnrr#3'), _pin('pnrr#4')], 'pnrrConcluded': [_pin('pnrr#5')]}
+PUBLIC_HASHES = {'pnrrFunding': [_pin('pnrr#3'), _pin('pnrr#4')], 'pnrrConcluded': [_pin('pnrr#5'), _pin('pnrr#8')]}
 POPULATION_HASHES = {_pin('pnrr#6'), _pin('pnrr#7')}
 NOTES = ['pnrr_municipal_implementing_body_not_all_projects_located_in_town',
          'pnrr_funding_not_paid_spent_total_cost_or_annual_flow',

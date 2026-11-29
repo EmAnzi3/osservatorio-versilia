@@ -39,7 +39,7 @@ def main() -> int:
     assert 231.40 < float(funding["value"]) < 231.42
 
     assert deep["totals"]["projects"] == 101
-    assert deep["totals"]["concluded"] == 78
+    assert deep["totals"]["concluded"] == 81
     assert deep["physicalWorks"]["count"] == 22
     counts = Counter(work["town"] for work in deep["physicalWorks"]["works"])
     assert dict(counts) == EXPECTED_TOWN_WORKS
@@ -74,7 +74,7 @@ def main() -> int:
             assert "assets/pnrr-town-detail.js" in text
 
     print(
-        "OK: benchmark Versilia 78/101, €231,41/residente, "
+        "OK: benchmark Versilia 81/101, €231,41/residente, "
         "22 opere fisiche e separazione BDAP/PNRR verificati"
     )
     return 0

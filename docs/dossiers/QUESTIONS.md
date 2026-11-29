@@ -1037,13 +1037,13 @@ Richiesta `demography_citizenship` — `compare`; esito `computed`.
 
 Richiesta `runts_total_046018` — `compare`; esito `computed`.
 
-**Risultati:** Camaiore 2026-10-11: 2,7 per1000; Massarosa 2026-10-11: 2,4 per1000
+**Risultati:** Camaiore 2026-11-29: 2,7 per1000; Massarosa 2026-11-29: 2,4 per1000
 
 **Universi e definizioni:** RUNTS entities assigned once by current legal municipality, all registered sections — registered entities by legal seat / resident population × 1000
 
 **Fonti:** [https://servizi.lavoro.gov.it/runts/it-it/Lista-enti](https://servizi.lavoro.gov.it/runts/it-it/Lista-enti)
 
-**Avvertenze:** third_sector_all_registered_sections_not_all_local_associations, third_sector_legal_seat_not_activity_services_or_volunteer_count, third_sector_no_reconstructed_2025_history_or_seat_transfers, third_sector_normalized_snapshot_not_original_excel_entity_replay, third_sector_numeric_rank_not_quality_or_policy_priority, third_sector_register_20261011_population_20260101_distinct_dates
+**Avvertenze:** third_sector_all_registered_sections_not_all_local_associations, third_sector_legal_seat_not_activity_services_or_volunteer_count, third_sector_no_reconstructed_2025_history_or_seat_transfers, third_sector_normalized_snapshot_not_original_excel_entity_replay, third_sector_numeric_rank_not_quality_or_policy_priority, third_sector_register_20261129_population_20260101_distinct_dates
 
 #### Controlli metodologici, separati dalle domande territoriali
 
@@ -2106,25 +2106,25 @@ Associazione descrittiva e contesto non provano causalità o effetto di politica
 
 Richiesta `pnrr_pnrrFunding_total_046018` — `compare`; esito `computed`.
 
-**Risultati:** Massarosa 2026-09-25: 273,9 currency_per_resident; Viareggio 2026-09-25: 199,3 currency_per_resident
+**Risultati:** Massarosa 2026-11-19: 273,9 currency_per_resident; Viareggio 2026-11-19: 199,3 currency_per_resident
 
 **Universi e definizioni:** PNRR or PNRR-PNC, pure PNC excluded; municipal implementing body; globally unique id_progetto — assigned PNRR amount / resident population
 
 **Fonti:** [https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv](https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv)
 
-**Avvertenze:** pnrr_funding_not_paid_spent_total_cost_or_annual_flow, pnrr_municipal_implementing_body_not_all_projects_located_in_town, pnrr_numeric_rank_not_effectiveness_or_policy_priority, pnrr_old_snapshot_perTown_comparisons_not_current_catalog_values, pnrr_regis_macro_phase_5_not_completed_testing_or_service_opening, pnrr_selected_normalized_records_not_full_original_csv_replay, pnrr_snapshot_20260925_population_20260101_distinct_dates
+**Avvertenze:** pnrr_funding_not_paid_spent_total_cost_or_annual_flow, pnrr_municipal_implementing_body_not_all_projects_located_in_town, pnrr_numeric_rank_not_effectiveness_or_policy_priority, pnrr_old_snapshot_perTown_comparisons_not_current_catalog_values, pnrr_regis_macro_phase_5_not_completed_testing_or_service_opening, pnrr_selected_normalized_records_not_full_original_csv_replay, pnrr_snapshot_20261119_population_20260101_distinct_dates
 
 **Componente della risposta**
 
 Richiesta `pnrr_pnrrConcluded_total_046018` — `compare`; esito `computed`.
 
-**Risultati:** Massarosa 2026-09-25: 90,9 %; Viareggio 2026-09-25: 75,0 %
+**Risultati:** Massarosa 2026-11-19: 90,9 %; Viareggio 2026-11-19: 79,2 %
 
 **Universi e definizioni:** PNRR or PNRR-PNC, pure PNC excluded; municipal implementing body; globally unique id_progetto — ReGiS macro-phase 5 projects / selected projects × 100
 
 **Fonti:** [https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv](https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv)
 
-**Avvertenze:** pnrr_funding_not_paid_spent_total_cost_or_annual_flow, pnrr_municipal_implementing_body_not_all_projects_located_in_town, pnrr_numeric_rank_not_effectiveness_or_policy_priority, pnrr_old_snapshot_perTown_comparisons_not_current_catalog_values, pnrr_regis_macro_phase_5_not_completed_testing_or_service_opening, pnrr_selected_normalized_records_not_full_original_csv_replay, pnrr_snapshot_20260925_population_20260101_distinct_dates
+**Avvertenze:** pnrr_funding_not_paid_spent_total_cost_or_annual_flow, pnrr_municipal_implementing_body_not_all_projects_located_in_town, pnrr_numeric_rank_not_effectiveness_or_policy_priority, pnrr_old_snapshot_perTown_comparisons_not_current_catalog_values, pnrr_regis_macro_phase_5_not_completed_testing_or_service_opening, pnrr_selected_normalized_records_not_full_original_csv_replay, pnrr_snapshot_20261119_population_20260101_distinct_dates
 
 **Componente della risposta**
 
@@ -2370,13 +2370,13 @@ Associazione descrittiva e contesto non provano causalità o effetto di politica
 
 Richiesta `runts_total_046018` — `compare`; esito `computed`.
 
-**Risultati:** Camaiore 2026-10-11: 2,7 per1000; Massarosa 2026-10-11: 2,4 per1000
+**Risultati:** Camaiore 2026-11-29: 2,7 per1000; Massarosa 2026-11-29: 2,4 per1000
 
 **Universi e definizioni:** RUNTS entities assigned once by current legal municipality, all registered sections — registered entities by legal seat / resident population × 1000
 
 **Fonti:** [https://servizi.lavoro.gov.it/runts/it-it/Lista-enti](https://servizi.lavoro.gov.it/runts/it-it/Lista-enti)
 
-**Avvertenze:** third_sector_all_registered_sections_not_all_local_associations, third_sector_legal_seat_not_activity_services_or_volunteer_count, third_sector_no_reconstructed_2025_history_or_seat_transfers, third_sector_normalized_snapshot_not_original_excel_entity_replay, third_sector_numeric_rank_not_quality_or_policy_priority, third_sector_register_20261011_population_20260101_distinct_dates
+**Avvertenze:** third_sector_all_registered_sections_not_all_local_associations, third_sector_legal_seat_not_activity_services_or_volunteer_count, third_sector_no_reconstructed_2025_history_or_seat_transfers, third_sector_normalized_snapshot_not_original_excel_entity_replay, third_sector_numeric_rank_not_quality_or_policy_priority, third_sector_register_20261129_population_20260101_distinct_dates
 
 **Componente della risposta**
 
