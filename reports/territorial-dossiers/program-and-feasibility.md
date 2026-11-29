@@ -1,6 +1,6 @@
 # Programma dei dossier territoriali — evidenze verificate
 
-Esito **PASS**; catalogo `cf41d7ad5b8f771bef05243bf6ea163e9ec01fc7968f57f69a35d7f423b6be2e`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
+Esito **PASS**; catalogo `1ab914c6ae705ff9f83ac50589bdc36b797b42a5f8af6489d0f134d637e5f07b`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
 
 Le 20 domande A6 originarie sono riusate per riferimento, senza riscriverle. Le domande centrali orientano un programma amministrativo: i risultati di contesto non risolvono automaticamente bisogni, efficacia o causalità.
 
@@ -485,11 +485,11 @@ Come collegare spostamenti per lavoro e offerta di trasporto senza inventare la 
 | outside_pair_selfContainment_reverse | correlation / selfContainment / total |  /  | outside_pair_not_jointly_reviewed | PASS |
 | outside_046018 | compare / outsideMunicipality / total | 2021 / percent | 046018: 62.9; 046033: 31.8 | PASS |
 | outside_period_2020 | compare / outsideMunicipality / total |  /  | outside_only_census_2021_frozen | PASS |
-| tpl_scheduledTplTripsPer1000_total_046013 | compare / scheduledTplTripsPer1000 / total | 2026-08-26 / number | 046013: 110; 046018: 106 | PASS |
+| tpl_scheduledTplTripsPer1000_total_046013 | compare / scheduledTplTripsPer1000 / total | 2026-12-02 / number | 046013: 75; 046018: 156 | PASS |
 | tpl_scheduledTplTripsPer1000_total_series_refused | series / scheduledTplTripsPer1000 / total |  /  | tpl_single_service_day_no_history | PASS |
-| tpl_activeTplAccessPoints_total_046013 | compare / activeTplAccessPoints / total | 2026-08-26 / number | 046013: 31; 046018: 131 | PASS |
+| tpl_activeTplAccessPoints_total_046013 | compare / activeTplAccessPoints / total | 2026-12-02 / number | 046013: 32; 046018: 149 | PASS |
 | tpl_activeTplAccessPoints_total_series_refused | series / activeTplAccessPoints / total |  /  | tpl_single_service_day_no_history | PASS |
-| tpl_tplServiceSpan_total_046013 | compare / tplServiceSpan / total | 2026-08-26 / hours | 046013: 22.92; 046018: 15.71 | PASS |
+| tpl_tplServiceSpan_total_046013 | compare / tplServiceSpan / total | 2026-12-02 / hours | 046013: 14.03; 046018: 14.88 | PASS |
 | tpl_tplServiceSpan_total_series_refused | series / tplServiceSpan / total |  /  | tpl_single_service_day_no_history | PASS |
 | road_roadSafety_measure_incidents_current_046005 | compare / roadSafety / measure:incidents | 2024 / per1000 | 046005: 6.43682491836222; 046018: 4.35071328799432 | PASS |
 | road_roadSafety_measure_incidents_history_046018 | series / roadSafety / measure:incidents | 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024 / per1000 | 046018: 3.47864867878247; 046018: 3.50223379655614; 046018: 4.02687600389114; 046018: 3.23094425483504; 046018: 3.66905155017428; 046018: 4.52540924938237; 046018: 3.07579304962585 | PASS |
@@ -497,7 +497,7 @@ Come collegare spostamenti per lavoro e offerta di trasporto senza inventare la 
 | road_roadSafety_measure_incidents_absolute_change_refused | absolute_change / roadSafety / measure:incidents |  /  | road_temporal_continuity_not_reviewed | PASS |
 | slow_slowMobilityRoutes_total_046005 | compare / slowMobilityRoutes / total | 2026-08-12 / count | 046005: 11; 046018: 5 | PASS |
 | slow_slowMobilityRoutes_series_refused | series / slowMobilityRoutes / total |  /  | slow_mobility_inventory_history_editorial_not_territorial_series | PASS |
-| tpl_scheduledTplTripsPer1000_total_046018 | compare / scheduledTplTripsPer1000 / total | 2026-08-26 / number | 046013: 110; 046018: 106 | PASS |
+| tpl_scheduledTplTripsPer1000_total_046018 | compare / scheduledTplTripsPer1000 / total | 2026-12-02 / number | 046013: 75; 046018: 156 | PASS |
 
 **Fonti effettivamente lette:** https://dati.toscana.it/dataset/rt-oraritb; https://esploradati.istat.it/databrowser/DWL/PERMPOP/MATPEN/matrix_pendoLAVORO_2021.zip; https://osservatorioversilia.it/percorsi/metodo.html; https://www.istat.it/statistiche-per-temi/censimenti/popolazione-e-abitazioni/risultati/; https://www.istat.it/storage/misura-comune/15a-Infrastrutture-e-mobilita-incidenti-stradali.xlsx
 
@@ -713,11 +713,11 @@ Che cosa sappiamo della transizione energetica e dei suoi costi per le famiglie?
 
 | Richiesta | Operazione / vista | Periodi / unità | Risposta | Verifica |
 |---|---|---|---|---|
-| energy_ev_046018 | compare / evPoints / total | 2026 / per1000 | 046018: 0.46; 046033: 0.79 | PASS |
+| energy_ev_046018 | compare / evPoints / total | 2025-10-01 / per1000 | 046018: 0.4131851987879901; 046033: 0.9063941990771259 | PASS |
 | energy_ev_series_refused | series / evPoints / total |  /  | energy_ev_history_not_frozen | PASS |
-| energy_fuel_total_046018 | compare / fuelPrices / total | 2026-11-12 / eurliter | 046018: 1.949; 046033: 1.96 | PASS |
-| energy_fuel_fuel:benzina_series | series / fuelPrices / fuel:benzina | 2026-08-14, 2026-08-27, 2026-08-28, 2026-10-03, 2026-10-10, 2026-11-12 / eurliter | 046018: 1.987; 046018: 2.018; 046018: 2.018; 046018: 2.097; 046018: 2.077; 046018: 1.949 | PASS |
-| fuel_adapter_missing | compare / fuelPrices / total | 2026-11-12 / eurliter | partial_coverage_requires_opt_in | PASS |
+| energy_fuel_total_046018 | compare / fuelPrices / total | 2026-11-27 / eurliter | 046018: 1.92; 046033: 1.919 | PASS |
+| energy_fuel_fuel:benzina_series | series / fuelPrices / fuel:benzina | 2026-08-14, 2026-08-27, 2026-08-28, 2026-10-03, 2026-10-10, 2026-11-12, 2026-11-27 / eurliter | 046018: 1.987; 046018: 2.018; 046018: 2.018; 046018: 2.097; 046018: 2.077; 046018: 1.949; 046018: 1.92 | PASS |
+| fuel_adapter_missing | compare / fuelPrices / total | 2026-11-27 / eurliter | partial_coverage_requires_opt_in | PASS |
 | mef_incomeDistribution_total | compare / incomeDistribution / total | 2024 / percent | 046005: 37.207501720578115; 046013: 33.40779853777417; 046018: 34.4734529935986; 046024: 37.160751565762006; 046028: 36.95273360923546; 046030: 40.49665711556829; 046033: 34.64680229340536 | PASS |
 | mef_incomeDistribution_macro_0_pooled | weighted_ratio / incomeDistribution / macro:0 | 2024 / percent | 046005: 37.207501720578115; 046013: 33.40779853777417; 046018: 34.4734529935986; 046024: 37.160751565762006; 046028: 36.95273360923546; 046030: 40.49665711556829; 046033: 34.64680229340536 | PASS |
 | mef_incomeDistribution_absolute_change_refused | absolute_change / incomeDistribution / total |  /  | mef_temporal_change_not_reviewed | PASS |

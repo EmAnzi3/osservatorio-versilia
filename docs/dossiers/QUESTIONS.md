@@ -1366,13 +1366,13 @@ Richiesta `outside_046018` — `compare`; esito `computed`.
 
 Richiesta `tpl_scheduledTplTripsPer1000_total_046018` — `compare`; esito `computed`.
 
-**Risultati:** Forte dei Marmi 2026-08-26: 110,0 number; Massarosa 2026-08-26: 106,0 number
+**Risultati:** Forte dei Marmi 2026-12-02: 75,0 number; Massarosa 2026-12-02: 156,0 number
 
 **Universi e definizioni:** municipal scheduled trip memberships — count of trips serving at least one usable geolocated access ID, deduplicated within municipality
 
 **Fonti:** [https://dati.toscana.it/dataset/rt-oraritb](https://dati.toscana.it/dataset/rt-oraritb)
 
-**Avvertenze:** tpl_feed_stop_ids_not_unique_physical_stops_or_walk_access, tpl_gtfs_calendar_spatial_join_and_raw_feeds_not_replayed, tpl_municipal_trip_memberships_not_unique_territorial_trips, tpl_no_automatic_causal_or_policy_priority_inference, tpl_scheduled_summer_weekday_not_actual_service_reliability_capacity_or_passengers, tpl_span_not_frequency_or_continuous_service
+**Avvertenze:** tpl_feed_stop_ids_not_unique_physical_stops_or_walk_access, tpl_gtfs_calendar_spatial_join_and_raw_feeds_not_replayed, tpl_municipal_trip_memberships_not_unique_territorial_trips, tpl_no_automatic_causal_or_policy_priority_inference, tpl_scheduled_school_weekday_not_actual_service_reliability_capacity_or_passengers, tpl_span_not_frequency_or_continuous_service
 
 #### mobilita-2 — partially_supported
 
@@ -1854,19 +1854,19 @@ Associazione descrittiva e contesto non provano causalità o effetto di politica
 
 Richiesta `energy_ev_046018` — `compare`; esito `computed`.
 
-**Risultati:** Massarosa 2026: 0,5 per1000; Viareggio 2026: 0,8 per1000
+**Risultati:** Massarosa 2025-10-01: 0,4 per1000; Viareggio 2025-10-01: 0,9 per1000
 
-**Universi e definizioni:** published public active charging-point density; point/connector identity not certified from native rows — published rounded density per 1000 residents; components not frozen
+**Universi e definizioni:** public charging points per municipality in the PUN public layer; residents at 1 January 2026 — charging points / residents at 1 January 2026 x 1000
 
 **Fonti:** [https://www.piattaformaunicanazionale.it/idr](https://www.piattaformaunicanazionale.it/idr)
 
-**Avvertenze:** ev_generic_commuting_caveat_not_ev_reference_evidence, ev_no_power_accessibility_availability_or_charging_quality_inference, ev_point_connector_station_identity_and_exact_reference_date_unresolved, ev_published_rounded_density_only_no_native_point_count_reconstruction
+**Avvertenze:** ev_no_municipal_history_at_source_national_history_only, ev_no_power_accessibility_availability_or_charging_quality_inference, ev_point_is_single_charging_connector_not_station_or_location, ev_pun_public_layer_count_per_municipality_population_1_jan_2026
 
 **Componente della risposta**
 
 Richiesta `energy_fuel_fuel:benzina_series` — `series`; esito `computed`.
 
-**Risultati:** Massarosa 2026-08-14: 2,0 eurliter; Massarosa 2026-08-27: 2,0 eurliter; Massarosa 2026-08-28: 2,0 eurliter; Massarosa 2026-10-03: 2,1 eurliter; Massarosa 2026-10-10: 2,1 eurliter; Massarosa 2026-11-12: 1,9 eurliter
+**Risultati:** Massarosa 2026-08-14: 2,0 eurliter; Massarosa 2026-08-27: 2,0 eurliter; Massarosa 2026-08-28: 2,0 eurliter; Massarosa 2026-10-03: 2,1 eurliter; Massarosa 2026-10-10: 2,1 eurliter; Massarosa 2026-11-12: 1,9 eurliter; Massarosa 2026-11-27: 1,9 eurliter
 
 **Universi e definizioni:** self-service benzina reported at active MIMIT municipal stations; changing reporting universe — municipal station-price median on selected snapshot date
 
@@ -1892,13 +1892,13 @@ Nessuna richiesta del catalogo attuale misura le variabili necessarie. Le eventu
 
 Richiesta `energy_ev_046018` — `compare`; esito `computed`.
 
-**Risultati:** Massarosa 2026: 0,5 per1000; Viareggio 2026: 0,8 per1000
+**Risultati:** Massarosa 2025-10-01: 0,4 per1000; Viareggio 2025-10-01: 0,9 per1000
 
-**Universi e definizioni:** published public active charging-point density; point/connector identity not certified from native rows — published rounded density per 1000 residents; components not frozen
+**Universi e definizioni:** public charging points per municipality in the PUN public layer; residents at 1 January 2026 — charging points / residents at 1 January 2026 x 1000
 
 **Fonti:** [https://www.piattaformaunicanazionale.it/idr](https://www.piattaformaunicanazionale.it/idr)
 
-**Avvertenze:** ev_generic_commuting_caveat_not_ev_reference_evidence, ev_no_power_accessibility_availability_or_charging_quality_inference, ev_point_connector_station_identity_and_exact_reference_date_unresolved, ev_published_rounded_density_only_no_native_point_count_reconstruction
+**Avvertenze:** ev_no_municipal_history_at_source_national_history_only, ev_no_power_accessibility_availability_or_charging_quality_inference, ev_point_is_single_charging_connector_not_station_or_location, ev_pun_public_layer_count_per_municipality_population_1_jan_2026
 
 **Solo contesto**
 

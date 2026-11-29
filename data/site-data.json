@@ -23390,9 +23390,21 @@
         "shortLabel": "Ricarica elettrica",
         "description": "Punti di ricarica pubblici attivi rapportati alla popolazione residente.",
         "unit": "per1000",
-        "year": "2026",
+        "year": "1 ottobre 2025",
         "source": "GSE / MASE — Piattaforma Unica Nazionale",
-        "polarity": "neutral"
+        "polarity": "neutral",
+        "sourceMeta": {
+          "snapshot": "data/source-snapshots/pun-punti-ricarica-2025-10-01.json"
+        },
+        "benchmark": {
+          "year": "1 ottobre 2025",
+          "tuscany": 1.0335530339509327,
+          "italy": 1.0706646107987896,
+          "sourceSnapshot": "data/source-snapshots/pun-punti-ricarica-2025-10-01.json",
+          "source": "GSE / MASE — Piattaforma Unica Nazionale, punti di ricarica per Comune e Regione",
+          "url": "https://www.piattaformaunicanazionale.it/territory-idr",
+          "note": "Stesso livello e stessa data dei valori comunali: Toscana 3.782 punti (273/273 Comuni) e Italia 63.108, rapportati ai residenti al 1° gennaio 2026 (3.659.222 e 58.942.828)."
+        }
       },
       "sourceUrl": "https://www.piattaformaunicanazionale.it/idr",
       "rows": [
@@ -23400,83 +23412,90 @@
           "town": "Massarosa",
           "code": "046018",
           "slug": "massarosa",
-          "value": 0.46,
-          "formatted": "0,46 ogni 1.000",
+          "value": 0.4131851987879901,
+          "formatted": "0,41 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 0.46
+          "benchmarkValue": 0.4131851987879901,
+          "count": 9
         },
         {
           "town": "Viareggio",
           "code": "046033",
           "slug": "viareggio",
-          "value": 0.79,
-          "formatted": "0,79 ogni 1.000",
+          "value": 0.9063941990771259,
+          "formatted": "0,91 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 0.79
+          "benchmarkValue": 0.9063941990771259,
+          "count": 55
         },
         {
           "town": "Camaiore",
           "code": "046005",
           "slug": "camaiore",
-          "value": 0.54,
-          "formatted": "0,54 ogni 1.000",
+          "value": 0.724112961622013,
+          "formatted": "0,72 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 0.54
+          "benchmarkValue": 0.724112961622013,
+          "count": 23
         },
         {
           "town": "Pietrasanta",
           "code": "046024",
           "slug": "pietrasanta",
-          "value": 1.32,
-          "formatted": "1,32 ogni 1.000",
+          "value": 1.1464855807390422,
+          "formatted": "1,15 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 1.32
+          "benchmarkValue": 1.1464855807390422,
+          "count": 26
         },
         {
           "town": "Seravezza",
           "code": "046028",
           "slug": "seravezza",
-          "value": 0.24,
-          "formatted": "0,24 ogni 1.000",
+          "value": 0.40703353956366,
+          "formatted": "0,41 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 0.24
+          "benchmarkValue": 0.40703353956366,
+          "count": 5
         },
         {
           "town": "Forte dei Marmi",
           "code": "046013",
           "slug": "forte-dei-marmi",
-          "value": 5.95,
-          "formatted": "5,95 ogni 1.000",
+          "value": 4.122137404580153,
+          "formatted": "4,12 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 5.95
+          "benchmarkValue": 4.122137404580153,
+          "count": 27
         },
         {
           "town": "Stazzema",
           "code": "046030",
           "slug": "stazzema",
-          "value": 0.72,
-          "formatted": "0,72 ogni 1.000",
+          "value": 2.1559468199784404,
+          "formatted": "2,16 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 0.72
+          "benchmarkValue": 2.1559468199784404,
+          "count": 6
         }
       ],
       "aggregate": {
-        "value": 0.9399444865001262,
+        "value": 0.9525611910169064,
         "label": "Densità Versilia",
-        "note": "Punti di ricarica attivi complessivi ogni 1.000 residenti."
+        "note": "151 punti di ricarica dei sette Comuni ogni 1.000 residenti complessivi; non è la media dei sette rapporti."
       },
       "normalizedAggregate": null,
       "method": {
         "type": "Elaborazione Osservatorio",
-        "formula": "punti di ricarica attivi / popolazione residente × 1.000",
-        "caveat": "I dati di pendolarismo si riferiscono al Censimento 2021 e non descrivono tutti gli spostamenti quotidiani.",
+        "formula": "punti di ricarica pubblici del Comune (PUN) / residenti al 1° gennaio 2026 × 1.000",
+        "caveat": "Conteggio della Piattaforma Unica Nazionale al 1 ottobre 2025 (livello pubblico per Comune). Lo storico PUN è solo nazionale: una serie comunale non esiste alla fonte. Un punto di ricarica è una singola presa utilizzabile.",
         "coverage": "7/7"
       }
     },
@@ -41851,7 +41870,7 @@
         "shortLabel": "Corse TPL programmate",
         "description": "Corse di autobus e ferrovia programmate nel giorno di riferimento che servono almeno un punto di accesso utilizzabile dai passeggeri nel Comune. Nel confronto puoi passare dal valore assoluto alle corse ogni 1.000 residenti.",
         "unit": "number",
-        "year": "26 agosto 2026",
+        "year": "2 dicembre 2026",
         "source": "Regione Toscana — GTFS Autolinee Toscane e Trenitalia",
         "polarity": "neutral",
         "detailGroup": "tpl",
@@ -41869,6 +41888,19 @@
           "label": "Corse TPL programmate ogni 1.000 residenti",
           "description": "Corse programmate rapportate alla popolazione residente: consente un confronto meno dipendente dalla dimensione demografica dei Comuni.",
           "unit": "per1000"
+        },
+        "benchmark": {
+          "year": "2 dicembre 2026",
+          "italy": null,
+          "sourceSnapshot": "data/source-snapshots/mobilita-tpl-2026-12-02.json",
+          "url": "https://dati.toscana.it/dataset/rt-oraritb",
+          "source": "Regione Toscana — GTFS Autolinee Toscane e Trenitalia, stessi file e stessa giornata dei Comuni",
+          "tuscany": 204.85714285714286,
+          "normalized": {
+            "tuscany": 15.283576672855595,
+            "italy": null
+          },
+          "note": "Tutti i 273 Comuni toscani, attribuiti con le stesse coordinate GTFS e gli stessi confini Istat 2026, nella giornata di servizio del 2 dicembre 2026. Valore assoluto: media dei conteggi comunali (0 per un Comune senza corse), come la media dei 7 Comuni. Ogni 1.000 residenti: 55.926 corse comunali / 3.659.222 residenti al 1° gennaio 2026, come la media ponderata dei 7 Comuni. Il GTFS è regionale: nessun confronto Italia con le stesse regole."
         }
       },
       "sourceUrl": "https://dati.toscana.it/dataset/rt-oraritb",
@@ -41883,128 +41915,128 @@
           "town": "Massarosa",
           "code": "046018",
           "slug": "massarosa",
-          "value": 106,
+          "value": 156,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 4.866403452391884,
+            "value": 7.161876778991828,
             "label": "Corse TPL programmate ogni 1.000 residenti",
             "description": "Corse programmate rapportate alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
           },
-          "benchmarkValue": 106
+          "benchmarkValue": 156
         },
         {
           "town": "Viareggio",
           "code": "046033",
           "slug": "viareggio",
-          "value": 659,
+          "value": 608,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 10.860250494396835,
+            "value": 10.01977587343441,
             "label": "Corse TPL programmate ogni 1.000 residenti",
             "description": "Corse programmate rapportate alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
           },
-          "benchmarkValue": 659
+          "benchmarkValue": 608
         },
         {
           "town": "Camaiore",
           "code": "046005",
           "slug": "camaiore",
-          "value": 330,
+          "value": 373,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 10.389446840663666,
+            "value": 11.743223247174386,
             "label": "Corse TPL programmate ogni 1.000 residenti",
             "description": "Corse programmate rapportate alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
           },
-          "benchmarkValue": 330
+          "benchmarkValue": 373
         },
         {
           "town": "Pietrasanta",
           "code": "046024",
           "slug": "pietrasanta",
-          "value": 236,
+          "value": 258,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 10.406561425169768,
+            "value": 11.376664608872034,
             "label": "Corse TPL programmate ogni 1.000 residenti",
             "description": "Corse programmate rapportate alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
           },
-          "benchmarkValue": 236
+          "benchmarkValue": 258
         },
         {
           "town": "Seravezza",
           "code": "046028",
           "slug": "seravezza",
-          "value": 119,
+          "value": 144,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 9.68739824161511,
+            "value": 11.722565939433409,
             "label": "Corse TPL programmate ogni 1.000 residenti",
             "description": "Corse programmate rapportate alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
           },
-          "benchmarkValue": 119
+          "benchmarkValue": 144
         },
         {
           "town": "Forte dei Marmi",
           "code": "046013",
           "slug": "forte-dei-marmi",
-          "value": 110,
+          "value": 75,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 16.793893129770993,
+            "value": 11.450381679389313,
             "label": "Corse TPL programmate ogni 1.000 residenti",
             "description": "Corse programmate rapportate alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
           },
-          "benchmarkValue": 110
+          "benchmarkValue": 75
         },
         {
           "town": "Stazzema",
           "code": "046030",
           "slug": "stazzema",
-          "value": 26,
+          "value": 32,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 9.342436219906576,
+            "value": 11.498383039885017,
             "label": "Corse TPL programmate ogni 1.000 residenti",
             "description": "Corse programmate rapportate alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
           },
-          "benchmarkValue": 26
+          "benchmarkValue": 32
         }
       ],
       "aggregate": {
-        "value": 226.57142857142858,
+        "value": 235.14285714285714,
         "label": "Media dei 7 Comuni",
         "note": "Media aritmetica dei sette conteggi comunali. Il totale territoriale non è usato come benchmark perché una stessa corsa può servire più Comuni.",
-        "formatted": "227",
-        "totalValue": 1586,
-        "totalFormatted": "1.586"
+        "formatted": "235",
+        "totalValue": 1646,
+        "totalFormatted": "1.646"
       },
       "normalizedAggregate": {
-        "value": 10.005046681806713,
+        "value": 10.383547817310118,
         "label": "Media ponderata dei 7 Comuni",
         "note": "Rapporto tra la somma dei conteggi comunali e la popolazione complessiva dei sette Comuni.",
-        "formatted": "10,01"
+        "formatted": "10,38"
       },
       "method": {
         "type": "Elaborazione GTFS Osservatorio Versilia",
-        "formula": "Per il 26 agosto 2026 si selezionano i service_id attivi da calendar e calendar_dates. Una trip_id è contata una sola volta per Comune se serve almeno uno stop_id geolocalizzato nel territorio comunale in cui sia consentita salita o discesa; il dettaglio separa autobus e ferrovia.",
-        "caveat": "Fotografia del servizio programmato di un mercoledì feriale estivo: non misura corse effettivamente svolte, puntualità, capacità o passeggeri. Una stessa corsa può servire più Comuni.",
+        "formula": "Per il 2 dicembre 2026 si selezionano i service_id attivi da calendar e calendar_dates. Una trip_id è contata una sola volta per Comune se serve almeno uno stop_id geolocalizzato nel territorio comunale in cui sia consentita salita o discesa; il dettaglio separa autobus e ferrovia.",
+        "caveat": "Fotografia del servizio programmato di un mercoledì feriale di dicembre, con le scuole aperte: non misura corse effettivamente svolte, puntualità, capacità o passeggeri. Una stessa corsa può servire più Comuni.",
         "coverage": "7/7",
-        "snapshot": "data/source-snapshots/mobilita-tpl-2026-08-26.json"
+        "snapshot": "data/source-snapshots/mobilita-tpl-2026-12-02.json"
       }
     },
     "activeTplAccessPoints": {
@@ -42015,7 +42047,7 @@
         "shortLabel": "Punti di accesso TPL",
         "description": "Punti di accesso presenti nei GTFS ufficiali e serviti nel giorno di riferimento. Ogni punto è identificato dalla coppia feed e stop_id; nel confronto puoi leggere sia il conteggio sia i punti ogni 1.000 residenti.",
         "unit": "number",
-        "year": "26 agosto 2026",
+        "year": "2 dicembre 2026",
         "source": "Regione Toscana — GTFS Autolinee Toscane e Trenitalia",
         "polarity": "neutral",
         "detailGroup": "tpl",
@@ -42032,6 +42064,19 @@
           "label": "Punti di accesso GTFS ogni 1.000 residenti",
           "description": "Punti GTFS attivi rapportati ai residenti. È una densità dell'offerta dati, non la distanza pedonale della popolazione dalle fermate.",
           "unit": "per1000"
+        },
+        "benchmark": {
+          "year": "2 dicembre 2026",
+          "italy": null,
+          "sourceSnapshot": "data/source-snapshots/mobilita-tpl-2026-12-02.json",
+          "url": "https://dati.toscana.it/dataset/rt-oraritb",
+          "source": "Regione Toscana — GTFS Autolinee Toscane e Trenitalia, stessi file e stessa giornata dei Comuni",
+          "tuscany": 121.87179487179488,
+          "normalized": {
+            "tuscany": 9.092369908138943,
+            "italy": null
+          },
+          "note": "Tutti i 273 Comuni toscani, attribuiti con le stesse coordinate GTFS e gli stessi confini Istat 2026, nella giornata di servizio del 2 dicembre 2026. Valore assoluto: media dei punti di accesso comunali (0 per un Comune senza servizio), come la media dei 7 Comuni. Ogni 1.000 residenti: 33.271 punti / 3.659.222 residenti al 1° gennaio 2026. Il GTFS è regionale: nessun confronto Italia con le stesse regole."
         }
       },
       "sourceUrl": "https://dati.toscana.it/dataset/rt-oraritb",
@@ -42046,11 +42091,56 @@
           "town": "Massarosa",
           "code": "046018",
           "slug": "massarosa",
+          "value": 149,
+          "formatted": null,
+          "series": null,
+          "normalized": {
+            "value": 6.840510513267835,
+            "label": "Punti di accesso GTFS ogni 1.000 residenti",
+            "description": "Punti di accesso GTFS attivi rapportati alla popolazione residente al 1° gennaio 2026.",
+            "unit": "per1000"
+          },
+          "benchmarkValue": 149
+        },
+        {
+          "town": "Viareggio",
+          "code": "046033",
+          "slug": "viareggio",
+          "value": 217,
+          "formatted": null,
+          "series": null,
+          "normalized": {
+            "value": 3.5761371127224786,
+            "label": "Punti di accesso GTFS ogni 1.000 residenti",
+            "description": "Punti di accesso GTFS attivi rapportati alla popolazione residente al 1° gennaio 2026.",
+            "unit": "per1000"
+          },
+          "benchmarkValue": 217
+        },
+        {
+          "town": "Camaiore",
+          "code": "046005",
+          "slug": "camaiore",
+          "value": 155,
+          "formatted": null,
+          "series": null,
+          "normalized": {
+            "value": 4.879891697887479,
+            "label": "Punti di accesso GTFS ogni 1.000 residenti",
+            "description": "Punti di accesso GTFS attivi rapportati alla popolazione residente al 1° gennaio 2026.",
+            "unit": "per1000"
+          },
+          "benchmarkValue": 155
+        },
+        {
+          "town": "Pietrasanta",
+          "code": "046024",
+          "slug": "pietrasanta",
           "value": 131,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 6.0141401156918555,
+            "value": 5.776523502954405,
             "label": "Punti di accesso GTFS ogni 1.000 residenti",
             "description": "Punti di accesso GTFS attivi rapportati alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
@@ -42058,116 +42148,71 @@
           "benchmarkValue": 131
         },
         {
-          "town": "Viareggio",
-          "code": "046033",
-          "slug": "viareggio",
-          "value": 254,
-          "formatted": null,
-          "series": null,
-          "normalized": {
-            "value": 4.185893210283454,
-            "label": "Punti di accesso GTFS ogni 1.000 residenti",
-            "description": "Punti di accesso GTFS attivi rapportati alla popolazione residente al 1° gennaio 2026.",
-            "unit": "per1000"
-          },
-          "benchmarkValue": 254
-        },
-        {
-          "town": "Camaiore",
-          "code": "046005",
-          "slug": "camaiore",
-          "value": 151,
-          "formatted": null,
-          "series": null,
-          "normalized": {
-            "value": 4.753959008909738,
-            "label": "Punti di accesso GTFS ogni 1.000 residenti",
-            "description": "Punti di accesso GTFS attivi rapportati alla popolazione residente al 1° gennaio 2026.",
-            "unit": "per1000"
-          },
-          "benchmarkValue": 151
-        },
-        {
-          "town": "Pietrasanta",
-          "code": "046024",
-          "slug": "pietrasanta",
-          "value": 107,
-          "formatted": null,
-          "series": null,
-          "normalized": {
-            "value": 4.718229120733751,
-            "label": "Punti di accesso GTFS ogni 1.000 residenti",
-            "description": "Punti di accesso GTFS attivi rapportati alla popolazione residente al 1° gennaio 2026.",
-            "unit": "per1000"
-          },
-          "benchmarkValue": 107
-        },
-        {
           "town": "Seravezza",
           "code": "046028",
           "slug": "seravezza",
-          "value": 102,
+          "value": 104,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 8.303484207098665,
+            "value": 8.46629762292413,
             "label": "Punti di accesso GTFS ogni 1.000 residenti",
             "description": "Punti di accesso GTFS attivi rapportati alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
           },
-          "benchmarkValue": 102
+          "benchmarkValue": 104
         },
         {
           "town": "Forte dei Marmi",
           "code": "046013",
           "slug": "forte-dei-marmi",
-          "value": 31,
+          "value": 32,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 4.732824427480916,
+            "value": 4.885496183206107,
             "label": "Punti di accesso GTFS ogni 1.000 residenti",
             "description": "Punti di accesso GTFS attivi rapportati alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
           },
-          "benchmarkValue": 31
+          "benchmarkValue": 32
         },
         {
           "town": "Stazzema",
           "code": "046030",
           "slug": "stazzema",
-          "value": 80,
+          "value": 71,
           "formatted": null,
           "series": null,
           "normalized": {
-            "value": 28.74595759971254,
+            "value": 25.512037369744878,
             "label": "Punti di accesso GTFS ogni 1.000 residenti",
             "description": "Punti di accesso GTFS attivi rapportati alla popolazione residente al 1° gennaio 2026.",
             "unit": "per1000"
           },
-          "benchmarkValue": 80
+          "benchmarkValue": 71
         }
       ],
       "aggregate": {
-        "value": 122.28571428571429,
+        "value": 122.71428571428571,
         "label": "Media dei 7 Comuni",
         "note": "Media aritmetica dei sette conteggi comunali di punti di accesso GTFS attivi. Il totale territoriale resta descrittivo e non è il riferimento del lollipop.",
-        "formatted": "122",
-        "totalValue": 856,
-        "totalFormatted": "856"
+        "formatted": "123",
+        "totalValue": 859,
+        "totalFormatted": "859"
       },
       "normalizedAggregate": {
-        "value": 5.399949533181933,
+        "value": 5.4188745899571025,
         "label": "Media ponderata dei 7 Comuni",
-        "note": "Rapporto tra gli 856 punti di accesso GTFS comunali e la popolazione complessiva.",
-        "formatted": "5,40"
+        "note": "Rapporto tra gli 859 punti di accesso GTFS comunali e la popolazione complessiva.",
+        "formatted": "5,42"
       },
       "method": {
         "type": "Elaborazione GTFS Osservatorio Versilia",
-        "formula": "Si contano le coppie (feed, stop_id) attive il 26 agosto 2026, utilizzabili dai passeggeri e attribuite al Comune tramite coordinate e confini Istat 2026; gli identificativi dei due feed non vengono fusi.",
+        "formula": "Si contano le coppie (feed, stop_id) attive il 2 dicembre 2026, utilizzabili dai passeggeri e attribuite al Comune tramite coordinate e confini Istat 2026; gli identificativi dei due feed non vengono fusi.",
         "caveat": "Un punto GTFS è un punto di accesso dati: direzioni, banchine o feed differenti possono rappresentare separatamente luoghi fisicamente molto vicini. Non misura la copertura pedonale entro 500 metri.",
         "coverage": "7/7",
-        "snapshot": "data/source-snapshots/mobilita-tpl-2026-08-26.json"
+        "snapshot": "data/source-snapshots/mobilita-tpl-2026-12-02.json"
       }
     },
     "tplServiceSpan": {
@@ -42178,7 +42223,7 @@
         "shortLabel": "Ampiezza oraria TPL",
         "description": "Intervallo, calcolato sui secondi GTFS, tra la prima e l'ultima partenza programmata che serve il Comune nella giornata operativa di riferimento.",
         "unit": "hours",
-        "year": "26 agosto 2026",
+        "year": "2 dicembre 2026",
         "source": "Regione Toscana — GTFS Autolinee Toscane e Trenitalia",
         "polarity": "neutral",
         "detailGroup": "tpl",
@@ -42191,7 +42236,16 @@
           "servizio",
           "bus",
           "treno"
-        ]
+        ],
+        "benchmark": {
+          "year": "2 dicembre 2026",
+          "italy": null,
+          "sourceSnapshot": "data/source-snapshots/mobilita-tpl-2026-12-02.json",
+          "url": "https://dati.toscana.it/dataset/rt-oraritb",
+          "source": "Regione Toscana — GTFS Autolinee Toscane e Trenitalia, stessi file e stessa giornata dei Comuni",
+          "tuscany": 16.33837037037037,
+          "note": "Tutti i 273 Comuni toscani, attribuiti con le stesse coordinate GTFS e gli stessi confini Istat 2026, nella giornata di servizio del 2 dicembre 2026. Media delle ampiezze orarie dei 270 Comuni toscani con almeno una partenza nella giornata, come la media dei 7 Comuni. Il GTFS è regionale: nessun confronto Italia con le stesse regole."
+        }
       },
       "sourceUrl": "https://dati.toscana.it/dataset/rt-oraritb",
       "sourceUrls": {
@@ -42205,41 +42259,41 @@
           "town": "Massarosa",
           "code": "046018",
           "slug": "massarosa",
-          "value": 15.71,
+          "value": 14.88,
           "formatted": null,
           "series": null,
           "normalized": null,
-          "benchmarkValue": 15.71
+          "benchmarkValue": 14.88
         },
         {
           "town": "Viareggio",
           "code": "046033",
           "slug": "viareggio",
-          "value": 24.57,
+          "value": 18.33,
           "formatted": null,
           "series": null,
           "normalized": null,
-          "benchmarkValue": 24.57
+          "benchmarkValue": 18.33
         },
         {
           "town": "Camaiore",
           "code": "046005",
           "slug": "camaiore",
-          "value": 24.02,
+          "value": 17.52,
           "formatted": null,
           "series": null,
           "normalized": null,
-          "benchmarkValue": 24.02
+          "benchmarkValue": 17.52
         },
         {
           "town": "Pietrasanta",
           "code": "046024",
           "slug": "pietrasanta",
-          "value": 24.3,
+          "value": 17.88,
           "formatted": null,
           "series": null,
           "normalized": null,
-          "benchmarkValue": 24.3
+          "benchmarkValue": 17.88
         },
         {
           "town": "Seravezza",
@@ -42255,38 +42309,38 @@
           "town": "Forte dei Marmi",
           "code": "046013",
           "slug": "forte-dei-marmi",
-          "value": 22.92,
+          "value": 14.03,
           "formatted": null,
           "series": null,
           "normalized": null,
-          "benchmarkValue": 22.92
+          "benchmarkValue": 14.03
         },
         {
           "town": "Stazzema",
           "code": "046030",
           "slug": "stazzema",
-          "value": 13.94,
+          "value": 13.31,
           "formatted": null,
           "series": null,
           "normalized": null,
-          "benchmarkValue": 13.94
+          "benchmarkValue": 13.31
         }
       ],
       "aggregate": {
-        "value": 20.47714285714286,
+        "value": 16.26142857142857,
         "label": "Media dei 7 Comuni",
         "note": "Media aritmetica delle sette ampiezze orarie comunali; la somma delle ore comunali non è un benchmark interpretabile.",
-        "formatted": "20,48 h",
-        "totalValue": 143.34,
-        "totalFormatted": "143,34 h"
+        "formatted": "16,26 h",
+        "totalValue": 113.83,
+        "totalFormatted": "113,83 h"
       },
       "normalizedAggregate": null,
       "method": {
         "type": "Elaborazione GTFS Osservatorio Versilia",
-        "formula": "Differenza in ore, calcolata sui secondi GTFS, tra la prima e l'ultima partenza programmata che serve almeno un punto di accesso del Comune il 26 agosto 2026. Gli orari oltre 24:00 restano nella stessa giornata operativa.",
+        "formula": "Differenza in ore, calcolata sui secondi GTFS, tra la prima e l'ultima partenza programmata che serve almeno un punto di accesso del Comune il 2 dicembre 2026. Gli orari oltre 24:00 restano nella stessa giornata operativa.",
         "caveat": "Misura l'estensione temporale dell'offerta, non la frequenza: una singola corsa molto presto o molto tardi può ampliare la finestra senza implicare un servizio frequente durante tutta la giornata.",
         "coverage": "7/7",
-        "snapshot": "data/source-snapshots/mobilita-tpl-2026-08-26.json"
+        "snapshot": "data/source-snapshots/mobilita-tpl-2026-12-02.json"
       }
     },
     "cashReceiptsPerResident": {
@@ -55894,7 +55948,7 @@
         "shortLabel": "Prezzi carburanti",
         "description": "Mediana comunale dei prezzi self-service negli impianti attivi MIMIT. Stazzema è n.d. perché non risultano impianti attivi.",
         "unit": "eurliter",
-        "year": "2026-11-12",
+        "year": "2026-11-27",
         "source": "MIMIT — Osservaprezzi carburanti",
         "polarity": "neutral",
         "compositeType": "securityMeasures",
@@ -55912,7 +55966,7 @@
           "town": "Massarosa",
           "code": "046018",
           "slug": "massarosa",
-          "value": 1.949,
+          "value": 1.92,
           "formatted": "",
           "series": {
             "years": [
@@ -55921,7 +55975,8 @@
               "2026-08-28",
               "2026-10-03",
               "2026-10-10",
-              "2026-11-12"
+              "2026-11-12",
+              "2026-11-27"
             ],
             "values": [
               1.987,
@@ -55929,22 +55984,23 @@
               2.018,
               2.097,
               2.077,
-              1.949
+              1.949,
+              1.92
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.949,
+          "benchmarkValue": 1.92,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.949,
+              "value": 1.92,
               "unit": "eurliter"
             },
             {
               "label": "Gasolio self",
               "selectorLabel": "Gasolio self",
-              "value": 2.199,
+              "value": 2.188,
               "unit": "eurliter"
             }
           ],
@@ -55957,7 +56013,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 1.987,
@@ -55965,7 +56022,8 @@
                 2.018,
                 2.097,
                 2.077,
-                1.949
+                1.949,
+                1.92
               ]
             },
             "Gasolio self": {
@@ -55975,7 +56033,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 2.088,
@@ -55983,7 +56042,8 @@
                 2.147,
                 2.299,
                 2.277,
-                2.199
+                2.199,
+                2.188
               ]
             }
           }
@@ -55992,7 +56052,7 @@
           "town": "Viareggio",
           "code": "046033",
           "slug": "viareggio",
-          "value": 1.96,
+          "value": 1.919,
           "formatted": "",
           "series": {
             "years": [
@@ -56001,7 +56061,8 @@
               "2026-08-28",
               "2026-10-03",
               "2026-10-10",
-              "2026-11-12"
+              "2026-11-12",
+              "2026-11-27"
             ],
             "values": [
               1.994,
@@ -56009,22 +56070,23 @@
               2.019,
               1.994,
               1.994,
-              1.96
+              1.96,
+              1.919
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.96,
+          "benchmarkValue": 1.919,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.96,
+              "value": 1.919,
               "unit": "eurliter"
             },
             {
               "label": "Gasolio self",
               "selectorLabel": "Gasolio self",
-              "value": 2.199,
+              "value": 2.194,
               "unit": "eurliter"
             }
           ],
@@ -56037,7 +56099,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 1.994,
@@ -56045,7 +56108,8 @@
                 2.019,
                 1.994,
                 1.994,
-                1.96
+                1.96,
+                1.919
               ]
             },
             "Gasolio self": {
@@ -56055,7 +56119,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 2.099,
@@ -56063,7 +56128,8 @@
                 2.141,
                 2.194,
                 2.254,
-                2.199
+                2.199,
+                2.194
               ]
             }
           }
@@ -56072,7 +56138,7 @@
           "town": "Camaiore",
           "code": "046005",
           "slug": "camaiore",
-          "value": 1.949,
+          "value": 1.938,
           "formatted": "",
           "series": {
             "years": [
@@ -56081,7 +56147,8 @@
               "2026-08-28",
               "2026-10-03",
               "2026-10-10",
-              "2026-11-12"
+              "2026-11-12",
+              "2026-11-27"
             ],
             "values": [
               1.999,
@@ -56089,16 +56156,17 @@
               2.029,
               2.079,
               2.03,
-              1.949
+              1.949,
+              1.938
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.949,
+          "benchmarkValue": 1.938,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.949,
+              "value": 1.938,
               "unit": "eurliter"
             },
             {
@@ -56117,7 +56185,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 1.999,
@@ -56125,7 +56194,8 @@
                 2.029,
                 2.079,
                 2.03,
-                1.949
+                1.949,
+                1.938
               ]
             },
             "Gasolio self": {
@@ -56135,7 +56205,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 2.089,
@@ -56143,6 +56214,7 @@
                 2.139,
                 2.299,
                 2.289,
+                2.199,
                 2.199
               ]
             }
@@ -56152,7 +56224,7 @@
           "town": "Pietrasanta",
           "code": "046024",
           "slug": "pietrasanta",
-          "value": 1.949,
+          "value": 1.92,
           "formatted": "",
           "series": {
             "years": [
@@ -56161,7 +56233,8 @@
               "2026-08-28",
               "2026-10-03",
               "2026-10-10",
-              "2026-11-12"
+              "2026-11-12",
+              "2026-11-27"
             ],
             "values": [
               1.999,
@@ -56169,22 +56242,23 @@
               2.019,
               1.999,
               2.01,
-              1.949
+              1.949,
+              1.92
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.949,
+          "benchmarkValue": 1.92,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.949,
+              "value": 1.92,
               "unit": "eurliter"
             },
             {
               "label": "Gasolio self",
               "selectorLabel": "Gasolio self",
-              "value": 2.199,
+              "value": 2.189,
               "unit": "eurliter"
             }
           ],
@@ -56197,7 +56271,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 1.999,
@@ -56205,7 +56280,8 @@
                 2.019,
                 1.999,
                 2.01,
-                1.949
+                1.949,
+                1.92
               ]
             },
             "Gasolio self": {
@@ -56215,7 +56291,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 2.099,
@@ -56223,7 +56300,8 @@
                 2.149,
                 2.199,
                 2.23,
-                2.199
+                2.199,
+                2.189
               ]
             }
           }
@@ -56232,7 +56310,7 @@
           "town": "Seravezza",
           "code": "046028",
           "slug": "seravezza",
-          "value": 1.999,
+          "value": 1.947,
           "formatted": "",
           "series": {
             "years": [
@@ -56241,7 +56319,8 @@
               "2026-08-28",
               "2026-10-03",
               "2026-10-10",
-              "2026-11-12"
+              "2026-11-12",
+              "2026-11-27"
             ],
             "values": [
               1.994,
@@ -56249,22 +56328,23 @@
               1.999,
               2.03,
               2.03,
-              1.999
+              1.999,
+              1.947
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.999,
+          "benchmarkValue": 1.947,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.999,
+              "value": 1.947,
               "unit": "eurliter"
             },
             {
               "label": "Gasolio self",
               "selectorLabel": "Gasolio self",
-              "value": 2.212,
+              "value": 2.197,
               "unit": "eurliter"
             }
           ],
@@ -56277,7 +56357,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 1.994,
@@ -56285,7 +56366,8 @@
                 1.999,
                 2.03,
                 2.03,
-                1.999
+                1.999,
+                1.947
               ]
             },
             "Gasolio self": {
@@ -56295,7 +56377,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 2.079,
@@ -56303,7 +56386,8 @@
                 2.144,
                 2.23,
                 2.291,
-                2.212
+                2.212,
+                2.197
               ]
             }
           }
@@ -56312,7 +56396,7 @@
           "town": "Forte dei Marmi",
           "code": "046013",
           "slug": "forte-dei-marmi",
-          "value": 1.96,
+          "value": 1.909,
           "formatted": "",
           "series": {
             "years": [
@@ -56321,7 +56405,8 @@
               "2026-08-28",
               "2026-10-03",
               "2026-10-10",
-              "2026-11-12"
+              "2026-11-12",
+              "2026-11-27"
             ],
             "values": [
               1.979,
@@ -56329,16 +56414,17 @@
               1.999,
               2.03,
               2.011,
-              1.96
+              1.96,
+              1.909
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.96,
+          "benchmarkValue": 1.909,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.96,
+              "value": 1.909,
               "unit": "eurliter"
             },
             {
@@ -56357,7 +56443,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 1.979,
@@ -56365,7 +56452,8 @@
                 1.999,
                 2.03,
                 2.011,
-                1.96
+                1.96,
+                1.909
               ]
             },
             "Gasolio self": {
@@ -56375,7 +56463,8 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
                 2.089,
@@ -56383,6 +56472,7 @@
                 2.129,
                 2.215,
                 2.242,
+                2.194,
                 2.194
               ]
             }
@@ -56401,9 +56491,11 @@
               "2026-08-28",
               "2026-10-03",
               "2026-10-10",
-              "2026-11-12"
+              "2026-11-12",
+              "2026-11-27"
             ],
             "values": [
+              null,
               null,
               null,
               null,
@@ -56437,9 +56529,11 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
+                null,
                 null,
                 null,
                 null,
@@ -56455,9 +56549,11 @@
                 "2026-08-28",
                 "2026-10-03",
                 "2026-10-10",
-                "2026-11-12"
+                "2026-11-12",
+                "2026-11-27"
               ],
               "values": [
+                null,
                 null,
                 null,
                 null,
@@ -56470,20 +56566,20 @@
         }
       ],
       "aggregate": {
-        "value": 1.961,
+        "value": 1.9255000000000002,
         "label": "Media delle mediane comunali disponibili",
         "note": "Media semplice dei sei Comuni con impianti attivi; Stazzema resta n.d.",
         "parts": [
           {
             "label": "Benzina self",
             "selectorLabel": "Benzina self",
-            "value": 1.961,
+            "value": 1.9255000000000002,
             "unit": "eurliter"
           },
           {
             "label": "Gasolio self",
             "selectorLabel": "Gasolio self",
-            "value": 2.2003333333333335,
+            "value": 2.1935,
             "unit": "eurliter"
           }
         ]
@@ -56492,7 +56588,7 @@
       "method": {
         "type": "Elaborazione Osservatorio su open data MIMIT",
         "formula": "Mediana dei prezzi self-service degli impianti attivi per Comune e carburante.",
-        "caveat": "Ultima fotografia: 12 novembre 2026. Serie validata dal 14 agosto 2026; Stazzema non ha impianti attivi nel dataset.",
+        "caveat": "Ultima fotografia: 27 novembre 2026. Serie validata dal 14 agosto 2026; Stazzema non ha impianti attivi nel dataset.",
         "coverage": "6/7"
       }
     },
@@ -65651,15 +65747,15 @@
         "motorization": 742.4,
         "pollutingCars": 18.9,
         "tpl": {
-          "referenceDate": "26 agosto 2026",
-          "trips": 106,
-          "busTrips": 86,
+          "referenceDate": "2 dicembre 2026",
+          "trips": 156,
+          "busTrips": 136,
           "railTrips": 20,
-          "activeAccessPoints": 131,
-          "routes": 6,
+          "activeAccessPoints": 149,
+          "routes": 8,
           "firstDeparture": "05:52",
-          "lastDeparture": "21:34",
-          "serviceSpanHours": 15.71
+          "lastDeparture": "20:44",
+          "serviceSpanHours": 14.88
         }
       },
       "environment": {
@@ -66617,15 +66713,15 @@
         "motorization": 650.1,
         "pollutingCars": 18.1,
         "tpl": {
-          "referenceDate": "26 agosto 2026",
-          "trips": 659,
-          "busTrips": 549,
-          "railTrips": 110,
-          "activeAccessPoints": 254,
-          "routes": 21,
+          "referenceDate": "2 dicembre 2026",
+          "trips": 608,
+          "busTrips": 496,
+          "railTrips": 112,
+          "activeAccessPoints": 217,
+          "routes": 20,
           "firstDeparture": "05:30",
-          "lastDeparture": "06:04 (+1 giorno)",
-          "serviceSpanHours": 24.57
+          "lastDeparture": "23:50",
+          "serviceSpanHours": 18.33
         }
       },
       "environment": {
@@ -67543,15 +67639,15 @@
         "motorization": 713.1,
         "pollutingCars": 19.4,
         "tpl": {
-          "referenceDate": "26 agosto 2026",
-          "trips": 330,
-          "busTrips": 298,
+          "referenceDate": "2 dicembre 2026",
+          "trips": 373,
+          "busTrips": 341,
           "railTrips": 32,
-          "activeAccessPoints": 151,
+          "activeAccessPoints": 155,
           "routes": 19,
           "firstDeparture": "05:50",
-          "lastDeparture": "05:51 (+1 giorno)",
-          "serviceSpanHours": 24.02
+          "lastDeparture": "23:21",
+          "serviceSpanHours": 17.52
         }
       },
       "environment": {
@@ -68477,15 +68573,15 @@
         "motorization": 728.3,
         "pollutingCars": 20,
         "tpl": {
-          "referenceDate": "26 agosto 2026",
-          "trips": 236,
-          "busTrips": 182,
+          "referenceDate": "2 dicembre 2026",
+          "trips": 258,
+          "busTrips": 204,
           "railTrips": 54,
-          "activeAccessPoints": 107,
-          "routes": 12,
+          "activeAccessPoints": 131,
+          "routes": 14,
           "firstDeparture": "05:23",
-          "lastDeparture": "05:41 (+1 giorno)",
-          "serviceSpanHours": 24.3
+          "lastDeparture": "23:16",
+          "serviceSpanHours": 17.88
         }
       },
       "environment": {
@@ -69331,12 +69427,12 @@
         "motorization": 700.7,
         "pollutingCars": 18.4,
         "tpl": {
-          "referenceDate": "26 agosto 2026",
-          "trips": 119,
-          "busTrips": 65,
+          "referenceDate": "2 dicembre 2026",
+          "trips": 144,
+          "busTrips": 90,
           "railTrips": 54,
-          "activeAccessPoints": 102,
-          "routes": 9,
+          "activeAccessPoints": 104,
+          "routes": 8,
           "firstDeparture": "05:19",
           "lastDeparture": "23:12",
           "serviceSpanHours": 17.88
@@ -70113,15 +70209,15 @@
         "motorization": 738.8,
         "pollutingCars": 19.4,
         "tpl": {
-          "referenceDate": "26 agosto 2026",
-          "trips": 110,
-          "busTrips": 110,
+          "referenceDate": "2 dicembre 2026",
+          "trips": 75,
+          "busTrips": 75,
           "railTrips": 0,
-          "activeAccessPoints": 31,
-          "routes": 6,
-          "firstDeparture": "06:28",
-          "lastDeparture": "05:24 (+1 giorno)",
-          "serviceSpanHours": 22.92
+          "activeAccessPoints": 32,
+          "routes": 4,
+          "firstDeparture": "06:20",
+          "lastDeparture": "20:22",
+          "serviceSpanHours": 14.03
         }
       },
       "environment": {
@@ -70799,15 +70895,15 @@
         "motorization": 740.2,
         "pollutingCars": 24.7,
         "tpl": {
-          "referenceDate": "26 agosto 2026",
-          "trips": 26,
-          "busTrips": 26,
+          "referenceDate": "2 dicembre 2026",
+          "trips": 32,
+          "busTrips": 32,
           "railTrips": 0,
-          "activeAccessPoints": 80,
+          "activeAccessPoints": 71,
           "routes": 1,
-          "firstDeparture": "06:10",
-          "lastDeparture": "20:07",
-          "serviceSpanHours": 13.94
+          "firstDeparture": "05:55",
+          "lastDeparture": "19:14",
+          "serviceSpanHours": 13.31
         }
       },
       "environment": {

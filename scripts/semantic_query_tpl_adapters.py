@@ -7,14 +7,14 @@ from materialize_mobilita_tpl_v119 import build_metrics, validate_snapshot, cloc
 from semantic_query_library_adapters import TOWNS, fingerprint
 
 TRIPS, POINTS, SPAN = KEYS = ('scheduledTplTripsPer1000', 'activeTplAccessPoints', 'tplServiceSpan')
-PATH = 'data/source-snapshots/mobilita-tpl-2026-08-26.json'
+PATH = 'data/source-snapshots/mobilita-tpl-2026-12-02.json'
 HASH = _pin('tpl#1')
 FINGERPRINT = _pin('tpl#2')
-DATE = '2026-08-26'
-LABEL = '26 agosto 2026'
+DATE = '2026-12-02'
+LABEL = '2 dicembre 2026'
 URL = 'https://dati.toscana.it/dataset/rt-oraritb'
 FIELDS = {TRIPS: 'trips', POINTS: 'activeAccessPoints', SPAN: 'serviceSpanHours'}
-NOTES = ['tpl_scheduled_summer_weekday_not_actual_service_reliability_capacity_or_passengers',
+NOTES = ['tpl_scheduled_school_weekday_not_actual_service_reliability_capacity_or_passengers',
          'tpl_municipal_trip_memberships_not_unique_territorial_trips',
          'tpl_feed_stop_ids_not_unique_physical_stops_or_walk_access',
          'tpl_span_not_frequency_or_continuous_service',
@@ -39,7 +39,7 @@ def selection_guard(key, dim, op):
     if op in ('series', 'absolute_change', 'relative_change', 'percentage_points', 'trend'):
         raise ValueError('tpl_single_service_day_no_history')
     if op == 'weighted_ratio': raise ValueError('tpl_pooling_not_reviewed_memberships_and_access_ids')
-    if op == 'benchmark_gap': raise ValueError('tpl_geographic_benchmark_not_frozen')
+    if op == 'benchmark_gap': raise ValueError('tpl_geographic_benchmark_not_reviewed')
     if op == 'anomaly': raise ValueError('tpl_peer_anomaly_not_reviewed')
     if op == 'correlation': raise ValueError('tpl_pair_not_jointly_reviewed')
 
@@ -49,13 +49,13 @@ def context(metric, key, dim):
     if (dim not in dimensions(key) or meta.get('key') != key or meta.get('year') != LABEL
             or meta.get('unit') != ('hours' if key == SPAN else 'number')
             or meta.get('polarity') != 'neutral' or meta.get('theme') != 'mobilita'
-            or metric.get('sourceUrl') != URL or meta.get('benchmark') is not None):
+            or metric.get('sourceUrl') != URL):
         raise ValueError('tpl_definition_changed')
     return dict(unit='per1000' if dim == 'view:normalized' else meta['unit'],
                 population='municipal scheduled trip memberships' if key == TRIPS else 'active passenger-usable (feed, stop_id) pairs' if key == POINTS else 'scheduled municipal departure window',
                 definition='count of trips serving at least one usable geolocated access ID, deduplicated within municipality' if key == TRIPS else 'count of distinct feed and stop ID pairs serving the municipality on service date' if key == POINTS else 'last minus first departure in GTFS service-day seconds, rounded to two decimal hours',
                 method=('native municipal count / frozen residents × 1000' if dim == 'view:normalized' else 'normalized frozen GTFS municipal count' if key != SPAN else '(last GTFS seconds - first GTFS seconds) / 3600; round(value,2)'),
-                frequency='single_service_day_snapshot', periodBasis='service day 26 August 2026; normalized denominator residents 1 January 2026; GTFS hours beyond 24 retained',
+                frequency='single_service_day_snapshot', periodBasis='service day 2 December 2026; normalized denominator residents 1 January 2026; GTFS hours beyond 24 retained',
                 nativeComponentsAvailable=False, adapter='tpl/'+key+'/v1')
 
 

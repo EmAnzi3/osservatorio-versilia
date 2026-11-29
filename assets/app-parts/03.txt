@@ -1139,7 +1139,9 @@
 
     const benchmarkMetric = compositeType === 'sexBreakdown' && metric.meta.benchmarksBySex?.[view.choice]
       ? { ...metric, meta:{ ...metric.meta, benchmark:metric.meta.benchmarksBySex[view.choice] } }
-      : metric;
+      : normalized && metric.meta.benchmark?.normalized
+        ? { ...metric, meta:{ ...metric.meta, benchmark:{ ...metric.meta.benchmark, ...metric.meta.benchmark.normalized } } }
+        : metric;
     benchmark.innerHTML = (metricKey.startsWith('slowMobility') || (metric.meta.compositeType && compositeType !== 'sexBreakdown')) ? '' : benchmarkMarkup(benchmarkMetric,aggregate,unit,null);
     const currentMethod = compositeType === 'financialProfile' ? financialProfileMethodDisclosure(metric,view.choice) : methodDisclosure(metric);
     if (compositeType === 'financialProfile') benchmark.innerHTML = financialProfileBenchmarkMarkup(metric,view.choice);

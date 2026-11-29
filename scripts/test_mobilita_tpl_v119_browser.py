@@ -236,7 +236,7 @@ def main() -> None:
         definition = page.locator("#compare-definition").inner_text()
         assert "Media dei 7 Comuni" in definition
         assert "Totale nei 7 Comuni" not in definition
-        assert "856" not in definition
+        assert "859" not in definition
         assert_bar_tooltip(page)
         screenshot(page, shots, "01-confronto-accessi-desktop.png")
 
@@ -253,7 +253,7 @@ def main() -> None:
         assert "Media ponderata dei 7 Comuni" in normalized_definition
         assert page.locator("#compare-bars .compare-chart-toolbar.scale-toolbar").count() == 1
         assert page.locator("#compare-definition .scale-switch").count() == 0
-        assert "5,40 ogni 1.000" in normalized_definition
+        assert "5,42 ogni 1.000" in normalized_definition
 
         select_metric(page, TRIPS)
         assert "Media dei 7 Comuni" in page.locator("#compare-definition").inner_text()
@@ -279,9 +279,9 @@ def main() -> None:
         assert_no_overflow(page, "Viareggio accessi")
         position_text = page.locator(".versilia-position").inner_text()
         assert "Media dei 7 Comuni" in position_text
-        assert "856" not in position_text
+        assert "859" not in position_text
         assert "sopra" in position_text.lower()
-        assert "+107" in position_text.replace("−", "-")
+        assert "+76,8%" in position_text.replace("−", "-")
         deep = page.locator(".tpl-town-deep-dive")
         assert deep.count() == 1
         assert "Trasporto pubblico programmato" in deep.inner_text()
@@ -289,12 +289,12 @@ def main() -> None:
         town_detail = deep.locator(".tpl-town-detail")
         town_detail.locator("summary").click()
         assert_town_tpl_detail(town_detail, {
-            "Corse programmate": "659",
-            "Bus": "549",
-            "Ferrovia": "110",
-            "Punti di accesso GTFS": "254",
-            "Route GTFS attive": "21",
-            "Finestra di servizio": "05:30–06:04 (+1 giorno)",
+            "Corse programmate": "608",
+            "Bus": "496",
+            "Ferrovia": "112",
+            "Punti di accesso GTFS": "217",
+            "Route GTFS attive": "20",
+            "Finestra di servizio": "05:30–23:50",
         })
         screenshot(page, shots, "04-viareggio-accessi-comune.png")
         screenshot_locator(town_detail, shots, "04b-viareggio-dettaglio-tpl.png")
@@ -330,14 +330,14 @@ def main() -> None:
         assert town_detail.count() == 1
         town_detail.locator("summary").click()
         assert_town_tpl_detail(town_detail, {
-            "Corse programmate": "106",
-            "Bus": "86",
+            "Corse programmate": "156",
+            "Bus": "136",
             "Ferrovia": "20",
-            "Punti di accesso GTFS": "131",
-            "Route GTFS attive": "6",
-            "Finestra di servizio": "05:52–21:34",
+            "Punti di accesso GTFS": "149",
+            "Route GTFS attive": "8",
+            "Finestra di servizio": "05:52–20:44",
         })
-        assert "15,71 h" in town_detail.locator(".tpl-town-service-span").inner_text()
+        assert "14,88 h" in town_detail.locator(".tpl-town-service-span").inner_text()
         assert "Mostra origini e destinazioni" not in page.locator("#town-topic").inner_text()
         screenshot(page, shots, "06-massarosa-tpl-mobile.png")
         screenshot_locator(town_detail, shots, "06b-massarosa-dettaglio-tpl-mobile.png")

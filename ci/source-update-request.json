@@ -38,5 +38,8 @@
   "mefIncomeDistributionBenchmark": false,
   "siopeFiscalRecoveryHistory": false,
   "rgsStaffHistory": false,
-  "pass": "lotto3-personale-1"
+  "agcomFtthHistory": false,
+  "punEvPoints": false,
+  "pass": "lotto4-tpl-1",
+  "tplGtfs": []
 }

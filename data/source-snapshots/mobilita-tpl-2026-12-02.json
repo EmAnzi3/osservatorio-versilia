@@ -1,0 +1,1565 @@
+{
+  "schemaVersion": 1,
+  "snapshotVersion": "2026-12-02-v1",
+  "status": "release-verified-7of7",
+  "referenceDate": "2026-12-02",
+  "referenceDay": "mercoledì feriale di dicembre, con le scuole aperte",
+  "scope": {
+    "coverage": "7/7",
+    "towns": [
+      "Camaiore",
+      "Forte dei Marmi",
+      "Massarosa",
+      "Pietrasanta",
+      "Seravezza",
+      "Stazzema",
+      "Viareggio"
+    ],
+    "modes": [
+      "autobus",
+      "ferrovia"
+    ],
+    "tuscany": "273 Comuni"
+  },
+  "sources": {
+    "Istat confini 2026": {
+      "url": "https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2026/Limiti01012026_g.zip",
+      "sha256": "b011a590656c3a3ebc297fba80726a376aa843b6f164641cf6a4a990021a81d6",
+      "bytes": 10450609
+    },
+    "GTFS Autolinee Toscane": {
+      "url": "https://regionetoscana.smartregion.toscana.it/mobility/artifacts/gtfs",
+      "sha256": "c105ee336daf6c8fd9b6565104017dcf15608201e52bdd5a4723bc8b97341569",
+      "bytes": 175960634,
+      "serviceWindow": [
+        "20261128",
+        "20261218"
+      ],
+      "activeServiceIds": 634,
+      "activeTrips": 28062
+    },
+    "GTFS Trenitalia": {
+      "url": "https://dati.toscana.it/dataset/8bb8f8fe-fe7d-41d0-90dc-49f2456180d1/resource/4f85393b-357d-443d-8378-65de4198505f/download/trenitalia.gtfs",
+      "sha256": "a262c5bdfccd98a5c7e7ae08eea8eecb3189222f34c1015f5d4608faf3efc152",
+      "bytes": 6127610,
+      "serviceWindow": [
+        "20260115",
+        "20261212"
+      ],
+      "activeServiceIds": 124,
+      "activeTrips": 780
+    }
+  },
+  "rules": {
+    "trip": "Una trip_id è contata una sola volta per Comune se serve almeno uno stop_id geolocalizzato nel territorio comunale in cui sia consentita salita o discesa.",
+    "accessPoint": "Un punto di accesso è la coppia (feed, stop_id) attiva nella data di riferimento e utilizzabile dai passeggeri. Non coincide necessariamente con una fermata fisica unica: direzioni, banchine o feed diversi possono produrre punti distinti.",
+    "route": "Le route_id attive sono conservate come dettaglio descrittivo; non diventano un indicatore canonico perché la granularità con cui gli operatori definiscono una route non è perfettamente omogenea.",
+    "serviceSpan": "Ampiezza, calcolata sui secondi GTFS, tra la prima e l'ultima partenza programmata che serve il Comune nella giornata di servizio. Gli orari oltre 24:00 appartengono alla stessa giornata operativa e sono mostrati come ora del giorno successivo.",
+    "serviceDate": "I service_id attivi sono determinati combinando calendar.txt e calendar_dates.txt per il 26 agosto 2026.",
+    "territory": "Attribuzione tramite coordinate GTFS e confini amministrativi Istat 2026; i nomi delle fermate non determinano il Comune.",
+    "zero": "0 è ammesso solo dopo acquisizione, calendario e join geografico validi e conteggio realmente nullo.",
+    "missing": "n.d. quando fonte, data o attribuzione non sono disponibili o validabili; una riga assente non viene trasformata in zero."
+  },
+  "derivation": {
+    "metricKeys": [
+      "scheduledTplTripsPer1000",
+      "activeTplAccessPoints",
+      "tplServiceSpan"
+    ],
+    "scheduledTrips": "corse programmate che servono il Comune; valore assoluto e, come scala rapportata, corse / residenti al 1 gennaio 2026 × 1.000",
+    "accessPoints": "coppie (feed, stop_id) GTFS attive e utilizzabili nel Comune; valore assoluto e, come scala rapportata, punti / residenti × 1.000. Gli identificativi dei due feed non vengono fusi tra loro.",
+    "serviceSpan": "differenza in ore, sui secondi GTFS, tra prima e ultima partenza programmata della giornata di servizio",
+    "aggregateTrips": "scala assoluta: media aritmetica dei sette conteggi comunali; scala per 1.000: somma dei conteggi comunali / popolazione complessiva × 1.000. Il totale territoriale non è usato come benchmark.",
+    "aggregateAccessPoints": "scala assoluta: media aritmetica dei sette conteggi comunali; scala per 1.000: 856 punti GTFS comunali / popolazione complessiva × 1.000. Il totale 7 Comuni resta solo descrittivo.",
+    "aggregateServiceSpan": "media aritmetica delle sette ampiezze orarie comunali; la somma delle ore comunali non viene usata come riferimento grafico.",
+    "benchmarkTuscany": "Toscana con gli stessi file e lo stesso giorno, 273 Comuni: media dei conteggi comunali (0 se il Comune non ha servizio) per la scala assoluta, somma dei conteggi comunali / residenti toscani × 1.000 per la scala rapportata; ampiezza oraria media sui Comuni con servizio."
+  },
+  "raw": {
+    "Camaiore": {
+      "trips": 373,
+      "busTrips": 341,
+      "railTrips": 32,
+      "activeAccessPoints": 155,
+      "routes": 19,
+      "first": "05:50:00",
+      "last": "23:21:00",
+      "serviceSpanHours": 17.52,
+      "population": 31763,
+      "tripsPer1000": 11.743223247174386,
+      "accessPointsPer1000": 4.879891697887479,
+      "firstDisplay": "05:50",
+      "lastDisplay": "23:21",
+      "status": "ok"
+    },
+    "Forte dei Marmi": {
+      "trips": 75,
+      "busTrips": 75,
+      "railTrips": 0,
+      "activeAccessPoints": 32,
+      "routes": 4,
+      "first": "06:20:00",
+      "last": "20:22:00",
+      "serviceSpanHours": 14.03,
+      "population": 6550,
+      "tripsPer1000": 11.450381679389313,
+      "accessPointsPer1000": 4.885496183206107,
+      "firstDisplay": "06:20",
+      "lastDisplay": "20:22",
+      "status": "ok"
+    },
+    "Massarosa": {
+      "trips": 156,
+      "busTrips": 136,
+      "railTrips": 20,
+      "activeAccessPoints": 149,
+      "routes": 8,
+      "first": "05:52:00",
+      "last": "20:44:46",
+      "serviceSpanHours": 14.88,
+      "population": 21782,
+      "tripsPer1000": 7.161876778991828,
+      "accessPointsPer1000": 6.840510513267835,
+      "firstDisplay": "05:52",
+      "lastDisplay": "20:44",
+      "status": "ok"
+    },
+    "Pietrasanta": {
+      "trips": 258,
+      "busTrips": 204,
+      "railTrips": 54,
+      "activeAccessPoints": 131,
+      "routes": 14,
+      "first": "05:23:00",
+      "last": "23:16:00",
+      "serviceSpanHours": 17.88,
+      "population": 22678,
+      "tripsPer1000": 11.376664608872034,
+      "accessPointsPer1000": 5.776523502954405,
+      "firstDisplay": "05:23",
+      "lastDisplay": "23:16",
+      "status": "ok"
+    },
+    "Seravezza": {
+      "trips": 144,
+      "busTrips": 90,
+      "railTrips": 54,
+      "activeAccessPoints": 104,
+      "routes": 8,
+      "first": "05:19:00",
+      "last": "23:12:00",
+      "serviceSpanHours": 17.88,
+      "population": 12284,
+      "tripsPer1000": 11.722565939433409,
+      "accessPointsPer1000": 8.46629762292413,
+      "firstDisplay": "05:19",
+      "lastDisplay": "23:12",
+      "status": "ok"
+    },
+    "Stazzema": {
+      "trips": 32,
+      "busTrips": 32,
+      "railTrips": 0,
+      "activeAccessPoints": 71,
+      "routes": 1,
+      "first": "05:55:36",
+      "last": "19:14:22",
+      "serviceSpanHours": 13.31,
+      "population": 2783,
+      "tripsPer1000": 11.498383039885017,
+      "accessPointsPer1000": 25.512037369744878,
+      "firstDisplay": "05:55",
+      "lastDisplay": "19:14",
+      "status": "ok"
+    },
+    "Viareggio": {
+      "trips": 608,
+      "busTrips": 496,
+      "railTrips": 112,
+      "activeAccessPoints": 217,
+      "routes": 20,
+      "first": "05:30:00",
+      "last": "23:50:00",
+      "serviceSpanHours": 18.33,
+      "population": 60680,
+      "tripsPer1000": 10.01977587343441,
+      "accessPointsPer1000": 3.5761371127224786,
+      "firstDisplay": "05:30",
+      "lastDisplay": "23:50",
+      "status": "ok"
+    }
+  },
+  "tuscany": {
+    "municipalities": 273,
+    "served": 270,
+    "population": 3659222,
+    "trips": 55926,
+    "tripsMean": 204.85714285714286,
+    "tripsPer1000": 15.283576672855595,
+    "accessPoints": 33271,
+    "accessPointsMean": 121.87179487179488,
+    "accessPointsPer1000": 9.092369908138943,
+    "serviceSpanMean": 16.33837037037037
+  },
+  "tuscanyTowns": {
+    "045001": {
+      "trips": 306,
+      "accessPoints": 159,
+      "spanHours": 17.37
+    },
+    "045002": {
+      "trips": 52,
+      "accessPoints": 51,
+      "spanHours": 13.29
+    },
+    "045003": {
+      "trips": 724,
+      "accessPoints": 353,
+      "spanHours": 17.87
+    },
+    "045004": {
+      "trips": 9,
+      "accessPoints": 24,
+      "spanHours": 9.82
+    },
+    "045005": {
+      "trips": 20,
+      "accessPoints": 16,
+      "spanHours": 13.83
+    },
+    "045006": {
+      "trips": 68,
+      "accessPoints": 20,
+      "spanHours": 17.0
+    },
+    "045007": {
+      "trips": 118,
+      "accessPoints": 149,
+      "spanHours": 16.87
+    },
+    "045008": {
+      "trips": 122,
+      "accessPoints": 78,
+      "spanHours": 14.21
+    },
+    "045009": {
+      "trips": 109,
+      "accessPoints": 88,
+      "spanHours": 14.82
+    },
+    "045010": {
+      "trips": 577,
+      "accessPoints": 385,
+      "spanHours": 17.88
+    },
+    "045011": {
+      "trips": 66,
+      "accessPoints": 52,
+      "spanHours": 14.02
+    },
+    "045012": {
+      "trips": 19,
+      "accessPoints": 46,
+      "spanHours": 11.34
+    },
+    "045013": {
+      "trips": 8,
+      "accessPoints": 33,
+      "spanHours": 8.52
+    },
+    "045014": {
+      "trips": 135,
+      "accessPoints": 155,
+      "spanHours": 17.3
+    },
+    "045015": {
+      "trips": 35,
+      "accessPoints": 88,
+      "spanHours": 10.68
+    },
+    "045016": {
+      "trips": 123,
+      "accessPoints": 62,
+      "spanHours": 16.82
+    },
+    "045017": {
+      "trips": 12,
+      "accessPoints": 43,
+      "spanHours": 12.64
+    },
+    "046001": {
+      "trips": 143,
+      "accessPoints": 76,
+      "spanHours": 18.02
+    },
+    "046002": {
+      "trips": 63,
+      "accessPoints": 73,
+      "spanHours": 16.15
+    },
+    "046003": {
+      "trips": 107,
+      "accessPoints": 125,
+      "spanHours": 17.05
+    },
+    "046004": {
+      "trips": 126,
+      "accessPoints": 84,
+      "spanHours": 17.03
+    },
+    "046005": {
+      "trips": 373,
+      "accessPoints": 155,
+      "spanHours": 17.52
+    },
+    "046006": {
+      "trips": 46,
+      "accessPoints": 61,
+      "spanHours": 18.57
+    },
+    "046007": {
+      "trips": 379,
+      "accessPoints": 325,
+      "spanHours": 16.5
+    },
+    "046008": {
+      "trips": 12,
+      "accessPoints": 25,
+      "spanHours": 13.61
+    },
+    "046009": {
+      "trips": 168,
+      "accessPoints": 139,
+      "spanHours": 18.02
+    },
+    "046010": {
+      "trips": 18,
+      "accessPoints": 87,
+      "spanHours": 10.34
+    },
+    "046011": {
+      "trips": 83,
+      "accessPoints": 59,
+      "spanHours": 17.01
+    },
+    "046013": {
+      "trips": 75,
+      "accessPoints": 32,
+      "spanHours": 14.03
+    },
+    "046014": {
+      "trips": 4,
+      "accessPoints": 1,
+      "spanHours": 8.75
+    },
+    "046015": {
+      "trips": 71,
+      "accessPoints": 47,
+      "spanHours": 17.49
+    },
+    "046017": {
+      "trips": 1308,
+      "accessPoints": 840,
+      "spanHours": 19.32
+    },
+    "046018": {
+      "trips": 156,
+      "accessPoints": 149,
+      "spanHours": 14.88
+    },
+    "046019": {
+      "trips": 44,
+      "accessPoints": 63,
+      "spanHours": 17.07
+    },
+    "046020": {
+      "trips": 19,
+      "accessPoints": 38,
+      "spanHours": 17.23
+    },
+    "046021": {
+      "trips": 85,
+      "accessPoints": 27,
+      "spanHours": 16.58
+    },
+    "046022": {
+      "trips": 31,
+      "accessPoints": 66,
+      "spanHours": 12.67
+    },
+    "046023": {
+      "trips": 69,
+      "accessPoints": 84,
+      "spanHours": 18.82
+    },
+    "046024": {
+      "trips": 258,
+      "accessPoints": 131,
+      "spanHours": 17.88
+    },
+    "046025": {
+      "trips": 84,
+      "accessPoints": 30,
+      "spanHours": 17.86
+    },
+    "046026": {
+      "trips": 72,
+      "accessPoints": 22,
+      "spanHours": 16.32
+    },
+    "046027": {
+      "trips": 40,
+      "accessPoints": 38,
+      "spanHours": 18.09
+    },
+    "046028": {
+      "trips": 144,
+      "accessPoints": 104,
+      "spanHours": 17.88
+    },
+    "046030": {
+      "trips": 32,
+      "accessPoints": 71,
+      "spanHours": 13.31
+    },
+    "046031": {
+      "trips": 4,
+      "accessPoints": 22,
+      "spanHours": 8.3
+    },
+    "046033": {
+      "trips": 608,
+      "accessPoints": 217,
+      "spanHours": 18.33
+    },
+    "046034": {
+      "trips": 16,
+      "accessPoints": 52,
+      "spanHours": 13.08
+    },
+    "046035": {
+      "trips": 13,
+      "accessPoints": 51,
+      "spanHours": 9.87
+    },
+    "046037": {
+      "trips": 6,
+      "accessPoints": 50,
+      "spanHours": 8.57
+    },
+    "047002": {
+      "trips": 136,
+      "accessPoints": 64,
+      "spanHours": 17.04
+    },
+    "047003": {
+      "trips": 141,
+      "accessPoints": 26,
+      "spanHours": 16.72
+    },
+    "047005": {
+      "trips": 125,
+      "accessPoints": 96,
+      "spanHours": 15.78
+    },
+    "047006": {
+      "trips": 70,
+      "accessPoints": 49,
+      "spanHours": 14.37
+    },
+    "047007": {
+      "trips": 51,
+      "accessPoints": 160,
+      "spanHours": 14.91
+    },
+    "047008": {
+      "trips": 141,
+      "accessPoints": 34,
+      "spanHours": 15.12
+    },
+    "047009": {
+      "trips": 204,
+      "accessPoints": 92,
+      "spanHours": 14.43
+    },
+    "047010": {
+      "trips": 269,
+      "accessPoints": 96,
+      "spanHours": 21.55
+    },
+    "047011": {
+      "trips": 392,
+      "accessPoints": 94,
+      "spanHours": 22.53
+    },
+    "047012": {
+      "trips": 304,
+      "accessPoints": 258,
+      "spanHours": 17.73
+    },
+    "047013": {
+      "trips": 195,
+      "accessPoints": 64,
+      "spanHours": 14.87
+    },
+    "047014": {
+      "trips": 1290,
+      "accessPoints": 1158,
+      "spanHours": 22.53
+    },
+    "047016": {
+      "trips": 40,
+      "accessPoints": 21,
+      "spanHours": 13.98
+    },
+    "047017": {
+      "trips": 179,
+      "accessPoints": 183,
+      "spanHours": 17.33
+    },
+    "047018": {
+      "trips": 28,
+      "accessPoints": 52,
+      "spanHours": 14.6
+    },
+    "047020": {
+      "trips": 231,
+      "accessPoints": 102,
+      "spanHours": 20.65
+    },
+    "047021": {
+      "trips": 86,
+      "accessPoints": 15,
+      "spanHours": 14.77
+    },
+    "047022": {
+      "trips": 42,
+      "accessPoints": 11,
+      "spanHours": 13.78
+    },
+    "047023": {
+      "trips": 47,
+      "accessPoints": 97,
+      "spanHours": 14.23
+    },
+    "047024": {
+      "trips": 127,
+      "accessPoints": 283,
+      "spanHours": 16.2
+    },
+    "048001": {
+      "trips": 603,
+      "accessPoints": 276,
+      "spanHours": 20.4
+    },
+    "048002": {
+      "trips": 180,
+      "accessPoints": 163,
+      "spanHours": 17.5
+    },
+    "048004": {
+      "trips": 297,
+      "accessPoints": 227,
+      "spanHours": 18.91
+    },
+    "048005": {
+      "trips": 603,
+      "accessPoints": 256,
+      "spanHours": 24.6
+    },
+    "048006": {
+      "trips": 719,
+      "accessPoints": 249,
+      "spanHours": 20.48
+    },
+    "048008": {
+      "trips": 38,
+      "accessPoints": 30,
+      "spanHours": 14.94
+    },
+    "048010": {
+      "trips": 136,
+      "accessPoints": 90,
+      "spanHours": 16.73
+    },
+    "048011": {
+      "trips": 125,
+      "accessPoints": 163,
+      "spanHours": 15.67
+    },
+    "048012": {
+      "trips": 237,
+      "accessPoints": 191,
+      "spanHours": 16.97
+    },
+    "048013": {
+      "trips": 111,
+      "accessPoints": 45,
+      "spanHours": 19.25
+    },
+    "048014": {
+      "trips": 612,
+      "accessPoints": 419,
+      "spanHours": 25.13
+    },
+    "048015": {
+      "trips": 821,
+      "accessPoints": 215,
+      "spanHours": 24.33
+    },
+    "048017": {
+      "trips": 8026,
+      "accessPoints": 1336,
+      "spanHours": 26.45
+    },
+    "048018": {
+      "trips": 81,
+      "accessPoints": 154,
+      "spanHours": 17.73
+    },
+    "048019": {
+      "trips": 181,
+      "accessPoints": 156,
+      "spanHours": 14.51
+    },
+    "048020": {
+      "trips": 33,
+      "accessPoints": 86,
+      "spanHours": 14.15
+    },
+    "048021": {
+      "trips": 175,
+      "accessPoints": 247,
+      "spanHours": 16.28
+    },
+    "048022": {
+      "trips": 763,
+      "accessPoints": 160,
+      "spanHours": 20.5
+    },
+    "048024": {
+      "trips": 403,
+      "accessPoints": 126,
+      "spanHours": 17.82
+    },
+    "048025": {
+      "trips": 14,
+      "accessPoints": 7,
+      "spanHours": 14.2
+    },
+    "048026": {
+      "trips": 19,
+      "accessPoints": 3,
+      "spanHours": 14.67
+    },
+    "048027": {
+      "trips": 50,
+      "accessPoints": 28,
+      "spanHours": 14.33
+    },
+    "048028": {
+      "trips": 210,
+      "accessPoints": 101,
+      "spanHours": 22.47
+    },
+    "048030": {
+      "trips": 102,
+      "accessPoints": 145,
+      "spanHours": 14.75
+    },
+    "048032": {
+      "trips": 182,
+      "accessPoints": 99,
+      "spanHours": 22.25
+    },
+    "048033": {
+      "trips": 331,
+      "accessPoints": 134,
+      "spanHours": 22.45
+    },
+    "048035": {
+      "trips": 122,
+      "accessPoints": 109,
+      "spanHours": 21.45
+    },
+    "048036": {
+      "trips": 123,
+      "accessPoints": 67,
+      "spanHours": 18.53
+    },
+    "048037": {
+      "trips": 121,
+      "accessPoints": 41,
+      "spanHours": 19.06
+    },
+    "048038": {
+      "trips": 280,
+      "accessPoints": 244,
+      "spanHours": 15.65
+    },
+    "048039": {
+      "trips": 20,
+      "accessPoints": 38,
+      "spanHours": 14.43
+    },
+    "048041": {
+      "trips": 908,
+      "accessPoints": 370,
+      "spanHours": 20.46
+    },
+    "048043": {
+      "trips": 1282,
+      "accessPoints": 210,
+      "spanHours": 24.77
+    },
+    "048044": {
+      "trips": 441,
+      "accessPoints": 112,
+      "spanHours": 24.28
+    },
+    "048046": {
+      "trips": 191,
+      "accessPoints": 51,
+      "spanHours": 18.91
+    },
+    "048049": {
+      "trips": 88,
+      "accessPoints": 79,
+      "spanHours": 19.17
+    },
+    "048050": {
+      "trips": 115,
+      "accessPoints": 177,
+      "spanHours": 15.72
+    },
+    "048052": {
+      "trips": 308,
+      "accessPoints": 99,
+      "spanHours": 22.2
+    },
+    "048053": {
+      "trips": 252,
+      "accessPoints": 128,
+      "spanHours": 18.64
+    },
+    "048054": {
+      "trips": 150,
+      "accessPoints": 177,
+      "spanHours": 16.78
+    },
+    "049001": {
+      "trips": 84,
+      "accessPoints": 43,
+      "spanHours": 18.82
+    },
+    "049002": {
+      "trips": 240,
+      "accessPoints": 106,
+      "spanHours": 17.99
+    },
+    "049003": {
+      "trips": 43,
+      "accessPoints": 36,
+      "spanHours": 15.29
+    },
+    "049004": {
+      "trips": 35,
+      "accessPoints": 30,
+      "spanHours": 16.43
+    },
+    "049006": {
+      "trips": 119,
+      "accessPoints": 95,
+      "spanHours": 18.56
+    },
+    "049007": {
+      "trips": 305,
+      "accessPoints": 332,
+      "spanHours": 19.39
+    },
+    "049008": {
+      "trips": 221,
+      "accessPoints": 184,
+      "spanHours": 15.32
+    },
+    "049009": {
+      "trips": 1568,
+      "accessPoints": 528,
+      "spanHours": 19.83
+    },
+    "049010": {
+      "trips": 45,
+      "accessPoints": 55,
+      "spanHours": 16.74
+    },
+    "049011": {
+      "trips": 18,
+      "accessPoints": 19,
+      "spanHours": 16.37
+    },
+    "049012": {
+      "trips": 255,
+      "accessPoints": 296,
+      "spanHours": 17.65
+    },
+    "049013": {
+      "trips": 33,
+      "accessPoints": 23,
+      "spanHours": 16.44
+    },
+    "049014": {
+      "trips": 234,
+      "accessPoints": 137,
+      "spanHours": 17.5
+    },
+    "049017": {
+      "trips": 339,
+      "accessPoints": 519,
+      "spanHours": 19.83
+    },
+    "049018": {
+      "trips": 116,
+      "accessPoints": 101,
+      "spanHours": 18.18
+    },
+    "049019": {
+      "trips": 20,
+      "accessPoints": 11,
+      "spanHours": 13.9
+    },
+    "049020": {
+      "trips": 34,
+      "accessPoints": 47,
+      "spanHours": 14.35
+    },
+    "049021": {
+      "trips": 23,
+      "accessPoints": 44,
+      "spanHours": 15.75
+    },
+    "050001": {
+      "trips": 48,
+      "accessPoints": 51,
+      "spanHours": 12.47
+    },
+    "050002": {
+      "trips": 35,
+      "accessPoints": 40,
+      "spanHours": 12.63
+    },
+    "050003": {
+      "trips": 151,
+      "accessPoints": 38,
+      "spanHours": 14.38
+    },
+    "050004": {
+      "trips": 144,
+      "accessPoints": 28,
+      "spanHours": 14.38
+    },
+    "050005": {
+      "trips": 58,
+      "accessPoints": 29,
+      "spanHours": 17.44
+    },
+    "050006": {
+      "trips": 17,
+      "accessPoints": 16,
+      "spanHours": 12.4
+    },
+    "050008": {
+      "trips": 347,
+      "accessPoints": 90,
+      "spanHours": 24.13
+    },
+    "050009": {
+      "trips": 106,
+      "accessPoints": 57,
+      "spanHours": 13.91
+    },
+    "050010": {
+      "trips": 50,
+      "accessPoints": 72,
+      "spanHours": 15.33
+    },
+    "050011": {
+      "trips": 61,
+      "accessPoints": 79,
+      "spanHours": 14.99
+    },
+    "050012": {
+      "trips": 14,
+      "accessPoints": 26,
+      "spanHours": 13.93
+    },
+    "050014": {
+      "trips": 59,
+      "accessPoints": 60,
+      "spanHours": 14.02
+    },
+    "050015": {
+      "trips": 23,
+      "accessPoints": 16,
+      "spanHours": 12.6
+    },
+    "050016": {
+      "trips": 48,
+      "accessPoints": 43,
+      "spanHours": 18.2
+    },
+    "050019": {
+      "trips": 37,
+      "accessPoints": 69,
+      "spanHours": 10.68
+    },
+    "050020": {
+      "trips": 22,
+      "accessPoints": 42,
+      "spanHours": 13.18
+    },
+    "050021": {
+      "trips": 18,
+      "accessPoints": 57,
+      "spanHours": 13.11
+    },
+    "050022": {
+      "trips": 171,
+      "accessPoints": 62,
+      "spanHours": 22.47
+    },
+    "050023": {
+      "trips": 16,
+      "accessPoints": 11,
+      "spanHours": 13.39
+    },
+    "050024": {
+      "trips": 24,
+      "accessPoints": 81,
+      "spanHours": 13.85
+    },
+    "050025": {
+      "trips": 24,
+      "accessPoints": 65,
+      "spanHours": 13.66
+    },
+    "050026": {
+      "trips": 2438,
+      "accessPoints": 559,
+      "spanHours": 23.45
+    },
+    "050027": {
+      "trips": 108,
+      "accessPoints": 150,
+      "spanHours": 17.65
+    },
+    "050028": {
+      "trips": 116,
+      "accessPoints": 46,
+      "spanHours": 17.21
+    },
+    "050029": {
+      "trips": 404,
+      "accessPoints": 109,
+      "spanHours": 24.43
+    },
+    "050030": {
+      "trips": 20,
+      "accessPoints": 44,
+      "spanHours": 12.57
+    },
+    "050031": {
+      "trips": 491,
+      "accessPoints": 214,
+      "spanHours": 16.96
+    },
+    "050032": {
+      "trips": 331,
+      "accessPoints": 226,
+      "spanHours": 22.47
+    },
+    "050033": {
+      "trips": 131,
+      "accessPoints": 47,
+      "spanHours": 14.3
+    },
+    "050034": {
+      "trips": 24,
+      "accessPoints": 40,
+      "spanHours": 14.32
+    },
+    "050035": {
+      "trips": 42,
+      "accessPoints": 75,
+      "spanHours": 13.53
+    },
+    "050036": {
+      "trips": 70,
+      "accessPoints": 64,
+      "spanHours": 17.85
+    },
+    "050037": {
+      "trips": 102,
+      "accessPoints": 65,
+      "spanHours": 14.93
+    },
+    "050038": {
+      "trips": 89,
+      "accessPoints": 54,
+      "spanHours": 14.92
+    },
+    "050039": {
+      "trips": 169,
+      "accessPoints": 224,
+      "spanHours": 19.0
+    },
+    "050040": {
+      "trips": 81,
+      "accessPoints": 181,
+      "spanHours": 14.42
+    },
+    "050041": {
+      "trips": 59,
+      "accessPoints": 94,
+      "spanHours": 14.18
+    },
+    "051001": {
+      "trips": 83,
+      "accessPoints": 120,
+      "spanHours": 15.98
+    },
+    "051002": {
+      "trips": 1060,
+      "accessPoints": 1004,
+      "spanHours": 21.92
+    },
+    "051003": {
+      "trips": 14,
+      "accessPoints": 18,
+      "spanHours": 10.79
+    },
+    "051004": {
+      "trips": 124,
+      "accessPoints": 140,
+      "spanHours": 16.33
+    },
+    "051005": {
+      "trips": 165,
+      "accessPoints": 117,
+      "spanHours": 19.6
+    },
+    "051006": {
+      "trips": 40,
+      "accessPoints": 25,
+      "spanHours": 14.6
+    },
+    "051007": {
+      "trips": 22,
+      "accessPoints": 51,
+      "spanHours": 12.27
+    },
+    "051008": {
+      "trips": 46,
+      "accessPoints": 43,
+      "spanHours": 12.92
+    },
+    "051010": {
+      "trips": 49,
+      "accessPoints": 59,
+      "spanHours": 15.12
+    },
+    "051011": {
+      "trips": 40,
+      "accessPoints": 44,
+      "spanHours": 13.86
+    },
+    "051012": {
+      "trips": 107,
+      "accessPoints": 53,
+      "spanHours": 18.65
+    },
+    "051013": {
+      "trips": 55,
+      "accessPoints": 66,
+      "spanHours": 14.49
+    },
+    "051014": {
+      "trips": 15,
+      "accessPoints": 25,
+      "spanHours": 10.87
+    },
+    "051015": {
+      "trips": 40,
+      "accessPoints": 68,
+      "spanHours": 14.0
+    },
+    "051016": {
+      "trips": 173,
+      "accessPoints": 154,
+      "spanHours": 15.33
+    },
+    "051017": {
+      "trips": 207,
+      "accessPoints": 269,
+      "spanHours": 19.15
+    },
+    "051018": {
+      "trips": 94,
+      "accessPoints": 88,
+      "spanHours": 16.05
+    },
+    "051020": {
+      "trips": 74,
+      "accessPoints": 56,
+      "spanHours": 14.67
+    },
+    "051021": {
+      "trips": 40,
+      "accessPoints": 71,
+      "spanHours": 14.82
+    },
+    "051022": {
+      "trips": 95,
+      "accessPoints": 61,
+      "spanHours": 15.55
+    },
+    "051023": {
+      "trips": 38,
+      "accessPoints": 22,
+      "spanHours": 14.29
+    },
+    "051024": {
+      "trips": 54,
+      "accessPoints": 41,
+      "spanHours": 15.57
+    },
+    "051025": {
+      "trips": 140,
+      "accessPoints": 144,
+      "spanHours": 15.47
+    },
+    "051026": {
+      "trips": 412,
+      "accessPoints": 112,
+      "spanHours": 21.95
+    },
+    "051027": {
+      "trips": 13,
+      "accessPoints": 19,
+      "spanHours": 11.45
+    },
+    "051030": {
+      "trips": 53,
+      "accessPoints": 66,
+      "spanHours": 14.12
+    },
+    "051031": {
+      "trips": 122,
+      "accessPoints": 57,
+      "spanHours": 15.55
+    },
+    "051033": {
+      "trips": 377,
+      "accessPoints": 85,
+      "spanHours": 22.02
+    },
+    "051034": {
+      "trips": 158,
+      "accessPoints": 226,
+      "spanHours": 16.32
+    },
+    "051035": {
+      "trips": 17,
+      "accessPoints": 34,
+      "spanHours": 13.25
+    },
+    "051037": {
+      "trips": 50,
+      "accessPoints": 25,
+      "spanHours": 14.07
+    },
+    "051038": {
+      "trips": 22,
+      "accessPoints": 8,
+      "spanHours": 12.76
+    },
+    "051039": {
+      "trips": 174,
+      "accessPoints": 175,
+      "spanHours": 15.0
+    },
+    "051040": {
+      "trips": 53,
+      "accessPoints": 49,
+      "spanHours": 14.17
+    },
+    "051041": {
+      "trips": 59,
+      "accessPoints": 28,
+      "spanHours": 14.92
+    },
+    "051042": {
+      "trips": 105,
+      "accessPoints": 86,
+      "spanHours": 19.95
+    },
+    "052001": {
+      "trips": 53,
+      "accessPoints": 54,
+      "spanHours": 14.14
+    },
+    "052002": {
+      "trips": 135,
+      "accessPoints": 94,
+      "spanHours": 20.27
+    },
+    "052003": {
+      "trips": 115,
+      "accessPoints": 23,
+      "spanHours": 16.98
+    },
+    "052004": {
+      "trips": 23,
+      "accessPoints": 93,
+      "spanHours": 14.68
+    },
+    "052005": {
+      "trips": 33,
+      "accessPoints": 61,
+      "spanHours": 13.58
+    },
+    "052006": {
+      "trips": 181,
+      "accessPoints": 259,
+      "spanHours": 17.49
+    },
+    "052007": {
+      "trips": 41,
+      "accessPoints": 113,
+      "spanHours": 13.52
+    },
+    "052008": {
+      "trips": 30,
+      "accessPoints": 80,
+      "spanHours": 14.88
+    },
+    "052009": {
+      "trips": 96,
+      "accessPoints": 117,
+      "spanHours": 15.92
+    },
+    "052010": {
+      "trips": 19,
+      "accessPoints": 83,
+      "spanHours": 14.87
+    },
+    "052011": {
+      "trips": 168,
+      "accessPoints": 147,
+      "spanHours": 19.23
+    },
+    "052012": {
+      "trips": 307,
+      "accessPoints": 260,
+      "spanHours": 17.78
+    },
+    "052013": {
+      "trips": 27,
+      "accessPoints": 131,
+      "spanHours": 14.75
+    },
+    "052015": {
+      "trips": 195,
+      "accessPoints": 235,
+      "spanHours": 17.62
+    },
+    "052016": {
+      "trips": 433,
+      "accessPoints": 182,
+      "spanHours": 20.47
+    },
+    "052017": {
+      "trips": 161,
+      "accessPoints": 88,
+      "spanHours": 16.77
+    },
+    "052018": {
+      "trips": 18,
+      "accessPoints": 33,
+      "spanHours": 14.17
+    },
+    "052019": {
+      "trips": 84,
+      "accessPoints": 47,
+      "spanHours": 15.5
+    },
+    "052020": {
+      "trips": 46,
+      "accessPoints": 81,
+      "spanHours": 14.23
+    },
+    "052021": {
+      "trips": 34,
+      "accessPoints": 69,
+      "spanHours": 13.97
+    },
+    "052022": {
+      "trips": 390,
+      "accessPoints": 219,
+      "spanHours": 18.17
+    },
+    "052023": {
+      "trips": 22,
+      "accessPoints": 77,
+      "spanHours": 14.08
+    },
+    "052024": {
+      "trips": 15,
+      "accessPoints": 19,
+      "spanHours": 9.42
+    },
+    "052025": {
+      "trips": 12,
+      "accessPoints": 24,
+      "spanHours": 14.78
+    },
+    "052026": {
+      "trips": 91,
+      "accessPoints": 40,
+      "spanHours": 17.93
+    },
+    "052027": {
+      "trips": 16,
+      "accessPoints": 32,
+      "spanHours": 13.69
+    },
+    "052028": {
+      "trips": 143,
+      "accessPoints": 217,
+      "spanHours": 15.9
+    },
+    "052030": {
+      "trips": 38,
+      "accessPoints": 30,
+      "spanHours": 13.61
+    },
+    "052031": {
+      "trips": 38,
+      "accessPoints": 86,
+      "spanHours": 14.94
+    },
+    "052032": {
+      "trips": 2020,
+      "accessPoints": 830,
+      "spanHours": 20.92
+    },
+    "052033": {
+      "trips": 222,
+      "accessPoints": 177,
+      "spanHours": 17.82
+    },
+    "052034": {
+      "trips": 167,
+      "accessPoints": 174,
+      "spanHours": 16.76
+    },
+    "052035": {
+      "trips": 91,
+      "accessPoints": 132,
+      "spanHours": 17.6
+    },
+    "052036": {
+      "trips": 13,
+      "accessPoints": 50,
+      "spanHours": 12.08
+    },
+    "052037": {
+      "trips": 100,
+      "accessPoints": 153,
+      "spanHours": 17.83
+    },
+    "053001": {
+      "trips": 105,
+      "accessPoints": 80,
+      "spanHours": 15.63
+    },
+    "053002": {
+      "trips": 21,
+      "accessPoints": 65,
+      "spanHours": 13.95
+    },
+    "053003": {
+      "trips": 26,
+      "accessPoints": 35,
+      "spanHours": 15.65
+    },
+    "053004": {
+      "trips": 55,
+      "accessPoints": 75,
+      "spanHours": 15.52
+    },
+    "053005": {
+      "trips": 24,
+      "accessPoints": 29,
+      "spanHours": 14.03
+    },
+    "053006": {
+      "trips": 56,
+      "accessPoints": 147,
+      "spanHours": 18.69
+    },
+    "053007": {
+      "trips": 30,
+      "accessPoints": 95,
+      "spanHours": 14.88
+    },
+    "053008": {
+      "trips": 117,
+      "accessPoints": 53,
+      "spanHours": 16.9
+    },
+    "053009": {
+      "trips": 219,
+      "accessPoints": 128,
+      "spanHours": 18.48
+    },
+    "053010": {
+      "trips": 110,
+      "accessPoints": 133,
+      "spanHours": 19.82
+    },
+    "053011": {
+      "trips": 558,
+      "accessPoints": 572,
+      "spanHours": 19.45
+    },
+    "053012": {
+      "trips": 22,
+      "accessPoints": 15,
+      "spanHours": 15.25
+    },
+    "053013": {
+      "trips": 62,
+      "accessPoints": 70,
+      "spanHours": 13.31
+    },
+    "053014": {
+      "trips": 60,
+      "accessPoints": 105,
+      "spanHours": 14.77
+    },
+    "053015": {
+      "trips": 106,
+      "accessPoints": 91,
+      "spanHours": 18.92
+    },
+    "053016": {
+      "trips": 81,
+      "accessPoints": 43,
+      "spanHours": 14.78
+    },
+    "053017": {
+      "trips": 22,
+      "accessPoints": 13,
+      "spanHours": 14.5
+    },
+    "053018": {
+      "trips": 188,
+      "accessPoints": 140,
+      "spanHours": 16.28
+    },
+    "053019": {
+      "trips": 43,
+      "accessPoints": 54,
+      "spanHours": 15.58
+    },
+    "053020": {
+      "trips": 16,
+      "accessPoints": 48,
+      "spanHours": 13.87
+    },
+    "053021": {
+      "trips": 90,
+      "accessPoints": 174,
+      "spanHours": 19.83
+    },
+    "053022": {
+      "trips": 38,
+      "accessPoints": 109,
+      "spanHours": 13.47
+    },
+    "053023": {
+      "trips": 47,
+      "accessPoints": 141,
+      "spanHours": 14.1
+    },
+    "053024": {
+      "trips": 123,
+      "accessPoints": 65,
+      "spanHours": 18.73
+    },
+    "053025": {
+      "trips": 16,
+      "accessPoints": 37,
+      "spanHours": 13.24
+    },
+    "053026": {
+      "trips": 37,
+      "accessPoints": 81,
+      "spanHours": 15.29
+    },
+    "053027": {
+      "trips": 34,
+      "accessPoints": 42,
+      "spanHours": 15.09
+    },
+    "053028": {
+      "trips": 24,
+      "accessPoints": 17,
+      "spanHours": 14.82
+    },
+    "100001": {
+      "trips": 96,
+      "accessPoints": 66,
+      "spanHours": 18.4
+    },
+    "100002": {
+      "trips": 335,
+      "accessPoints": 121,
+      "spanHours": 16.52
+    },
+    "100003": {
+      "trips": 190,
+      "accessPoints": 133,
+      "spanHours": 17.47
+    },
+    "100004": {
+      "trips": 264,
+      "accessPoints": 67,
+      "spanHours": 16.45
+    },
+    "100005": {
+      "trips": 1844,
+      "accessPoints": 880,
+      "spanHours": 23.12
+    },
+    "100006": {
+      "trips": 144,
+      "accessPoints": 83,
+      "spanHours": 18.26
+    },
+    "100007": {
+      "trips": 165,
+      "accessPoints": 106,
+      "spanHours": 19.38
+    }
+  },
+  "methodCheck": "corse ferroviarie del 2026-08-26 riprodotte 7/7 sullo stesso file Trenitalia",
+  "qualityGate": {
+    "status": "PASS",
+    "note": "7/7 Comuni con servizio; Toscana 273 Comuni attribuiti con i confini Istat 2026."
+  },
+  "previousSnapshot": "data/source-snapshots/mobilita-tpl-2026-08-26.json",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py tpl-gtfs --date 2026-12-02",
+    "where": "runner GitHub Actions"
+  }
+}
