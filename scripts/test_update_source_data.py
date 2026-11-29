@@ -1072,7 +1072,7 @@ def lotto5_history_cases() -> None:
             lines.append(";".join([code, "X", "999"] + ([str(tot)] if plain_total else []) + [str(tot // 2), str(tot - tot // 2)]))
         buf = io.BytesIO()
         with zipfile.ZipFile(buf, "w") as z:
-            z.writestr(f"POSAS_{year}.csv", "\n".join(lines))
+            z.writestr(f"POSAS_{year}.csv", "\n".join(lines + ["", "Fonte: Istat, nota a piè di tabella"]))
         return buf.getvalue()
     expected = {c: [10 + int(c[-2:]) + a for a in (5, 17, 25, 40, 55, 70, 82, 90)] for c in po.TOWNS}
     published = {c: dict(zip(po.BANDS, v)) for c, v in expected.items()}

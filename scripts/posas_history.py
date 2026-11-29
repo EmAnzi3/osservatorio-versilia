@@ -81,8 +81,14 @@ def aggregate(raw: bytes) -> tuple[str, dict[str, dict[str, Any]]]:
     towns = {c: {"bands": dict.fromkeys(BANDS, 0), "total": 0, "check": 0} for c in TOWNS}
     scopes = {"tuscany": {"total": 0, "check": 0}, "italy": {"total": 0, "check": 0}}
     provinces: dict[str, dict[str, Any]] = {}
+    width = max(i for i in (code_i, age_i, men_i, women_i, total_i) if i is not None)
     for row in rows:
-        if not row or not row[code_i].strip():
+        if len(row) <= width:
+            # righe di nota in fondo al file: ammesse solo se non hanno l'aspetto di una riga comunale
+            if row and re.fullmatch(r"\d{4,6}", (row[0] or "").strip()):
+                raise PosasError(f"riga comunale troncata: {row}")
+            continue
+        if not row[code_i].strip():
             continue
         code = re.sub(r"\D", "", row[code_i]).zfill(6)[-6:]
         age_text = re.search(r"\d+", row[age_i] or "")

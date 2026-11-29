@@ -108,7 +108,12 @@ def year_components(raw: bytes, start: int) -> dict[str, dict[str, int]]:
         code_h, by_name = names[0], True
     else:
         raise YearUnusable(f"colonna codice Istat o Comune: {codes or names or 'assente'}")
-    cap_h = col(lambda h: "ricettivita potenziale" in h and h.startswith("totale"), "ricettività potenziale")
+    # «Totale Ricettività potenziale» dal 2023/24; negli anni precedenti l'intestazione può cambiare ordine o forma:
+    # si accetta una sola colonna che sia il totale della ricettività (non quella di un singolo tipo di servizio).
+    cap_h = col(lambda h: "ricettivita potenziale" in h and h.startswith("totale"), "ricettività potenziale") if any(
+        "ricettivita potenziale" in norm(h) and norm(h).startswith("totale") for h in headers) else col(
+        lambda h: "ricettivita" in h and "totale" in h and not any(k in h for k in ("nid", "spazi", "centri", "servizi", "domicil", "integrativ")),
+        "ricettività potenziale totale")
     # «Totale 3-36 mesi» dal 2024/25, «Popolazione 3-36 mesi» negli anni precedenti: stessa grandezza (residenti 3–36 mesi).
     kids_h = col(lambda h: "3-36" in h.replace(" ", "") and h.startswith(("totale", "popolazione")) and "ricettivita" not in h, "bambini 3-36 mesi")
     year_h = next((h for h in headers if norm(h) == "anno educativo"), None)
