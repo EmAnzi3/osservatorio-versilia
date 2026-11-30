@@ -1451,6 +1451,27 @@ def update_posas_history(dry_run: bool, fetch=None) -> Changes:
     return changes
 
 
+def update_social_spending_history(dry_run: bool, fetch=None) -> Changes:
+    """Spesa sociale per area di utenza (Istat 10a): serie dei 7 Comuni e confronto Toscana/Italia; ultimo anno = pubblicato."""
+    import social_spending_history as ssh
+
+    metric = load(SITE)["metrics"][ssh.METRIC]
+    try:
+        snapshot = ssh.build_snapshot(fetch or probes.http_fetch, ssh.published_parts(metric), int(metric["meta"]["year"]))
+    except (ssh.SocialSpendingError, KeyError, ValueError, StopIteration, zipfile.BadZipFile, probes.ProbeError) as error:
+        raise UpdateError(f"Spesa sociale per area: {error}") from error
+    snapshot["acquisitionEvidence"] = {"script": "scripts/update_source_data.py istat-social-spending-history", "where": _where()}
+    series, bench = ssh.split(snapshot)
+    bench["acquisitionEvidence"] = snapshot["acquisitionEvidence"]
+    changes = Changes()
+    changes.note(f"serie {series['years'][0]}–{series['years'][-1]}", None, len(series["years"]))
+    changes.note(f"Toscana/Italia {bench['year']}", None, [bench["tuscany"][0], bench["italy"][0]])
+    if not dry_run:
+        save(ROOT / ssh.SNAPSHOT, series)
+        save(ROOT / ssh.BENCHMARK.format(year=bench["year"]), bench)
+    return changes
+
+
 def update_school_sites_history(dry_run: bool, fetch=None) -> Changes:
     """Sedi scolastiche statali dall'a.s. 2015/16 all'anno pubblicato e confronto Toscana/Italia (richiede la serie POSAS)."""
     import school_sites_history as sh
@@ -2327,6 +2348,7 @@ def main() -> int:
     ph_p.add_argument("--dry-run", action="store_true")
     sub.add_parser("toscana-rsa-history", help="serie delle RSA accreditate (elenchi della Regione Toscana)").add_argument("--dry-run", action="store_true")
     sub.add_parser("istat-posas-history", help="serie delle fasce d'età e residenti Toscana/Italia (Istat POSAS 2019–2026)").add_argument("--dry-run", action="store_true")
+    sub.add_parser("istat-social-spending-history", help="spesa sociale per area di utenza: serie e confronto Toscana/Italia (Istat 10a)").add_argument("--dry-run", action="store_true")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
     sub.add_parser("salute-hospitals", help="stabilimenti ospedalieri e posti letto 2010–2023 con confronto (Ministero della Salute)").add_argument("--dry-run", action="store_true")
     ih_p.add_argument("--dry-run", action="store_true")
@@ -2396,6 +2418,8 @@ def main() -> int:
             update_rsa_history(args.dry_run).report("Serie RSA:")
         elif args.updater == "istat-posas-history":
             update_posas_history(args.dry_run).report("Serie POSAS:")
+        elif args.updater == "istat-social-spending-history":
+            update_social_spending_history(args.dry_run).report("Spesa sociale per area:")
         elif args.updater == "mim-school-sites-history":
             update_school_sites_history(args.dry_run).report("Sedi scolastiche:")
         elif args.updater == "salute-hospitals":

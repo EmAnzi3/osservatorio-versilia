@@ -8,12 +8,8 @@
   "mefFiscalProbe": [],
   "sourceProbe": [
     {
-      "name": "lotto5-infanzia-2022",
-      "url": "https://dati.toscana.it/dataset/98ee6064-b61a-45e2-a790-86c55b278574/resource/567dfada-eab6-45a8-9677-02462b9e86cc/download/opendata-_-da-pubblicare-22-23.csv"
-    },
-    {
-      "name": "lotto5-infanzia-2018",
-      "url": "https://dati.toscana.it/dataset/98ee6064-b61a-45e2-a790-86c55b278574/resource/52b5b87e-2b7c-400e-945a-79c993471f77/download/opendata-2018_19.csv"
+      "name": "lotto5-istat-sezioni-2021",
+      "url": "https://esploradati.istat.it/databrowser/DWL/PERMPOP/SUBCOM/Dati_regionali_2021.zip"
     }
   ],
   "ispraSoil": [],
@@ -35,7 +31,7 @@
   "asiaMicroUnitsHistory": false,
   "siopeCashBenchmarks": [],
   "mefIrpefBenchmarks": [],
-  "toscanaInfancyHistory": true,
+  "toscanaInfancyHistory": false,
   "salutePharmaciesHistory": false,
   "mefImuBenchmark": [],
   "mefIrpefHistory": false,
@@ -49,8 +45,9 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto5-2",
+  "pass": "lotto5-3",
   "tplGtfs": [],
-  "istatPosasHistory": true,
-  "mimSchoolSitesHistory": true
+  "istatPosasHistory": false,
+  "mimSchoolSitesHistory": false,
+  "istatSocialSpendingHistory": true
 }
