@@ -1146,6 +1146,56 @@ def lotto5_history_cases() -> None:
         raise AssertionError("data illeggibile accettata")
 
 
+def social_spending_history_cases() -> None:
+    """Spesa sociale per area (Tavola Istat 10a): righe in maiuscolo, 2022 vincolato al pubblicato, ancore Italia del report."""
+    import social_spending_history as ss
+    from openpyxl import Workbook
+
+    vals = [20.0, 10.0, 1.0, 30.0, 4.0, 15.0, 20.0]
+    def workbook(italy_label, tweak=0.0):
+        wb = Workbook()
+        a = wb.active
+        a.title = "Tav. 1.1 Comuni"
+        b = wb.create_sheet("Tav. 1.2 Province e regioni")
+        def head(ws, labels):
+            ws.append(labels + [2021] + [None] * 6 + [2022] + [None] * 6)
+            ws.append([None] * len(labels) + list(ss.AREAS) * 2)
+        head(a, ["Ripartizione", "Codice comune Istat", "Comune"])
+        for code in ss.TOWNS:
+            a.append(["Centro", code, "X"] + vals + [vals[0] + tweak] + vals[1:])
+        head(b, ["Ripartizione", "Codice regione", "Regione", "Provincia"])
+        b.append(["Centro", "09", "Toscana", "Lucca"] + [50.0] * 14)
+        b.append(["Centro", "09", "Toscana", "TOTALE"] + vals * 2)
+        b.append(["Nord-ovest", "01", "Piemonte", "TOTALE"] + [9.0] * 14)
+        b.append(italy_label + [v + 1 if i == 0 else v - 1 / 6 for i, v in enumerate(vals)] * 2)
+        out = io.BytesIO()
+        wb.save(out)
+        return out.getvalue()
+    published = {code: vals for code in ss.TOWNS}
+    for label in (["", "", "", "TOTALE ITALIA"], ["ITALIA", "", "", ""]):
+        snap = ss.build_snapshot(lambda u: workbook(label), published, 2022)
+        assert snap["years"] == [2021, 2022] and snap["benchmark"]["tuscany"] == vals and snap["benchmark"]["italy"][0] == 21.0
+    try:
+        ss.build_snapshot(lambda u: workbook(["", "", "", "TOTALE ITALIA"], tweak=0.5), {c: [vals[0] + 0.5] + vals[1:] for c in ss.TOWNS}, 2022)
+    except ss.SocialSpendingError:
+        pass
+    else:
+        raise AssertionError("quote che non sommano a 100 accettate")
+    try:
+        ss.build_snapshot(lambda u: workbook(["", "", "", "TOTALE ITALIA"]), {c: [vals[0] + 1] + vals[1:] for c in ss.TOWNS}, 2022)
+    except ss.SocialSpendingError:
+        pass
+    else:
+        raise AssertionError("2022 diverso dal pubblicato accettato")
+
+    # Snapshot acquisito dal bot: Italia 2022 contro il report Istat «La spesa dei comuni per i servizi sociali, anno 2022»
+    # (settembre 2025), trascritto a parte: 37,3 / 27,5 / 0,3 / 14,8 / 5,1 / 9,0 / 6,0.
+    bench = json.loads((ROOT / ss.BENCHMARK.format(year=2022)).read_text(encoding="utf-8"))
+    assert [round(v, 1) for v in bench["italy"]] == [37.3, 27.5, 0.3, 14.8, 5.1, 9.0, 6.0], bench["italy"]
+    series = json.loads((ROOT / ss.SNAPSHOT).read_text(encoding="utf-8"))
+    assert series["years"] == list(range(2014, 2023)) and sorted(series["towns"]) == sorted(ss.TOWNS)
+
+
 def asia_micro_units_history_cases() -> None:
     """Micro unità: SDMX ASIA-UL per i 7 Comuni, totali = unità locali pubblicate, ultima quota = pubblicata."""
     import micro_units_history as mu
@@ -2391,6 +2441,7 @@ def main() -> None:
     irpef_benchmarks_cases()
     infancy_history_cases()
     lotto5_history_cases()
+    social_spending_history_cases()
     pharmacy_history_cases()
     imu_benchmark_cases()
     with tempfile.TemporaryDirectory() as tmp:
