@@ -1,5 +1,11 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Chiusura definitiva di storici e confronti: lotto 5 (3/3), affluenza e spesa sociale (30 novembre 2026)
+
+- Affluenza (decisione di Ema: confronto con anteprima): `scripts/turnout_benchmark.py --zips <dir> --archive data/affluenza/...` somma elettori e votanti Eligendo di Toscana e Italia (senza Estero) per le 71 consultazioni sovracomunali dell'archivio; gli stessi file riproducono 7/7 Comuni in ogni consultazione, altrimenti lo snapshot non si scrive. Regionali solo Toscana, Comunali nessun confronto, Europee 2024 senza fuori sede (49,67% contro 49,69% ufficiale). Ancore indipendenti nei test di `test_affluenza_release.py`. A3: `voterTurnout` confronto e dettaglio territoriale ora ACQUIRED da `meta.benchmark`.
+- Spesa sociale per area: `scripts/social_spending_history.py` (aggiornatore del bot `istat-social-spending-history`, Tavola Istat 10a). Nella Tavola 1.2 i totali sono in maiuscolo («TOTALE» per la Toscana, riga «TOTALE ITALIA»): servite due corse del bot per scoprirlo. Serie 2014–2022 per area (`componentSeries` part-0…6, `series` = Famiglia e minori) e confronto 2022 Toscana/Italia; 2022 identico alle quote pubblicate. Italia 2022 riscontrata con il report Istat di settembre 2025 (37,3 / 27,5 / 0,3 / 14,8 / 5,1 / 9,0 / 6,0); Toscana e celle comunali 2014–2021 senza trascrizione indipendente (solo somma 100 e ultimo anno = pubblicato). Chiedi riconosce serie e confronto ma non li interroga ancora (codici `social_area_history_not_published` / `social_area_benchmark_not_available` rimasti per non toccare i rapporti A6).
+- Sonde: sezioni di censimento 2021 troppo grandi per la sonda (254 MB), PF9 non verificata; famiglie coabitanti restano senza serie. Catalogo BDAP MOP con file regionali (anche Toscana) ma risposta troncata: `publicWorks` resta senza acquisizione riproducibile.
+
 ## Radar: blocco regionale del 29 novembre, contributi alle edicole (30 novembre 2026)
 
 Il run del 29 novembre (#680) si è fermato su `coverageHold=1` e `regionalCompleteness=fail`: «Contributi per
