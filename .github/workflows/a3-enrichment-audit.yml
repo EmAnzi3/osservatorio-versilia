@@ -624,7 +624,6 @@ jobs:
           route_expected = {
               ('voterTurnout', 'serie_storica'),
               ('voterTurnout', 'sesso'),
-              ('voterTurnout', 'dettaglio_territoriale'),
               ('voterTurnout', 'assoluto_normalizzato'),
               ('voterTurnout', 'numeratore_denominatore'),
               ('voterTurnout', 'categorie_specifiche'),
@@ -888,6 +887,9 @@ jobs:
               ('tourismBeds', 'benchmark_toscana_italia'): 'structured:meta.benchmark',
               ('tourismBeds', 'dettaglio_territoriale'): 'structured:meta.benchmark.italy',
               ('incomeVsInflation', 'benchmark_toscana_italia'): 'structured:meta.benchmark',
+              # Lotto 5 (3/3): confronto Eligendo Toscana/Italia per consultazione.
+              ('voterTurnout', 'benchmark_toscana_italia'): 'structured:meta.benchmark',
+              ('voterTurnout', 'dettaglio_territoriale'): 'structured:meta.benchmark.italy',
           }
           frame_sbs_acquired_expected = {
               ('businessTurnover', 'categorie_specifiche'): 'frameSbsCategories',
@@ -914,7 +916,6 @@ jobs:
           final_available_missing_expected = {
               ('incomeVsInflation', 'numeratore_denominatore'),
               ('forestCoverIndex', 'dettaglio_territoriale'),
-              ('voterTurnout', 'benchmark_toscana_italia'),
               ('erpArrears', 'dettaglio_territoriale'),
               ('municipalSurface', 'serie_storica'),
           }
