@@ -102,14 +102,15 @@ def parse(raw: bytes) -> dict[str, Any]:
         if not any(cells):
             continue
         seen.append(cells)
-        rip, reg_code, reg, prov = (cells + ["", "", "", ""])[:4]
-        if reg == "Toscana" and prov in ("", "Toscana", "Totale", "Totale Toscana"):
+        rip, reg_code, reg, prov = [c.casefold() for c in (cells + ["", "", "", ""])[:4]]
+        # La Tavola 1.2 scrive i totali in maiuscolo («TOTALE», «ITALIA»): confronto senza maiuscole.
+        if reg == "toscana" and prov in ("", "toscana", "totale", "totale toscana"):
             scopes.setdefault("tuscany", []).append(by_year(row, columns2))
-        elif "Italia" in (rip, reg) and prov in ("", "Italia", "Totale"):
+        elif "italia" in (rip, reg, prov) and {rip, reg, prov} <= {"", "italia", "totale", "totale italia"}:
             scopes.setdefault("italy", []).append(by_year(row, columns2))
     for scope in ("tuscany", "italy"):
         if len(scopes.get(scope, [])) != 1:
-            tail = [c for c in seen if "Toscana" in c or "Italia" in c or not c[3]]
+            tail = [c for c in seen if any(k in " ".join(c).casefold() for k in ("toscana", "italia", "totale")) or not c[3]]
             raise SocialSpendingError(f"riga {scope} non univoca ({len(scopes.get(scope, []))}); righe candidate: {tail[:40]}")
     return {"years": sorted({y for _, y in columns}), "towns": towns, "tuscany": scopes["tuscany"][0], "italy": scopes["italy"][0]}
 
