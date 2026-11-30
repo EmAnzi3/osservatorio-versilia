@@ -16,6 +16,8 @@ vendita, distributori; art. 2.1) e la domanda è del legale rappresentante del r
 citati solo come territori (Toscana diffusa, Comuni privi di edicole, contributo per Comune servito). Risolto con una
 `publicationExclusions` motivata in `data/opportunity-audit-fixes-v1.json` (`auto-e96594a8380cd0eb`,
 `outside_municipal_call`); il controllo di completezza regionale resta attivo.
+
+Stesso giorno, decisione di Ema: escluso anche «Progetti semplici 2026» di cooperazione internazionale (`auto-0dbae3db5fc49b02`): capofila solo enti del Terzo settore, Comuni solo partner, contributo massimo 10.000 euro, progetti chiusi entro il 31/12/2026.
 ## Chiusura definitiva di storici e confronti: lotto 5 (2/3), PNRR e RUNTS (29 novembre 2026)
 
 - PNRR (decisione di Ema: fotografia del 19/11 con confronto Toscana, Italia non disponibile): `scripts/pnrr_toscana_benchmark.py --source <CSV>` scrive `pnrr-toscana-2026-11-19.json` (101 record normalizzati dei sette Comuni, stesso formato) e `pnrr-toscana-benchmark-2026-11-19.json` (qualityGate). Il CSV regionale risponde anche dal container (98 MB, 45.762 righe). Comuni toscani dalle localizzazioni del CSV (nome più frequente per codice: una riga di Vicopisano porta il codice di Calci); 273/273 con progetti come soggetti attuatori. Toscana 351,84 €/residente (1.287.468.718,50 € / 3.659.222 residenti al 1/1/2026), 80,81% conclusi (2.960/3.663); Versilia 231,41 € e 80,20% (81/101). Il confronto si applica in build (`materialize_closure_benchmarks.py`) e controlla che il metodo pubblicato citi la stessa fotografia.
