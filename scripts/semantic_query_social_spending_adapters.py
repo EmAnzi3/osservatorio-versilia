@@ -30,6 +30,33 @@ NOTES = ['social_municipal_arithmetic_means_not_consolidated_versilia',
          'social_native_denominators_unavailable_no_pooling_or_reverse_derived_counts']
 
 
+# Lotto 5 (3/3): serie 2014–2022 per area e confronto Toscana/Italia pubblicati in build da
+# `social_spending_history.py` (Tavola Istat 10a). Chiedi li riconosce ma non li interroga ancora:
+# serie e scarti restano rifiutati (codici storici *_not_published / *_not_available) finché non sono rivisti qui.
+AREA_HISTORY = 'data/source-snapshots/istat-spesa-sociale-aree-serie.json'
+AREA_BENCHMARK = 'data/source-snapshots/istat-spesa-sociale-aree-benchmark-2022.json'
+
+
+def area_benchmark_ok(bench):
+    if bench is None: return True
+    parts = bench.get('parts') or {}
+    return (bench.get('year') == '2022' and bench.get('sourceSnapshot') == AREA_BENCHMARK and bench.get('part') == AREAS[0]
+            and all(len(parts.get(s) or []) == 7 and all(finite(v) for v in parts[s]) for s in ('tuscany', 'italy'))
+            and bench.get('tuscany') == parts['tuscany'][0] and bench.get('italy') == parts['italy'][0])
+
+
+def area_series_ok(row, shares):
+    series, components = row.get('series'), row.get('componentSeries')
+    if series is None and components is None: return True
+    if not isinstance(components, dict) or sorted(components) != [f'part-{i}' for i in range(7)]: return False
+    for i in range(7):
+        c = components[f'part-{i}']
+        if (c.get('years', [None])[-1] != 2022 or len(c['years']) != len(c.get('values', []))
+                or not all(finite(v) for v in c['values']) or not math.isclose(c['values'][-1], shares[i], rel_tol=0, abs_tol=1e-9)):
+            return False
+    return series == components['part-0']
+
+
 def frozen(engine, path):
     value, ref = engine.file(path)
     if ref.get('path') != path or (ref.get('sha256'), fingerprint(value)) != HASHES[path]:
@@ -72,7 +99,7 @@ def context(metric, key, dim):
         definition = 'nominal municipal social expenditure per average resident, including early-childhood educational services'
     else:
         if (meta.get('compositeType') != 'distribution' or meta.get('summaryUnit') != 'eurPerResident'
-                or meta.get('summaryLabel') != 'Spesa sociale per abitante' or meta.get('benchmark') is not None):
+                or meta.get('summaryLabel') != 'Spesa sociale per abitante' or not area_benchmark_ok(meta.get('benchmark'))):
             raise ValueError('social_area_definition_changed')
         definition = 'municipal social expenditure share: '+AREAS[area(dim)]
     return dict(unit=UNITS[key], population='municipal social expenditure by Istat user-area perimeter, including early childhood',
@@ -103,7 +130,7 @@ def validated(engine, key):
         else:
             shares = native[COMPOSITION]
             expected = [dict(label=l, selectorLabel=s, value=v, unit='percent') for l,s,v in zip(AREAS, SELECTORS, shares)]
-            if (row.get('parts') != expected or row.get('series') is not None
+            if (row.get('parts') != expected or not area_series_ok(row, shares)
                     or any(not finite(p.get('value')) for p in row.get('parts', []))):
                 raise ValueError('social_public_area_parts_changed')
             if not math.isclose(math.fsum(shares), 100, abs_tol=1e-9):
