@@ -9,6 +9,8 @@
   const esc = v => String(v ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
   const familyOrder = ['politiche_camera','europee','regionali_toscana','referendum'];
   let data;
+  let bench = {};
+  const benchOf = e => bench[e.id] || null;
   const state = { family:'referendum', event:null, town:'Camaiore', municipalTown:'Camaiore' };
 
   const latestEvent = family => data.families[family].events.at(-1);
@@ -26,7 +28,7 @@
     const rows = [...e.municipalities].sort((a,b)=>b.turnout-a.turnout);
     const reference = Math.max(0,Math.min(100,e.versilia.turnout));
     return `<div class="comparison-bars turnout-comparison" data-viz="lollipop">
-      <div class="comparison-legend"><span><i class="comparison-legend-dot" aria-hidden="true"></i>Comune</span><span><i class="comparison-legend-reference" aria-hidden="true"></i>Versilia · ${pct(e.versilia.turnout)}</span></div>
+      <div class="comparison-legend"><span><i class="comparison-legend-dot" aria-hidden="true"></i>Comune</span><span><i class="comparison-legend-reference" aria-hidden="true"></i>Versilia · ${pct(e.versilia.turnout)}</span>${benchOf(e) ? `<span class="turnout-benchmark-legend">Toscana · ${pct(benchOf(e).tuscany.turnout)}${benchOf(e).italy ? ` · Italia · ${pct(benchOf(e).italy.turnout)}` : ''}</span>` : ''}</div>
       ${rows.map(r => {
         const value = Math.max(0,Math.min(100,r.turnout));
         return `<div class="bar-row comparison-row" aria-label="${esc(r.name)}: ${pct(r.turnout)}; Versilia: ${pct(e.versilia.turnout)}"><span class="bar-town">${esc(r.name)}</span><span class="bar-track"><span class="comparison-axis-line" aria-hidden="true"></span><span class="comparison-reference" style="left:${reference}%" aria-hidden="true"></span><span class="comparison-stem" style="left:0%;width:${value}%" aria-hidden="true"></span><span class="comparison-dot" style="left:${value}%" aria-hidden="true"></span><span class="bar-hover-label">${esc(r.name)} · ${pct(r.turnout)}</span></span><strong>${pct(r.turnout)}</strong></div>`;
@@ -34,6 +36,14 @@
       <div class="comparison-axis"><span>0%</span><span>scala con origine a zero</span><span>100%</span></div>
       <p class="comparison-note">I Comuni sono ordinati per affluenza per facilitare il confronto. L’ordine non esprime merito o qualità.</p>
     </div>`;
+  }
+
+  function benchmarkRows(e){
+    const b = benchOf(e);
+    if (!b) return '';
+    const diff = v => { const d = e.versilia.turnout - v; return `${d>=0?'+':'−'}${new Intl.NumberFormat('it-IT',{minimumFractionDigits:1,maximumFractionDigits:1}).format(Math.abs(d))} punti`; };
+    return `<div><dt>Toscana</dt><dd>${pct(b.tuscany.turnout)} <small>Versilia ${diff(b.tuscany.turnout)}</small></dd></div>`
+      + (b.italy ? `<div><dt>Italia</dt><dd>${pct(b.italy.turnout)} <small>Versilia ${diff(b.italy.turnout)}</small></dd></div>` : `<div><dt>Italia</dt><dd>Non pertinente <small>elezione regionale</small></dd></div>`);
   }
 
   function sexMarkup(e){
@@ -46,7 +56,7 @@
     const e = currentEvent();
     return `<section class="indicator-current page-width" aria-labelledby="turnout-current-title"><div class="section-heading"><div><span class="overline">Confronto territoriale</span><h2 id="turnout-current-title">Affluenza alla consultazione selezionata</h2></div><p>Ogni confronto usa la stessa consultazione, data, turno e universo elettorale per tutti i sette Comuni.</p></div>
       <div class="data-actions turnout-data-actions"><button type="button" data-turnout-download>Scarica CSV</button><button type="button" data-turnout-print>Stampa / PDF</button></div>
-      <div class="topic-dashboard turnout-dashboard"><aside class="topic-controls">${familyControls()}<div class="indicator-definition"><h2>${esc(data.families[state.family].label)}</h2><p>${esc(data.families[state.family].note)}</p><dl><div><dt>Data / quesito</dt><dd>${esc(eventTitle(e))}</dd></div><div><dt>Affluenza Versilia</dt><dd>${pct(e.versilia.turnout)}</dd></div></dl><small class="aggregate-note">Il dato Versilia considera insieme elettori e votanti dei sette Comuni, evitando una semplice media delle percentuali.</small></div></aside>
+      <div class="topic-dashboard turnout-dashboard"><aside class="topic-controls">${familyControls()}<div class="indicator-definition"><h2>${esc(data.families[state.family].label)}</h2><p>${esc(data.families[state.family].note)}</p><dl><div><dt>Data / quesito</dt><dd>${esc(eventTitle(e))}</dd></div><div><dt>Affluenza Versilia</dt><dd>${pct(e.versilia.turnout)}</dd></div>${benchmarkRows(e)}</dl><small class="aggregate-note">Il dato Versilia considera insieme elettori e votanti dei sette Comuni, evitando una semplice media delle percentuali.${benchOf(e) ? ' Toscana e Italia sono calcolati allo stesso modo su tutti i Comuni del territorio (Italia senza il voto all’estero).' : ''}</small></div></aside>
       <div class="topic-bars"><div class="turnout-event-question"><strong>${esc(eventTitle(e))}</strong>${esc(eventQuestion(e))}</div>${comparisonMarkup(e)}${sexMarkup(e)}</div></div></section>`;
   }
 
@@ -178,7 +188,7 @@
 
   function methodSection(){
     if (!methodRoot) return;
-    methodRoot.innerHTML = `<section class="indicator-method page-width" aria-labelledby="turnout-method-title"><div class="section-heading"><div><span class="overline">Come leggere i dati</span><h2 id="turnout-method-title">Confronti e limiti</h2></div><p>Politiche, Europee, Regionali e Referendum sono confrontati solo all’interno della stessa consultazione. Le Comunali restano separate per Comune.</p></div><details class="method-disclosure"><summary><span>Informazioni utili</span><small>Disponibilità e confronti</small></summary><div class="method-disclosure-body"><p>Il dettaglio uomini/donne compare soltanto quando è disponibile nelle fonti ufficiali. Per alcune consultazioni referendarie storiche è disponibile soltanto il dato provinciale, mostrato in una sezione separata.</p></div></details><div class="turnout-method-source-links"><a class="source-pill" href="../../../stato-dati/">Stato dei dati</a><a class="source-pill" href="https://elezionistorico.interno.gov.it/eligendo/opendata.php" target="_blank" rel="noreferrer">Ministero dell’Interno ↗</a></div></section>`;
+    methodRoot.innerHTML = `<section class="indicator-method page-width" aria-labelledby="turnout-method-title"><div class="section-heading"><div><span class="overline">Come leggere i dati</span><h2 id="turnout-method-title">Confronti e limiti</h2></div><p>Politiche, Europee, Regionali e Referendum sono confrontati solo all’interno della stessa consultazione. Le Comunali restano separate per Comune.</p></div><details class="method-disclosure"><summary><span>Informazioni utili</span><small>Disponibilità e confronti</small></summary><div class="method-disclosure-body"><p>Toscana e Italia: elettori e votanti di tutti i Comuni del territorio negli open data Eligendo della stessa consultazione, con la stessa regola dei sette Comuni (che riproduce l’archivio Comune per Comune). L’Italia esclude il voto all’estero; per le Europee 2024 non comprende gli studenti fuori sede, che votavano in sezioni speciali. Le Regionali hanno solo il confronto con la Toscana, le Comunali nessun confronto.</p><p>Il dettaglio uomini/donne compare soltanto quando è disponibile nelle fonti ufficiali. Per alcune consultazioni referendarie storiche è disponibile soltanto il dato provinciale, mostrato in una sezione separata.</p></div></details><div class="turnout-method-source-links"><a class="source-pill" href="../../../stato-dati/">Stato dei dati</a><a class="source-pill" href="https://elezionistorico.interno.gov.it/eligendo/opendata.php" target="_blank" rel="noreferrer">Ministero dell’Interno ↗</a></div></section>`;
   }
 
   function render(){
@@ -198,6 +208,8 @@
     const title = eventTitle(e);
     [...e.municipalities].sort((a,b)=>a.name.localeCompare(b.name,'it')).forEach(r => lines.push([label,title,r.name,r.electors ?? '',r.voters ?? '',r.turnout ?? '','Ministero dell’Interno · Eligendo']));
     lines.push([label,title,'Versilia (7 Comuni)',e.versilia?.electors ?? '',e.versilia?.voters ?? '',e.versilia?.turnout ?? '','Elaborazione Osservatorio Versilia su dati Eligendo']);
+    const b = benchOf(e);
+    if (b) [['Toscana',b.tuscany],['Italia (senza Estero)',b.italy]].filter(([,v])=>v).forEach(([name,v]) => lines.push([label,title,name,v.electors,v.voters,v.turnout,'Elaborazione Osservatorio Versilia su open data Eligendo']));
     const csv = '\ufeff' + lines.map(line => line.map(cell => `"${String(cell ?? '').replaceAll('"','""')}"`).join(';')).join('\r\n');
     const blob = new Blob([csv], { type:'text/csv;charset=utf-8' });
     const a = document.createElement('a');
@@ -226,5 +238,15 @@
     return JSON.parse(await new Response(stream).text());
   }
 
-  loadArchive().then(payload=>{data=payload;state.event=latestEvent(state.family).id;render();}).catch(error=>{console.error(error);root.innerHTML='<div class="page-width"><div class="app-error"><strong>Impossibile caricare l’archivio affluenza.</strong></div></div>';});
+  async function loadBenchmark(){
+    try{
+      const response=await fetch('../../../data/source-snapshots/eligendo-affluenza-benchmark.json');
+      if(!response.ok) return {};
+      const payload=await response.json();
+      if(payload?.qualityGate?.status!=='PASS') return {};
+      return Object.fromEntries((payload.events||[]).map(e=>[e.id,e]));
+    }catch(error){console.error(error);return {};}
+  }
+
+  Promise.all([loadArchive(),loadBenchmark()]).then(([payload,benchmarks])=>{data=payload;bench=benchmarks;state.event=latestEvent(state.family).id;render();}).catch(error=>{console.error(error);root.innerHTML='<div class="page-width"><div class="app-error"><strong>Impossibile caricare l’archivio affluenza.</strong></div></div>';});
 })();

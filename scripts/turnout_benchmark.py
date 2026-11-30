@@ -54,6 +54,10 @@ VERSILIA = {
 # Circoscrizioni della Camera fino al 1992: le tre circoscrizioni toscane coprono esattamente la regione.
 TUSCAN_CIRCS_1948_1992 = {"FIRENZE-PISTOIA", "PISA-LIVORNO-LUCCA-MASSA E CARRARA", "PISA-LIVORNO-LUCCA-MASSA CARRARA", "SIENA-AREZZO-GROSSETO"}
 TUSCAN_PROVINCES = {"MASSA-CARRARA", "MASSA CARRARA", "MASSA E CARRARA", "LUCCA", "PISTOIA", "FIRENZE", "PRATO", "LIVORNO", "PISA", "AREZZO", "SIENA", "GROSSETO"}
+# Confronto dell'indicatore del catalogo (ultima consultazione sovracomunale), applicato in build.
+METRICS = ("voterTurnout",)
+BENCHMARK = "data/source-snapshots/eligendo-affluenza-benchmark.json"
+LATEST_EVENT = "referendum-20260322-q1"
 REFERENDUM_1985_HEADER = ["REGIONE", "PROVINCIA", "COMUNE", "NUM_REFERENDUM", "QUESITO", "ELETTORI", "ELETTORI_MASCHI", "VOTANTI", "VOTANTI_MASCHI", "NUMVOTISI", "NUMVOTINO", "SCHEDE_BIANCHE"]
 
 
@@ -260,6 +264,24 @@ def event_benchmark(kind: str, event: dict, zf: zipfile.ZipFile) -> dict:
         "unitsWithoutElectors": skipped,
     }
     return record
+
+
+def apply_benchmark(key: str, metric: dict, snapshot: dict, path: str) -> None:
+    """Toscana/Italia dell'ultima consultazione sovracomunale, la stessa dei valori comunali pubblicati."""
+    event = next((e for e in snapshot["events"] if e["id"] == LATEST_EVENT), None)
+    if event is None or event["italy"] is None:
+        raise TurnoutBenchmarkError(f"consultazione {LATEST_EVENT} assente dal confronto")
+    if str(metric["meta"]["year"]) != event["date"][:4] or "22–23 marzo 2026" not in metric["aggregate"]["label"]:
+        raise TurnoutBenchmarkError("indicatore non riferito alla consultazione del confronto")
+    pct = lambda v: f"{v:.1f}".replace(".", ",")
+    metric["meta"]["benchmark"] = {
+        "year": event["date"][:4], "tuscany": event["tuscany"]["turnout"], "italy": event["italy"]["turnout"],
+        "source": "Ministero dell'Interno — DAIT / Eligendo, open data", "url": snapshot["sources"]["referendum-20260322"]["url"],
+        "sourceSnapshot": path,
+        "note": (f"Referendum costituzionale del 22–23 marzo 2026: Toscana {pct(event['tuscany']['turnout'])}%, Italia "
+                 f"{pct(event['italy']['turnout'])}% (votanti / elettori di tutti i Comuni del territorio; Italia senza il voto "
+                 "all'estero). Stessa regola dei sette Comuni."),
+    }
 
 
 def zip_name(kind: str, date: str) -> str:
