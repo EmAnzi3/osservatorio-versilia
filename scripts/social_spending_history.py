@@ -106,7 +106,7 @@ def parse(raw: bytes) -> dict[str, Any]:
         # La Tavola 1.2 scrive i totali in maiuscolo («TOTALE», «ITALIA»): confronto senza maiuscole.
         if reg == "toscana" and prov in ("", "toscana", "totale", "totale toscana"):
             scopes.setdefault("tuscany", []).append(by_year(row, columns2))
-        elif "italia" in (rip, reg, prov) and {rip, reg, prov} <= {"", "italia", "totale", "totale italia"}:
+        elif {rip, reg, prov} & {"italia", "totale italia"} and {rip, reg, prov} <= {"", "italia", "totale", "totale italia"}:
             scopes.setdefault("italy", []).append(by_year(row, columns2))
     for scope in ("tuscany", "italy"):
         if len(scopes.get(scope, [])) != 1:
