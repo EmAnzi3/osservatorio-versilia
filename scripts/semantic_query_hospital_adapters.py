@@ -8,8 +8,8 @@ HASHES = {_pin('hospital#1'),
 NOTES = ['hospital_local_presence_not_accessibility_or_care_quality',
          'hospital_sites_and_bed_rates_are_distinct_measures',
          'hospital_public_catalog_replay_not_original_ministerial_records',
-         'hospital_2025_public_reference_exact_stock_date_not_frozen',
-         'hospital_bed_rate_native_components_and_denominator_date_not_frozen',
+         'hospital_2023_last_ministerial_beds_file',
+         'hospital_bed_rate_residents_20240101_components_not_pooled',
          'hospital_zero_local_presence_not_absence_of_health_services',
          'hospital_numerical_rank_not_policy_priority']
 
@@ -38,7 +38,7 @@ def context(metric, key, dim):
                 population='hospital beds physically localized in municipality / resident population' if normalized else 'hospital facilities physically localized in municipality',
                 definition='published hospital beds per 10000 residents' if normalized else 'published count of localized hospital facilities',
                 method='published catalog value; native bed and population components not separately frozen' if normalized else 'published catalog integer count; original ministerial facility records not replayed',
-                frequency='annual_snapshot', periodBasis='2025 public reference; exact stock date and bed-rate denominator date not separately frozen',
+                frequency='annual_snapshot', periodBasis='2023 ministerial beds file (last available); bed rate per residents at 1 January 2024',
                 nativeComponentsAvailable=False, adapter='hospital/'+dim+'/v1')
 
 
@@ -48,7 +48,7 @@ def observation(engine, key, index, dim, period, historical):
     towns = engine._catalog['towns']
     if len(towns) != 7 or {t['code']:t['name'] for t in towns} != TOWNS:
         raise ValueError('hospital_municipal_identity_changed')
-    if period != '2025': raise ValueError('hospital_period_not_frozen')
+    if period != '2023': raise ValueError('hospital_period_not_frozen')
     row = metric['rows'][index]
     field = 'normalized/value' if dim == 'view:normalized' else 'value'
     value = row['normalized']['value'] if dim == 'view:normalized' else row['value']

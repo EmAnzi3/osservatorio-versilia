@@ -203,7 +203,10 @@ def validate_semantic_model_contract(
             assert str(benchmark.get("url") or "").startswith(("https://", "http://")), f"URL benchmark non valido: {metric_id}"
             value_fields = spec.get("valueFields") or []
             assert all(benchmark.get(field) is None or _finite(benchmark[field]) for field in value_fields), f"Valore benchmark non finito: {metric_id}"
-            assert any(_finite(benchmark.get(field)) for field in value_fields), (
+            # Confronto pubblicato solo sulla lettura normalizzata (assoluti nulli): valori in `normalized`.
+            normalized = benchmark.get("normalized") if isinstance(benchmark.get("normalized"), dict) else {}
+            assert all(normalized.get(field) is None or _finite(normalized[field]) for field in value_fields), f"Valore benchmark normalizzato non finito: {metric_id}"
+            assert any(_finite(benchmark.get(field)) for field in value_fields) or any(_finite(normalized.get(field)) for field in value_fields), (
                 f"Benchmark senza valori numerici: {metric_id}"
             )
             counts["benchmarkMetrics"] += 1

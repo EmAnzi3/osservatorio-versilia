@@ -358,6 +358,9 @@ class Regression:
         if not passed:
             candidate = self.output_dir / f"actual--{name}.png"
             candidate.write_bytes(image)
+            # Firma calcolata dal Chromium della CI, stampata nel log: serve a riallineare una baseline dopo una
+            # modifica approvata anche quando l'artifact non è scaricabile. Non cambia l'esito del controllo.
+            print("Firma attuale " + name + ": " + json.dumps(actual, sort_keys=True), flush=True)
             self.failures.append(
                 f"{name}: aHash={comparison['aHashHammingRatio']:.2%}, "
                 f"dHash={comparison['dHashHammingRatio']:.2%}, "

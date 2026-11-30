@@ -1,0 +1,4158 @@
+{
+  "schemaVersion": 1,
+  "version": "istat-posas-eta-serie-2019-2026-v1",
+  "retrieved": "2026-11-29",
+  "publisher": "Istat — popolazione residente per età e sesso al 1° gennaio (POSAS)",
+  "sourceUrl": "https://demo.istat.it/",
+  "rule": "Residenti per singola età del file comunale POSAS sommati nelle otto fasce pubblicate; quota sul totale; Età=999 solo controllo.",
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "bands": [
+    "0-14",
+    "15-19",
+    "20-34",
+    "35-49",
+    "50-64",
+    "65-79",
+    "80-84",
+    "85+"
+  ],
+  "files": {
+    "2019": {
+      "url": "https://demo.istat.it/data/posas/POSAS_2019_it_Comuni.zip",
+      "sha256": "26596594e189c5f9ac77d18f8fb0eba44f86adff667ad87e18ec030ed4e8b5d8",
+      "bytes": 8533757,
+      "title": "Popolazione residente per età, sesso e stato civile al 1° gennaio 2019",
+      "municipalities": {
+        "tuscany": 274,
+        "italy": 7954
+      }
+    },
+    "2020": {
+      "url": "https://demo.istat.it/data/posas/POSAS_2020_it_Comuni.zip",
+      "sha256": "12fbcbff9caadc8435f7554421639a79bb853da0bfa77f7ad3c8c847c90330e5",
+      "bytes": 8508839,
+      "title": "Popolazione residente per età, sesso e stato civile al 1° gennaio 2020",
+      "municipalities": {
+        "tuscany": 273,
+        "italy": 7914
+      }
+    },
+    "2021": {
+      "url": "https://demo.istat.it/data/posas/POSAS_2021_it_Comuni.zip",
+      "sha256": "c0f9fe4c8cf25bb0b3bfee6e31947f0238f2256642a3dab262250c4a9f9111cf",
+      "bytes": 8484828,
+      "title": "Popolazione residente per età, sesso e stato civile al 1° gennaio 2021",
+      "municipalities": {
+        "tuscany": 273,
+        "italy": 7903
+      }
+    },
+    "2022": {
+      "url": "https://demo.istat.it/data/posas/POSAS_2022_it_Comuni.zip",
+      "sha256": "f170818902a1e653b920f4b8874e81f6ff72b0eebd80dae6e6ec9dd9c8805207",
+      "bytes": 8494380,
+      "title": "Popolazione residente per età, sesso e stato civile al 1° gennaio 2022",
+      "municipalities": {
+        "tuscany": 273,
+        "italy": 7904
+      }
+    },
+    "2023": {
+      "url": "https://demo.istat.it/data/posas/POSAS_2023_it_Comuni.zip",
+      "sha256": "b688e6e3147b1d0912e08aae6be10ad9a25efc05cd49377c7885096b117a4f69",
+      "bytes": 8508089,
+      "title": "Popolazione residente per età, sesso e stato civile al 1° gennaio 2023",
+      "municipalities": {
+        "tuscany": 273,
+        "italy": 7901
+      }
+    },
+    "2024": {
+      "url": "https://demo.istat.it/data/posas/POSAS_2024_it_Comuni.zip",
+      "sha256": "67ee1f4c9b8ad8db57f671e75d0e78c5fccd7e447c97e22835c4f03ada28a6b0",
+      "bytes": 8517397,
+      "title": "Popolazione residente per età, sesso e stato civile al 1° gennaio 2024",
+      "municipalities": {
+        "tuscany": 273,
+        "italy": 7900
+      }
+    },
+    "2025": {
+      "url": "https://demo.istat.it/data/posas/POSAS_2025_it_Comuni.zip",
+      "sha256": "5f549156a3057ca7d4be6dc49cf0e861807ec66e15fda1f9a41fc5aa7271b700",
+      "bytes": 8522158,
+      "title": "Popolazione residente per età, sesso e stato civile al 1° gennaio 2025",
+      "municipalities": {
+        "tuscany": 273,
+        "italy": 7896
+      }
+    },
+    "2026": {
+      "url": "https://demo.istat.it/data/posas/POSAS_2026_it_Comuni.zip",
+      "sha256": "910639e5f7b1bb8256637eee824655ba76fb8459670c9559fea1ac0922667eac",
+      "bytes": 4579670,
+      "title": "Popolazione residente per età e sesso al 1° gennaio 2026 (stima)",
+      "municipalities": {
+        "tuscany": 273,
+        "italy": 7896
+      }
+    }
+  },
+  "counts": {
+    "046005": {
+      "2019": [
+        3589,
+        1338,
+        4520,
+        6691,
+        7558,
+        5421,
+        1308,
+        1245
+      ],
+      "2020": [
+        3523,
+        1332,
+        4453,
+        6505,
+        7656,
+        5429,
+        1371,
+        1274
+      ],
+      "2021": [
+        3542,
+        1358,
+        4393,
+        6427,
+        7875,
+        5443,
+        1404,
+        1319
+      ],
+      "2022": [
+        3434,
+        1391,
+        4388,
+        6294,
+        8093,
+        5460,
+        1407,
+        1354
+      ],
+      "2023": [
+        3350,
+        1428,
+        4366,
+        6158,
+        8270,
+        5568,
+        1407,
+        1367
+      ],
+      "2024": [
+        3248,
+        1446,
+        4366,
+        5970,
+        8354,
+        5678,
+        1361,
+        1441
+      ],
+      "2025": [
+        3129,
+        1477,
+        4398,
+        5796,
+        8416,
+        5790,
+        1314,
+        1512
+      ],
+      "2026": [
+        3066,
+        1468,
+        4451,
+        5621,
+        8353,
+        5979,
+        1269,
+        1556
+      ]
+    },
+    "046013": {
+      "2019": [
+        682,
+        270,
+        841,
+        1237,
+        1862,
+        1482,
+        387,
+        395
+      ],
+      "2020": [
+        652,
+        260,
+        853,
+        1173,
+        1888,
+        1469,
+        404,
+        412
+      ],
+      "2021": [
+        637,
+        261,
+        845,
+        1259,
+        1944,
+        1450,
+        423,
+        398
+      ],
+      "2022": [
+        622,
+        241,
+        837,
+        1107,
+        1856,
+        1438,
+        424,
+        418
+      ],
+      "2023": [
+        606,
+        241,
+        839,
+        1059,
+        1852,
+        1445,
+        418,
+        419
+      ],
+      "2024": [
+        584,
+        257,
+        812,
+        1005,
+        1838,
+        1458,
+        406,
+        417
+      ],
+      "2025": [
+        558,
+        279,
+        798,
+        970,
+        1776,
+        1474,
+        366,
+        445
+      ],
+      "2026": [
+        539,
+        277,
+        803,
+        929,
+        1715,
+        1469,
+        341,
+        477
+      ]
+    },
+    "046018": {
+      "2019": [
+        2720,
+        953,
+        3026,
+        4767,
+        5197,
+        3522,
+        839,
+        672
+      ],
+      "2020": [
+        2643,
+        985,
+        2980,
+        4639,
+        5297,
+        3526,
+        849,
+        696
+      ],
+      "2021": [
+        2628,
+        1045,
+        2993,
+        4568,
+        5460,
+        3652,
+        866,
+        739
+      ],
+      "2022": [
+        2566,
+        1025,
+        2951,
+        4368,
+        5645,
+        3657,
+        862,
+        749
+      ],
+      "2023": [
+        2489,
+        1029,
+        3028,
+        4216,
+        5735,
+        3706,
+        827,
+        792
+      ],
+      "2024": [
+        2388,
+        1073,
+        3062,
+        4104,
+        5832,
+        3762,
+        819,
+        825
+      ],
+      "2025": [
+        2306,
+        1063,
+        3073,
+        3970,
+        5871,
+        3820,
+        838,
+        865
+      ],
+      "2026": [
+        2213,
+        1045,
+        3122,
+        3877,
+        5834,
+        3967,
+        832,
+        892
+      ]
+    },
+    "046024": {
+      "2019": [
+        2477,
+        903,
+        2973,
+        4679,
+        5735,
+        4298,
+        1020,
+        988
+      ],
+      "2020": [
+        2400,
+        957,
+        2929,
+        4555,
+        5783,
+        4302,
+        1074,
+        997
+      ],
+      "2021": [
+        2370,
+        1007,
+        2903,
+        4428,
+        5893,
+        4343,
+        1141,
+        1036
+      ],
+      "2022": [
+        2314,
+        1020,
+        2905,
+        4273,
+        5952,
+        4436,
+        1120,
+        1046
+      ],
+      "2023": [
+        2236,
+        1006,
+        2899,
+        4157,
+        5976,
+        4506,
+        1100,
+        1053
+      ],
+      "2024": [
+        2164,
+        1022,
+        2870,
+        4013,
+        5999,
+        4599,
+        1033,
+        1088
+      ],
+      "2025": [
+        2115,
+        975,
+        2947,
+        3836,
+        6042,
+        4674,
+        1028,
+        1126
+      ],
+      "2026": [
+        2062,
+        955,
+        3039,
+        3698,
+        6005,
+        4772,
+        956,
+        1191
+      ]
+    },
+    "046028": {
+      "2019": [
+        1393,
+        517,
+        1778,
+        2599,
+        3213,
+        2264,
+        517,
+        564
+      ],
+      "2020": [
+        1348,
+        520,
+        1757,
+        2513,
+        3219,
+        2296,
+        548,
+        573
+      ],
+      "2021": [
+        1315,
+        524,
+        1677,
+        2428,
+        3193,
+        2272,
+        559,
+        588
+      ],
+      "2022": [
+        1260,
+        516,
+        1641,
+        2332,
+        3253,
+        2288,
+        567,
+        584
+      ],
+      "2023": [
+        1242,
+        518,
+        1660,
+        2258,
+        3210,
+        2365,
+        560,
+        582
+      ],
+      "2024": [
+        1206,
+        527,
+        1660,
+        2237,
+        3241,
+        2423,
+        535,
+        606
+      ],
+      "2025": [
+        1198,
+        499,
+        1653,
+        2198,
+        3236,
+        2453,
+        530,
+        614
+      ],
+      "2026": [
+        1182,
+        501,
+        1625,
+        2160,
+        3202,
+        2490,
+        517,
+        607
+      ]
+    },
+    "046030": {
+      "2019": [
+        285,
+        115,
+        425,
+        612,
+        720,
+        553,
+        121,
+        140
+      ],
+      "2020": [
+        277,
+        108,
+        436,
+        591,
+        725,
+        560,
+        123,
+        138
+      ],
+      "2021": [
+        263,
+        111,
+        412,
+        551,
+        737,
+        555,
+        130,
+        139
+      ],
+      "2022": [
+        265,
+        107,
+        386,
+        563,
+        744,
+        541,
+        150,
+        134
+      ],
+      "2023": [
+        267,
+        102,
+        380,
+        549,
+        755,
+        544,
+        143,
+        137
+      ],
+      "2024": [
+        268,
+        112,
+        389,
+        528,
+        772,
+        560,
+        128,
+        146
+      ],
+      "2025": [
+        240,
+        119,
+        388,
+        538,
+        773,
+        558,
+        128,
+        148
+      ],
+      "2026": [
+        227,
+        110,
+        354,
+        522,
+        744,
+        570,
+        109,
+        147
+      ]
+    },
+    "046033": {
+      "2019": [
+        6935,
+        2542,
+        8541,
+        12585,
+        14066,
+        10909,
+        2487,
+        2537
+      ],
+      "2020": [
+        6865,
+        2551,
+        8512,
+        12217,
+        14299,
+        10954,
+        2540,
+        2574
+      ],
+      "2021": [
+        6892,
+        2607,
+        8639,
+        12168,
+        14624,
+        11038,
+        2649,
+        2634
+      ],
+      "2022": [
+        6731,
+        2645,
+        8631,
+        11768,
+        14860,
+        11020,
+        2766,
+        2624
+      ],
+      "2023": [
+        6534,
+        2701,
+        8687,
+        11383,
+        15139,
+        11034,
+        2786,
+        2626
+      ],
+      "2024": [
+        6341,
+        2732,
+        8595,
+        11123,
+        15343,
+        11151,
+        2717,
+        2753
+      ],
+      "2025": [
+        6193,
+        2724,
+        8617,
+        10753,
+        15465,
+        11344,
+        2711,
+        2811
+      ],
+      "2026": [
+        6056,
+        2734,
+        8675,
+        10611,
+        15414,
+        11578,
+        2667,
+        2945
+      ]
+    }
+  },
+  "residents": {
+    "tuscany": {
+      "2019": 3701343,
+      "2020": 3692555,
+      "2021": 3692865,
+      "2022": 3663191,
+      "2023": 3661981,
+      "2024": 3660530,
+      "2025": 3657716,
+      "2026": 3659222
+    },
+    "italy": {
+      "2019": 59816673,
+      "2020": 59641488,
+      "2021": 59236213,
+      "2022": 59030133,
+      "2023": 58997201,
+      "2024": 58971230,
+      "2025": 58943464,
+      "2026": 58942828
+    }
+  },
+  "provinces": {
+    "2019": {
+      "001": {
+        "total": 2238663,
+        "municipalities": 316
+      },
+      "002": {
+        "total": 170493,
+        "municipalities": 83
+      },
+      "003": {
+        "total": 365773,
+        "municipalities": 88
+      },
+      "004": {
+        "total": 587213,
+        "municipalities": 250
+      },
+      "005": {
+        "total": 213504,
+        "municipalities": 118
+      },
+      "006": {
+        "total": 420300,
+        "municipalities": 188
+      },
+      "007": {
+        "total": 125653,
+        "municipalities": 74
+      },
+      "008": {
+        "total": 209982,
+        "municipalities": 66
+      },
+      "009": {
+        "total": 273732,
+        "municipalities": 69
+      },
+      "010": {
+        "total": 831172,
+        "municipalities": 67
+      },
+      "011": {
+        "total": 218094,
+        "municipalities": 32
+      },
+      "012": {
+        "total": 885085,
+        "municipalities": 139
+      },
+      "013": {
+        "total": 597807,
+        "municipalities": 149
+      },
+      "014": {
+        "total": 180680,
+        "municipalities": 77
+      },
+      "015": {
+        "total": 3250077,
+        "municipalities": 134
+      },
+      "016": {
+        "total": 1107159,
+        "municipalities": 243
+      },
+      "017": {
+        "total": 1254419,
+        "municipalities": 205
+      },
+      "018": {
+        "total": 541717,
+        "municipalities": 188
+      },
+      "019": {
+        "total": 356150,
+        "municipalities": 115
+      },
+      "020": {
+        "total": 407851,
+        "municipalities": 66
+      },
+      "021": {
+        "total": 530313,
+        "municipalities": 116
+      },
+      "022": {
+        "total": 543721,
+        "municipalities": 176
+      },
+      "023": {
+        "total": 922857,
+        "municipalities": 98
+      },
+      "024": {
+        "total": 856939,
+        "municipalities": 119
+      },
+      "025": {
+        "total": 202269,
+        "municipalities": 63
+      },
+      "026": {
+        "total": 884173,
+        "municipalities": 95
+      },
+      "027": {
+        "total": 851057,
+        "municipalities": 44
+      },
+      "028": {
+        "total": 933867,
+        "municipalities": 102
+      },
+      "029": {
+        "total": 233428,
+        "municipalities": 50
+      },
+      "030": {
+        "total": 529230,
+        "municipalities": 134
+      },
+      "031": {
+        "total": 138143,
+        "municipalities": 25
+      },
+      "032": {
+        "total": 232405,
+        "municipalities": 6
+      },
+      "033": {
+        "total": 286265,
+        "municipalities": 46
+      },
+      "034": {
+        "total": 452505,
+        "municipalities": 45
+      },
+      "035": {
+        "total": 529932,
+        "municipalities": 42
+      },
+      "036": {
+        "total": 706757,
+        "municipalities": 47
+      },
+      "037": {
+        "total": 1017551,
+        "municipalities": 55
+      },
+      "038": {
+        "total": 345538,
+        "municipalities": 23
+      },
+      "039": {
+        "total": 388913,
+        "municipalities": 18
+      },
+      "040": {
+        "total": 395438,
+        "municipalities": 30
+      },
+      "041": {
+        "total": 358143,
+        "municipalities": 54
+      },
+      "042": {
+        "total": 469166,
+        "municipalities": 47
+      },
+      "043": {
+        "total": 313022,
+        "municipalities": 55
+      },
+      "044": {
+        "total": 207309,
+        "municipalities": 33
+      },
+      "045": {
+        "total": 192835,
+        "municipalities": 17
+      },
+      "046": {
+        "total": 383477,
+        "municipalities": 33
+      },
+      "047": {
+        "total": 291413,
+        "municipalities": 20
+      },
+      "048": {
+        "total": 998976,
+        "municipalities": 42
+      },
+      "049": {
+        "total": 332887,
+        "municipalities": 19
+      },
+      "050": {
+        "total": 418300,
+        "municipalities": 37
+      },
+      "051": {
+        "total": 340349,
+        "municipalities": 36
+      },
+      "052": {
+        "total": 266033,
+        "municipalities": 35
+      },
+      "053": {
+        "total": 220539,
+        "municipalities": 28
+      },
+      "054": {
+        "total": 648829,
+        "municipalities": 59
+      },
+      "055": {
+        "total": 224915,
+        "municipalities": 33
+      },
+      "056": {
+        "total": 311761,
+        "municipalities": 60
+      },
+      "057": {
+        "total": 153534,
+        "municipalities": 73
+      },
+      "058": {
+        "total": 4263542,
+        "municipalities": 121
+      },
+      "059": {
+        "total": 563271,
+        "municipalities": 33
+      },
+      "060": {
+        "total": 480968,
+        "municipalities": 91
+      },
+      "061": {
+        "total": 915549,
+        "municipalities": 104
+      },
+      "062": {
+        "total": 275384,
+        "municipalities": 78
+      },
+      "063": {
+        "total": 3048194,
+        "municipalities": 92
+      },
+      "064": {
+        "total": 414109,
+        "municipalities": 118
+      },
+      "065": {
+        "total": 1087055,
+        "municipalities": 158
+      },
+      "066": {
+        "total": 297313,
+        "municipalities": 108
+      },
+      "067": {
+        "total": 305291,
+        "municipalities": 47
+      },
+      "068": {
+        "total": 317366,
+        "municipalities": 46
+      },
+      "069": {
+        "total": 380675,
+        "municipalities": 104
+      },
+      "070": {
+        "total": 219763,
+        "municipalities": 84
+      },
+      "071": {
+        "total": 611518,
+        "municipalities": 61
+      },
+      "072": {
+        "total": 1234997,
+        "municipalities": 41
+      },
+      "073": {
+        "total": 568258,
+        "municipalities": 29
+      },
+      "074": {
+        "total": 387817,
+        "municipalities": 20
+      },
+      "075": {
+        "total": 786408,
+        "municipalities": 97
+      },
+      "076": {
+        "total": 362452,
+        "municipalities": 100
+      },
+      "077": {
+        "total": 196135,
+        "municipalities": 31
+      },
+      "078": {
+        "total": 695605,
+        "municipalities": 150
+      },
+      "079": {
+        "total": 352065,
+        "municipalities": 80
+      },
+      "080": {
+        "total": 536487,
+        "municipalities": 97
+      },
+      "081": {
+        "total": 424039,
+        "municipalities": 24
+      },
+      "082": {
+        "total": 1231602,
+        "municipalities": 82
+      },
+      "083": {
+        "total": 618713,
+        "municipalities": 108
+      },
+      "084": {
+        "total": 428003,
+        "municipalities": 43
+      },
+      "085": {
+        "total": 259586,
+        "municipalities": 22
+      },
+      "086": {
+        "total": 162371,
+        "municipalities": 20
+      },
+      "087": {
+        "total": 1077270,
+        "municipalities": 58
+      },
+      "088": {
+        "total": 315564,
+        "municipalities": 12
+      },
+      "089": {
+        "total": 391400,
+        "municipalities": 21
+      },
+      "090": {
+        "total": 486689,
+        "municipalities": 92
+      },
+      "091": {
+        "total": 207108,
+        "municipalities": 74
+      },
+      "092": {
+        "total": 424105,
+        "municipalities": 17
+      },
+      "093": {
+        "total": 310636,
+        "municipalities": 50
+      },
+      "094": {
+        "total": 84027,
+        "municipalities": 52
+      },
+      "095": {
+        "total": 156623,
+        "municipalities": 87
+      },
+      "096": {
+        "total": 175341,
+        "municipalities": 78
+      },
+      "097": {
+        "total": 335554,
+        "municipalities": 85
+      },
+      "098": {
+        "total": 226949,
+        "municipalities": 60
+      },
+      "099": {
+        "total": 336554,
+        "municipalities": 25
+      },
+      "100": {
+        "total": 256534,
+        "municipalities": 7
+      },
+      "101": {
+        "total": 171486,
+        "municipalities": 27
+      },
+      "102": {
+        "total": 156378,
+        "municipalities": 50
+      },
+      "103": {
+        "total": 157278,
+        "municipalities": 76
+      },
+      "108": {
+        "total": 867385,
+        "municipalities": 55
+      },
+      "109": {
+        "total": 172681,
+        "municipalities": 40
+      },
+      "110": {
+        "total": 386530,
+        "municipalities": 10
+      },
+      "111": {
+        "total": 347732,
+        "municipalities": 107
+      }
+    },
+    "2020": {
+      "001": {
+        "total": 2230946,
+        "municipalities": 312
+      },
+      "002": {
+        "total": 169390,
+        "municipalities": 82
+      },
+      "003": {
+        "total": 364980,
+        "municipalities": 87
+      },
+      "004": {
+        "total": 586113,
+        "municipalities": 247
+      },
+      "005": {
+        "total": 212010,
+        "municipalities": 118
+      },
+      "006": {
+        "total": 417288,
+        "municipalities": 187
+      },
+      "007": {
+        "total": 125034,
+        "municipalities": 74
+      },
+      "008": {
+        "total": 209382,
+        "municipalities": 66
+      },
+      "009": {
+        "total": 271832,
+        "municipalities": 69
+      },
+      "010": {
+        "total": 826194,
+        "municipalities": 67
+      },
+      "011": {
+        "total": 217418,
+        "municipalities": 32
+      },
+      "012": {
+        "total": 884876,
+        "municipalities": 138
+      },
+      "013": {
+        "total": 597642,
+        "municipalities": 148
+      },
+      "014": {
+        "total": 180425,
+        "municipalities": 77
+      },
+      "015": {
+        "total": 3265327,
+        "municipalities": 133
+      },
+      "016": {
+        "total": 1108126,
+        "municipalities": 243
+      },
+      "017": {
+        "total": 1255437,
+        "municipalities": 205
+      },
+      "018": {
+        "total": 540376,
+        "municipalities": 186
+      },
+      "019": {
+        "total": 355908,
+        "municipalities": 113
+      },
+      "020": {
+        "total": 406919,
+        "municipalities": 64
+      },
+      "021": {
+        "total": 532644,
+        "municipalities": 116
+      },
+      "022": {
+        "total": 545425,
+        "municipalities": 175
+      },
+      "023": {
+        "total": 924742,
+        "municipalities": 98
+      },
+      "024": {
+        "total": 855297,
+        "municipalities": 114
+      },
+      "025": {
+        "total": 201309,
+        "municipalities": 61
+      },
+      "026": {
+        "total": 883522,
+        "municipalities": 94
+      },
+      "027": {
+        "total": 848829,
+        "municipalities": 44
+      },
+      "028": {
+        "total": 933700,
+        "municipalities": 102
+      },
+      "029": {
+        "total": 231734,
+        "municipalities": 50
+      },
+      "030": {
+        "total": 526474,
+        "municipalities": 134
+      },
+      "031": {
+        "total": 137795,
+        "municipalities": 25
+      },
+      "032": {
+        "total": 231445,
+        "municipalities": 6
+      },
+      "033": {
+        "total": 286433,
+        "municipalities": 46
+      },
+      "034": {
+        "total": 454873,
+        "municipalities": 44
+      },
+      "035": {
+        "total": 529609,
+        "municipalities": 42
+      },
+      "036": {
+        "total": 707119,
+        "municipalities": 47
+      },
+      "037": {
+        "total": 1021501,
+        "municipalities": 55
+      },
+      "038": {
+        "total": 344510,
+        "municipalities": 21
+      },
+      "039": {
+        "total": 387970,
+        "municipalities": 18
+      },
+      "040": {
+        "total": 395306,
+        "municipalities": 30
+      },
+      "041": {
+        "total": 356497,
+        "municipalities": 53
+      },
+      "042": {
+        "total": 467451,
+        "municipalities": 47
+      },
+      "043": {
+        "total": 310815,
+        "municipalities": 55
+      },
+      "044": {
+        "total": 206172,
+        "municipalities": 33
+      },
+      "045": {
+        "total": 191685,
+        "municipalities": 17
+      },
+      "046": {
+        "total": 382543,
+        "municipalities": 33
+      },
+      "047": {
+        "total": 291697,
+        "municipalities": 20
+      },
+      "048": {
+        "total": 995517,
+        "municipalities": 41
+      },
+      "049": {
+        "total": 331877,
+        "municipalities": 19
+      },
+      "050": {
+        "total": 418122,
+        "municipalities": 37
+      },
+      "051": {
+        "total": 339172,
+        "municipalities": 36
+      },
+      "052": {
+        "total": 265179,
+        "municipalities": 35
+      },
+      "053": {
+        "total": 219690,
+        "municipalities": 28
+      },
+      "054": {
+        "total": 646710,
+        "municipalities": 59
+      },
+      "055": {
+        "total": 223455,
+        "municipalities": 33
+      },
+      "056": {
+        "total": 309795,
+        "municipalities": 60
+      },
+      "057": {
+        "total": 152497,
+        "municipalities": 73
+      },
+      "058": {
+        "total": 4253314,
+        "municipalities": 121
+      },
+      "059": {
+        "total": 562592,
+        "municipalities": 33
+      },
+      "060": {
+        "total": 477502,
+        "municipalities": 91
+      },
+      "061": {
+        "total": 913666,
+        "municipalities": 104
+      },
+      "062": {
+        "total": 272318,
+        "municipalities": 78
+      },
+      "063": {
+        "total": 3034410,
+        "municipalities": 92
+      },
+      "064": {
+        "total": 410369,
+        "municipalities": 118
+      },
+      "065": {
+        "total": 1081380,
+        "municipalities": 158
+      },
+      "066": {
+        "total": 294838,
+        "municipalities": 108
+      },
+      "067": {
+        "total": 303900,
+        "municipalities": 47
+      },
+      "068": {
+        "total": 316363,
+        "municipalities": 46
+      },
+      "069": {
+        "total": 378840,
+        "municipalities": 104
+      },
+      "070": {
+        "total": 217362,
+        "municipalities": 84
+      },
+      "071": {
+        "total": 606904,
+        "municipalities": 61
+      },
+      "072": {
+        "total": 1230205,
+        "municipalities": 41
+      },
+      "073": {
+        "total": 563995,
+        "municipalities": 29
+      },
+      "074": {
+        "total": 385235,
+        "municipalities": 20
+      },
+      "075": {
+        "total": 782165,
+        "municipalities": 96
+      },
+      "076": {
+        "total": 358401,
+        "municipalities": 100
+      },
+      "077": {
+        "total": 194853,
+        "municipalities": 31
+      },
+      "078": {
+        "total": 690503,
+        "municipalities": 150
+      },
+      "079": {
+        "total": 349344,
+        "municipalities": 80
+      },
+      "080": {
+        "total": 530967,
+        "municipalities": 97
+      },
+      "081": {
+        "total": 421256,
+        "municipalities": 24
+      },
+      "082": {
+        "total": 1222988,
+        "municipalities": 82
+      },
+      "083": {
+        "total": 613887,
+        "municipalities": 108
+      },
+      "084": {
+        "total": 423488,
+        "municipalities": 43
+      },
+      "085": {
+        "total": 255931,
+        "municipalities": 22
+      },
+      "086": {
+        "total": 160161,
+        "municipalities": 20
+      },
+      "087": {
+        "total": 1072634,
+        "municipalities": 58
+      },
+      "088": {
+        "total": 315601,
+        "municipalities": 12
+      },
+      "089": {
+        "total": 389344,
+        "municipalities": 21
+      },
+      "090": {
+        "total": 484407,
+        "municipalities": 92
+      },
+      "091": {
+        "total": 205205,
+        "municipalities": 74
+      },
+      "092": {
+        "total": 422840,
+        "municipalities": 17
+      },
+      "093": {
+        "total": 310502,
+        "municipalities": 50
+      },
+      "094": {
+        "total": 83154,
+        "municipalities": 52
+      },
+      "095": {
+        "total": 154974,
+        "municipalities": 87
+      },
+      "096": {
+        "total": 174170,
+        "municipalities": 74
+      },
+      "097": {
+        "total": 334961,
+        "municipalities": 85
+      },
+      "098": {
+        "total": 227412,
+        "municipalities": 60
+      },
+      "099": {
+        "total": 336798,
+        "municipalities": 25
+      },
+      "100": {
+        "total": 257073,
+        "municipalities": 7
+      },
+      "101": {
+        "total": 168581,
+        "municipalities": 27
+      },
+      "102": {
+        "total": 154715,
+        "municipalities": 50
+      },
+      "103": {
+        "total": 156320,
+        "municipalities": 74
+      },
+      "108": {
+        "total": 870193,
+        "municipalities": 55
+      },
+      "109": {
+        "total": 171737,
+        "municipalities": 40
+      },
+      "110": {
+        "total": 384801,
+        "municipalities": 10
+      },
+      "111": {
+        "total": 344195,
+        "municipalities": 107
+      }
+    },
+    "2021": {
+      "001": {
+        "total": 2219206,
+        "municipalities": 312
+      },
+      "002": {
+        "total": 166584,
+        "municipalities": 82
+      },
+      "003": {
+        "total": 362925,
+        "municipalities": 87
+      },
+      "004": {
+        "total": 581798,
+        "municipalities": 247
+      },
+      "005": {
+        "total": 209390,
+        "municipalities": 118
+      },
+      "006": {
+        "total": 409392,
+        "municipalities": 187
+      },
+      "007": {
+        "total": 124089,
+        "municipalities": 74
+      },
+      "008": {
+        "total": 209244,
+        "municipalities": 66
+      },
+      "009": {
+        "total": 269752,
+        "municipalities": 69
+      },
+      "010": {
+        "total": 823612,
+        "municipalities": 67
+      },
+      "011": {
+        "total": 215887,
+        "municipalities": 32
+      },
+      "012": {
+        "total": 880093,
+        "municipalities": 138
+      },
+      "013": {
+        "total": 596456,
+        "municipalities": 148
+      },
+      "014": {
+        "total": 178798,
+        "municipalities": 77
+      },
+      "015": {
+        "total": 3241813,
+        "municipalities": 133
+      },
+      "016": {
+        "total": 1103556,
+        "municipalities": 243
+      },
+      "017": {
+        "total": 1255709,
+        "municipalities": 205
+      },
+      "018": {
+        "total": 535801,
+        "municipalities": 186
+      },
+      "019": {
+        "total": 352242,
+        "municipalities": 113
+      },
+      "020": {
+        "total": 406061,
+        "municipalities": 64
+      },
+      "021": {
+        "total": 534912,
+        "municipalities": 116
+      },
+      "022": {
+        "total": 542166,
+        "municipalities": 166
+      },
+      "023": {
+        "total": 927810,
+        "municipalities": 98
+      },
+      "024": {
+        "total": 854962,
+        "municipalities": 114
+      },
+      "025": {
+        "total": 199704,
+        "municipalities": 61
+      },
+      "026": {
+        "total": 880417,
+        "municipalities": 94
+      },
+      "027": {
+        "total": 843545,
+        "municipalities": 44
+      },
+      "028": {
+        "total": 932629,
+        "municipalities": 102
+      },
+      "029": {
+        "total": 230763,
+        "municipalities": 50
+      },
+      "030": {
+        "total": 521117,
+        "municipalities": 134
+      },
+      "031": {
+        "total": 139070,
+        "municipalities": 25
+      },
+      "032": {
+        "total": 230689,
+        "municipalities": 6
+      },
+      "033": {
+        "total": 283742,
+        "municipalities": 46
+      },
+      "034": {
+        "total": 449628,
+        "municipalities": 44
+      },
+      "035": {
+        "total": 527140,
+        "municipalities": 42
+      },
+      "036": {
+        "total": 703696,
+        "municipalities": 47
+      },
+      "037": {
+        "total": 1015608,
+        "municipalities": 55
+      },
+      "038": {
+        "total": 342061,
+        "municipalities": 21
+      },
+      "039": {
+        "total": 386643,
+        "municipalities": 18
+      },
+      "040": {
+        "total": 392642,
+        "municipalities": 30
+      },
+      "041": {
+        "total": 353272,
+        "municipalities": 52
+      },
+      "042": {
+        "total": 464419,
+        "municipalities": 47
+      },
+      "043": {
+        "total": 307410,
+        "municipalities": 55
+      },
+      "044": {
+        "total": 203425,
+        "municipalities": 33
+      },
+      "045": {
+        "total": 189836,
+        "municipalities": 17
+      },
+      "046": {
+        "total": 383957,
+        "municipalities": 33
+      },
+      "047": {
+        "total": 290245,
+        "municipalities": 20
+      },
+      "048": {
+        "total": 998431,
+        "municipalities": 41
+      },
+      "049": {
+        "total": 328996,
+        "municipalities": 19
+      },
+      "050": {
+        "total": 417983,
+        "municipalities": 37
+      },
+      "051": {
+        "total": 336501,
+        "municipalities": 36
+      },
+      "052": {
+        "total": 263801,
+        "municipalities": 35
+      },
+      "053": {
+        "total": 217846,
+        "municipalities": 28
+      },
+      "054": {
+        "total": 645506,
+        "municipalities": 59
+      },
+      "055": {
+        "total": 219946,
+        "municipalities": 33
+      },
+      "056": {
+        "total": 308830,
+        "municipalities": 60
+      },
+      "057": {
+        "total": 151335,
+        "municipalities": 73
+      },
+      "058": {
+        "total": 4231451,
+        "municipalities": 121
+      },
+      "059": {
+        "total": 566224,
+        "municipalities": 33
+      },
+      "060": {
+        "total": 472559,
+        "municipalities": 91
+      },
+      "061": {
+        "total": 901903,
+        "municipalities": 104
+      },
+      "062": {
+        "total": 266716,
+        "municipalities": 78
+      },
+      "063": {
+        "total": 2986745,
+        "municipalities": 92
+      },
+      "064": {
+        "total": 402929,
+        "municipalities": 118
+      },
+      "065": {
+        "total": 1065967,
+        "municipalities": 158
+      },
+      "066": {
+        "total": 290811,
+        "municipalities": 108
+      },
+      "067": {
+        "total": 301104,
+        "municipalities": 47
+      },
+      "068": {
+        "total": 313882,
+        "municipalities": 46
+      },
+      "069": {
+        "total": 375215,
+        "municipalities": 104
+      },
+      "070": {
+        "total": 212879,
+        "municipalities": 84
+      },
+      "071": {
+        "total": 602394,
+        "municipalities": 61
+      },
+      "072": {
+        "total": 1230158,
+        "municipalities": 41
+      },
+      "073": {
+        "total": 561958,
+        "municipalities": 29
+      },
+      "074": {
+        "total": 381946,
+        "municipalities": 20
+      },
+      "075": {
+        "total": 776230,
+        "municipalities": 96
+      },
+      "076": {
+        "total": 352490,
+        "municipalities": 100
+      },
+      "077": {
+        "total": 192640,
+        "municipalities": 31
+      },
+      "078": {
+        "total": 676119,
+        "municipalities": 150
+      },
+      "079": {
+        "total": 344439,
+        "municipalities": 80
+      },
+      "080": {
+        "total": 523791,
+        "municipalities": 97
+      },
+      "081": {
+        "total": 418277,
+        "municipalities": 24
+      },
+      "082": {
+        "total": 1208819,
+        "municipalities": 82
+      },
+      "083": {
+        "total": 603980,
+        "municipalities": 108
+      },
+      "084": {
+        "total": 416181,
+        "municipalities": 43
+      },
+      "085": {
+        "total": 253688,
+        "municipalities": 22
+      },
+      "086": {
+        "total": 157690,
+        "municipalities": 20
+      },
+      "087": {
+        "total": 1074089,
+        "municipalities": 58
+      },
+      "088": {
+        "total": 314910,
+        "municipalities": 12
+      },
+      "089": {
+        "total": 386071,
+        "municipalities": 21
+      },
+      "090": {
+        "total": 476357,
+        "municipalities": 92
+      },
+      "091": {
+        "total": 201517,
+        "municipalities": 74
+      },
+      "092": {
+        "total": 421488,
+        "municipalities": 17
+      },
+      "093": {
+        "total": 310634,
+        "municipalities": 50
+      },
+      "094": {
+        "total": 81415,
+        "municipalities": 52
+      },
+      "095": {
+        "total": 152418,
+        "municipalities": 87
+      },
+      "096": {
+        "total": 170724,
+        "municipalities": 74
+      },
+      "097": {
+        "total": 333569,
+        "municipalities": 84
+      },
+      "098": {
+        "total": 227343,
+        "municipalities": 60
+      },
+      "099": {
+        "total": 337777,
+        "municipalities": 25
+      },
+      "100": {
+        "total": 265269,
+        "municipalities": 7
+      },
+      "101": {
+        "total": 164059,
+        "municipalities": 27
+      },
+      "102": {
+        "total": 152193,
+        "municipalities": 50
+      },
+      "103": {
+        "total": 154926,
+        "municipalities": 74
+      },
+      "108": {
+        "total": 870113,
+        "municipalities": 55
+      },
+      "109": {
+        "total": 169710,
+        "municipalities": 40
+      },
+      "110": {
+        "total": 381091,
+        "municipalities": 10
+      },
+      "111": {
+        "total": 338264,
+        "municipalities": 107
+      }
+    },
+    "2022": {
+      "001": {
+        "total": 2208370,
+        "municipalities": 312
+      },
+      "002": {
+        "total": 166083,
+        "municipalities": 82
+      },
+      "003": {
+        "total": 361916,
+        "municipalities": 87
+      },
+      "004": {
+        "total": 580155,
+        "municipalities": 247
+      },
+      "005": {
+        "total": 208286,
+        "municipalities": 118
+      },
+      "006": {
+        "total": 407264,
+        "municipalities": 187
+      },
+      "007": {
+        "total": 123360,
+        "municipalities": 74
+      },
+      "008": {
+        "total": 208670,
+        "municipalities": 66
+      },
+      "009": {
+        "total": 268038,
+        "municipalities": 69
+      },
+      "010": {
+        "total": 817402,
+        "municipalities": 67
+      },
+      "011": {
+        "total": 215117,
+        "municipalities": 32
+      },
+      "012": {
+        "total": 877668,
+        "municipalities": 138
+      },
+      "013": {
+        "total": 594941,
+        "municipalities": 148
+      },
+      "014": {
+        "total": 178784,
+        "municipalities": 77
+      },
+      "015": {
+        "total": 3214630,
+        "municipalities": 133
+      },
+      "016": {
+        "total": 1102997,
+        "municipalities": 243
+      },
+      "017": {
+        "total": 1253157,
+        "municipalities": 205
+      },
+      "018": {
+        "total": 534506,
+        "municipalities": 186
+      },
+      "019": {
+        "total": 351654,
+        "municipalities": 113
+      },
+      "020": {
+        "total": 404476,
+        "municipalities": 64
+      },
+      "021": {
+        "total": 532616,
+        "municipalities": 116
+      },
+      "022": {
+        "total": 540958,
+        "municipalities": 166
+      },
+      "023": {
+        "total": 924024,
+        "municipalities": 98
+      },
+      "024": {
+        "total": 852139,
+        "municipalities": 114
+      },
+      "025": {
+        "total": 198676,
+        "municipalities": 61
+      },
+      "026": {
+        "total": 877890,
+        "municipalities": 94
+      },
+      "027": {
+        "total": 836916,
+        "municipalities": 44
+      },
+      "028": {
+        "total": 929198,
+        "municipalities": 102
+      },
+      "029": {
+        "total": 228902,
+        "municipalities": 50
+      },
+      "030": {
+        "total": 518442,
+        "municipalities": 134
+      },
+      "031": {
+        "total": 137899,
+        "municipalities": 25
+      },
+      "032": {
+        "total": 228833,
+        "municipalities": 6
+      },
+      "033": {
+        "total": 283435,
+        "municipalities": 46
+      },
+      "034": {
+        "total": 448916,
+        "municipalities": 44
+      },
+      "035": {
+        "total": 525586,
+        "municipalities": 42
+      },
+      "036": {
+        "total": 701751,
+        "municipalities": 47
+      },
+      "037": {
+        "total": 1010812,
+        "municipalities": 55
+      },
+      "038": {
+        "total": 339573,
+        "municipalities": 21
+      },
+      "039": {
+        "total": 385631,
+        "municipalities": 18
+      },
+      "040": {
+        "total": 391293,
+        "municipalities": 30
+      },
+      "041": {
+        "total": 349818,
+        "municipalities": 50
+      },
+      "042": {
+        "total": 461687,
+        "municipalities": 47
+      },
+      "043": {
+        "total": 304986,
+        "municipalities": 55
+      },
+      "044": {
+        "total": 202365,
+        "municipalities": 33
+      },
+      "045": {
+        "total": 188483,
+        "municipalities": 17
+      },
+      "046": {
+        "total": 382464,
+        "municipalities": 33
+      },
+      "047": {
+        "total": 289414,
+        "municipalities": 20
+      },
+      "048": {
+        "total": 987260,
+        "municipalities": 41
+      },
+      "049": {
+        "total": 327262,
+        "municipalities": 19
+      },
+      "050": {
+        "total": 417041,
+        "municipalities": 37
+      },
+      "051": {
+        "total": 334926,
+        "municipalities": 36
+      },
+      "052": {
+        "total": 261209,
+        "municipalities": 35
+      },
+      "053": {
+        "total": 217009,
+        "municipalities": 28
+      },
+      "054": {
+        "total": 640482,
+        "municipalities": 59
+      },
+      "055": {
+        "total": 218330,
+        "municipalities": 33
+      },
+      "056": {
+        "total": 308737,
+        "municipalities": 60
+      },
+      "057": {
+        "total": 151143,
+        "municipalities": 73
+      },
+      "058": {
+        "total": 4216874,
+        "municipalities": 121
+      },
+      "059": {
+        "total": 567439,
+        "municipalities": 33
+      },
+      "060": {
+        "total": 470689,
+        "municipalities": 91
+      },
+      "061": {
+        "total": 905045,
+        "municipalities": 104
+      },
+      "062": {
+        "total": 265055,
+        "municipalities": 78
+      },
+      "063": {
+        "total": 2988376,
+        "municipalities": 92
+      },
+      "064": {
+        "total": 401451,
+        "municipalities": 118
+      },
+      "065": {
+        "total": 1064493,
+        "municipalities": 158
+      },
+      "066": {
+        "total": 288956,
+        "municipalities": 108
+      },
+      "067": {
+        "total": 299646,
+        "municipalities": 47
+      },
+      "068": {
+        "total": 313631,
+        "municipalities": 46
+      },
+      "069": {
+        "total": 373717,
+        "municipalities": 104
+      },
+      "070": {
+        "total": 211586,
+        "municipalities": 84
+      },
+      "071": {
+        "total": 599028,
+        "municipalities": 61
+      },
+      "072": {
+        "total": 1226784,
+        "municipalities": 41
+      },
+      "073": {
+        "total": 559892,
+        "municipalities": 29
+      },
+      "074": {
+        "total": 381273,
+        "municipalities": 20
+      },
+      "075": {
+        "total": 775348,
+        "municipalities": 96
+      },
+      "076": {
+        "total": 349616,
+        "municipalities": 100
+      },
+      "077": {
+        "total": 191552,
+        "municipalities": 31
+      },
+      "078": {
+        "total": 674543,
+        "municipalities": 150
+      },
+      "079": {
+        "total": 343673,
+        "municipalities": 80
+      },
+      "080": {
+        "total": 522127,
+        "municipalities": 97
+      },
+      "081": {
+        "total": 417220,
+        "municipalities": 25
+      },
+      "082": {
+        "total": 1208991,
+        "municipalities": 82
+      },
+      "083": {
+        "total": 603229,
+        "municipalities": 108
+      },
+      "084": {
+        "total": 415887,
+        "municipalities": 43
+      },
+      "085": {
+        "total": 251715,
+        "municipalities": 22
+      },
+      "086": {
+        "total": 156730,
+        "municipalities": 20
+      },
+      "087": {
+        "total": 1077515,
+        "municipalities": 58
+      },
+      "088": {
+        "total": 316142,
+        "municipalities": 12
+      },
+      "089": {
+        "total": 385900,
+        "municipalities": 21
+      },
+      "090": {
+        "total": 476516,
+        "municipalities": 92
+      },
+      "091": {
+        "total": 200376,
+        "municipalities": 74
+      },
+      "092": {
+        "total": 421688,
+        "municipalities": 17
+      },
+      "093": {
+        "total": 309473,
+        "municipalities": 50
+      },
+      "094": {
+        "total": 80564,
+        "municipalities": 52
+      },
+      "095": {
+        "total": 151655,
+        "municipalities": 87
+      },
+      "096": {
+        "total": 170027,
+        "municipalities": 74
+      },
+      "097": {
+        "total": 332457,
+        "municipalities": 84
+      },
+      "098": {
+        "total": 227327,
+        "municipalities": 60
+      },
+      "099": {
+        "total": 338369,
+        "municipalities": 27
+      },
+      "100": {
+        "total": 258123,
+        "municipalities": 7
+      },
+      "101": {
+        "total": 163553,
+        "municipalities": 27
+      },
+      "102": {
+        "total": 151558,
+        "municipalities": 50
+      },
+      "103": {
+        "total": 154249,
+        "municipalities": 74
+      },
+      "108": {
+        "total": 870407,
+        "municipalities": 55
+      },
+      "109": {
+        "total": 168294,
+        "municipalities": 40
+      },
+      "110": {
+        "total": 380616,
+        "municipalities": 10
+      },
+      "111": {
+        "total": 337178,
+        "municipalities": 107
+      }
+    },
+    "2023": {
+      "001": {
+        "total": 2204632,
+        "municipalities": 312
+      },
+      "002": {
+        "total": 165892,
+        "municipalities": 82
+      },
+      "003": {
+        "total": 362502,
+        "municipalities": 87
+      },
+      "004": {
+        "total": 580736,
+        "municipalities": 247
+      },
+      "005": {
+        "total": 207951,
+        "municipalities": 117
+      },
+      "006": {
+        "total": 406494,
+        "municipalities": 187
+      },
+      "007": {
+        "total": 123130,
+        "municipalities": 74
+      },
+      "008": {
+        "total": 208792,
+        "municipalities": 66
+      },
+      "009": {
+        "total": 267366,
+        "municipalities": 69
+      },
+      "010": {
+        "total": 816606,
+        "municipalities": 67
+      },
+      "011": {
+        "total": 214872,
+        "municipalities": 32
+      },
+      "012": {
+        "total": 879731,
+        "municipalities": 136
+      },
+      "013": {
+        "total": 597117,
+        "municipalities": 148
+      },
+      "014": {
+        "total": 178795,
+        "municipalities": 77
+      },
+      "015": {
+        "total": 3228006,
+        "municipalities": 133
+      },
+      "016": {
+        "total": 1106303,
+        "municipalities": 243
+      },
+      "017": {
+        "total": 1257326,
+        "municipalities": 205
+      },
+      "018": {
+        "total": 536406,
+        "municipalities": 186
+      },
+      "019": {
+        "total": 352189,
+        "municipalities": 113
+      },
+      "020": {
+        "total": 406119,
+        "municipalities": 64
+      },
+      "021": {
+        "total": 534147,
+        "municipalities": 116
+      },
+      "022": {
+        "total": 542996,
+        "municipalities": 166
+      },
+      "023": {
+        "total": 925656,
+        "municipalities": 98
+      },
+      "024": {
+        "total": 852779,
+        "municipalities": 114
+      },
+      "025": {
+        "total": 198105,
+        "municipalities": 61
+      },
+      "026": {
+        "total": 878828,
+        "municipalities": 94
+      },
+      "027": {
+        "total": 835895,
+        "municipalities": 44
+      },
+      "028": {
+        "total": 930349,
+        "municipalities": 102
+      },
+      "029": {
+        "total": 227941,
+        "municipalities": 50
+      },
+      "030": {
+        "total": 517376,
+        "municipalities": 134
+      },
+      "031": {
+        "total": 138034,
+        "municipalities": 25
+      },
+      "032": {
+        "total": 228705,
+        "municipalities": 6
+      },
+      "033": {
+        "total": 284220,
+        "municipalities": 46
+      },
+      "034": {
+        "total": 451688,
+        "municipalities": 44
+      },
+      "035": {
+        "total": 526990,
+        "municipalities": 42
+      },
+      "036": {
+        "total": 704332,
+        "municipalities": 47
+      },
+      "037": {
+        "total": 1014124,
+        "municipalities": 55
+      },
+      "038": {
+        "total": 339287,
+        "municipalities": 21
+      },
+      "039": {
+        "total": 386355,
+        "municipalities": 18
+      },
+      "040": {
+        "total": 391648,
+        "municipalities": 30
+      },
+      "041": {
+        "total": 349529,
+        "municipalities": 50
+      },
+      "042": {
+        "total": 461655,
+        "municipalities": 47
+      },
+      "043": {
+        "total": 303828,
+        "municipalities": 55
+      },
+      "044": {
+        "total": 201462,
+        "municipalities": 33
+      },
+      "045": {
+        "total": 187583,
+        "municipalities": 17
+      },
+      "046": {
+        "total": 382184,
+        "municipalities": 33
+      },
+      "047": {
+        "total": 289759,
+        "municipalities": 20
+      },
+      "048": {
+        "total": 988194,
+        "municipalities": 41
+      },
+      "049": {
+        "total": 326605,
+        "municipalities": 19
+      },
+      "050": {
+        "total": 417170,
+        "municipalities": 37
+      },
+      "051": {
+        "total": 334052,
+        "municipalities": 36
+      },
+      "052": {
+        "total": 260557,
+        "municipalities": 35
+      },
+      "053": {
+        "total": 216633,
+        "municipalities": 28
+      },
+      "054": {
+        "total": 639224,
+        "municipalities": 59
+      },
+      "055": {
+        "total": 217183,
+        "municipalities": 33
+      },
+      "056": {
+        "total": 308158,
+        "municipalities": 60
+      },
+      "057": {
+        "total": 150457,
+        "municipalities": 73
+      },
+      "058": {
+        "total": 4227059,
+        "municipalities": 121
+      },
+      "059": {
+        "total": 566996,
+        "municipalities": 33
+      },
+      "060": {
+        "total": 467866,
+        "municipalities": 91
+      },
+      "061": {
+        "total": 906074,
+        "municipalities": 104
+      },
+      "062": {
+        "total": 263125,
+        "municipalities": 78
+      },
+      "063": {
+        "total": 2980338,
+        "municipalities": 92
+      },
+      "064": {
+        "total": 398932,
+        "municipalities": 118
+      },
+      "065": {
+        "total": 1061067,
+        "municipalities": 158
+      },
+      "066": {
+        "total": 287806,
+        "municipalities": 108
+      },
+      "067": {
+        "total": 299071,
+        "municipalities": 47
+      },
+      "068": {
+        "total": 313110,
+        "municipalities": 46
+      },
+      "069": {
+        "total": 372640,
+        "municipalities": 104
+      },
+      "070": {
+        "total": 210724,
+        "municipalities": 84
+      },
+      "071": {
+        "total": 595682,
+        "municipalities": 61
+      },
+      "072": {
+        "total": 1225048,
+        "municipalities": 41
+      },
+      "073": {
+        "total": 556692,
+        "municipalities": 29
+      },
+      "074": {
+        "total": 379522,
+        "municipalities": 20
+      },
+      "075": {
+        "total": 771230,
+        "municipalities": 96
+      },
+      "076": {
+        "total": 346475,
+        "municipalities": 100
+      },
+      "077": {
+        "total": 191102,
+        "municipalities": 31
+      },
+      "078": {
+        "total": 672432,
+        "municipalities": 150
+      },
+      "079": {
+        "total": 342021,
+        "municipalities": 80
+      },
+      "080": {
+        "total": 518699,
+        "municipalities": 97
+      },
+      "081": {
+        "total": 415006,
+        "municipalities": 25
+      },
+      "082": {
+        "total": 1204189,
+        "municipalities": 82
+      },
+      "083": {
+        "total": 600180,
+        "municipalities": 108
+      },
+      "084": {
+        "total": 413177,
+        "municipalities": 43
+      },
+      "085": {
+        "total": 249431,
+        "municipalities": 22
+      },
+      "086": {
+        "total": 154940,
+        "municipalities": 20
+      },
+      "087": {
+        "total": 1074434,
+        "municipalities": 58
+      },
+      "088": {
+        "total": 317793,
+        "municipalities": 12
+      },
+      "089": {
+        "total": 384866,
+        "municipalities": 21
+      },
+      "090": {
+        "total": 474739,
+        "municipalities": 92
+      },
+      "091": {
+        "total": 198520,
+        "municipalities": 74
+      },
+      "092": {
+        "total": 420364,
+        "municipalities": 17
+      },
+      "093": {
+        "total": 310133,
+        "municipalities": 50
+      },
+      "094": {
+        "total": 79912,
+        "municipalities": 52
+      },
+      "095": {
+        "total": 150325,
+        "municipalities": 87
+      },
+      "096": {
+        "total": 169106,
+        "municipalities": 74
+      },
+      "097": {
+        "total": 332775,
+        "municipalities": 84
+      },
+      "098": {
+        "total": 228136,
+        "municipalities": 60
+      },
+      "099": {
+        "total": 338934,
+        "municipalities": 27
+      },
+      "100": {
+        "total": 259244,
+        "municipalities": 7
+      },
+      "101": {
+        "total": 162749,
+        "municipalities": 27
+      },
+      "102": {
+        "total": 150709,
+        "municipalities": 50
+      },
+      "103": {
+        "total": 154038,
+        "municipalities": 74
+      },
+      "108": {
+        "total": 873606,
+        "municipalities": 55
+      },
+      "109": {
+        "total": 167824,
+        "municipalities": 40
+      },
+      "110": {
+        "total": 379509,
+        "municipalities": 10
+      },
+      "111": {
+        "total": 334198,
+        "municipalities": 107
+      }
+    },
+    "2024": {
+      "001": {
+        "total": 2204837,
+        "municipalities": 312
+      },
+      "002": {
+        "total": 165704,
+        "municipalities": 82
+      },
+      "003": {
+        "total": 363482,
+        "municipalities": 87
+      },
+      "004": {
+        "total": 581631,
+        "municipalities": 247
+      },
+      "005": {
+        "total": 207239,
+        "municipalities": 117
+      },
+      "006": {
+        "total": 406385,
+        "municipalities": 187
+      },
+      "007": {
+        "total": 122877,
+        "municipalities": 74
+      },
+      "008": {
+        "total": 208800,
+        "municipalities": 66
+      },
+      "009": {
+        "total": 267621,
+        "municipalities": 69
+      },
+      "010": {
+        "total": 817628,
+        "municipalities": 67
+      },
+      "011": {
+        "total": 215091,
+        "municipalities": 32
+      },
+      "012": {
+        "total": 880257,
+        "municipalities": 136
+      },
+      "013": {
+        "total": 597949,
+        "municipalities": 148
+      },
+      "014": {
+        "total": 178873,
+        "municipalities": 77
+      },
+      "015": {
+        "total": 3245459,
+        "municipalities": 133
+      },
+      "016": {
+        "total": 1110427,
+        "municipalities": 243
+      },
+      "017": {
+        "total": 1260955,
+        "municipalities": 205
+      },
+      "018": {
+        "total": 538632,
+        "municipalities": 185
+      },
+      "019": {
+        "total": 352965,
+        "municipalities": 113
+      },
+      "020": {
+        "total": 407002,
+        "municipalities": 64
+      },
+      "021": {
+        "total": 537533,
+        "municipalities": 116
+      },
+      "022": {
+        "total": 545169,
+        "municipalities": 166
+      },
+      "023": {
+        "total": 926970,
+        "municipalities": 98
+      },
+      "024": {
+        "total": 853610,
+        "municipalities": 114
+      },
+      "025": {
+        "total": 197788,
+        "municipalities": 61
+      },
+      "026": {
+        "total": 879388,
+        "municipalities": 94
+      },
+      "027": {
+        "total": 835405,
+        "municipalities": 44
+      },
+      "028": {
+        "total": 931607,
+        "municipalities": 102
+      },
+      "029": {
+        "total": 227448,
+        "municipalities": 50
+      },
+      "030": {
+        "total": 517143,
+        "municipalities": 134
+      },
+      "031": {
+        "total": 138314,
+        "municipalities": 25
+      },
+      "032": {
+        "total": 228396,
+        "municipalities": 6
+      },
+      "033": {
+        "total": 285389,
+        "municipalities": 46
+      },
+      "034": {
+        "total": 454149,
+        "municipalities": 44
+      },
+      "035": {
+        "total": 528877,
+        "municipalities": 42
+      },
+      "036": {
+        "total": 706445,
+        "municipalities": 47
+      },
+      "037": {
+        "total": 1017536,
+        "municipalities": 55
+      },
+      "038": {
+        "total": 339664,
+        "municipalities": 21
+      },
+      "039": {
+        "total": 387229,
+        "municipalities": 18
+      },
+      "040": {
+        "total": 392812,
+        "municipalities": 30
+      },
+      "041": {
+        "total": 349882,
+        "municipalities": 50
+      },
+      "042": {
+        "total": 461629,
+        "municipalities": 47
+      },
+      "043": {
+        "total": 302993,
+        "municipalities": 55
+      },
+      "044": {
+        "total": 200897,
+        "municipalities": 33
+      },
+      "045": {
+        "total": 186982,
+        "municipalities": 17
+      },
+      "046": {
+        "total": 381826,
+        "municipalities": 33
+      },
+      "047": {
+        "total": 289889,
+        "municipalities": 20
+      },
+      "048": {
+        "total": 988785,
+        "municipalities": 41
+      },
+      "049": {
+        "total": 326315,
+        "municipalities": 19
+      },
+      "050": {
+        "total": 417674,
+        "municipalities": 37
+      },
+      "051": {
+        "total": 333344,
+        "municipalities": 36
+      },
+      "052": {
+        "total": 259992,
+        "municipalities": 35
+      },
+      "053": {
+        "total": 215802,
+        "municipalities": 28
+      },
+      "054": {
+        "total": 637222,
+        "municipalities": 59
+      },
+      "055": {
+        "total": 215846,
+        "municipalities": 33
+      },
+      "056": {
+        "total": 307686,
+        "municipalities": 60
+      },
+      "057": {
+        "total": 149988,
+        "municipalities": 73
+      },
+      "058": {
+        "total": 4225409,
+        "municipalities": 121
+      },
+      "059": {
+        "total": 566873,
+        "municipalities": 33
+      },
+      "060": {
+        "total": 464789,
+        "municipalities": 91
+      },
+      "061": {
+        "total": 906522,
+        "municipalities": 104
+      },
+      "062": {
+        "total": 261419,
+        "municipalities": 78
+      },
+      "063": {
+        "total": 2970974,
+        "municipalities": 92
+      },
+      "064": {
+        "total": 396973,
+        "municipalities": 118
+      },
+      "065": {
+        "total": 1058018,
+        "municipalities": 158
+      },
+      "066": {
+        "total": 286832,
+        "municipalities": 108
+      },
+      "067": {
+        "total": 299274,
+        "municipalities": 47
+      },
+      "068": {
+        "total": 312246,
+        "municipalities": 46
+      },
+      "069": {
+        "total": 371219,
+        "municipalities": 104
+      },
+      "070": {
+        "total": 209988,
+        "municipalities": 84
+      },
+      "071": {
+        "total": 593078,
+        "municipalities": 61
+      },
+      "072": {
+        "total": 1221682,
+        "municipalities": 41
+      },
+      "073": {
+        "total": 553501,
+        "municipalities": 29
+      },
+      "074": {
+        "total": 377240,
+        "municipalities": 20
+      },
+      "075": {
+        "total": 767231,
+        "municipalities": 96
+      },
+      "076": {
+        "total": 343252,
+        "municipalities": 100
+      },
+      "077": {
+        "total": 189981,
+        "municipalities": 31
+      },
+      "078": {
+        "total": 670368,
+        "municipalities": 150
+      },
+      "079": {
+        "total": 340659,
+        "municipalities": 80
+      },
+      "080": {
+        "total": 515153,
+        "municipalities": 97
+      },
+      "081": {
+        "total": 412946,
+        "municipalities": 25
+      },
+      "082": {
+        "total": 1200253,
+        "municipalities": 82
+      },
+      "083": {
+        "total": 598071,
+        "municipalities": 108
+      },
+      "084": {
+        "total": 410508,
+        "municipalities": 43
+      },
+      "085": {
+        "total": 247118,
+        "municipalities": 22
+      },
+      "086": {
+        "total": 153556,
+        "municipalities": 20
+      },
+      "087": {
+        "total": 1071813,
+        "municipalities": 58
+      },
+      "088": {
+        "total": 319236,
+        "municipalities": 12
+      },
+      "089": {
+        "total": 383858,
+        "municipalities": 21
+      },
+      "090": {
+        "total": 473493,
+        "municipalities": 92
+      },
+      "091": {
+        "total": 197090,
+        "municipalities": 74
+      },
+      "092": {
+        "total": 418962,
+        "municipalities": 17
+      },
+      "093": {
+        "total": 310763,
+        "municipalities": 50
+      },
+      "094": {
+        "total": 79236,
+        "municipalities": 52
+      },
+      "095": {
+        "total": 149091,
+        "municipalities": 87
+      },
+      "096": {
+        "total": 168583,
+        "municipalities": 74
+      },
+      "097": {
+        "total": 333270,
+        "municipalities": 84
+      },
+      "098": {
+        "total": 229473,
+        "municipalities": 60
+      },
+      "099": {
+        "total": 339837,
+        "municipalities": 27
+      },
+      "100": {
+        "total": 259921,
+        "municipalities": 7
+      },
+      "101": {
+        "total": 161902,
+        "municipalities": 27
+      },
+      "102": {
+        "total": 150486,
+        "municipalities": 50
+      },
+      "103": {
+        "total": 153762,
+        "municipalities": 74
+      },
+      "108": {
+        "total": 876792,
+        "municipalities": 55
+      },
+      "109": {
+        "total": 167345,
+        "municipalities": 40
+      },
+      "110": {
+        "total": 377929,
+        "municipalities": 10
+      },
+      "111": {
+        "total": 331817,
+        "municipalities": 107
+      }
+    },
+    "2025": {
+      "001": {
+        "total": 2204276,
+        "municipalities": 312
+      },
+      "002": {
+        "total": 165910,
+        "municipalities": 82
+      },
+      "003": {
+        "total": 364140,
+        "municipalities": 87
+      },
+      "004": {
+        "total": 581526,
+        "municipalities": 247
+      },
+      "005": {
+        "total": 207203,
+        "municipalities": 117
+      },
+      "006": {
+        "total": 407202,
+        "municipalities": 187
+      },
+      "007": {
+        "total": 122532,
+        "municipalities": 74
+      },
+      "008": {
+        "total": 209348,
+        "municipalities": 66
+      },
+      "009": {
+        "total": 267064,
+        "municipalities": 69
+      },
+      "010": {
+        "total": 818812,
+        "municipalities": 67
+      },
+      "011": {
+        "total": 214919,
+        "municipalities": 32
+      },
+      "012": {
+        "total": 882592,
+        "municipalities": 136
+      },
+      "013": {
+        "total": 598191,
+        "municipalities": 147
+      },
+      "014": {
+        "total": 179100,
+        "municipalities": 77
+      },
+      "015": {
+        "total": 3246455,
+        "municipalities": 133
+      },
+      "016": {
+        "total": 1114780,
+        "municipalities": 243
+      },
+      "017": {
+        "total": 1265884,
+        "municipalities": 205
+      },
+      "018": {
+        "total": 541949,
+        "municipalities": 185
+      },
+      "019": {
+        "total": 353923,
+        "municipalities": 113
+      },
+      "020": {
+        "total": 407744,
+        "municipalities": 64
+      },
+      "021": {
+        "total": 539679,
+        "municipalities": 116
+      },
+      "022": {
+        "total": 546573,
+        "municipalities": 166
+      },
+      "023": {
+        "total": 928622,
+        "municipalities": 98
+      },
+      "024": {
+        "total": 854163,
+        "municipalities": 113
+      },
+      "025": {
+        "total": 197708,
+        "municipalities": 60
+      },
+      "026": {
+        "total": 879255,
+        "municipalities": 94
+      },
+      "027": {
+        "total": 834306,
+        "municipalities": 44
+      },
+      "028": {
+        "total": 932284,
+        "municipalities": 101
+      },
+      "029": {
+        "total": 227134,
+        "municipalities": 50
+      },
+      "030": {
+        "total": 516323,
+        "municipalities": 134
+      },
+      "031": {
+        "total": 138427,
+        "municipalities": 25
+      },
+      "032": {
+        "total": 227792,
+        "municipalities": 6
+      },
+      "033": {
+        "total": 286452,
+        "municipalities": 46
+      },
+      "034": {
+        "total": 455713,
+        "municipalities": 44
+      },
+      "035": {
+        "total": 530740,
+        "municipalities": 42
+      },
+      "036": {
+        "total": 708340,
+        "municipalities": 47
+      },
+      "037": {
+        "total": 1020193,
+        "municipalities": 55
+      },
+      "038": {
+        "total": 339612,
+        "municipalities": 21
+      },
+      "039": {
+        "total": 387205,
+        "municipalities": 18
+      },
+      "040": {
+        "total": 393367,
+        "municipalities": 30
+      },
+      "041": {
+        "total": 349558,
+        "municipalities": 50
+      },
+      "042": {
+        "total": 461503,
+        "municipalities": 47
+      },
+      "043": {
+        "total": 302030,
+        "municipalities": 55
+      },
+      "044": {
+        "total": 200497,
+        "municipalities": 33
+      },
+      "045": {
+        "total": 186783,
+        "municipalities": 17
+      },
+      "046": {
+        "total": 381390,
+        "municipalities": 33
+      },
+      "047": {
+        "total": 289925,
+        "municipalities": 20
+      },
+      "048": {
+        "total": 988068,
+        "municipalities": 41
+      },
+      "049": {
+        "total": 325749,
+        "municipalities": 19
+      },
+      "050": {
+        "total": 418439,
+        "municipalities": 37
+      },
+      "051": {
+        "total": 333240,
+        "municipalities": 36
+      },
+      "052": {
+        "total": 259460,
+        "municipalities": 35
+      },
+      "053": {
+        "total": 215005,
+        "municipalities": 28
+      },
+      "054": {
+        "total": 636188,
+        "municipalities": 59
+      },
+      "055": {
+        "total": 215285,
+        "municipalities": 33
+      },
+      "056": {
+        "total": 307405,
+        "municipalities": 60
+      },
+      "057": {
+        "total": 149766,
+        "municipalities": 73
+      },
+      "058": {
+        "total": 4222648,
+        "municipalities": 121
+      },
+      "059": {
+        "total": 566698,
+        "municipalities": 33
+      },
+      "060": {
+        "total": 462661,
+        "municipalities": 91
+      },
+      "061": {
+        "total": 908451,
+        "municipalities": 104
+      },
+      "062": {
+        "total": 259809,
+        "municipalities": 78
+      },
+      "063": {
+        "total": 2963633,
+        "municipalities": 92
+      },
+      "064": {
+        "total": 395072,
+        "municipalities": 118
+      },
+      "065": {
+        "total": 1055372,
+        "municipalities": 158
+      },
+      "066": {
+        "total": 286706,
+        "municipalities": 108
+      },
+      "067": {
+        "total": 300049,
+        "municipalities": 47
+      },
+      "068": {
+        "total": 311876,
+        "municipalities": 46
+      },
+      "069": {
+        "total": 370487,
+        "municipalities": 104
+      },
+      "070": {
+        "total": 209059,
+        "municipalities": 84
+      },
+      "071": {
+        "total": 590263,
+        "municipalities": 61
+      },
+      "072": {
+        "total": 1219545,
+        "municipalities": 41
+      },
+      "073": {
+        "total": 550436,
+        "municipalities": 29
+      },
+      "074": {
+        "total": 375567,
+        "municipalities": 20
+      },
+      "075": {
+        "total": 764491,
+        "municipalities": 96
+      },
+      "076": {
+        "total": 340909,
+        "municipalities": 100
+      },
+      "077": {
+        "total": 189095,
+        "municipalities": 31
+      },
+      "078": {
+        "total": 669535,
+        "municipalities": 150
+      },
+      "079": {
+        "total": 339741,
+        "municipalities": 80
+      },
+      "080": {
+        "total": 512956,
+        "municipalities": 97
+      },
+      "081": {
+        "total": 411393,
+        "municipalities": 25
+      },
+      "082": {
+        "total": 1198738,
+        "municipalities": 82
+      },
+      "083": {
+        "total": 596147,
+        "municipalities": 108
+      },
+      "084": {
+        "total": 408401,
+        "municipalities": 43
+      },
+      "085": {
+        "total": 245421,
+        "municipalities": 22
+      },
+      "086": {
+        "total": 152544,
+        "municipalities": 20
+      },
+      "087": {
+        "total": 1070169,
+        "municipalities": 58
+      },
+      "088": {
+        "total": 321300,
+        "municipalities": 12
+      },
+      "089": {
+        "total": 383277,
+        "municipalities": 21
+      },
+      "090": {
+        "total": 471957,
+        "municipalities": 92
+      },
+      "091": {
+        "total": 195331,
+        "municipalities": 74
+      },
+      "092": {
+        "total": 417532,
+        "municipalities": 17
+      },
+      "093": {
+        "total": 310742,
+        "municipalities": 50
+      },
+      "094": {
+        "total": 78755,
+        "municipalities": 52
+      },
+      "095": {
+        "total": 148005,
+        "municipalities": 87
+      },
+      "096": {
+        "total": 168328,
+        "municipalities": 74
+      },
+      "097": {
+        "total": 333747,
+        "municipalities": 84
+      },
+      "098": {
+        "total": 230250,
+        "municipalities": 60
+      },
+      "099": {
+        "total": 340376,
+        "municipalities": 27
+      },
+      "100": {
+        "total": 259657,
+        "municipalities": 7
+      },
+      "101": {
+        "total": 161898,
+        "municipalities": 27
+      },
+      "102": {
+        "total": 150516,
+        "municipalities": 50
+      },
+      "103": {
+        "total": 153283,
+        "municipalities": 74
+      },
+      "108": {
+        "total": 879303,
+        "municipalities": 55
+      },
+      "109": {
+        "total": 166957,
+        "municipalities": 40
+      },
+      "110": {
+        "total": 377093,
+        "municipalities": 10
+      },
+      "111": {
+        "total": 329556,
+        "municipalities": 107
+      }
+    },
+    "2026": {
+      "001": {
+        "total": 2204779,
+        "municipalities": 312
+      },
+      "002": {
+        "total": 166166,
+        "municipalities": 82
+      },
+      "003": {
+        "total": 365930,
+        "municipalities": 87
+      },
+      "004": {
+        "total": 582109,
+        "municipalities": 247
+      },
+      "005": {
+        "total": 207059,
+        "municipalities": 117
+      },
+      "006": {
+        "total": 408063,
+        "municipalities": 187
+      },
+      "007": {
+        "total": 122554,
+        "municipalities": 74
+      },
+      "008": {
+        "total": 209848,
+        "municipalities": 66
+      },
+      "009": {
+        "total": 266910,
+        "municipalities": 69
+      },
+      "010": {
+        "total": 820691,
+        "municipalities": 67
+      },
+      "011": {
+        "total": 214539,
+        "municipalities": 32
+      },
+      "012": {
+        "total": 884801,
+        "municipalities": 136
+      },
+      "013": {
+        "total": 598562,
+        "municipalities": 147
+      },
+      "014": {
+        "total": 179268,
+        "municipalities": 77
+      },
+      "015": {
+        "total": 3253111,
+        "municipalities": 133
+      },
+      "016": {
+        "total": 1119233,
+        "municipalities": 243
+      },
+      "017": {
+        "total": 1271759,
+        "municipalities": 205
+      },
+      "018": {
+        "total": 546023,
+        "municipalities": 185
+      },
+      "019": {
+        "total": 355134,
+        "municipalities": 113
+      },
+      "020": {
+        "total": 408715,
+        "municipalities": 64
+      },
+      "021": {
+        "total": 542134,
+        "municipalities": 116
+      },
+      "022": {
+        "total": 548684,
+        "municipalities": 166
+      },
+      "023": {
+        "total": 930842,
+        "municipalities": 98
+      },
+      "024": {
+        "total": 855212,
+        "municipalities": 113
+      },
+      "025": {
+        "total": 197265,
+        "municipalities": 60
+      },
+      "026": {
+        "total": 878341,
+        "municipalities": 94
+      },
+      "027": {
+        "total": 834077,
+        "municipalities": 44
+      },
+      "028": {
+        "total": 934540,
+        "municipalities": 101
+      },
+      "029": {
+        "total": 227183,
+        "municipalities": 50
+      },
+      "030": {
+        "total": 515825,
+        "municipalities": 134
+      },
+      "031": {
+        "total": 138717,
+        "municipalities": 25
+      },
+      "032": {
+        "total": 227840,
+        "municipalities": 6
+      },
+      "033": {
+        "total": 287745,
+        "municipalities": 46
+      },
+      "034": {
+        "total": 457509,
+        "municipalities": 44
+      },
+      "035": {
+        "total": 532157,
+        "municipalities": 42
+      },
+      "036": {
+        "total": 711502,
+        "municipalities": 47
+      },
+      "037": {
+        "total": 1024290,
+        "municipalities": 55
+      },
+      "038": {
+        "total": 340482,
+        "municipalities": 21
+      },
+      "039": {
+        "total": 387743,
+        "municipalities": 18
+      },
+      "040": {
+        "total": 394337,
+        "municipalities": 30
+      },
+      "041": {
+        "total": 349556,
+        "municipalities": 50
+      },
+      "042": {
+        "total": 461613,
+        "municipalities": 47
+      },
+      "043": {
+        "total": 301689,
+        "municipalities": 55
+      },
+      "044": {
+        "total": 200202,
+        "municipalities": 33
+      },
+      "045": {
+        "total": 186637,
+        "municipalities": 17
+      },
+      "046": {
+        "total": 379957,
+        "municipalities": 33
+      },
+      "047": {
+        "total": 290867,
+        "municipalities": 20
+      },
+      "048": {
+        "total": 988494,
+        "municipalities": 41
+      },
+      "049": {
+        "total": 324893,
+        "municipalities": 19
+      },
+      "050": {
+        "total": 419588,
+        "municipalities": 37
+      },
+      "051": {
+        "total": 333269,
+        "municipalities": 36
+      },
+      "052": {
+        "total": 259502,
+        "municipalities": 35
+      },
+      "053": {
+        "total": 214863,
+        "municipalities": 28
+      },
+      "054": {
+        "total": 635988,
+        "municipalities": 59
+      },
+      "055": {
+        "total": 214639,
+        "municipalities": 33
+      },
+      "056": {
+        "total": 307812,
+        "municipalities": 60
+      },
+      "057": {
+        "total": 149335,
+        "municipalities": 73
+      },
+      "058": {
+        "total": 4224901,
+        "municipalities": 121
+      },
+      "059": {
+        "total": 567130,
+        "municipalities": 33
+      },
+      "060": {
+        "total": 460266,
+        "municipalities": 91
+      },
+      "061": {
+        "total": 909493,
+        "municipalities": 104
+      },
+      "062": {
+        "total": 257968,
+        "municipalities": 78
+      },
+      "063": {
+        "total": 2954847,
+        "municipalities": 92
+      },
+      "064": {
+        "total": 393093,
+        "municipalities": 118
+      },
+      "065": {
+        "total": 1053302,
+        "municipalities": 158
+      },
+      "066": {
+        "total": 286765,
+        "municipalities": 108
+      },
+      "067": {
+        "total": 299835,
+        "municipalities": 47
+      },
+      "068": {
+        "total": 311563,
+        "municipalities": 46
+      },
+      "069": {
+        "total": 369059,
+        "municipalities": 104
+      },
+      "070": {
+        "total": 207723,
+        "municipalities": 84
+      },
+      "071": {
+        "total": 587785,
+        "municipalities": 61
+      },
+      "072": {
+        "total": 1218073,
+        "municipalities": 41
+      },
+      "073": {
+        "total": 547928,
+        "municipalities": 29
+      },
+      "074": {
+        "total": 373631,
+        "municipalities": 20
+      },
+      "075": {
+        "total": 761927,
+        "municipalities": 96
+      },
+      "076": {
+        "total": 337527,
+        "municipalities": 100
+      },
+      "077": {
+        "total": 187754,
+        "municipalities": 31
+      },
+      "078": {
+        "total": 667134,
+        "municipalities": 150
+      },
+      "079": {
+        "total": 338160,
+        "municipalities": 80
+      },
+      "080": {
+        "total": 510590,
+        "municipalities": 97
+      },
+      "081": {
+        "total": 410602,
+        "municipalities": 25
+      },
+      "082": {
+        "total": 1195307,
+        "municipalities": 82
+      },
+      "083": {
+        "total": 594074,
+        "municipalities": 108
+      },
+      "084": {
+        "total": 407041,
+        "municipalities": 43
+      },
+      "085": {
+        "total": 243501,
+        "municipalities": 22
+      },
+      "086": {
+        "total": 151525,
+        "municipalities": 20
+      },
+      "087": {
+        "total": 1067550,
+        "municipalities": 58
+      },
+      "088": {
+        "total": 323144,
+        "municipalities": 12
+      },
+      "089": {
+        "total": 382450,
+        "municipalities": 21
+      },
+      "090": {
+        "total": 470588,
+        "municipalities": 92
+      },
+      "091": {
+        "total": 194081,
+        "municipalities": 74
+      },
+      "092": {
+        "total": 415866,
+        "municipalities": 17
+      },
+      "093": {
+        "total": 311114,
+        "municipalities": 50
+      },
+      "094": {
+        "total": 78217,
+        "municipalities": 52
+      },
+      "095": {
+        "total": 146785,
+        "municipalities": 87
+      },
+      "096": {
+        "total": 168223,
+        "municipalities": 74
+      },
+      "097": {
+        "total": 334211,
+        "municipalities": 84
+      },
+      "098": {
+        "total": 231481,
+        "municipalities": 60
+      },
+      "099": {
+        "total": 341244,
+        "municipalities": 27
+      },
+      "100": {
+        "total": 261152,
+        "municipalities": 7
+      },
+      "101": {
+        "total": 161765,
+        "municipalities": 27
+      },
+      "102": {
+        "total": 149922,
+        "municipalities": 50
+      },
+      "103": {
+        "total": 152677,
+        "municipalities": 74
+      },
+      "108": {
+        "total": 883396,
+        "municipalities": 55
+      },
+      "109": {
+        "total": 166772,
+        "municipalities": 40
+      },
+      "110": {
+        "total": 375933,
+        "municipalities": 10
+      },
+      "111": {
+        "total": 327170,
+        "municipalities": 107
+      }
+    }
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "note": "1° gennaio 2026 identico ai conteggi pubblicati per i 7 Comuni e le 8 fasce."
+  },
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py istat-posas-history",
+    "where": "runner GitHub Actions"
+  }
+}

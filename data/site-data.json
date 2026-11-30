@@ -22721,8 +22721,8 @@
         "shortLabel": "Ospedali",
         "description": "Presidi ospedalieri localizzati nel comune. Misura la presenza fisica, non l'accessibilità o la qualità delle cure.",
         "unit": "number",
-        "year": "2025",
-        "source": "Ministero della Salute — strutture di ricovero",
+        "year": "2023",
+        "source": "Ministero della Salute — posti letto per stabilimento ospedaliero",
         "polarity": "neutral",
         "normalized": {
           "label": "Posti letto ogni 10.000 residenti",
@@ -22730,7 +22730,7 @@
           "unit": "per10k"
         }
       },
-      "sourceUrl": "https://www.salute.gov.it/new/it/banche-dati/elenco-aziende-sanitarie-locali-e-strutture-di-ricovero/?tema=Statistiche+sanitarie",
+      "sourceUrl": "https://www.dati.salute.gov.it/it/dataset/posti-letto-stabilimento-ospedaliero-e-disciplina-2023/",
       "rows": [
         {
           "town": "Massarosa",
@@ -22740,12 +22740,15 @@
           "formatted": "0",
           "series": null,
           "normalized": {
-            "value": 0,
+            "value": 0.0,
             "label": "Posti letto ogni 10.000 residenti",
             "description": "Posti letto ospedalieri localizzati nel comune, rapportati alla popolazione residente.",
             "unit": "per10k"
           },
-          "benchmarkValue": 0
+          "benchmarkValue": 0,
+          "beds": 0,
+          "residentPopulation": 21865,
+          "populationReference": "2024-01-01"
         },
         {
           "town": "Viareggio",
@@ -22755,12 +22758,15 @@
           "formatted": "1",
           "series": null,
           "normalized": {
-            "value": 5.273566249176005,
+            "value": 5.267056209365484,
             "label": "Posti letto ogni 10.000 residenti",
             "description": "Posti letto ospedalieri localizzati nel comune, rapportati alla popolazione residente.",
             "unit": "per10k"
           },
-          "benchmarkValue": 1
+          "benchmarkValue": 1,
+          "beds": 32,
+          "residentPopulation": 60755,
+          "populationReference": "2024-01-01"
         },
         {
           "town": "Camaiore",
@@ -22770,12 +22776,15 @@
           "formatted": "1",
           "series": null,
           "normalized": {
-            "value": 131.91449170418412,
+            "value": 131.49635952799397,
             "label": "Posti letto ogni 10.000 residenti",
             "description": "Posti letto ospedalieri localizzati nel comune, rapportati alla popolazione residente.",
             "unit": "per10k"
           },
-          "benchmarkValue": 1
+          "benchmarkValue": 1,
+          "beds": 419,
+          "residentPopulation": 31864,
+          "populationReference": "2024-01-01"
         },
         {
           "town": "Pietrasanta",
@@ -22785,12 +22794,15 @@
           "formatted": "0",
           "series": null,
           "normalized": {
-            "value": 0,
+            "value": 0.0,
             "label": "Posti letto ogni 10.000 residenti",
             "description": "Posti letto ospedalieri localizzati nel comune, rapportati alla popolazione residente.",
             "unit": "per10k"
           },
-          "benchmarkValue": 0
+          "benchmarkValue": 0,
+          "beds": 0,
+          "residentPopulation": 22788,
+          "populationReference": "2024-01-01"
         },
         {
           "town": "Seravezza",
@@ -22800,12 +22812,15 @@
           "formatted": "0",
           "series": null,
           "normalized": {
-            "value": 0,
+            "value": 0.0,
             "label": "Posti letto ogni 10.000 residenti",
             "description": "Posti letto ospedalieri localizzati nel comune, rapportati alla popolazione residente.",
             "unit": "per10k"
           },
-          "benchmarkValue": 0
+          "benchmarkValue": 0,
+          "beds": 0,
+          "residentPopulation": 12435,
+          "populationReference": "2024-01-01"
         },
         {
           "town": "Forte dei Marmi",
@@ -22815,12 +22830,15 @@
           "formatted": "1",
           "series": null,
           "normalized": {
-            "value": 210.68702290076337,
+            "value": 203.6299247454626,
             "label": "Posti letto ogni 10.000 residenti",
             "description": "Posti letto ospedalieri localizzati nel comune, rapportati alla popolazione residente.",
             "unit": "per10k"
           },
-          "benchmarkValue": 1
+          "benchmarkValue": 1,
+          "beds": 138,
+          "residentPopulation": 6777,
+          "populationReference": "2024-01-01"
         },
         {
           "town": "Stazzema",
@@ -22830,12 +22848,15 @@
           "formatted": "0",
           "series": null,
           "normalized": {
-            "value": 0,
+            "value": 0.0,
             "label": "Posti letto ogni 10.000 residenti",
             "description": "Posti letto ospedalieri localizzati nel comune, rapportati alla popolazione residente.",
             "unit": "per10k"
           },
-          "benchmarkValue": 0
+          "benchmarkValue": 0,
+          "beds": 0,
+          "residentPopulation": 2903,
+          "populationReference": "2024-01-01"
         }
       ],
       "aggregate": {
@@ -22844,15 +22865,16 @@
         "note": "Somma dei valori dei sette comuni."
       },
       "normalizedAggregate": {
-        "value": 37.15619480191774,
+        "value": 36.95408032022687,
         "label": "Valore rapportato Versilia",
         "note": "Calcolato sul totale dei sette comuni, ponderato per popolazione."
       },
       "method": {
-        "type": "Dato ufficiale",
-        "formula": "Valore pubblicato dalla fonte, senza trasformazione ulteriore.",
-        "caveat": "Verificare definizione, standardizzazione per età e perimetro ARS; mantenere il livello comunale solo se espressamente fornito.",
-        "coverage": "7/7"
+        "type": "Elaborazione Osservatorio su open data del Ministero della Salute",
+        "formula": "Stabilimenti ospedalieri distinti con sede nel Comune (codice struttura + subcodice); posti letto totali (degenza ordinaria, a pagamento, day hospital e day surgery) ogni 10.000 residenti al 1° gennaio 2024.",
+        "caveat": "Anno 2023, l'ultimo dei file ministeriali. Presenza fisica di stabilimenti e posti letto nel Comune: non misura accessibilità, bacino servito o qualità delle cure; un Comune senza stabilimenti non è privo di servizi sanitari.",
+        "coverage": "7/7",
+        "sourceSnapshot": "data/source-snapshots/salute-posti-letto-serie.json"
       }
     },
     "outsideMunicipality": {

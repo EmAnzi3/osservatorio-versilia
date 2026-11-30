@@ -1410,6 +1410,105 @@ def update_pharmacy_history(dry_run: bool, fetch=None) -> Changes:
     return changes
 
 
+# ------------------------------------------------------------------ Regione Toscana: serie delle RSA accreditate
+
+def update_rsa_history(dry_run: bool, fetch=None) -> Changes:
+    """RSA accreditate al 31 dicembre 2022–2025 dagli elenchi regionali; 2025 = record e conteggi pubblicati."""
+    import rsa_history as rh
+
+    frozen = load(ROOT / rh.PUBLISHED)
+    published = {code: sum(1 for town, _ in {(r[0], r[2]) for r in frozen["records"]} if town == name)
+                 for code, name in rh.TOWNS.items()}
+    try:
+        snapshot = rh.build_snapshot(fetch or probes.http_fetch, frozen, published)
+    except (rh.RsaHistoryError, KeyError, ValueError, probes.ProbeError) as error:
+        raise UpdateError(f"Serie RSA: {error}") from error
+    changes = Changes()
+    for code, values in snapshot["counts"].items():
+        changes.note(f"{rh.METRIC} {rh.TOWNS[code]} {snapshot['years'][0]}–{snapshot['years'][-1]}", None, values)
+    snapshot["acquisitionEvidence"] = {"script": "scripts/update_source_data.py toscana-rsa-history", "where": _where()}
+    if not dry_run:
+        save(ROOT / rh.SNAPSHOT, snapshot)
+    return changes
+
+
+# ------------------------------------------------------------------ Istat POSAS: serie delle fasce d'età; MIM: serie delle sedi scolastiche
+
+def update_posas_history(dry_run: bool, fetch=None) -> Changes:
+    """Fasce d'età al 1° gennaio 2019–2026 (POSAS) per i 7 Comuni, residenti di Toscana e Italia; 2026 = pubblicato."""
+    import posas_history as ph
+
+    try:
+        snapshot = ph.build_snapshot(fetch or probes.http_fetch, ph.published_counts(load(SITE)["metrics"][ph.METRIC]))
+    except (ph.PosasError, KeyError, ValueError, zipfile.BadZipFile, probes.ProbeError) as error:
+        raise UpdateError(f"Serie POSAS: {error}") from error
+    snapshot["acquisitionEvidence"] = {"script": "scripts/update_source_data.py istat-posas-history", "where": _where()}
+    changes = Changes()
+    for scope, values in snapshot["residents"].items():
+        changes.note(f"residenti {scope} {snapshot['years'][0]}–{snapshot['years'][-1]}", None, list(values.values()))
+    if not dry_run:
+        save(ROOT / ph.SNAPSHOT, snapshot)
+    return changes
+
+
+def update_school_sites_history(dry_run: bool, fetch=None) -> Changes:
+    """Sedi scolastiche statali dall'a.s. 2015/16 all'anno pubblicato e confronto Toscana/Italia (richiede la serie POSAS)."""
+    import school_sites_history as sh
+
+    get = fetch or probes.http_fetch
+    metric = load(SITE)["metrics"][sh.METRIC]
+    year = int(metric["meta"]["year"])
+    try:
+        history, benchmark = sh.build_snapshots(
+            get, get(MIM_CATALOG), load(ROOT / sh.STUDENTS), load(ROOT / sh.PUBLISHED.format(year=year)),
+            {r["code"]: r["town"].upper() for r in metric["rows"]}, load(ROOT / "data/source-snapshots/istat-posas-eta-serie.json"))
+    except (sh.SchoolSitesError, KeyError, ValueError, FileNotFoundError, probes.ProbeError) as error:
+        raise UpdateError(f"Sedi scolastiche: {error}") from error
+    evidence = {"script": "scripts/update_source_data.py mim-school-sites-history", "where": _where()}
+    history["acquisitionEvidence"] = benchmark["acquisitionEvidence"] = evidence
+    changes = Changes()
+    for code, values in history["counts"].items():
+        changes.note(f"schoolSites {code} {history['years'][0]}–{history['years'][-1]}", None, values)
+    for scope in ("tuscany", "italy"):
+        changes.note(f"schoolSites {scope} ogni 1.000", None, round(benchmark[scope]["per1000"], 3))
+    if not dry_run:
+        save(ROOT / sh.SNAPSHOT, history)
+        save(ROOT / sh.BENCHMARK.format(year=year), benchmark)
+    return changes
+
+
+# ------------------------------------------------------------------ Ministero della Salute: stabilimenti ospedalieri e posti letto
+
+def update_hospital_history(dry_run: bool, fetch=None) -> Changes:
+    """Stabilimenti e posti letto 2010–2023, confronto Toscana/Italia; ripubblica il 2023 con i residenti al 1/1/2024."""
+    import hospital_history as hh
+
+    site = load(SITE)
+    metric = site["metrics"][hh.METRIC]
+    population = {r["code"]: r["value"] for r in site["metrics"]["population"]["rows"]}
+    if str(site["metrics"]["population"]["meta"]["year"]) != "2026":
+        raise UpdateError("Ospedali: popolazione pubblicata non al 1° gennaio 2026")
+    try:
+        published = hh.published(metric, population)
+        snapshot = hh.build_snapshot(fetch or (lambda url: probes.http_fetch("LEGACYTLS " + url)), published,
+                                     load(ROOT / "data/source-snapshots/istat-posas-eta-serie.json"))
+    except (hh.HospitalError, KeyError, ValueError, FileNotFoundError, probes.ProbeError) as error:
+        raise UpdateError(f"Ospedali: {error}") from error
+    snapshot["acquisitionEvidence"] = {"script": "scripts/update_source_data.py salute-hospitals", "where": _where()}
+    before = {r["code"]: r["normalized"]["value"] for r in metric["rows"]}
+    hh.publish(site["metrics"], snapshot, hh.SNAPSHOT)
+    changes = Changes()
+    changes.note("hospitals anno", "2025", metric["meta"]["year"])
+    for row in metric["rows"]:
+        changes.note(f"hospitals {row['town']} posti letto ogni 10.000", round(before[row["code"]], 2), round(row["normalized"]["value"], 2))
+    for scope in ("tuscany", "italy"):
+        changes.note(f"hospitals {scope} posti letto ogni 10.000", None, round(snapshot["benchmark"][scope]["bedsPer10000"], 2))
+    if not dry_run:
+        save(SITE, site)
+        save(ROOT / hh.SNAPSHOT, snapshot)
+    return changes
+
+
 # ------------------------------------------------------------------ MEF/Istat: serie dei contribuenti ogni 100 maggiorenni
 
 def update_mef_taxpayers_history(dry_run: bool, fetch=None) -> Changes:
@@ -2226,6 +2325,10 @@ def main() -> int:
     irh_p.add_argument("--dry-run", action="store_true")
     ph_p = sub.add_parser("salute-pharmacies-history", help="serie delle farmacie ogni 1.000 residenti (Ministero della Salute)")
     ph_p.add_argument("--dry-run", action="store_true")
+    sub.add_parser("toscana-rsa-history", help="serie delle RSA accreditate (elenchi della Regione Toscana)").add_argument("--dry-run", action="store_true")
+    sub.add_parser("istat-posas-history", help="serie delle fasce d'età e residenti Toscana/Italia (Istat POSAS 2019–2026)").add_argument("--dry-run", action="store_true")
+    sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
+    sub.add_parser("salute-hospitals", help="stabilimenti ospedalieri e posti letto 2010–2023 con confronto (Ministero della Salute)").add_argument("--dry-run", action="store_true")
     ih_p.add_argument("--dry-run", action="store_true")
     mu_p = sub.add_parser("asia-micro-units-history", help="serie Istat ASIA-UL della quota di unità locali con 0–9 addetti")
     mu_p.add_argument("--dry-run", action="store_true")
@@ -2289,6 +2392,14 @@ def main() -> int:
             update_irpef_history(args.dry_run).report("Serie addizionale IRPEF:")
         elif args.updater == "salute-pharmacies-history":
             update_pharmacy_history(args.dry_run).report("Serie farmacie:")
+        elif args.updater == "toscana-rsa-history":
+            update_rsa_history(args.dry_run).report("Serie RSA:")
+        elif args.updater == "istat-posas-history":
+            update_posas_history(args.dry_run).report("Serie POSAS:")
+        elif args.updater == "mim-school-sites-history":
+            update_school_sites_history(args.dry_run).report("Sedi scolastiche:")
+        elif args.updater == "salute-hospitals":
+            update_hospital_history(args.dry_run).report("Ospedali:")
         elif args.updater == "asia-micro-units-history":
             update_asia_micro_units_history(args.dry_run).report("Serie micro unità:")
         elif args.updater == "mim-students-history":

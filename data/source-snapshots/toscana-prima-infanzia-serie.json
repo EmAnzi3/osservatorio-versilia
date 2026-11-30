@@ -1,13 +1,21 @@
 {
   "schemaVersion": 1,
   "version": "toscana-prima-infanzia-serie-2023-24-2024-25-v1",
-  "retrieved": "2026-11-22",
+  "retrieved": "2026-11-29",
   "publisher": "Regione Toscana — Servizi educativi per la prima infanzia",
   "sourceUrl": "https://dati.toscana.it/dataset/serviziprimainfanzia",
   "schoolYears": [
     "2023/24",
     "2024/25"
   ],
+  "years": [
+    "2023/24",
+    "2024/25"
+  ],
+  "townKey": {
+    "2023/24": "codice Istat",
+    "2024/25": "codice Istat"
+  },
   "rule": "Totale Ricettività potenziale / Totale 3-36 mesi × 100 dalle righe comunali di ciascun anno educativo; celle vuote mai trasformate in zero.",
   "archives": {
     "2023/24": {
@@ -125,7 +133,7 @@
   },
   "stoppedAt": {
     "schoolYear": "2022/23",
-    "reason": "colonna codice Istat: assente"
+    "reason": "bambini 3-36 mesi stimati, non residenti contati: 'Pop 3-36 mesi'"
   },
   "noServiceCells": {
     "2023/24": [

@@ -7781,7 +7781,7 @@
       "periodVerifiedAt": ""
     },
     "hospitals": {
-      "publishedPeriod": "2025",
+      "publishedPeriod": "2023",
       "checkedAt": "2026-11-05T13:17:29+00:00",
       "observedLatestPeriod": "",
       "status": "source_checked",

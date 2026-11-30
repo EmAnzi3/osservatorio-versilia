@@ -481,7 +481,9 @@
     if (metric?.meta?.compositeType !== 'distribution' || !String(choice || '').startsWith('part-')) return '';
     const index = Number(String(choice).replace('part-', ''));
     const label = metric.aggregate?.parts?.[index]?.label || metric.rows?.[0]?.parts?.[index]?.label;
-    return label ? `Andamento della quota di dichiaranti «${label}». ${metric.method?.historyNote || ''}`.trim() : '';
+    // `meta.historyShareOf` nomina la popolazione della quota (dichiaranti per le fasce di reddito, residenti per l'età).
+    const of = metric.meta?.historyShareOf ? ` di ${metric.meta.historyShareOf}` : '';
+    return label ? `Andamento della quota${of} «${label}». ${metric.method?.historyNote || ''}`.trim() : '';
   }
 
   function hasComponentHistory(metric) {

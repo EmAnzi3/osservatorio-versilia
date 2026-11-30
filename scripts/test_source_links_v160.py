@@ -30,7 +30,7 @@ EXPECTED = {
     "tourismBeds": "https://www.istat.it/informazioni-sulla-rilevazione/capacita-degli-esercizi-ricettivi/",
     "schoolSites": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/?area=Scuole",
     "schoolStudents": "https://dati.istruzione.it/opendata/opendata/catalogo/elements1/?area=Studenti",
-    "hospitals": "https://www.salute.gov.it/new/it/banche-dati/elenco-aziende-sanitarie-locali-e-strutture-di-ricovero/?tema=Statistiche+sanitarie",
+    "hospitals": "https://www.dati.salute.gov.it/it/dataset/posti-letto-stabilimento-ospedaliero-e-disciplina-2023/",
     "motorization": "https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/",
     "pollutingCars": "https://aci.gov.it/attivita-e-progetti/studi-e-ricerche/autoritratto/",
     "evPoints": "https://www.piattaformaunicanazionale.it/idr",

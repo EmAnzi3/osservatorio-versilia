@@ -73426,7 +73426,7 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/0/unit",
@@ -73465,7 +73465,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -73504,7 +73504,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -73543,7 +73543,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -73582,7 +73582,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -73621,7 +73621,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -73660,7 +73660,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -74056,11 +74056,11 @@
         "checks": [
           {
             "path": "/observations/0/value",
-            "value": 131.91449170418412
+            "value": 131.49635952799397
           },
           {
             "path": "/observations/0/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/0/unit",
@@ -74095,11 +74095,11 @@
         "checks": [
           {
             "path": "/observations/1/value",
-            "value": 210.68702290076337
+            "value": 203.6299247454626
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -74138,7 +74138,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -74177,7 +74177,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -74216,7 +74216,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -74255,7 +74255,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",
@@ -74290,11 +74290,11 @@
         "checks": [
           {
             "path": "/observations/1/value",
-            "value": 5.273566249176005
+            "value": 5.267056209365484
           },
           {
             "path": "/observations/1/period",
-            "value": "2025"
+            "value": "2023"
           },
           {
             "path": "/observations/1/unit",

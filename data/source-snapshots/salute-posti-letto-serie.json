@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "version": "salute-posti-letto-serie-2010-2023-v1",
+  "retrieved": "2026-11-29",
+  "publisher": "Ministero della Salute — Posti letto per stabilimento ospedaliero e disciplina",
+  "sourceUrl": "https://www.dati.salute.gov.it/it/dataset/",
+  "rule": "Stabilimenti distinti (codice struttura + subcodice) e somma del totale posti letto delle righe del Comune; posti letto ogni 10.000 residenti al 1° gennaio dell'anno successivo.",
+  "years": [
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "files": {
+    "2010-2019": {
+      "url": "https://www.dati.salute.gov.it/sites/default/files/imported/C_17_dataset_96_0_upFile.csv",
+      "sha256": "38aa9748edef94e451f420e88de1b3ac1d4bbc8e5166f7e67688e6c0872ae306",
+      "bytes": 29531766
+    },
+    "2020": {
+      "url": "https://www.dati.salute.gov.it/sites/default/files/imported/C_17_dataset_115_0_upFile.csv",
+      "sha256": "b74ed457c4d971793f29ac127b2654da4e72a39591256c54d15726f7ecfebc24",
+      "bytes": 2816371
+    },
+    "2021": {
+      "url": "https://www.dati.salute.gov.it/sites/default/files/imported/C_17_dataset_153_0_upFile.csv",
+      "sha256": "3c75e6f58f7652d54a12d8d678feffbb41e97c6bb4574db48a287dc0b5fc81b1",
+      "bytes": 2870180
+    },
+    "2022": {
+      "url": "https://www.dati.salute.gov.it/sites/default/files/2024-12/Posti%20letto%20per%20stabilimento%20ospedaliero%20e%20disciplina_2022.csv",
+      "sha256": "9eae4a54fedea8c27ba1807ba065f83a8652a43c79189a98356c72f0f80edff2",
+      "bytes": 2882749
+    },
+    "2023": {
+      "url": "https://www.dati.salute.gov.it/sites/default/files/2025-07/Posti%20letto%20per%20stabilimento%20ospedaliero%20e%20disciplina_2023_0.csv",
+      "sha256": "a2241234cadd141e36198244f52d13119af6c86f87cff01f7a7cd6421c07b7d8",
+      "bytes": 2863893
+    }
+  },
+  "towns": {
+    "046005": {
+      "2010": {
+        "beds": 447,
+        "facilities": 1
+      },
+      "2011": {
+        "beds": 442,
+        "facilities": 1
+      },
+      "2012": {
+        "beds": 415,
+        "facilities": 1
+      },
+      "2013": {
+        "beds": 397,
+        "facilities": 1
+      },
+      "2014": {
+        "beds": 401,
+        "facilities": 1
+      },
+      "2015": {
+        "beds": 407,
+        "facilities": 1
+      },
+      "2016": {
+        "beds": 407,
+        "facilities": 1
+      },
+      "2017": {
+        "beds": 405,
+        "facilities": 1
+      },
+      "2018": {
+        "beds": 456,
+        "facilities": 1
+      },
+      "2019": {
+        "beds": 409,
+        "facilities": 1
+      },
+      "2020": {
+        "beds": 408,
+        "facilities": 1
+      },
+      "2021": {
+        "beds": 415,
+        "facilities": 1
+      },
+      "2022": {
+        "beds": 419,
+        "facilities": 1
+      },
+      "2023": {
+        "beds": 419,
+        "facilities": 1
+      }
+    },
+    "046013": {
+      "2010": {
+        "beds": 160,
+        "facilities": 1
+      },
+      "2011": {
+        "beds": 160,
+        "facilities": 1
+      },
+      "2012": {
+        "beds": 146,
+        "facilities": 1
+      },
+      "2013": {
+        "beds": 146,
+        "facilities": 1
+      },
+      "2014": {
+        "beds": 146,
+        "facilities": 1
+      },
+      "2015": {
+        "beds": 138,
+        "facilities": 1
+      },
+      "2016": {
+        "beds": 138,
+        "facilities": 1
+      },
+      "2017": {
+        "beds": 138,
+        "facilities": 1
+      },
+      "2018": {
+        "beds": 138,
+        "facilities": 1
+      },
+      "2019": {
+        "beds": 138,
+        "facilities": 1
+      },
+      "2020": {
+        "beds": 138,
+        "facilities": 1
+      },
+      "2021": {
+        "beds": 139,
+        "facilities": 1
+      },
+      "2022": {
+        "beds": 139,
+        "facilities": 1
+      },
+      "2023": {
+        "beds": 138,
+        "facilities": 1
+      }
+    },
+    "046018": {
+      "2010": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2011": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2012": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2013": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2014": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2015": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2016": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2017": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2018": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2019": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2020": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2021": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2022": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2023": {
+        "beds": 0,
+        "facilities": 0
+      }
+    },
+    "046024": {
+      "2010": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2011": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2012": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2013": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2014": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2015": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2016": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2017": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2018": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2019": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2020": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2021": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2022": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2023": {
+        "beds": 0,
+        "facilities": 0
+      }
+    },
+    "046028": {
+      "2010": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2011": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2012": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2013": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2014": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2015": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2016": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2017": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2018": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2019": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2020": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2021": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2022": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2023": {
+        "beds": 0,
+        "facilities": 0
+      }
+    },
+    "046030": {
+      "2010": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2011": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2012": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2013": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2014": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2015": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2016": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2017": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2018": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2019": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2020": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2021": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2022": {
+        "beds": 0,
+        "facilities": 0
+      },
+      "2023": {
+        "beds": 0,
+        "facilities": 0
+      }
+    },
+    "046033": {
+      "2010": {
+        "beds": 36,
+        "facilities": 1
+      },
+      "2011": {
+        "beds": 36,
+        "facilities": 1
+      },
+      "2012": {
+        "beds": 46,
+        "facilities": 1
+      },
+      "2013": {
+        "beds": 46,
+        "facilities": 1
+      },
+      "2014": {
+        "beds": 20,
+        "facilities": 1
+      },
+      "2015": {
+        "beds": 46,
+        "facilities": 1
+      },
+      "2016": {
+        "beds": 46,
+        "facilities": 1
+      },
+      "2017": {
+        "beds": 32,
+        "facilities": 1
+      },
+      "2018": {
+        "beds": 32,
+        "facilities": 1
+      },
+      "2019": {
+        "beds": 32,
+        "facilities": 1
+      },
+      "2020": {
+        "beds": 32,
+        "facilities": 1
+      },
+      "2021": {
+        "beds": 32,
+        "facilities": 1
+      },
+      "2022": {
+        "beds": 32,
+        "facilities": 1
+      },
+      "2023": {
+        "beds": 32,
+        "facilities": 1
+      }
+    }
+  },
+  "scopes": {
+    "tuscany": {
+      "2010": {
+        "beds": 14421,
+        "facilities": 83
+      },
+      "2011": {
+        "beds": 14089,
+        "facilities": 82
+      },
+      "2012": {
+        "beds": 13751,
+        "facilities": 81
+      },
+      "2013": {
+        "beds": 13061,
+        "facilities": 80
+      },
+      "2014": {
+        "beds": 12619,
+        "facilities": 80
+      },
+      "2015": {
+        "beds": 12485,
+        "facilities": 80
+      },
+      "2016": {
+        "beds": 12225,
+        "facilities": 76
+      },
+      "2017": {
+        "beds": 12095,
+        "facilities": 75
+      },
+      "2018": {
+        "beds": 12025,
+        "facilities": 74
+      },
+      "2019": {
+        "beds": 12024,
+        "facilities": 74
+      },
+      "2020": {
+        "beds": 12000,
+        "facilities": 74
+      },
+      "2021": {
+        "beds": 12306,
+        "facilities": 73
+      },
+      "2022": {
+        "beds": 12006,
+        "facilities": 72
+      },
+      "2023": {
+        "beds": 11930,
+        "facilities": 72
+      }
+    },
+    "italy": {
+      "2010": {
+        "beds": 244310,
+        "facilities": 1458
+      },
+      "2011": {
+        "beds": 240036,
+        "facilities": 1445
+      },
+      "2012": {
+        "beds": 230396,
+        "facilities": 1391
+      },
+      "2013": {
+        "beds": 224397,
+        "facilities": 1372
+      },
+      "2014": {
+        "beds": 220578,
+        "facilities": 1343
+      },
+      "2015": {
+        "beds": 217180,
+        "facilities": 1342
+      },
+      "2016": {
+        "beds": 215210,
+        "facilities": 1323
+      },
+      "2017": {
+        "beds": 211593,
+        "facilities": 1290
+      },
+      "2018": {
+        "beds": 210907,
+        "facilities": 1283
+      },
+      "2019": {
+        "beds": 209157,
+        "facilities": 1277
+      },
+      "2020": {
+        "beds": 206419,
+        "facilities": 1281
+      },
+      "2021": {
+        "beds": 230992,
+        "facilities": 1285
+      },
+      "2022": {
+        "beds": 221671,
+        "facilities": 1277
+      },
+      "2023": {
+        "beds": 212768,
+        "facilities": 1272
+      }
+    }
+  },
+  "benchmark": {
+    "year": "2023",
+    "populationReference": "2024-01-01",
+    "populationSnapshot": "data/source-snapshots/istat-posas-eta-serie.json",
+    "tuscany": {
+      "beds": 11930,
+      "facilities": 72,
+      "municipalities": 273,
+      "residents": 3660530,
+      "meanFacilitiesPerMunicipality": 0.26373626373626374,
+      "bedsPer10000": 32.590908966734325
+    },
+    "italy": {
+      "beds": 212768,
+      "facilities": 1272,
+      "municipalities": 7900,
+      "residents": 58971230,
+      "meanFacilitiesPerMunicipality": 0.1610126582278481,
+      "bedsPer10000": 36.07996645143742
+    }
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "note": "2023 identico alle strutture e ai posti letto pubblicati per i 7 Comuni."
+  },
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py salute-hospitals",
+    "where": "fuori dalla CI"
+  }
+}

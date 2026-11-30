@@ -35,6 +35,9 @@ FILES = {
 SNAPSHOT = "data/source-snapshots/toscana-prima-infanzia-serie.json"
 METRIC = "earlyChildhoodPotentialCapacityRate"
 TOWNS = ("046005", "046013", "046018", "046024", "046028", "046030", "046033")
+# Nei file fino al 2022/23 manca il codice Istat: il Comune si riconosce dal nome (stessa riga comunale).
+NAMES = {"camaiore": "046005", "forte dei marmi": "046013", "massarosa": "046018", "pietrasanta": "046024",
+         "seravezza": "046028", "stazzema": "046030", "viareggio": "046033"}
 
 
 class InfancyError(RuntimeError):
@@ -97,9 +100,25 @@ def year_components(raw: bytes, start: int) -> dict[str, dict[str, int]]:
         if len(found) != 1:
             raise YearUnusable(f"colonna {what}: {found or 'assente'}")
         return found[0]
-    code_h = col(lambda h: h in ("codice istat", "cod istat", "codice istat comune"), "codice Istat")
-    cap_h = col(lambda h: "ricettivita potenziale" in h and h.startswith("totale"), "ricettività potenziale")
+    codes = [h for h in headers if norm(h) in ("codice istat", "cod istat", "codice istat comune")]
+    names = [h for h in headers if norm(h) in ("comune", "denominazione comune", "nome comune")]
+    if len(codes) == 1:
+        code_h, by_name = codes[0], False
+    elif not codes and len(names) == 1:
+        code_h, by_name = names[0], True
+    else:
+        raise YearUnusable(f"colonna codice Istat o Comune: {codes or names or 'assente'}")
+    # «Totale Ricettività potenziale» dal 2023/24; negli anni precedenti l'intestazione può cambiare ordine o forma:
+    # si accetta una sola colonna che sia il totale della ricettività (non quella di un singolo tipo di servizio).
+    cap_h = col(lambda h: "ricettivita potenziale" in h and h.startswith("totale"), "ricettività potenziale") if any(
+        "ricettivita potenziale" in norm(h) and norm(h).startswith("totale") for h in headers) else col(
+        lambda h: "ricettivita" in h and "totale" in h and not any(k in h for k in ("nid", "spazi", "centri", "servizi", "domicil", "integrativ")),
+        "ricettività potenziale totale")
     # «Totale 3-36 mesi» dal 2024/25, «Popolazione 3-36 mesi» negli anni precedenti: stessa grandezza (residenti 3–36 mesi).
+    estimated = [h for h in headers if "3-36" in norm(h).replace(" ", "") and norm(h).startswith(("pop ", "stima"))]
+    if estimated:
+        # 2022/23 «Pop 3-36 mesi» con decimali (stima), 2018/19 « stima 3-36 mesi» per ambito: non sono i residenti 3-36 mesi
+        raise YearUnusable(f"bambini 3-36 mesi stimati, non residenti contati: {estimated[0].strip()!r}")
     kids_h = col(lambda h: "3-36" in h.replace(" ", "") and h.startswith(("totale", "popolazione")) and "ricettivita" not in h, "bambini 3-36 mesi")
     year_h = next((h for h in headers if norm(h) == "anno educativo"), None)
     services_h = [h for h in headers if norm(h) == "totale servizi"]
@@ -107,7 +126,10 @@ def year_components(raw: bytes, start: int) -> dict[str, dict[str, int]]:
     out: dict[str, dict[str, int]] = {}
     no_service_towns: list[str] = []
     for row in reader:
-        code = re.sub(r"\D", "", str(row.get(code_h) or "")).zfill(6) if str(row.get(code_h) or "").strip() else ""
+        if by_name:
+            code = NAMES.get(norm(row.get(code_h)), "")
+        else:
+            code = re.sub(r"\D", "", str(row.get(code_h) or "")).zfill(6) if str(row.get(code_h) or "").strip() else ""
         if code not in TOWNS:
             continue
         if year_h and norm(row.get(year_h)).replace("/", "-") not in (f"{start}-{(start + 1) % 100:02d}", f"{start}-{start + 1}"):
@@ -128,6 +150,7 @@ def year_components(raw: bytes, start: int) -> dict[str, dict[str, int]]:
         raise YearUnusable(f"Comuni trovati {sorted(out)}")
     for code in no_service_towns:
         out[code]["noServices"] = True
+    out["_key"] = "nome del Comune" if by_name else "codice Istat"
     return out
 
 
@@ -144,7 +167,8 @@ def build_snapshot(fetcher: Callable[[str], bytes], current: dict[str, dict[str,
                 raise InfancyError(f"anno corrente {label(last)} non leggibile: {why}")
             stopped = {"schoolYear": label(start), "reason": str(why)}
             break
-        years[start] = {"url": FILES[start], "sha256": hashlib.sha256(raw).hexdigest(), "towns": towns}
+        years[start] = {"url": FILES[start], "sha256": hashlib.sha256(raw).hexdigest(), "towns": towns,
+                        "townKey": towns.pop("_key")}
     for code, pub in current.items():
         got = years[last]["towns"][code]
         if {k: got[k] for k in ("potentialCapacity", "children3to36Months")} != {"potentialCapacity": pub["potentialCapacity"], "children3to36Months": pub["children3to36Months"]}:
@@ -153,9 +177,10 @@ def build_snapshot(fetcher: Callable[[str], bytes], current: dict[str, dict[str,
     return {
         "schemaVersion": 1, "version": f"toscana-prima-infanzia-serie-{label(starts[0]).replace('/', '-')}-{label(last).replace('/', '-')}-v1",
         "retrieved": date.today().isoformat(), "publisher": "Regione Toscana — Servizi educativi per la prima infanzia", "sourceUrl": DATASET,
-        "schoolYears": [label(s) for s in starts],
+        "schoolYears": [label(s) for s in starts], "years": [label(s) for s in starts],
+        "townKey": {label(s): years[s]["townKey"] for s in starts},
         "rule": "Totale Ricettività potenziale / Totale 3-36 mesi × 100 dalle righe comunali di ciascun anno educativo; celle vuote mai trasformate in zero.",
-        "archives": {label(s): {k: v for k, v in years[s].items() if k != "towns"} for s in starts},
+        "archives": {label(s): {k: v for k, v in years[s].items() if k not in ("towns", "townKey")} for s in starts},
         "towns": {c: {label(s): years[s]["towns"][c] for s in starts} for c in TOWNS},
         "series": {c: [years[s]["towns"][c]["potentialCapacity"] / years[s]["towns"][c]["children3to36Months"] * 100 for s in starts] for c in TOWNS},
         "stoppedAt": stopped,
@@ -177,6 +202,8 @@ def apply(metrics: dict[str, dict[str, Any]], snapshot: dict[str, Any], path: st
         row["series"] = {"years": list(years), "values": list(values)}
     metric["meta"].setdefault("sourceMeta", {})["historySnapshot"] = path
     note = (f" Serie dall'anno educativo {years[0]} al {years[-1]}, stessa regola su ciascun file regionale; dove il file lascia "
-            "vuoti i posti di un Comune senza alcun servizio (totale servizi e ricettività vuoti), i posti valgono zero.")
+            "vuoti i posti di un Comune senza alcun servizio (totale servizi e ricettività vuoti), i posti valgono zero. "
+            "Gli anni precedenti non sono confrontabili: nel 2022/23 i bambini 3-36 mesi sono una stima con decimali "
+            "e il file 2018/19 è per ambito territoriale, non per Comune.")
     if note.strip() not in metric["method"].get("caveat", ""):
         metric["method"]["caveat"] = (metric["method"].get("caveat", "").rstrip() + note).strip()
