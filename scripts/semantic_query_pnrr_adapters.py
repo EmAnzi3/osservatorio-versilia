@@ -5,17 +5,17 @@ import math
 from semantic_query_library_adapters import TOWNS, fingerprint
 
 KEYS = ('pnrrFunding', 'pnrrConcluded')
-PERIOD = '2026-09-25'
+PERIOD = '2026-11-19'
 POPULATION_PERIOD = '2026-01-01'
-PATH = 'data/source-snapshots/pnrr-toscana-2026-09-25.json'
+PATH = 'data/source-snapshots/pnrr-toscana-2026-11-19.json'
 HASH = _pin('pnrr#1')
 OBJECT_HASH = _pin('pnrr#2')
-PUBLIC_HASHES = {'pnrrFunding': [_pin('pnrr#3'), _pin('pnrr#4')], 'pnrrConcluded': [_pin('pnrr#5')]}
+PUBLIC_HASHES = {'pnrrFunding': [_pin('pnrr#3'), _pin('pnrr#4')], 'pnrrConcluded': [_pin('pnrr#5'), _pin('pnrr#8')]}
 POPULATION_HASHES = {_pin('pnrr#6'), _pin('pnrr#7')}
 NOTES = ['pnrr_municipal_implementing_body_not_all_projects_located_in_town',
          'pnrr_funding_not_paid_spent_total_cost_or_annual_flow',
          'pnrr_regis_macro_phase_5_not_completed_testing_or_service_opening',
-         'pnrr_snapshot_20260925_population_20260101_distinct_dates',
+         'pnrr_snapshot_20261119_population_20260101_distinct_dates',
          'pnrr_selected_normalized_records_not_full_original_csv_replay',
          'pnrr_old_snapshot_perTown_comparisons_not_current_catalog_values',
          'pnrr_numeric_rank_not_effectiveness_or_policy_priority']
@@ -51,7 +51,7 @@ def context(metric, key, dim):
                 population='PNRR or PNRR-PNC, pure PNC excluded; municipal implementing body; globally unique id_progetto',
                 definition=('assigned PNRR amount / resident population' if ratio else 'assigned PNRR euro amount') if funding else ('ReGiS macro-phase 5 projects / selected projects × 100' if ratio else dim),
                 method='decimal sum of frozen selected records; ReGiS macro-phase, not monitoring phase or effective closing date',
-                frequency='portfolio_snapshot', periodBasis='25 September 2026 portfolio; 1 January 2026 residents for funding ratio',
+                frequency='portfolio_snapshot', periodBasis='19 November 2026 portfolio; 1 January 2026 residents for funding ratio',
                 nativeComponentsAvailable=dim == 'nativeRatio', nativeRecordReplayAvailable=False,
                 normalizedRecordReplayAvailable=True, adapter='pnrr/'+key+'/'+dim+'/v1')
 
@@ -122,7 +122,7 @@ def observation(engine,key,index,dim,period,historical):
                    componentField='importo_finanziato_pnrr' if funding else 'fase_avanzamento_da_regis',
                    selectionField='id_progetto',municipalAssignmentField='soggetto_attuatore',
                    sourceLocalizationCodes=[snap['records'][i]['codistat'] for i in s['indices']],sourceDocumentSha256=snap['sourceSnapshotSha256'],
-                   replayScope='selected normalized 101 project records; full 45364-row CSV not frozen',
+                   replayScope=f"selected normalized {len(snap['records'])} project records; full {snap['recordsScanned']}-row CSV not frozen",
                    nativeComponents=dict(numerator=n,denominator=d,scale=scale)),
               dict(kind='catalog_snapshot',path=engine.catalog_path,sha256=engine.catalog_hash,
                    numeratorPointer=f'/pnrrDeepDive/towns/{j}/'+('funding' if funding else 'concluded'),

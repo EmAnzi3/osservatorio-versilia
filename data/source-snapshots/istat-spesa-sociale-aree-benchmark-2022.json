@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "retrieved": "2026-11-30",
+  "publisher": "Istat — A misura di Comune, Tavola 10a (spesa per interventi e servizi sociali dei Comuni per tipologia di utenza)",
+  "source": {
+    "url": "https://www.istat.it/storage/misura-comune/10a-Servizi-sociali-per-tipologia-di-utenza.xlsx",
+    "sha256": "4e7689f7ab5c19c02162522f7cc519b4a9a945e44bc7c4e06d762c888da72892",
+    "bytes": 6622131
+  },
+  "areas": [
+    "Famiglia e minori",
+    "Disabili",
+    "Dipendenze",
+    "Anziani (65 anni e più)",
+    "Immigrati, Rom, Sinti e Caminanti",
+    "Povertà, disagio adulti e senza dimora",
+    "Multiutenza"
+  ],
+  "year": 2022,
+  "tuscany": [
+    37.9790444481085,
+    22.0424077221823,
+    0.180916476303582,
+    20.8559789183073,
+    3.99375950714719,
+    8.97161108111672,
+    5.9762818468343
+  ],
+  "italy": [
+    37.3159585443603,
+    27.5330094019575,
+    0.30220677776441,
+    14.7710490871809,
+    5.10118068446009,
+    9.02026889694792,
+    5.95632660732897
+  ],
+  "qualityGate": {
+    "status": "PASS",
+    "note": "2022 identico alle quote pubblicate dei 7 Comuni; quote di ogni anno con somma 100."
+  },
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py istat-social-spending-history",
+    "where": "runner GitHub Actions"
+  }
+}

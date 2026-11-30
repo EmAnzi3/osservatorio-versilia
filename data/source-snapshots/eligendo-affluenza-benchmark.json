@@ -1,0 +1,1588 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-30T02:13:56Z",
+  "source": "Ministero dell'Interno — DAIT / Eligendo, open data per consultazione",
+  "method": "Somma di elettori e votanti delle unità territoriali (Comune, o collegio e Comune) del file degli scrutini; una riga per unità. Italia = territorio nazionale senza circoscrizione Estero (per la Camera, Valle d'Aosta dal file del collegio uninominale). Toscana = Comuni toscani; per la Camera fino al 1992 le tre circoscrizioni toscane. I sette Comuni riproducono l'archivio pubblicato.",
+  "scope": "Consultazioni sovracomunali; Regionali solo Toscana; Comunali senza confronto.",
+  "sources": {
+    "camera-19480418": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19480418.zip",
+      "sha256": "8c27052bfb747763514e4188aaab68f78b9443d3ac79527b09a28f6cea4b64c3"
+    },
+    "camera-19530607": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19530607.zip",
+      "sha256": "3652db9f642d1bd0ba79ab452dcaa286d4088c2bfd48ff88ef2972c6cfa28081"
+    },
+    "camera-19580525": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19580525.zip",
+      "sha256": "002dec8b052c70ed6ce8fae82266d508ae459839cabd556e66e05fe386d1240b"
+    },
+    "camera-19630428": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19630428.zip",
+      "sha256": "d962d73cf8044070f8265c0e1f22def4cd14d6cdfaef1251ba43494b3d8ee183"
+    },
+    "camera-19680519": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19680519.zip",
+      "sha256": "ce878d162bd6fde348dbc1941db7748047e35e69f9b6ec5051a5e1bcc9d974e1"
+    },
+    "camera-19720507": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19720507.zip",
+      "sha256": "922c3fe6204bf671f992d6b795de9525576042c863613e02c4cc245066fd2384"
+    },
+    "camera-19760620": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19760620.zip",
+      "sha256": "76cdc318621f692014260e452da8237a90ba22645334a8af07fa483beeff5f1e"
+    },
+    "camera-19790603": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19790603.zip",
+      "sha256": "58f2b3fe3991d56e82dd550208d6c942c652da782c215fb35ba08dfa446bf750"
+    },
+    "camera-19830626": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19830626.zip",
+      "sha256": "f8b7560a147205148bb136bc79616e57979118ef8a72b5af5704c064fb8a3a40"
+    },
+    "camera-19870614": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19870614.zip",
+      "sha256": "e7ef06caed622b6d206f3e1ee1119cffa4a4e2b102aeaa71f6e638595c199da8"
+    },
+    "camera-19920405": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19920405.zip",
+      "sha256": "146ba8cd3f804423723a12ff75cf1fc0621a8915c15509c3ed696674bfd8ed98"
+    },
+    "camera-19940327": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19940327.zip",
+      "sha256": "831d9f08a284c14bcd00208ce31d185c877cbc375e53c514ef29e6293e13008d"
+    },
+    "camera-19960421": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-19960421.zip",
+      "sha256": "802bb94126c242d32e06d43bec6216eacd28fab0588aaf9f0e69485d9083dfd9"
+    },
+    "camera-20010513": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-20010513.zip",
+      "sha256": "86497957a7b6636fbfbee1992e561c67e6190093beb47687ba9344b1b979f474"
+    },
+    "camera-20060409": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-20060409.zip",
+      "sha256": "960f9837b5eb96ec2c08e7b155b48059e043b28db2f2de0ede4372debd75f82d"
+    },
+    "camera-20080413": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-20080413.zip",
+      "sha256": "d9edb7e7d82de98ce025598cead45e75cec3ca1775f0e3c054f41b04e0b4592f"
+    },
+    "camera-20130224": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-20130224.zip",
+      "sha256": "19749e05cead3a8d41ba7829fc0272962835ecd8fb73ced9e3a9eb727106a03a"
+    },
+    "camera-20180304": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-20180304.zip",
+      "sha256": "98b2dc30821f96d640497421f9bfaeb62aba8013b29cb1bbea29352bfe329372"
+    },
+    "camera-20220925": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/camera/camera-20220925.zip",
+      "sha256": "dd8ede158ea3f7b0aae65024135a27e34ab9e959728df95f0e977cd56edf88ff"
+    },
+    "europee-19790610": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/europee-19790610.zip",
+      "sha256": "345629a713c899180e8a67eaa9c9bb5b3dc54a6d836b1c7ee9528fe0e5060822"
+    },
+    "europee-19840617": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/europee-19840617.zip",
+      "sha256": "235259c74c52e3d2da551089c17f21b96725461c2c765e77678b649550a71146"
+    },
+    "europee-19890618": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/europee-19890618.zip",
+      "sha256": "1e0f66da6316c16bc4936923dc547d8f88930cfaf166e6fcf3627326df5fd39a"
+    },
+    "europee-19940612": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/europee-19940612.zip",
+      "sha256": "0a41d519fcb3e1fa22f4775e84701ff652e14c3d65297f957414dd51b24f8fd9"
+    },
+    "europee-19990613": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/europee-19990613.zip",
+      "sha256": "1850ef3edc072374ad6a8b9a7ee328a5a8e67e3ce7a23c297c48023d21560965"
+    },
+    "europee-20040612": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/europee-20040612.zip",
+      "sha256": "aee730b366d3b0232d59ddd1f784d257c5f03bda930c72212b7b5adf3b30d29c"
+    },
+    "europee-20090607": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/europee-20090607.zip",
+      "sha256": "54c7befc2463d9a8e9e8e06b11a95883fac7a7015d4c4330782882efe8788df7"
+    },
+    "europee-20140525": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/europee-20140525.zip",
+      "sha256": "a54aa5ae6f25af865162f494a45530d71580d5718f16aa62619703913388f974"
+    },
+    "europee-20190526": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/europee-20190526.zip",
+      "sha256": "81d21e26d5761ba81797a726316718ef82aa56894c0cdbd3ad236535148daa19"
+    },
+    "europee-20240609": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/europee/Europee-20240609.zip",
+      "sha256": "89295a0e708fd91a158a088f6849346ec2b0c94d8d170ed7a3a3b61c09115187"
+    },
+    "regionali-19700607": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-19700607.zip",
+      "sha256": "6eef708f470194cb72e6acf56fbf2bb2ca62211d737472965db4d034420cc080"
+    },
+    "regionali-19750615": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-19750615.zip",
+      "sha256": "2e7529acb3efec7d3cc7ea40d63b3ac4f7b52d23b66be5087ab44ad25bf29aa9"
+    },
+    "regionali-19800608": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-19800608.zip",
+      "sha256": "d6999684fc4887f388b30c0fb4cf7ea58c898e6b5ab41daa62b8c8e10602eef1"
+    },
+    "regionali-19850512": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-19850512.zip",
+      "sha256": "4b80c04bfb0da462efd560669c536037571ef699451d9d0dd0cc07b676af4e8a"
+    },
+    "regionali-19900506": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-19900506.zip",
+      "sha256": "cd26a6a3fcc252696ceb6ea1b0a275362f176f8def4384a54ba64d8c4c932ca8"
+    },
+    "regionali-19950423": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-19950423.zip",
+      "sha256": "22602a1a4691f206e46a0911a14aae7850bc4cf3e3e7e17ab40ff2148f9388f1"
+    },
+    "regionali-20000416": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-20000416.zip",
+      "sha256": "db9af7cdf9895c93a17f65f0f0230f3cd99c5429fbcb77c0af5150b8025129dd"
+    },
+    "regionali-20050403": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-20050403.zip",
+      "sha256": "9a114b9732084232c781101f4ee38f29c9b6e797fec3523afb21a878ee67305b"
+    },
+    "regionali-20100328": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-20100328.zip",
+      "sha256": "38c677a6273834f990a987ac2c18c850fb70f3c38774355c2e5589fa2f5cf15e"
+    },
+    "regionali-20150531": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-20150531.zip",
+      "sha256": "5afefe9d5f44b6d70ea1472f1a26847d8c65e53eb420abcbee340f56bab0352f"
+    },
+    "regionali-20200920": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-20200920.zip",
+      "sha256": "ea6b12babd3d4711aaa1d6a19f7b7bdf17cae48cba8fce078a237dcbfa33db15"
+    },
+    "regionali-20251012": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/regionali/regionali-20251012.zip",
+      "sha256": "6ab401666f546c9664b8cf4d2c02718ab5824ba72d2753be9426ae96bd7f4df5"
+    },
+    "referendum-19740512": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-19740512.zip",
+      "sha256": "4657de72b1168c45f195bc6f678d1544eac672a4a41f042145d73b6ac68b15ad"
+    },
+    "referendum-19780611": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-19780611.zip",
+      "sha256": "e1798105ac28b9f415d715ec1beae37871847d8ae1341ac1940966e708e9e99e"
+    },
+    "referendum-19810517": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-19810517.zip",
+      "sha256": "6b3ee7a825cd10e58213923a50084259d68642b4885eb53d4f0d7e82404c2f53"
+    },
+    "referendum-19850609": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-19850609.zip",
+      "sha256": "be5ed48c8857bfb70f3ea6f6e788d8503ce7736927cd7b24b554abbfc80cb679"
+    },
+    "referendum-20090621": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20090621.zip",
+      "sha256": "0b5467f535825edea5479a15c4427dc55f65c96c3949dba8b06506f8958af3ad"
+    },
+    "referendum-20110612": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20110612.zip",
+      "sha256": "0efd6eae25f14ac07cfecb0610b541cfbb8b739d91157b91664d7f7bf270dd7b"
+    },
+    "referendum-20160417": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20160417.zip",
+      "sha256": "2f3fac817685112e18f2cbaf745eacbf9cbd69fa1ca0c88ec66cb5bd3bccaecc"
+    },
+    "referendum-20161204": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20161204.zip",
+      "sha256": "a313ddd3c6aa145804feda74371e08890ad8324bca96f9e8a9ea36ce2bfb7bde"
+    },
+    "referendum-20200920": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20200920.zip",
+      "sha256": "49506a4512afe5a1f3236a5a16461cb38d3b38ab3749d01914bf2a72f260bd8c"
+    },
+    "referendum-20220612": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20220612.zip",
+      "sha256": "cf5d327ab3e1d3ee2d3b76e76ef754e2ab76d9b553eea67c09a53b5170a04cb1"
+    },
+    "referendum-20250608": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20250608.zip",
+      "sha256": "eee921f9cd71480914c82409e710db9098805545d6cffd927028ae772083085d"
+    },
+    "referendum-20260322": {
+      "url": "https://dait.interno.gov.it/documenti/opendata/referendum/referendum-20260322.zip",
+      "sha256": "f0a4b78211e9147e352a8ab09b623fb991902de53ebe90d5beea3cdf4e282334"
+    }
+  },
+  "events": [
+    {
+      "id": "politiche_camera-19480418",
+      "date": "19480418",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2128937,
+        "voters": 2015717,
+        "turnout": 94.6819,
+        "units": 278
+      },
+      "italy": {
+        "electors": 29033012,
+        "voters": 26774306,
+        "turnout": 92.2202,
+        "units": 7658
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19530607",
+      "date": "19530607",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2211792,
+        "voters": 2127798,
+        "turnout": 96.2024,
+        "units": 280
+      },
+      "italy": {
+        "electors": 30276195,
+        "voters": 28409140,
+        "turnout": 93.8333,
+        "units": 7849
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19580525",
+      "date": "19580525",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2312526,
+        "voters": 2226360,
+        "turnout": 96.2739,
+        "units": 281
+      },
+      "italy": {
+        "electors": 32434429,
+        "voters": 30434270,
+        "turnout": 93.8332,
+        "units": 7984
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19630428",
+      "date": "19630428",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2400671,
+        "voters": 2313240,
+        "turnout": 96.3581,
+        "units": 285
+      },
+      "italy": {
+        "electors": 34199184,
+        "voters": 31766009,
+        "turnout": 92.8853,
+        "units": 8037
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19680519",
+      "date": "19680519",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2472451,
+        "voters": 2385883,
+        "turnout": 96.4987,
+        "units": 287
+      },
+      "italy": {
+        "electors": 35566493,
+        "voters": 33001644,
+        "turnout": 92.7886,
+        "units": 8055
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19720507",
+      "date": "19720507",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2556571,
+        "voters": 2478950,
+        "turnout": 96.9639,
+        "units": 287
+      },
+      "italy": {
+        "electors": 37049353,
+        "voters": 34525661,
+        "turnout": 93.1883,
+        "units": 8055
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19760620",
+      "date": "19760620",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2732842,
+        "voters": 2647480,
+        "turnout": 96.8764,
+        "units": 287
+      },
+      "italy": {
+        "electors": 40447569,
+        "voters": 37743785,
+        "turnout": 93.3153,
+        "units": 8065
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19790603",
+      "date": "19790603",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2794720,
+        "voters": 2666365,
+        "turnout": 95.4072,
+        "units": 287
+      },
+      "italy": {
+        "electors": 42213292,
+        "voters": 38257912,
+        "turnout": 90.63,
+        "units": 8079
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 1,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19830626",
+      "date": "19830626",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2909108,
+        "voters": 2681632,
+        "turnout": 92.1806,
+        "units": 287
+      },
+      "italy": {
+        "electors": 44526307,
+        "voters": 39188182,
+        "turnout": 88.0113,
+        "units": 8088
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19870614",
+      "date": "19870614",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2934434,
+        "voters": 2735827,
+        "turnout": 93.2318,
+        "units": 287
+      },
+      "italy": {
+        "electors": 45689830,
+        "voters": 40603031,
+        "turnout": 88.8667,
+        "units": 8093
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19920405",
+      "date": "19920405",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3002487,
+        "voters": 2732290,
+        "turnout": 91.0009,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47486964,
+        "voters": 41479764,
+        "turnout": 87.3498,
+        "units": 8101
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19940327",
+      "date": "19940327",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3033609,
+        "voters": 2753408,
+        "turnout": 90.7634,
+        "units": 292
+      },
+      "italy": {
+        "electors": 48552331,
+        "voters": 41695258,
+        "turnout": 85.8769,
+        "units": 8191
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-19960421",
+      "date": "19960421",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3039332,
+        "voters": 2684367,
+        "turnout": 88.321,
+        "units": 292
+      },
+      "italy": {
+        "electors": 48850531,
+        "voters": 40449296,
+        "turnout": 82.8022,
+        "units": 8191
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-20010513",
+      "date": "20010513",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3029068,
+        "voters": 2619050,
+        "turnout": 86.4639,
+        "units": 292
+      },
+      "italy": {
+        "electors": 49201985,
+        "voters": 40015457,
+        "turnout": 81.3289,
+        "units": 8186
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-20060409",
+      "date": "20060409",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2934440,
+        "voters": 2566025,
+        "turnout": 87.4451,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47098181,
+        "voters": 39382430,
+        "turnout": 83.6177,
+        "units": 8101
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-20080413",
+      "date": "20080413",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2923433,
+        "voters": 2447136,
+        "turnout": 83.7076,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47142437,
+        "voters": 37954253,
+        "turnout": 80.5097,
+        "units": 8101
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-20130224",
+      "date": "20130224",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2885048,
+        "voters": 2284716,
+        "turnout": 79.1916,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47005431,
+        "voters": 35348710,
+        "turnout": 75.2013,
+        "units": 8092
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-20180304",
+      "date": "20180304",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2841131,
+        "voters": 2200959,
+        "turnout": 77.4677,
+        "units": 275
+      },
+      "italy": {
+        "electors": 46704444,
+        "voters": 34067215,
+        "turnout": 72.9421,
+        "units": 7987
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "politiche_camera-20220925",
+      "date": "20220925",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2811953,
+        "voters": 1961281,
+        "turnout": 69.748,
+        "units": 273
+      },
+      "italy": {
+        "electors": 46120143,
+        "voters": 29473147,
+        "turnout": 63.9052,
+        "units": 7916
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "politiche_camera"
+    },
+    {
+      "id": "europee-19790610",
+      "date": "19790610",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2794656,
+        "voters": 2556985,
+        "turnout": 91.4955,
+        "units": 287
+      },
+      "italy": {
+        "electors": 42201698,
+        "voters": 36006952,
+        "turnout": 85.3211,
+        "units": 8073
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "europee"
+    },
+    {
+      "id": "europee-19840617",
+      "date": "19840617",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2885438,
+        "voters": 2573762,
+        "turnout": 89.1983,
+        "units": 287
+      },
+      "italy": {
+        "electors": 44395220,
+        "voters": 36838783,
+        "turnout": 82.9792,
+        "units": 8088
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "europee"
+    },
+    {
+      "id": "europee-19890618",
+      "date": "19890618",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2942292,
+        "voters": 2540402,
+        "turnout": 86.3409,
+        "units": 287
+      },
+      "italy": {
+        "electors": 45732006,
+        "voters": 37343431,
+        "turnout": 81.6571,
+        "units": 8093
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "europee"
+    },
+    {
+      "id": "europee-19940612",
+      "date": "19940612",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3009721,
+        "voters": 2417375,
+        "turnout": 80.3189,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47567366,
+        "voters": 35511725,
+        "turnout": 74.6556,
+        "units": 8104
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "europee"
+    },
+    {
+      "id": "europee-19990613",
+      "date": "19990613",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3008487,
+        "voters": 2232787,
+        "turnout": 74.2163,
+        "units": 287
+      },
+      "italy": {
+        "electors": 48310502,
+        "voters": 34185411,
+        "turnout": 70.7619,
+        "units": 8099
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "europee"
+    },
+    {
+      "id": "europee-20040612",
+      "date": "20040612",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3003006,
+        "voters": 2338947,
+        "turnout": 77.8869,
+        "units": 287
+      },
+      "italy": {
+        "electors": 48847145,
+        "voters": 35596201,
+        "turnout": 72.8726,
+        "units": 8100
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "europee"
+    },
+    {
+      "id": "europee-20090607",
+      "date": "20090607",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2985200,
+        "voters": 2177275,
+        "turnout": 72.9356,
+        "units": 287
+      },
+      "italy": {
+        "electors": 49135080,
+        "voters": 32659162,
+        "turnout": 66.4681,
+        "units": 8100
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "europee"
+    },
+    {
+      "id": "europee-20140525",
+      "date": "20140525",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2956360,
+        "voters": 1972406,
+        "turnout": 66.7174,
+        "units": 280
+      },
+      "italy": {
+        "electors": 49256169,
+        "voters": 28908004,
+        "turnout": 58.6891,
+        "units": 8057
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "europee"
+    },
+    {
+      "id": "europee-20190526",
+      "date": "20190526",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2937660,
+        "voters": 1931655,
+        "turnout": 65.7549,
+        "units": 273
+      },
+      "italy": {
+        "electors": 49301157,
+        "voters": 27652929,
+        "turnout": 56.0898,
+        "units": 7915
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "europee"
+    },
+    {
+      "id": "europee-20240609",
+      "date": "20240609",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2947389,
+        "voters": 1740785,
+        "turnout": 59.0619,
+        "units": 273
+      },
+      "italy": {
+        "electors": 49530700,
+        "voters": 24602209,
+        "turnout": 49.6706,
+        "units": 7896
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "europee"
+    },
+    {
+      "id": "regionali_toscana-19700607",
+      "date": "19700607",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2522286,
+        "voters": 2418505,
+        "turnout": 95.8854,
+        "units": 287
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-19750615",
+      "date": "19750615",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2718477,
+        "voters": 2604296,
+        "turnout": 95.7998,
+        "units": 287
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-19800608",
+      "date": "19800608",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2815337,
+        "voters": 2619778,
+        "turnout": 93.0538,
+        "units": 287
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-19850512",
+      "date": "19850512",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2898983,
+        "voters": 2691265,
+        "turnout": 92.8348,
+        "units": 287
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-19900506",
+      "date": "19900506",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2970377,
+        "voters": 2662158,
+        "turnout": 89.6236,
+        "units": 287
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-19950423",
+      "date": "19950423",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3032797,
+        "voters": 2582763,
+        "turnout": 85.1611,
+        "units": 287
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-20000416",
+      "date": "20000416",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3033668,
+        "voters": 2263992,
+        "turnout": 74.6289,
+        "units": 287
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-20050403",
+      "date": "20050403",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3022353,
+        "voters": 2156460,
+        "turnout": 71.3504,
+        "units": 287
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-20100328",
+      "date": "20100328",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3009673,
+        "voters": 1827266,
+        "turnout": 60.7131,
+        "units": 287
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-20150531",
+      "date": "20150531",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2985690,
+        "voters": 1441504,
+        "turnout": 48.2804,
+        "units": 279
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-20200920",
+      "date": "20200920",
+      "questionId": null,
+      "tuscany": {
+        "electors": 2987881,
+        "voters": 1870283,
+        "turnout": 62.5956,
+        "units": 273
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "regionali_toscana-20251012",
+      "date": "20251012",
+      "questionId": null,
+      "tuscany": {
+        "electors": 3007061,
+        "voters": 1435329,
+        "turnout": 47.732,
+        "units": 273
+      },
+      "italy": null,
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "regionali_toscana"
+    },
+    {
+      "id": "referendum-19740512-q1",
+      "date": "19740512",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2581160,
+        "voters": 2425088,
+        "turnout": 93.9534,
+        "units": 287
+      },
+      "italy": {
+        "electors": 37502906,
+        "voters": 33030046,
+        "turnout": 88.0733,
+        "units": 8059
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-19780611-q1",
+      "date": "19780611",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2766944,
+        "voters": 2441127,
+        "turnout": 88.2247,
+        "units": 287
+      },
+      "italy": {
+        "electors": 41112812,
+        "voters": 33465014,
+        "turnout": 81.398,
+        "units": 8072
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-19780611-q2",
+      "date": "19780611",
+      "questionId": "2",
+      "tuscany": {
+        "electors": 2765389,
+        "voters": 2440343,
+        "turnout": 88.2459,
+        "units": 287
+      },
+      "italy": {
+        "electors": 41104451,
+        "voters": 33456599,
+        "turnout": 81.3941,
+        "units": 8073
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-19810517-q1,00",
+      "date": "19810517",
+      "questionId": "1,00",
+      "tuscany": {
+        "electors": 2829214,
+        "voters": 2485816,
+        "turnout": 87.8624,
+        "units": 287
+      },
+      "italy": {
+        "electors": 43032491,
+        "voters": 34240410,
+        "turnout": 79.5687,
+        "units": 8085
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-19810517-q2,00",
+      "date": "19810517",
+      "questionId": "2,00",
+      "tuscany": {
+        "electors": 2829214,
+        "voters": 2486836,
+        "turnout": 87.8985,
+        "units": 287
+      },
+      "italy": {
+        "electors": 43032491,
+        "voters": 34244250,
+        "turnout": 79.5777,
+        "units": 8085
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-19810517-q3,00",
+      "date": "19810517",
+      "questionId": "3,00",
+      "tuscany": {
+        "electors": 2829214,
+        "voters": 2485825,
+        "turnout": 87.8627,
+        "units": 287
+      },
+      "italy": {
+        "electors": 43032491,
+        "voters": 34241450,
+        "turnout": 79.5712,
+        "units": 8085
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-19810517-q4,00",
+      "date": "19810517",
+      "questionId": "4,00",
+      "tuscany": {
+        "electors": 2829214,
+        "voters": 2485878,
+        "turnout": 87.8646,
+        "units": 287
+      },
+      "italy": {
+        "electors": 43032491,
+        "voters": 34240842,
+        "turnout": 79.5697,
+        "units": 8085
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-19810517-q5,00",
+      "date": "19810517",
+      "questionId": "5,00",
+      "tuscany": {
+        "electors": 2829214,
+        "voters": 2486114,
+        "turnout": 87.873,
+        "units": 287
+      },
+      "italy": {
+        "electors": 43032491,
+        "voters": 34246741,
+        "turnout": 79.5835,
+        "units": 8085
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-19850609-q1",
+      "date": "19850609",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2900729,
+        "voters": 2529293,
+        "turnout": 87.1951,
+        "units": 287
+      },
+      "italy": {
+        "electors": 44815239,
+        "voters": 34939706,
+        "turnout": 77.9639,
+        "units": 8090
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20090621-q1",
+      "date": "20090621",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2916726,
+        "voters": 849782,
+        "turnout": 29.1348,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47196282,
+        "voters": 11099260,
+        "turnout": 23.5172,
+        "units": 8100
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20090621-q2",
+      "date": "20090621",
+      "questionId": "2",
+      "tuscany": {
+        "electors": 2916726,
+        "voters": 849765,
+        "turnout": 29.1342,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47196282,
+        "voters": 11098290,
+        "turnout": 23.5152,
+        "units": 8100
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20090621-q3",
+      "date": "20090621",
+      "questionId": "3",
+      "tuscany": {
+        "electors": 2916726,
+        "voters": 876878,
+        "turnout": 30.0638,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47196282,
+        "voters": 11360482,
+        "turnout": 24.0707,
+        "units": 8100
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20110612-q1",
+      "date": "20110612",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2902239,
+        "voters": 1846312,
+        "turnout": 63.6168,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47117456,
+        "voters": 26876191,
+        "turnout": 57.0408,
+        "units": 8092
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20110612-q2",
+      "date": "20110612",
+      "questionId": "2",
+      "tuscany": {
+        "electors": 2902239,
+        "voters": 1846522,
+        "turnout": 63.6241,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47117456,
+        "voters": 26880782,
+        "turnout": 57.0506,
+        "units": 8092
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20110612-q3",
+      "date": "20110612",
+      "questionId": "3",
+      "tuscany": {
+        "electors": 2902239,
+        "voters": 1846154,
+        "turnout": 63.6114,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47117456,
+        "voters": 26862995,
+        "turnout": 57.0128,
+        "units": 8092
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20110612-q4",
+      "date": "20110612",
+      "questionId": "4",
+      "tuscany": {
+        "electors": 2902239,
+        "voters": 1845848,
+        "turnout": 63.6008,
+        "units": 287
+      },
+      "italy": {
+        "electors": 47117456,
+        "voters": 26858980,
+        "turnout": 57.0043,
+        "units": 8092
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20160417-q1",
+      "date": "20160417",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2857311,
+        "voters": 879203,
+        "turnout": 30.7703,
+        "units": 279
+      },
+      "italy": {
+        "electors": 46730317,
+        "voters": 15026940,
+        "turnout": 32.1567,
+        "units": 8000
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20161204-q1",
+      "date": "20161204",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2854129,
+        "voters": 2125053,
+        "turnout": 74.4554,
+        "units": 279
+      },
+      "italy": {
+        "electors": 46720943,
+        "voters": 31997916,
+        "turnout": 68.4873,
+        "units": 7998
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20200920-q1",
+      "date": "20200920",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2838553,
+        "voters": 1870237,
+        "turnout": 65.887,
+        "units": 273
+      },
+      "italy": {
+        "electors": 46418677,
+        "voters": 24993015,
+        "turnout": 53.8426,
+        "units": 7903
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20220612-q1",
+      "date": "20220612",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2816016,
+        "voters": 551018,
+        "turnout": 19.5673,
+        "units": 273
+      },
+      "italy": {
+        "electors": 46174268,
+        "voters": 9670095,
+        "turnout": 20.9426,
+        "units": 7903
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20220612-q2",
+      "date": "20220612",
+      "questionId": "2",
+      "tuscany": {
+        "electors": 2816016,
+        "voters": 550588,
+        "turnout": 19.552,
+        "units": 273
+      },
+      "italy": {
+        "electors": 46174268,
+        "voters": 9663310,
+        "turnout": 20.9279,
+        "units": 7903
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20220612-q3",
+      "date": "20220612",
+      "questionId": "3",
+      "tuscany": {
+        "electors": 2816016,
+        "voters": 550800,
+        "turnout": 19.5595,
+        "units": 273
+      },
+      "italy": {
+        "electors": 46174268,
+        "voters": 9665587,
+        "turnout": 20.9328,
+        "units": 7903
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20220612-q4",
+      "date": "20220612",
+      "questionId": "4",
+      "tuscany": {
+        "electors": 2816016,
+        "voters": 550346,
+        "turnout": 19.5434,
+        "units": 273
+      },
+      "italy": {
+        "electors": 46174268,
+        "voters": 9660785,
+        "turnout": 20.9224,
+        "units": 7903
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20220612-q5",
+      "date": "20220612",
+      "questionId": "5",
+      "tuscany": {
+        "electors": 2816016,
+        "voters": 550301,
+        "turnout": 19.5418,
+        "units": 273
+      },
+      "italy": {
+        "electors": 46174268,
+        "voters": 9660586,
+        "turnout": 20.922,
+        "units": 7903
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20250608-q1",
+      "date": "20250608",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2803442,
+        "voters": 1095782,
+        "turnout": 39.087,
+        "units": 273
+      },
+      "italy": {
+        "electors": 45997941,
+        "voters": 14067255,
+        "turnout": 30.5824,
+        "units": 7896
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20250608-q2",
+      "date": "20250608",
+      "questionId": "2",
+      "tuscany": {
+        "electors": 2803442,
+        "voters": 1095599,
+        "turnout": 39.0805,
+        "units": 273
+      },
+      "italy": {
+        "electors": 45997941,
+        "voters": 14065283,
+        "turnout": 30.5781,
+        "units": 7896
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20250608-q3",
+      "date": "20250608",
+      "questionId": "3",
+      "tuscany": {
+        "electors": 2803442,
+        "voters": 1095807,
+        "turnout": 39.0879,
+        "units": 273
+      },
+      "italy": {
+        "electors": 45997941,
+        "voters": 14068205,
+        "turnout": 30.5844,
+        "units": 7896
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20250608-q4",
+      "date": "20250608",
+      "questionId": "4",
+      "tuscany": {
+        "electors": 2803442,
+        "voters": 1096354,
+        "turnout": 39.1074,
+        "units": 273
+      },
+      "italy": {
+        "electors": 45997941,
+        "voters": 14072979,
+        "turnout": 30.5948,
+        "units": 7896
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20250608-q5",
+      "date": "20250608",
+      "questionId": "5",
+      "tuscany": {
+        "electors": 2803442,
+        "voters": 1095664,
+        "turnout": 39.0828,
+        "units": 273
+      },
+      "italy": {
+        "electors": 45997941,
+        "voters": 14071701,
+        "turnout": 30.592,
+        "units": 7896
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    },
+    {
+      "id": "referendum-20260322-q1",
+      "date": "20260322",
+      "questionId": "1",
+      "tuscany": {
+        "electors": 2797490,
+        "voters": 1853807,
+        "turnout": 66.2668,
+        "units": 273
+      },
+      "italy": {
+        "electors": 45947269,
+        "voters": 27076846,
+        "turnout": 58.9303,
+        "units": 7895
+      },
+      "versiliaCheck": "7/7",
+      "unitsWithoutElectors": 0,
+      "family": "referendum"
+    }
+  ],
+  "qualityGate": {
+    "status": "PASS",
+    "events": 71,
+    "versiliaReproduced": 71
+  }
+}

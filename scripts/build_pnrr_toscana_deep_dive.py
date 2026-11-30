@@ -26,7 +26,7 @@ SOCIAL_IMAGE_ALT = "Viareggio e le Alpi Apuane, immagine di Osservatorio Versili
 TWITTER_SITE = "@OssVersilia"
 PAGE_TITLE = "Dentro il PNRR · Osservatorio Versilia"
 PAGE_DESCRIPTION = "Progetti PNRR dei sette Comuni della Versilia, avanzamento ReGiS e dettaglio delle opere fisiche."
-SOCIAL_DESCRIPTION = "101 progetti, avanzamento ReGiS e 22 opere fisiche nella fotografia Regione Toscana del 25 settembre 2026."
+SOCIAL_DESCRIPTION = "101 progetti, avanzamento ReGiS e 22 opere fisiche nella fotografia Regione Toscana del 19 novembre 2026."
 
 
 def slugify(value: str) -> str:

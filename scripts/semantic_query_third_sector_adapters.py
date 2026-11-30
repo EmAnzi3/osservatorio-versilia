@@ -4,14 +4,14 @@ import math
 from semantic_query_library_adapters import TOWNS, fingerprint
 
 KEYS = ('thirdSector',)
-PERIOD = '2026-10-11'
+PERIOD = '2026-11-29'
 POPULATION_PERIOD = '2026-01-01'
-PATH = 'data/source-snapshots/runts-public-2026-10-11.json'
+PATH = 'data/source-snapshots/runts-public-2026-11-29.json'
 HASH = _pin('third_sector#1')
 OBJECT_HASH = _pin('third_sector#2')
 PUBLIC_HASH = _pin('third_sector#3')
 NOTES = ['third_sector_legal_seat_not_activity_services_or_volunteer_count',
-         'third_sector_register_20261011_population_20260101_distinct_dates',
+         'third_sector_register_20261129_population_20260101_distinct_dates',
          'third_sector_normalized_snapshot_not_original_excel_entity_replay',
          'third_sector_all_registered_sections_not_all_local_associations',
          'third_sector_no_reconstructed_2025_history_or_seat_transfers',
@@ -45,7 +45,7 @@ def context(metric, key, dim):
                 population='RUNTS entities assigned once by current legal municipality, all registered sections',
                 definition='unique fiscal-code registered entities by legal seat' if count else 'registered entities by legal seat / resident population × 1000',
                 method='frozen normalized municipal counts and Istat denominators; original Excel individual records not replayed',
-                frequency='register_snapshot', periodBasis='RUNTS stock 11 October 2026; resident denominator 1 January 2026',
+                frequency='register_snapshot', periodBasis='RUNTS stock 29 November 2026; resident denominator 1 January 2026',
                 nativeComponentsAvailable=dim == 'nativeRatio', nativeRecordReplayAvailable=False,
                 adapter='third_sector/'+dim+'/v1')
 

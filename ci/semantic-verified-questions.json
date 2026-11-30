@@ -86356,7 +86356,7 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/0/nativeRecordReplayAvailable",
@@ -86365,7 +86365,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86403,7 +86403,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86412,7 +86412,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86450,7 +86450,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86459,7 +86459,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86490,14 +86490,14 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              67000,
+              68000,
               22678
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86506,7 +86506,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86544,7 +86544,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86553,7 +86553,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86591,7 +86591,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86600,7 +86600,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86631,14 +86631,14 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              173000,
+              175000,
               60680
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86647,7 +86647,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86702,7 +86702,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86735,12 +86735,12 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           }
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87130,7 +87130,7 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/0/nativeRecordReplayAvailable",
@@ -87139,7 +87139,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87173,7 +87173,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87182,7 +87182,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87216,7 +87216,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87225,7 +87225,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87255,11 +87255,11 @@
         "checks": [
           {
             "path": "/observations/1/value",
-            "value": 67
+            "value": 68
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87268,7 +87268,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87302,7 +87302,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87311,7 +87311,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87345,7 +87345,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87354,7 +87354,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87384,11 +87384,11 @@
         "checks": [
           {
             "path": "/observations/1/value",
-            "value": 173
+            "value": 175
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87397,7 +87397,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87452,7 +87452,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87485,12 +87485,12 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           }
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87884,7 +87884,7 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/0/nativeRecordReplayAvailable",
@@ -87892,7 +87892,7 @@
           },
           {
             "path": "/observations/0/numeratorPeriod",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/0/denominatorPeriod",
@@ -87901,7 +87901,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87939,7 +87939,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87947,7 +87947,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -87956,7 +87956,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87994,7 +87994,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -88002,7 +88002,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -88011,7 +88011,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88042,14 +88042,14 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              67000,
+              68000,
               22678
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -88057,7 +88057,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -88066,7 +88066,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88104,7 +88104,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -88112,7 +88112,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -88121,7 +88121,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88159,7 +88159,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -88167,7 +88167,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -88176,7 +88176,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88207,14 +88207,14 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              173000,
+              175000,
               60680
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -88222,7 +88222,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -88231,7 +88231,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88286,7 +88286,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88319,12 +88319,12 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-10-11"
+            "value": "2026-11-29"
           }
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88687,7 +88687,7 @@
           {
             "path": "/result/value",
             "fraction": [
-              465000,
+              468000,
               158520
             ],
             "tolerance": 1e-12
@@ -88695,7 +88695,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88734,7 +88734,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261011_population_20260101_distinct_dates",
+          "third_sector_register_20261129_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -99305,11 +99305,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_046013",
@@ -99340,11 +99340,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_046018",
@@ -99375,11 +99375,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_046024",
@@ -99410,11 +99410,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_046028",
@@ -99445,11 +99445,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_046030",
@@ -99480,11 +99480,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_046033",
@@ -99515,11 +99515,11 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_rank",
@@ -99566,7 +99566,7 @@
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_series_refused",
@@ -99586,7 +99586,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_absolute_change_refused",
@@ -99606,7 +99606,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_relative_change_refused",
@@ -99626,7 +99626,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_percentage_points_refused",
@@ -99646,7 +99646,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_trend_refused",
@@ -99666,7 +99666,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_benchmark_gap_refused",
@@ -99687,7 +99687,7 @@
           "pnrr_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_anomaly_refused",
@@ -99707,7 +99707,7 @@
           "pnrr_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_2025_refused",
@@ -99730,7 +99730,7 @@
           "pnrr_period_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_location_dimension_refused",
@@ -99750,7 +99750,7 @@
           "dimension_adapter_not_implemented"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_total_pooling_refused",
@@ -99770,7 +99770,7 @@
           "pnrr_native_ratio_dimension_required"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_046005",
@@ -99801,11 +99801,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_046013",
@@ -99836,11 +99836,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_046018",
@@ -99871,11 +99871,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_046024",
@@ -99906,11 +99906,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_046028",
@@ -99941,11 +99941,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_046030",
@@ -99976,11 +99976,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_046033",
@@ -100011,11 +100011,11 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_rank",
@@ -100062,7 +100062,7 @@
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_series_refused",
@@ -100082,7 +100082,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_absolute_change_refused",
@@ -100102,7 +100102,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_relative_change_refused",
@@ -100122,7 +100122,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_percentage_points_refused",
@@ -100142,7 +100142,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_trend_refused",
@@ -100162,7 +100162,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_benchmark_gap_refused",
@@ -100183,7 +100183,7 @@
           "pnrr_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_anomaly_refused",
@@ -100203,7 +100203,7 @@
           "pnrr_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_2025_refused",
@@ -100226,7 +100226,7 @@
           "pnrr_period_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_nativeRatio_location_dimension_refused",
@@ -100246,7 +100246,7 @@
           "dimension_adapter_not_implemented"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_046005",
@@ -100277,11 +100277,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_046013",
@@ -100312,11 +100312,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_046018",
@@ -100347,11 +100347,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_046024",
@@ -100382,11 +100382,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_046028",
@@ -100417,11 +100417,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_046030",
@@ -100452,11 +100452,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_046033",
@@ -100487,11 +100487,11 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_rank",
@@ -100538,7 +100538,7 @@
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_series_refused",
@@ -100558,7 +100558,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_absolute_change_refused",
@@ -100578,7 +100578,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_relative_change_refused",
@@ -100598,7 +100598,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_percentage_points_refused",
@@ -100618,7 +100618,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_trend_refused",
@@ -100638,7 +100638,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_benchmark_gap_refused",
@@ -100659,7 +100659,7 @@
           "pnrr_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_anomaly_refused",
@@ -100679,7 +100679,7 @@
           "pnrr_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_2025_refused",
@@ -100702,7 +100702,7 @@
           "pnrr_period_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_location_dimension_refused",
@@ -100722,7 +100722,7 @@
           "dimension_adapter_not_implemented"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_fundingEuro_pooling_refused",
@@ -100742,7 +100742,7 @@
           "pnrr_native_ratio_dimension_required"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_pooled_all",
@@ -100778,7 +100778,7 @@
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_pooled_subset",
@@ -100809,7 +100809,7 @@
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_alias_2026",
@@ -100843,7 +100843,7 @@
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_pair_False_refused",
@@ -100868,7 +100868,7 @@
           "pnrr_pair_not_jointly_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrFunding_pair_True_refused",
@@ -100893,7 +100893,7 @@
           "pnrr_pair_not_jointly_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_046005",
@@ -100924,11 +100924,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_046013",
@@ -100952,18 +100952,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              200,
+              220,
               3
             ],
             "tolerance": 1e-08
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_046018",
@@ -100994,11 +100994,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_046024",
@@ -101029,11 +101029,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_046028",
@@ -101064,11 +101064,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_046030",
@@ -101092,18 +101092,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              1000,
-              11
+              100,
+              1
             ],
             "tolerance": 1e-08
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_046033",
@@ -101127,18 +101127,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              75,
-              1
+              475,
+              6
             ],
             "tolerance": 1e-08
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_rank",
@@ -101157,11 +101157,11 @@
         "checks": [
           {
             "path": "/result/ranking/0/geography",
-            "value": "046018"
+            "value": "046030"
           },
           {
             "path": "/result/ranking/1/geography",
-            "value": "046030"
+            "value": "046018"
           },
           {
             "path": "/result/ranking/2/geography",
@@ -101169,23 +101169,23 @@
           },
           {
             "path": "/result/ranking/3/geography",
-            "value": "046028"
-          },
-          {
-            "path": "/result/ranking/4/geography",
             "value": "046033"
           },
           {
+            "path": "/result/ranking/4/geography",
+            "value": "046028"
+          },
+          {
             "path": "/result/ranking/5/geography",
-            "value": "046005"
+            "value": "046013"
           },
           {
             "path": "/result/ranking/6/geography",
-            "value": "046013"
+            "value": "046005"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_series_refused",
@@ -101205,7 +101205,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_absolute_change_refused",
@@ -101225,7 +101225,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_relative_change_refused",
@@ -101245,7 +101245,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_percentage_points_refused",
@@ -101265,7 +101265,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_trend_refused",
@@ -101285,7 +101285,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_benchmark_gap_refused",
@@ -101306,7 +101306,7 @@
           "pnrr_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_anomaly_refused",
@@ -101326,7 +101326,7 @@
           "pnrr_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_2025_refused",
@@ -101349,7 +101349,7 @@
           "pnrr_period_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_location_dimension_refused",
@@ -101369,7 +101369,7 @@
           "dimension_adapter_not_implemented"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_total_pooling_refused",
@@ -101389,7 +101389,7 @@
           "pnrr_native_ratio_dimension_required"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_046005",
@@ -101420,11 +101420,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_046013",
@@ -101448,18 +101448,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              200,
+              220,
               3
             ],
             "tolerance": 1e-08
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_046018",
@@ -101490,11 +101490,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_046024",
@@ -101525,11 +101525,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_046028",
@@ -101560,11 +101560,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_046030",
@@ -101588,18 +101588,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              1000,
-              11
+              100,
+              1
             ],
             "tolerance": 1e-08
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_046033",
@@ -101623,18 +101623,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              75,
-              1
+              475,
+              6
             ],
             "tolerance": 1e-08
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_rank",
@@ -101653,11 +101653,11 @@
         "checks": [
           {
             "path": "/result/ranking/0/geography",
-            "value": "046018"
+            "value": "046030"
           },
           {
             "path": "/result/ranking/1/geography",
-            "value": "046030"
+            "value": "046018"
           },
           {
             "path": "/result/ranking/2/geography",
@@ -101665,23 +101665,23 @@
           },
           {
             "path": "/result/ranking/3/geography",
-            "value": "046028"
-          },
-          {
-            "path": "/result/ranking/4/geography",
             "value": "046033"
           },
           {
+            "path": "/result/ranking/4/geography",
+            "value": "046028"
+          },
+          {
             "path": "/result/ranking/5/geography",
-            "value": "046005"
+            "value": "046013"
           },
           {
             "path": "/result/ranking/6/geography",
-            "value": "046013"
+            "value": "046005"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_series_refused",
@@ -101701,7 +101701,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_absolute_change_refused",
@@ -101721,7 +101721,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_relative_change_refused",
@@ -101741,7 +101741,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_percentage_points_refused",
@@ -101761,7 +101761,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_trend_refused",
@@ -101781,7 +101781,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_benchmark_gap_refused",
@@ -101802,7 +101802,7 @@
           "pnrr_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_anomaly_refused",
@@ -101822,7 +101822,7 @@
           "pnrr_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_2025_refused",
@@ -101845,7 +101845,7 @@
           "pnrr_period_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_nativeRatio_location_dimension_refused",
@@ -101865,7 +101865,7 @@
           "dimension_adapter_not_implemented"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_046005",
@@ -101896,11 +101896,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_046013",
@@ -101924,18 +101924,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              10,
+              11,
               1
             ],
             "tolerance": 1e-08
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_046018",
@@ -101966,11 +101966,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_046024",
@@ -102001,11 +102001,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_046028",
@@ -102036,11 +102036,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_046030",
@@ -102064,18 +102064,18 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              10,
+              11,
               1
             ],
             "tolerance": 1e-08
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_046033",
@@ -102099,18 +102099,18 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              18,
+              19,
               1
             ],
             "tolerance": 1e-08
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_rank",
@@ -102141,15 +102141,15 @@
           },
           {
             "path": "/result/ranking/3/geography",
-            "value": "046018"
+            "value": "046030"
           },
           {
             "path": "/result/ranking/4/geography",
-            "value": "046024"
+            "value": "046018"
           },
           {
             "path": "/result/ranking/5/geography",
-            "value": "046030"
+            "value": "046024"
           },
           {
             "path": "/result/ranking/6/geography",
@@ -102157,7 +102157,7 @@
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_series_refused",
@@ -102177,7 +102177,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_absolute_change_refused",
@@ -102197,7 +102197,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_relative_change_refused",
@@ -102217,7 +102217,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_percentage_points_refused",
@@ -102237,7 +102237,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_trend_refused",
@@ -102257,7 +102257,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_benchmark_gap_refused",
@@ -102278,7 +102278,7 @@
           "pnrr_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_anomaly_refused",
@@ -102298,7 +102298,7 @@
           "pnrr_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_2025_refused",
@@ -102321,7 +102321,7 @@
           "pnrr_period_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_location_dimension_refused",
@@ -102341,7 +102341,7 @@
           "dimension_adapter_not_implemented"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_concludedProjects_pooling_refused",
@@ -102361,7 +102361,7 @@
           "pnrr_native_ratio_dimension_required"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_046005",
@@ -102392,11 +102392,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_046013",
@@ -102427,11 +102427,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_046018",
@@ -102462,11 +102462,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_046024",
@@ -102497,11 +102497,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_046028",
@@ -102532,11 +102532,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_046030",
@@ -102567,11 +102567,11 @@
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_046033",
@@ -102602,11 +102602,11 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-09-25"
+            "value": "2026-11-19"
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_rank",
@@ -102653,7 +102653,7 @@
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_series_refused",
@@ -102673,7 +102673,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_absolute_change_refused",
@@ -102693,7 +102693,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_relative_change_refused",
@@ -102713,7 +102713,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_percentage_points_refused",
@@ -102733,7 +102733,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_trend_refused",
@@ -102753,7 +102753,7 @@
           "pnrr_portfolio_history_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_benchmark_gap_refused",
@@ -102774,7 +102774,7 @@
           "pnrr_geographic_benchmark_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_anomaly_refused",
@@ -102794,7 +102794,7 @@
           "pnrr_peer_anomaly_not_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_2025_refused",
@@ -102817,7 +102817,7 @@
           "pnrr_period_not_frozen"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_location_dimension_refused",
@@ -102837,7 +102837,7 @@
           "dimension_adapter_not_implemented"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_selectedProjects_pooling_refused",
@@ -102857,7 +102857,7 @@
           "pnrr_native_ratio_dimension_required"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_pooled_all",
@@ -102886,14 +102886,14 @@
           {
             "path": "/result/value",
             "fraction": [
-              7800,
+              8100,
               101
             ],
             "tolerance": 1e-08
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_pooled_subset",
@@ -102924,7 +102924,7 @@
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_alias_2026",
@@ -102958,7 +102958,7 @@
           }
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_pair_False_refused",
@@ -102983,7 +102983,7 @@
           "pnrr_pair_not_jointly_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "pnrr_pnrrConcluded_pair_True_refused",
@@ -103008,7 +103008,7 @@
           "pnrr_pair_not_jointly_reviewed"
         ]
       },
-      "reference": "Snapshot regionale 25/09/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
+      "reference": "Snapshot regionale 19/11/2026: 101 ID unici, Comune soggetto attuatore (non codistat); importi in centesimi, macrofase ReGiS 5; POSAS 01/01/2026. Ancore comunali indipendenti in test_semantic_pnrr_adapters.py."
     },
     {
       "id": "energy_fuel_total_046005",

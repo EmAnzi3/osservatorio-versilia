@@ -1,0 +1,38 @@
+{
+ "schemaVersion": 1,
+ "year": "2026",
+ "dataElaborationDate": "2026-11-19",
+ "url": "https://www301.regione.toscana.it/bancadati/pnrrPerSitoWeb/getOpenData_v6.csv",
+ "dataset": "https://dati.toscana.it/dataset/regione-toscana-pnrr",
+ "sourceSnapshotSha256": "33acc612cbf1722af43f7eab1d56f9916d2bb2a19636a016c3cde1fba4f95317",
+ "recordsScanned": 45762,
+ "populationSnapshot": "data/source-snapshots/istat-posas-eta-serie.json",
+ "populationReference": "2026-01-01",
+ "rule": "Area PNRR o PNRR-PNC (PNC puro escluso); Comune soggetto attuatore; id_progetto univoco; importo_finanziato_pnrr; concluso = fase_avanzamento_da_regis «5. conclusione». Comuni toscani: codici Istat delle localizzazioni del CSV (nome più frequente).",
+ "tuscany": {
+  "municipalities": 273,
+  "municipalitiesWithProjects": 273,
+  "municipalitiesWithoutProjects": [],
+  "projects": 3663,
+  "concluded": 2960,
+  "funding": 1287468718.5,
+  "projectsWithoutFunding": 0,
+  "residents": 3659222,
+  "fundingPerResident": 351.84219992665106,
+  "concludedPercent": 80.8080808080808
+ },
+ "italy": null,
+ "italyReason": "Il feed Regione Toscana copre solo i progetti in Toscana: nessuna base nazionale con la stessa regola.",
+ "versilia": {
+  "projects": 101,
+  "concluded": 81,
+  "funding": 36683107.64,
+  "residents": 158520,
+  "fundingPerResident": 231.40996492556144,
+  "concludedPercent": 80.19801980198021
+ },
+ "qualityGate": {
+  "status": "PASS",
+  "note": "273/273 Comuni toscani identificati nel feed, 273 con progetti; sette Comuni ricalcolati con la stessa regola dei valori pubblicati."
+ }
+}
