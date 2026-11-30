@@ -1,5 +1,16 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Radar: blocco regionale del 29 novembre, contributi alle edicole (30 novembre 2026)
+
+Il run del 29 novembre (#680) si è fermato su `coverageHold=1` e `regionalCompleteness=fail`: «Contributi per
+distribuzione e commercio al dettaglio di giornali e pubblicazioni periodiche» (Regione Toscana, BURT 25/11, scadenza
+15/12) era un candidato regionale recente «con ruolo comunale esplicito» non risolto dopo 3 giorni. L'Allegato A del
+decreto 25585 del 18/11/2026 ammette solo imprese iscritte al Registro delle Imprese o con Partita IVA (edicole, punti
+vendita, distributori; art. 2.1) e la domanda è del legale rappresentante del richiedente (art. 4.2); i Comuni sono
+citati solo come territori (Toscana diffusa, Comuni privi di edicole, contributo per Comune servito). Risolto con una
+`publicationExclusions` motivata in `data/opportunity-audit-fixes-v1.json` (`auto-e96594a8380cd0eb`,
+`outside_municipal_call`); il controllo di completezza regionale resta attivo.
+
 ## Chiusura definitiva di storici e confronti: lotto 5 (1/3), servizi (29 novembre 2026)
 
 - RSA accreditate: `rsa_history.py`, aggiornatore `toscana-rsa-history`, snapshot `toscana-rsa-accreditate-serie.json` (elenchi PDF regionali 2022–2025 della pagina «Elenco strutture del sistema sociale integrato accreditate», righe con prima colonna «RSA - Residenza»). La lettura 2025 riproduce l'impronta `recordsSha256` congelata; `repair_dates` corregge e registra «A 18/03/2022» (Firenze 2022). Conteggi 5/0/0/2/2/0/4 in ogni anno; Chiedi accetta la serie solo se coincide (impronte health_facilities#13–14).

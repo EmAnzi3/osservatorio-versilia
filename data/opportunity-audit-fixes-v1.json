@@ -1292,6 +1292,13 @@
       "reasonCode": "outside_municipal_call",
       "reason": "Toscana Art Bonus per i progetti di paesaggio del PIT-PPR (decreto 24590 del 9 novembre 2026): ammessi solo i Comuni e le Unioni dei territori elencati nell'avviso (Leopoldine in Val di Chiana, Val d'Orcia e Crete Senesi, Pratomagno, Capraia, Mugello, Lunigiana, Val di Cecina; studi di fattibilità Valle del Serchio, Valli di Pesa e Virginio, area pisana). Nessun Comune della Versilia è fra gli enti ammessi.",
       "reviewed_at": "2026-11-19"
+    },
+    {
+      "coverage_id": "auto-e96594a8380cd0eb",
+      "url": "https://www.regione.toscana.it/it/-/contributi-per-distribuzione-e-commercio-al-dettaglio-di-giornali-e-pubblicazioni-periodiche",
+      "reasonCode": "outside_municipal_call",
+      "reason": "Contributi a edicole, punti vendita e distributori di giornali (decreto 25585 del 18 novembre 2026, Allegato A, art. 2.1 e 4.2): ammessi solo soggetti iscritti al Registro delle Imprese o con Partita IVA attiva, domanda del legale rappresentante del richiedente. I Comuni compaiono solo come territori (Toscana diffusa, Comuni privi di edicole, contributo per Comune servito), non come richiedenti né beneficiari.",
+      "reviewed_at": "2026-11-30"
     }
   ]
 }
