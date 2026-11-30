@@ -1,0 +1,833 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-30T21:03:11Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)\\.(xlsx?|csv|zip)|allegat",
+ "result": {
+  "url": "https://www.regione.toscana.it/piano-regionale-cave",
+  "contentType": "text/html;charset=UTF-8",
+  "bytes": 196482,
+  "sha256": "fd96b36c750735778971725a96452aaaf037e8b6075fcd526e2294b41a18f1d3",
+  "forms": [
+   {
+    "action": "https://www.regione.toscana.it/search",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "q",
+      "type": "text",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "scope",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.regione.toscana.it/search",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "q",
+      "type": "text",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "scope",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.regione.toscana.it/piano-regionale-cave",
+    "method": "post",
+    "fields": []
+   }
+  ],
+  "scripts": [
+   "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1795078513650&/o/frontend-js-jquery-web/jquery/jquery.min.js&/o/frontend-js-jquery-web/jquery/init.js&/o/frontend-js-jquery-web/jquery/ajax.js&/o/frontend-js-jquery-web/jquery/bootstrap.bundle.min.js&/o/frontend-js-jquery-web/jquery/collapsible_search.js&/o/frontend-js-jquery-web/jquery/fm.js&/o/frontend-js-jquery-web/jquery/form.js&/o/frontend-js-jquery-web/jquery/popper.min.js&/o/frontend-js-jquery-web/jquery/side_navigation.js",
+   "https://www.regione.toscana.it/o/frontend-js-loader-modules-extender/loader.js?&mac=9WaMmhziBCkScHZwrrVcOR7VZF4=&browserId=other&languageId=it_IT&minifierType=js",
+   "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1794644593962&/o/frontend-js-aui-web/aui/aui/aui-min.js&/o/frontend-js-aui-web/liferay/modules.js&/o/frontend-js-aui-web/liferay/aui_sandbox.js&/o/frontend-js-aui-web/aui/attribute-base/attribute-base-min.js&/o/frontend-js-aui-web/aui/attribute-complex/attribute-complex-min.js&/o/frontend-js-aui-web/aui/attribute-core/attribute-core-min.js&/o/frontend-js-aui-web/aui/attribute-observable/attribute-observable-min.js&/o/frontend-js-aui-web/aui/attribute-extras/attribute-extras-min.js&/o/frontend-js-aui-web/aui/event-custom-base/event-custom-base-min.js&/o/frontend-js-aui-web/aui/event-custom-complex/event-custom-complex-min.js&/o/frontend-js-aui-web/aui/oop/oop-min.js&/o/frontend-js-aui-web/aui/aui-base-lang/aui-base-lang-min.js&/o/frontend-js-aui-web/liferay/dependency.js&/o/frontend-js-aui-web/liferay/util.js&/o/frontend-js-web/liferay/dom_task_runner.js&/o/frontend-js-web/liferay/events.js&/o/frontend-js-web/liferay/lazy_load.js&/o/frontend-js-web/liferay/liferay.js&/o/frontend-js-web/liferay/global.bundle.js&/o/frontend-js-web/liferay/portlet.js&/o/frontend-js-web/liferay/workflow.js&/o/oauth2-provider-web/js/liferay.js",
+   "https://www.regione.toscana.it/combo?browserId=other&amp;minifierType=js&amp;themeId=regionetoscana_WAR_regionetoscanatheme&amp;languageId=it_IT&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fcookieconsent.js&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fjs.cookie.js&amp;t=1794644630000",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/slick.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/splide.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/tobii.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/componentsJs.min.js?t=202505261231",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/magnific-popup/jquery.magnific-popup.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;t=1794644630000"
+  ],
+  "inlineScript": "{\"imports\":{\"react-dom\":\"/o/frontend-js-react-web/__liferay__/exports/react-dom.js\",\"@clayui/breadcrumb\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$breadcrumb.js\",\"@clayui/charts\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$charts.js\",\"@clayui/empty-state\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$empty-state.js\",\"react\":\"/o/frontend-js-react-web/__liferay__/exports/react.js\",\"@clayui/navigation-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$navigation-bar.js\",\"@clayui/icon\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$icon.js\",\"@clayui/table\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$table.js\",\"@clayui/slider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$slider.js\",\"@clayui/multi-select\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-select.js\",\"@clayui/nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$nav.js\",\"@clayui/provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$provider.js\",\"@clayui/panel\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$panel.js\",\"@clayui/list\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$list.js\",\"@clayui/date-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$date-picker.js\",\"@clayui/label\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$label.js\",\"@liferay/frontend-js-api/data-set\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api$data-set.js\",\"@clayui/core\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$core.js\",\"@clayui/pagination-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination-bar.js\",\"@clayui/layout\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$layout.js\",\"@clayui/multi-step-nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-step-nav.js\",\"rt-mostra-volti-e-figure-advanced-element\":\"/o/rt-mostra-volti-e-figure-advanced-element/assets/index.js\",\"@liferay/frontend-js-api\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api.js\",\"@clayui/toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$toolbar.js\",\"@clayui/badge\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$badge.js\",\"@clayui/link\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$link.js\",\"@clayui/card\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$card.js\",\"@clayui/tooltip\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tooltip.js\",\"@clayui/button\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$button.js\",\"@clayui/tabs\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tabs.js\",\"rt-festival-delle-regioni-advanced-element\":\"/o/rt-festival-delle-regioni-advanced-element/assets/index.js\",\"@clayui/sticker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$sticker.js\",\"@clayui/form\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$form.js\",\"@clayui/popover\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$popover.js\",\"@clayui/shared\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$shared.js\",\"@clayui/localized-input\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$localized-input.js\",\"@clayui/modal\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$modal.js\",\"@clayui/color-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$color-picker.js\",\"@clayui/pagination\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination.js\",\"@clayui/autocomplete\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$autocomplete.js\",\"@clayui/management-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$management-toolbar.js\",\"@clayui/time-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$time-picker.js\",\"@clayui/upper-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$upper-toolbar.js\",\"@clayui/loading-indicator\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$loading-indicator.js\",\"@clayui/drop-down\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$drop-down.js\",\"@clayui/data-provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$data-provider.js\",\"@clayui/css\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$css.js\",\"@clayui/alert\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$alert.js\",\"@clayui/progress-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$progress-bar.js\"},\"scopes\":{}}\nvar Liferay = window.Liferay || {};Liferay.Icons = Liferay.Icons || {};Liferay.Icons.controlPanelSpritemap = 'https://www.regione.toscana.it/o/admin-theme/images/clay/icons.svg'; Liferay.Icons.spritemap = 'https://www.regione.toscana.it/o/regione-toscana-theme/images/clay/icons.svg';\n\nwindow.Liferay = window.Liferay || {}; window.Liferay.CSP = {nonce: ''};\n\n\t// <![CDATA[\n\t\tvar Liferay = Liferay || {};\n\n\t\tLiferay.Browser = {\n\t\t\tacceptsGzip: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\n\t\t\t\n\n\t\t\tgetMajorVersion: function() {\n\t\t\t\treturn 1.0;\n\t\t\t},\n\n\t\t\tgetRevision: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\t\t\tgetVersion: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\n\t\t\t\n\n\t\t\tisAir: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisChrome: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisEdge: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisFirefox: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisGecko: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIe: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIphone: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisLinux: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMac: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMobile: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMozilla: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisOpera: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisRtf: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSafari: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSun: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWebKit: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWindows: function() {\n\t\t\t\treturn false;\n\t\t\t}\n\t\t};\n\n\t\tLiferay.Data = Liferay.Data || {};\n\n\t\tLiferay.Data.ICONS_INLINE_SVG = true;\n\n\t\tLiferay.Data.NAV_SELECTOR = '#navigation';\n\n\t\tLiferay.Data.NAV_SELECTOR_MOBILE = '#navigationCollapse';\n\n\t\tLiferay.Data.isCustomizationView = functio",
+  "links": [
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_AR.zip/00e38067-1d52-6a4f-f9ad-ba0c84433c3e?t=1595431371803",
+    "text": "A - Provincia di Arezzo"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_FI.zip/172d8c62-ee6c-7b96-172f-e04c2d5690bf?t=1595431614902",
+    "text": "B - Provincia di Firenze"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_GR.zip/bfc54925-5bf2-2da6-a3cf-cf4acf655bb1?t=1595431959656",
+    "text": "C - Provincia di Grosseto"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_LI.zip/2e8ead7e-0acc-4057-8631-cbdfbeef64df?t=1595432233602",
+    "text": "D - Provincia di Livorno"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_LU.zip/9bfcde4a-0b18-a664-7be8-93aa74ed6685?t=1595432462177",
+    "text": "E - Provincia di Lucca"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_MS.zip/d0ed0d60-c6fb-f36d-426a-3218bf04ce2a?t=1595432702043",
+    "text": "F - Provincia di Massa-Carrara"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_PI.zip/e096a028-a75b-27c9-0dce-22802b351223?t=1595433029472",
+    "text": "G - Provincia di Pisa"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_PT.zip/1153f8c7-661f-a08e-7963-83f29be7d2cd?t=1595433208883",
+    "text": "H - Provincia di Pistoia"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_PO.zip/2fecd20d-a97e-b1e6-4e1c-51779707d228?t=1595433083136",
+    "text": "I - Provincia di Prato"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_SI.zip/1277347e-2fc1-6060-40de-82c45834736b?t=1595433509173",
+    "text": "L - Provincia di Siena"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC02A.pdf/44aad559-78ff-bce1-8799-09918512f2fb?t=1595430638034",
+    "text": "A - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC02B.pdf/e43a0c51-a9f5-7373-defa-9daea19fae01?t=1595430671799",
+    "text": "B - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC03A.pdf/dc817d2b-1239-1eca-0708-6b1864e21557?t=1595430699493",
+    "text": "A - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC03B.pdf/44599429-2555-ab12-a5a2-5b4321fc5ff9?t=1595430952338",
+    "text": "B - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC04.pdf/d21354cb-7f11-b8f8-aeeb-e37ce6636cdb?t=1595430953694",
+    "text": "Tavola di localizzazione degli obblighi informativi con indicazione dell'attività prevalente indicata - riferimento al quadriennio 2013/6"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC05A.pdf/55949220-8531-eb2c-1d2e-b623aaef68c2?t=1595430954709",
+    "text": "A - Aggregazione per Comune, Provincia e Regione"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC05B.pdf/ebb9911c-4af8-2dc1-f95b-d4d1bba2aaa3?t=1595430956875",
+    "text": "B - Dati per cava - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC05C.pdf/ec775ef7-698f-5b90-1d75-6c3e0ec697e5?t=1595430959121",
+    "text": "C - Dati per cava - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC06A.pdf/a539eabb-5324-5130-494e-44a89af8d7c1?t=1595430960808",
+    "text": "A - Aggregazione per Comune, Provincia e Regione"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC06B.pdf/4d4a7f57-f4c2-997e-64b2-0bddbade4aa1?t=1595430964319",
+    "text": "B - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC06C.pdf/a2e0876f-3d6c-4ef5-9e6e-b8cafc2ed95c?t=1595430966772",
+    "text": "C - Dati per cava - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC07.pdf/574b3036-1345-5863-0d12-f4cb841d53dd?t=1595430968899",
+    "text": "Tavole di analisi dei volumi estratti per addetto nel quadriennio 2013/6"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC08.pdf/bcaba555-89f0-2651-9981-944288a42f0f?t=1595430971651",
+    "text": "Tavole di analisi dei volume di materiale estratto per categoria nel quadriennio 2013/6"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC09A.pdf/87536558-3ba6-6bbb-b44f-e52be4130984?t=1595430973453",
+    "text": "A - Materiali ad uso industriale"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC09B.pdf/cf1a1e07-3d4b-5bf5-5f5c-89ea56934152?t=1595430974951",
+    "text": "B - Materiali da costruzione"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC09C.pdf/75c6a2f6-b525-db36-593b-5bd4f2139c0f?t=1595430976930",
+    "text": "C - Materiali ad uso ornamentale"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC09D.pdf/6efcaa66-689e-136d-0bc7-eeb73fdf14b4?t=1595430978464",
+    "text": "D - Derivati da materiale ornamentale"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC09E.pdf/ec41aa1b-e537-dbd7-0468-abc472131da5?t=1595430980548",
+    "text": "E - Rapporto di produzione tra ornamentali e derivati - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC10A.pdf/52402d88-6b78-ce49-a2df-38987e56a885?t=1595430983346",
+    "text": "A - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC10B.pdf/773bb47d-6747-5e4b-0db2-f376e704a8cf?t=1595430984748",
+    "text": "B - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC11.pdf/e8012828-81b7-a1fc-58a0-4712383475c7?t=1595430985978",
+    "text": "Ricognizione preliminare dei siti interessati dalla presenza di materiali ornamentali storici"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342332/QC12.pdf/056ac9ef-613c-9ef5-65d0-f3c4d155a0d3?t=1595430986865",
+    "text": "Documento redatto da ARRR - Agenzia Regionale Recupero Risorse"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25345226/PR01.pdf/06f9430b-a470-0853-d948-984bb865e742?t=1595602015906",
+    "text": "PR01 - RELAZIONE GENERALE DI PIANO"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/d/guest/pr1-01-relazione-di-piano-variante-5pc-con-allegati-1-pdf",
+    "text": "PR1.01 – RELAZIONE DI PIANO"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25352367/PR03A.pdf/c54481a0-dd71-21da-1f20-9fd50042e46d?t=1595602140784",
+    "text": "A - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25352367/PR03B.pdf/a2bc5905-6b7c-d2ce-760c-cd4ac852ecaa?t=1595602185938",
+    "text": "B - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354414/PR04A.pdf/8042bbeb-aafb-2242-ae22-35c364c50dfc?t=1595602572935",
+    "text": "A - Criteri condizionanti forti a carattere escludente - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354414/PR04B.pdf/aaa5ffb4-48ef-f43d-2163-6619a38d59d7?t=1595602606944",
+    "text": "B - Criteri condizionanti forti a carattere escludente - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354414/PR04C.pdf/9e4396d8-7745-90b5-ac60-797ecf6ecaa0?t=1595602659293",
+    "text": "C - Criteri condizionanti forti con livello di alta criticità - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354414/PR04D.pdf/1f951cf7-58f9-8c51-d7b7-150a247b56f9?t=1595602692518",
+    "text": "D - Criteri condizionanti forti con livello di alta criticità - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354414/PR04E.pdf/edb3eb6e-baf7-0d0f-dbf1-8974eda3938f?t=1595602726819",
+    "text": "E - Criteri condizionanti forti con livello di media criticità - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354414/PR04F.pdf/757e6dd2-9234-27d1-efb7-19dcb353958e?t=1595602764902",
+    "text": "F - Criteri condizionanti forti con livello di media criticità - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354511/PR05A.pdf/9177aa9d-b9af-6598-ce49-c6a546d93a0a?t=1595602898554",
+    "text": "A - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354511/PR05B.pdf/e7dfd381-5ab1-5067-ccba-0ab84fca66e7?t=1595602935434",
+    "text": "B - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25345226/istruzioni-lettura-PR06_PR08.pdf/78d07548-7143-5b0d-4b4d-4c35ab7e361d?t=1596018154236",
+    "text": "Istruzioni-lettura-PR06_PR08"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_AR-+parte+1.zip/fad44b17-4b98-a933-a1f2-0fa00cebf15e?t=1595605203500",
+    "text": "parte 1"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_AR-+parte+2.zip/833bc362-c33a-eab9-4c67-4996b20d7224?t=1595605362189",
+    "text": "parte 2"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_AR-+parte+3.zip/39316d15-10c3-02ce-b3af-91b78b2de969?t=1595605543971",
+    "text": "parte 3"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_FI+-+parte+1.zip/57427907-fa8f-1f54-3765-3fbe5fb04281?t=1595605855254",
+    "text": "parte 1"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_FI+-+parte+2.zip/86da4bd6-dcbe-608f-c2b0-17821e916a2b?t=1595606100044",
+    "text": "parte 2"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_FI+-+parte+3.zip/c768b6d8-6e8a-1ead-e197-ca7bb337175c?t=1595606242402",
+    "text": "parte 3"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_GR+-+parte+1.zip/cc2f857c-c6a0-dd2a-1590-7567c1dc85e6?t=1595606636828",
+    "text": "parte 1"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_GR+-+parte+2.zip/e79caf66-3c30-9d47-c6d7-453b2baefa7c?t=1595606915892",
+    "text": "parte 2"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_GR+-+parte+3.zip/d365cffe-51f6-5790-4ac9-235ce426f944?t=1595607190286",
+    "text": "parte 3"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_LI.zip/95774b75-6741-cd12-4291-ce743234d51a?t=1595607550800",
+    "text": "D - Provincia di Livorno"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_LU.zip/a1777ab0-dffe-3aec-7295-7ca221239b48?t=1595607841307",
+    "text": "E - Provincia di Lucca"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_MS.zip/e705c405-e2f4-7ba1-8493-0560c0a29743?t=1595608001256",
+    "text": "F - Provincia di Massa-Carrara"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_PI+-+parte+1.zip/6d7892a4-c968-9e63-fe17-ef870558571c?t=1595608285005",
+    "text": "parte 1"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_PI+-+parte+2.zip/7f810ceb-3531-e854-e22c-3de042a365de?t=1595843684668",
+    "text": "parte 2"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_PI+-+parte+3.zip/9c4ebdf7-1767-55f7-082d-20ee9057f0bd?t=1595843828923",
+    "text": "parte 3"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_PT.zip/703e265d-2f1f-1cef-d506-ea8ea9239b11?t=1595844100283",
+    "text": "H - Provincia di Pistoia"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_PO.zip/5c1208c9-1812-0677-62ea-68eadd9f5c22?t=1595844167371",
+    "text": "I - Provincia di Prato"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_SI+-+parte+1.zip/b23bba1f-4b41-6e7d-a2c4-a273b90029c9?t=1595844434751",
+    "text": "parte 1"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_SI+-+parte+2.zip/87860123-e8a7-feb5-7520-33ca03c7a382?t=1595844711516",
+    "text": "parte 2"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354559/PR06A_SI+-+parte+3.zip/3f110a33-d96e-f073-65dd-40ab5b7f4c04?t=1595845011140",
+    "text": "parte 3"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354562/PR06B_AR.zip/e74d9944-dea4-2879-788d-af687ff86a39?t=1595847469031",
+    "text": "A - Provincia di Arezzo"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354562/PR06B_FI.zip/883e3838-2d6f-5d47-fb2c-5a391bdbe17c?t=1595847470451",
+    "text": "B - Provincia di Firenze"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354562/PR06B_GR.zip/6df25740-bbe8-ce54-5bed-29e1da4bb6f4?t=1595847471671",
+    "text": "C - Provincia di Grosseto"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354562/PR06B_LU.zip/30ce2577-6363-d3f5-aecc-5fd0070ede9e?t=1595847474777",
+    "text": "E - Provincia di Lucca"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354562/PR06B_MS.zip/03725d89-6d99-0216-8f32-5c97668c3e0c?t=1595847475453",
+    "text": "F - Provincia di Massa-Carrara"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354562/PR06B_PI.zip/735ead3b-d580-d6f5-0fd5-79877786832a?t=1595847475877",
+    "text": "G - Provincia di Pisa"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354562/PR06B_PT.zip/927b4bf0-9608-6586-2f58-1163e576fdda?t=1595847477233",
+    "text": "H - Provincia di Pistoia"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354562/PR06B_SI.zip/fde77495-5209-17a5-e3c6-73e980d63c75?t=1595847477716",
+    "text": "L - Provincia di Siena"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354565/PR06C_LU.zip/2bc48d22-d0aa-e874-661f-bf8ce47056d0?t=1595847967157",
+    "text": "A - Provincia di Lucca"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354565/PR06C_MS.zip/886a219a-1aee-021f-df40-14b6f428fb96?t=1595847967821",
+    "text": "B - Provincia di Massa-Carrara"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354556/PR06D.pdf/4b013712-ad7a-3c39-5b2a-f7bf8d5d18e8?t=1595603145313",
+    "text": "PR06D - Matrice di valutazione"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354568/PR06E_AR.zip/77801be6-b963-1c80-4afd-1176fc2cae47?t=1595847998089",
+    "text": "A - Provincia di Arezzo"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354568/PR06E_FI.zip/9f392444-20dd-0b1f-906d-b1ad91b167f9?t=1595847998280",
+    "text": "B - Provincia di Firenze"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354568/PR06E_GR.zip/edc6a37d-d168-bb85-d262-03d65d65fbec?t=1595847998476",
+    "text": "C - Provincia di Grosseto"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354568/PR06E_LI.zip/9455acd9-07a4-0161-6584-e2beb14d681f?t=1595847998679",
+    "text": "D - Provincia di Livorno"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354568/PR06E_LU.zip/ed0872a2-cb92-b40f-0e96-9ff70338a1a3?t=1595847998937",
+    "text": "E - Provincia di Lucca"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354568/PR06E_MS.zip/787b5553-afae-b14b-e82f-6afe08bc814d?t=1595847999112",
+    "text": "F - Provincia di Massa-Carrara"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354568/PR06E_PI.zip/08158b8a-e163-7583-0ea2-076130d5b9ff?t=1595847999284",
+    "text": "G - Provincia di Pisa"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354568/PR06E_PT.zip/d0779d7e-2b57-2526-69ee-a1cf504651bc?t=1595847999639",
+    "text": "H - Provincia di Pistoia"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354568/PR06E_PO.zip/edd04ef9-db79-01c7-668d-0ca07ead7d8d?t=1595847999480",
+    "text": "I - Provincia di Prato"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25354568/PR06E_SI.zip/07609346-381d-9bc6-a658-1696f9f62fc3?t=1595847999815",
+    "text": "L - Provincia di Siena"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360003/PR07C.pdf/24e0fc2a-a7f9-5a65-21a1-7b061f4cdcbe?t=1595848458408",
+    "text": "C - Individuazione a grande scala - Dettaglio dell'area Apuo-Versiliese"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360103/PR08_AR.zip/a3d96d30-62be-4d75-027d-5c675e05157d?t=1595849368171",
+    "text": "A - Provincia di Arezzo"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360103/PR08_FI.zip/a0f5cbdd-0931-9cfc-2636-c53b253b3adc?t=1595849374497",
+    "text": "B - Provincia di Firenze"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360103/PR08_GR.zip/c6ca486f-4274-39dc-99d9-97c97ea4ce19?t=1595849382525",
+    "text": "C - Provincia di Grosseto"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360103/PR08_LU.zip/58480e75-2fea-96e6-a955-7db9ede856f5?t=1595849392391",
+    "text": "E - Provincia di Lucca"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360103/PR08_MS.zip/1959b977-304b-9bf6-6edd-aebc741f8ece?t=1595849397152",
+    "text": "F - Provincia di Massa-Carrara"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360103/PR08_PI.zip/20e6eff7-09b9-563e-4f15-f3d8bf5fdb8f?t=1595849402677",
+    "text": "G - Provincia di Pisa"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360103/PR08_PT.zip/31e3e633-bcf1-5e00-ea47-fb32b6d21eaa?t=1595849405719",
+    "text": "H - Provincia di Pistoia"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360103/PR08_SI.zip/bf489a61-bd93-84d8-6082-0dc3aaafcec0?t=1595849412627",
+    "text": "L - Provincia di Siena"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25345226/PR10.pdf/e6eba0ba-5fca-0377-e72e-104e8d221c69?t=1595849878584",
+    "text": "PR10 - SEZIONE VALUTATIVA DEL PIANO"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25345226/PR11.pdf/92977e0c-1bec-08a3-f00e-d6c2c784fb7f?t=1595849915281",
+    "text": "PR11 - ANALISI MULTICRITERIALE"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360641/PR12A.pdf/4ba86592-b7f8-942c-8546-65f51228d534?t=1595850037304",
+    "text": "Relazione Finale"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360641/PR12B.pdf/87d0b846-676a-0b00-4853-c5fddcbea864?t=1595850037750",
+    "text": "Linee guida tecniche di supporto all'apertura e riattivazione di cave di pietre ornamentali"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_01_+Solco_di_Equi.zip/eb244deb-58c0-45c4-9d08-9d75c9cf0755",
+    "text": "01 - Solco di Equi e Cantonaccio"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_03_+Acquabianca_e_Carcaraia.zip/7f0b647c-2fe4-49fc-88c9-75469fd736b2",
+    "text": "03 - Acqua Bianca e Carcaraia"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_04_+Monte_Sagro_Morlungo.zip/39edc991-c2f5-4f87-91b0-1d47fbde90c8",
+    "text": "04 - Monte Sagro Morlungo e Monte Borla"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_05_Monte_Cavallo.zip/2965c83d-b0db-49b5-b00d-05e5683cace2",
+    "text": "05 - Monte Cavallo"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_06_Fondone_Cerignano.zip/4c077c7b-d320-4037-a103-3777e9448f7c",
+    "text": "06 - Fondone Cerignano"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_07_Colubraia_Monte_Pallerina.zip/326426e7-d7ea-4f4c-9fee-4ee18c2d010a",
+    "text": "07 - Colubraia e Monte Pallerina"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_08_Piastreta_Sella.zip/f11e8f84-51e7-4e18-88ef-770cea5a9e93",
+    "text": "08 - Piastreta Sella e Monte Macina"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_09_Valsora.zip/9c20f05d-2efe-44ec-86aa-5b812ee6e4f8",
+    "text": "09 - Valsora Giacceto"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_10_Pelato_Altissimo_Gobbie.zip/d9f0771e-c2e5-425b-9972-429f81d6749a",
+    "text": "10 - Monte Pelato, Retro Altissimo e Canale delle Gobbie"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_11_Carchio_Caprara_Madielle.zip/b5ace4f6-b9cd-4bf5-8fe3-371bc5094d0a",
+    "text": "11 - Monte Carchio, Caprara e Madielle"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_12_Tacca_Bianca_Mossa_Altissimo.zip/5c0d8adb-9fb5-4b6d-ab85-3ce3b9ea96bf",
+    "text": "12 - Tacca Bianca, Mossa e Monte Altissimo est"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_13+_Monte_Corchia_Borra_Larga.zip/42d64455-3c74-4f9b-b43c-6e7ba71db735",
+    "text": "13 - Monte Corchia e Borra Larga"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_14_Piscinicchi_Pescina_Boccanaglia.zip/a80fba4a-cc24-4378-92a1-b94068f4b3de",
+    "text": "14 - Piscinicchi e Pescina Boccanaglia Bassa"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_15_Carrara_Torano.zip/587197c6-5c2f-4591-9b8b-c83c95cb2a7d",
+    "text": "Torano"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_15_Carrara_Fantiscritti.zip/62322fdd-0d5f-48d8-b657-de706f30740c",
+    "text": "Miseglia"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_15_Carrara_Gioia.zip/e9a4f77f-7fca-4a9c-9cb0-9d76bb40e832",
+    "text": "Colonnata"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_15_Massa_Gioia_Rocchetta.zip/649347f1-64ad-4164-9a10-d1da1440b79c",
+    "text": "Massa"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_16_Fontana_Baisa.zip/4b052739-cdcd-41e2-a69b-3d8de99cdc20",
+    "text": "16 - Fontana Baisa"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_17_+Combratta.zip/9c0e8277-550e-4eae-afb0-9c732abbe24f",
+    "text": "17 - Combratta e Brugiana"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_18_Tre_Fiumi.zip/5cc17d70-121b-4caf-ae1c-2029fb60e265",
+    "text": "18 - Tre Fiumi"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_19_Canale_delle_Fredde.zip/58e2f95c-a44b-4a6f-b04c-a4f730d5e9f7",
+    "text": "19 - Canale delle Fredde"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15615535/Bacino_20_Risvolta_Mulina.zip/2ec4ca01-99a1-4e6b-83ad-4e8d260b368d",
+    "text": "20 - La Risvolta e Mulina Monte di Stazzema"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360736/PR13A.pdf/2c240e9f-f9bc-38e6-577a-eb7eb35d9538?t=1595850260630",
+    "text": "PR13A - Relazione"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360736/PR13B.pdf/accbe13e-fd1b-d2e3-ccff-3981176de35f?t=1595850285354",
+    "text": "PR13B - Quadro d'unione delle aree di reperimento dei M.O.S."
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360739/PR13C_AR.zip/015ff570-53a7-35ff-e938-4a538673cb26?t=1595851444997",
+    "text": "A - Provincia di Arezzo"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360739/PR13C_FI.zip/21107cdd-13c4-6ccc-1fe8-10bd6f390a12?t=1595851450105",
+    "text": "B - Provincia di Firenze"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360739/PR13C_GR.zip/c137c042-73b7-b4f4-0815-da8a0f74d784?t=1595851454371",
+    "text": "C - Provincia di Grosseto"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360739/PR13C_LI.zip/7dc7634f-9cfb-6be6-06f0-2b99c7ed8fae?t=1595851457256",
+    "text": "D - Provincia di Livorno"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360739/PR13C_LU.zip/113c7053-d647-0972-11d4-80b26c534ab4?t=1595851459933",
+    "text": "E - Provincia di Lucca"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360739/PR13C_MS.zip/efc3fb6a-a24f-f390-4784-6a3a3966d383?t=1595851462334",
+    "text": "F - Provincia di Massa-Carrara"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360739/PR13C_PI.zip/ebe1a976-c2cc-6415-eafa-2b0749202614?t=1595851465953",
+    "text": "G - Provincia di Pisa"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360739/PR13C_PT.zip/c61a5e94-a9b6-9661-ca7d-a15f4a0faaaf?t=1595851470117",
+    "text": "H - Provincia di Pistoia"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360739/PR13C_PO.zip/ed2eb7d6-c62b-fa13-15e8-e35fafcdf469?t=1595851468929",
+    "text": "I - Provincia di Prato"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360739/PR13C_SI.zip/d8231d5c-2af2-27da-8012-f7706eb1e9ca?t=1595851474997",
+    "text": "L - Provincia di Siena"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360736/PR13D.pdf/06d54c5f-ddf1-9a45-f6fb-2fed344bffec?t=1595850307602",
+    "text": "PR13D - Quadro d'unione delle possibili aree di reperimento M.O.S. da approfondire"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360746/PR13E_AR.zip/cf815f9f-540a-015f-d0e4-ada79a061463?t=1595850703974",
+    "text": "A - Provincia di Arezzo"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360746/PR13E_GR.zip/bb2ba071-cc88-b9c6-fff1-205d19c16799?t=1595850706182",
+    "text": "C - Provincia di Grosseto"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360746/PR13E_LI.zip/5c73c9cb-faba-a569-e02a-59b11e70f2f6?t=1595850707592",
+    "text": "D - Provincia di Livorno"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360746/PR13E_LU.zip/3223f998-3bd4-ec61-0db7-56fb7e837a47?t=1595850716460",
+    "text": "E - Provincia di Lucca"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360746/PR13E_MS.zip/9925107a-7db4-e795-47b7-9a525495194c?t=1595850721280",
+    "text": "F - Provincia di Massa-Carrara"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360746/PR13E_PI.zip/8a2a57d2-9af8-62b4-9d83-58998f97146c?t=1595850723177",
+    "text": "G - Provincia di Pisa"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360746/PR13E_PT.zip/72ffc6fa-725d-60c9-68d8-a30b7a7df2b3?t=1595850724773",
+    "text": "H - Provincia di Pistoia"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25360746/PR13E_SI.zip/b2442255-eb49-9ecb-fef4-893b5cab370c?t=1595850726466",
+    "text": "L - Provincia di Siena"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25345226/PR14.pdf/277a32db-a247-d75f-eeab-e58f9263c17a?t=1595851574956",
+    "text": "PR14 - LA COSTRUZIONE DI SCENARI SULLE QUANTITÀ DI ESTRAZIONE IN TOSCANA"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25345226/PR15.pdf/2cf3593b-c977-7fe8-09f1-8b333e4e034a?t=1595851603647",
+    "text": "PR15 - INDIRIZZI E MISURE DI MITIGAZIONE PER LE CITICITÀ AMBIENTALI"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25352131/VAS+RAPPORTO+AMBIENTALE.pdf/e6d6a2d8-202a-5037-bd3b-f9703d8cfa6e?t=1595601210697",
+    "text": "Rapporto Ambientale"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25352131/VAS+SINTESI+NON+TECNICA.pdf/53a3dde2-880f-3ef9-683b-ba87ebcfdc3b?t=1595601212137",
+    "text": "Rapporto Ambientale - Sintesi non Tecnica"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25352131/VAS_DICHIARAZIONE+DI+SINTESI.pdf/f2de80e6-be53-8b3c-6a41-0d881b4561d7?t=1595601212570",
+    "text": "Dichiarazione di sintesi"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25352131/VINCA_studio_incidenza.pdf/03cc2d8a-1656-7e2e-cad6-69fb53b8d5d7?t=1595601223562",
+    "text": "Studio di Incidenza"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25352131/VINCA_studio+di+incidenza_allegato_1.pdf/8b063553-1fcc-5ba5-a4f2-e75528a38689?t=1595601222224",
+    "text": "Allegato allo Studio di Incidenza"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25320665/D+-+RELAZIONE+DI+CONFORMITA%27+AL+PIT-PPR.pdf/738f1397-692f-8179-c866-accfb1392c8a?t=1595600747937",
+    "text": "D. RELAZIONE DI CONFORMITÀ AL PIT-PPR"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25320665/E+-+RELAZIONE_RESPONSABILE_DEL_PROCEDIMENTO.pdf/02baf9c0-e240-5bb8-d681-2399d3e9a297?t=1595600772873",
+    "text": "E. RELAZIONE DEL RESPONSABILE DEL PROCEDIMENTO"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25320665/F+-+RAPPORTO+GARANTE.pdf/7b514cdc-f491-6ef6-d02c-cc3e7efa82c1?t=1595600792025",
+    "text": "F. RAPPORTO DEL GARANTE DELLA PARTECIPAZIONE"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25320665/PARTE+II+n.+34+del+19.08.2020.pdf/2bb165a8-3bb3-f1f7-ab74-efc8e0e875c8?t=1598437878854",
+    "text": "BURT n. 34 parte II del 19 agosto 2020"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25320665/Deliberazione+CR+21+luglio+2020%2C+n.+47.pdf/54973571-d697-ca52-7df6-d4656274e748?t=1595853073187",
+    "text": "Deliberazione 21 luglio 2020, n. 47. Piano regionale cave di cui all'articolo 6 della l.r. 35/2015. Approvazione ai sensi dell'articolo 19 della l.r. 65/2014"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25320665/Determina+5_AC_2019+PMotivatoNurvPRC.pdf/e43117a6-6343-7cd1-572e-f837230c2502?t=1596018797226",
+    "text": "Parere motivato del Nucleo Unificato Regionale di Valutazione e verifica degli investimenti pubblici (NURV) - Autorità competente per la VAS"
+   },
+   {
+    "url": "http://decreti.consiglio.regione.toscana.it/VisualizzaFrontespizio.aspx?TIPO=SINGOLO_ALLEGATO&ID_ALLEGATO=98440",
+    "text": "Deliberazione 31 luglio 2019, n. 61. Piano regionale cave di cui all'articolo 6 della l.r. 35/2015. Adozione ai sensi dell'articolo 19 della l.r. 65/2014"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/16108706/Proposta_41_2019.pdf/063b0c2d-bf69-4bd8-a795-1a3faa7ddeb9",
+    "text": "Proposta di deliberazione al C.R. N 41 del 18-02-2019"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/16108706/proposta_41_Allegato1.pdf/e06410e1-a722-49a6-ac79-4ee224fc511c",
+    "text": "Allegato 1"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/16108706/proposta_41_AllegatoA.pdf/1acd095a-7160-4760-b13b-c1c31844befe",
+    "text": "Allegato A"
+   },
+   {
+    "url": "http://www.regione.toscana.it/bancadati/atti/Contenuto.xml?id=5122961&nomeFile=Delibera_n.811_del_01-08-2016-Allegato-A",
+    "text": "Allegato A alla DGR n° 811 del 01/08/2016"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/15572904/DOCUMENTO+PRELIMINARE+VAS.pdf/eb205359-27a1-4d2e-a56d-a7f8e5f57d8f",
+    "text": "Documento preliminare di VAS"
+   }
+  ],
+  "text": "Piano regionale cave - Regione Toscana Uffici URP PEC Mappa del sito Amministrazione trasparente Intranet Vai al profilo Facebook di Regione Toscana Vai al profilo Instagram di Regione Toscana Vai al profilo Youtube di Regione Toscana Cerca nel sito - apri la modale Cerca nel sito Chiudi Cerca servizi, informazioni, aiuti... Cerca nel sito Menu Esplora i temi Ambiente Agricoltura e alimentazione Attività internazionali Beni, servizi e lavori pubblici Cultura Diritti Economia Educazione e scuola Emergenza e sicurezza Europa Formazione Giovani Infrastrutture e mobilità Lavoro Salute Sociale Sport Territorio e paesaggio Turismo Università e ricerca La Regione Presidente Giunta Consiglio Archivi della Giunta Finanza e tributi Istituzioni Leggi, atti e normative Programmazione Toscana diffusa Politiche per la montagna Statuto, stemma e patrocini Avvisi pubblici BURT Banche dati Statistiche Approfondimenti Ufficio Relazioni con il Pubblico Bandi e opportunità Accesso veloce Concorsi e avvisi sul personale BURT Conti pubblici territoriali Servizio Sanitario Valutazione ambientale strategica Valutazione impatto ambientale Garante governo territorio Informazione territoriale Semplificazione Pubblicazioni Tributi regionali Modulistica Atti di notifica Banche dati Servizi online Profilo committente Osservatorio Contratti Pubblici Cerca servizi, informazioni, aiuti... Cerca nel sito Homepage del tema: Territorio e Paesaggio Torna al tema: / Attività estrattive Argomenti Tutti gli argomenti Attività estrattive Informazione territoriale Paesaggio e pianificazione Approfondimenti Campagne/Eventi Servizi Piano regionale cave A. QUADRO CONOSCITIVO QC01 - AREE DI RISORSA Atlante delle schede di rilevamento delle risorse suscettibili di attività estrattive con riferimento ai vincoli della pianificazione territoriale, paesaggistica ed ambientale, alla pianificazione regionale e provinciale di settore, alla qualità ed uso del suolo, all'inquadramento geologico, litologico ed idrogeologico, allo stato della pianificazione urbanistica comunale A - Provincia di Arezzo B - Provincia di Firenze C - Provincia di Grosseto D - Provincia di Livorno E - Provincia di Lucca F - Provincia di Massa-Carrara G - Provincia di Pisa H - Provincia di Pistoia I - Provincia di Prato L - Provincia di Siena QC02 - AREE DI RISORSA Tavole dell'interferenza con le aree protette per Legge A - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille B - Dettaglio dell'area Apuo-Versiliese QC03 - AREE DI RISORSA Tavole dell'interferenza con le aree tutelate per Legge A - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille B - Dettaglio dell'area Apuo-Versiliese QC04 - OBBLIGHI INFORMATIVI Tavola di localizzazione degli obblighi informativi con indicazione dell'attività prevalente indicata - riferimento al quadriennio 2013/6 QC05 - OBBLIGHI INFORMATIVI Tavole di analisi dei volumi complessivamente estratti nel quadriennio 2013/6 A - Aggregazione per Comune, Provincia e Regione B - Dati per cava - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille C - Dati per cava - Dettaglio dell'area Apuo-Versiliese QC06 - OBBLIGHI INFORMATIVI Tavole di analisi delle variazioni del numero degli addetti nel quadriennio 2013/6 A - Aggregazione per Comune, Provincia e Regione B - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille C - Dati per cava - Dettaglio dell'area Apuo-Versiliese QC07 - OBBLIGHI INFORMATIVI Tavole di analisi dei volumi estratti per addetto nel quadriennio 2013/6 QC08 - OBBLIGHI INFORMATIVI Tavole di analisi dei volume di materiale estratto per categoria nel quadriennio 2013/6 QC09 - OBBLIGHI INFORMATIVI Tavole di analisi dei volumi estratti di materiale per tipologia nel quadriennio 2013/6 A - Materiali ad uso industriale B - Materiali da costruzione C - Materiali ad uso ornamentale D - Derivati da materiale ornamentale E - Rapporto di produzione tra ornamentali e derivati - Dettaglio dell'area Apuo-Versiliese QC10 - –SITI INATTIVI Individuazione dei siti inattivi dall'analisi della carta geologica regionale, dagli strumenti urbanistici e dai contributi dei Comuni A - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille B - Dettaglio dell'area Apuo-Versiliese QC11 - RICOGNIZIONE SITI DI REPERIMENTO MATERIALI ORNAMENTALI STORICI Ricognizione preliminare dei siti interessati dalla presenza di materiali ornamentali storici ​​​​​​ ​​ QC2 - Deliberazione 6 ottobre 2026, numero 81 - Variante Castagneto Carducci Appendici al quadro conoscitivo QC12 - QUADRO CONOSCITIVO DEI FLUSSI DI PRODUZIONE E GESTIONE DEI RIFIUTI INERTI E SULLA PRODUZIONE DI AGGREGATI RICICLATI IN TOSCANA Documento redatto da ARRR - Agenzia Regionale Recupero Risorse B. QUADRO PROGETTUALE PR01 - RELAZIONE GENERALE DI PIANO PR1.01 – RELAZIONE DI PIANO ​​​​ PR2.01 – RELAZIONE DI PIANO PR2.02 DISCIPLINA DI PIANO PR03 - CRITERI ESCLUDENTI Tavola dei criteri ecludenti derivanti da disposizioni di Legge, regolamentari o da piani e programmi di settore A - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille B - Dettaglio dell'area Apuo-Versiliese PR04 - CRITERI CONDIZIONANTI Tavole dei criteri condizionanti valutati secondo diversi livelli di criticità A - Criteri condizionanti forti a carattere escludente - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille B - Criteri condizionanti forti a carattere escludente - Dettaglio dell'area Apuo-Versiliese C - Criteri condizionanti forti con livello di alta criticità - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille D - Criteri condizionanti forti con livello di alta criticità - Dettaglio dell'area Apuo-Versiliese E - Criteri condizionanti forti con livello di media criticità - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille F - Criteri condizionanti forti con livello di media criticità - Dettaglio dell'area Apuo-Versiliese PR05 - MATERIALI Tavole dei materiali soggetti ad estrazione - Raggruppamento dei 27 materiali in 20 classi litologiche per una lettura a grande scala - Elaborazione dal continuum geologico regionale A - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille B - Dettaglio dell'area Apuo-Versiliese PR06 - ANALISI MULTICRITERIALE. Analisi multicriteriali svolte sulle aree di risorsa per la definizione dei giacimenti Istruzioni per la consultazione - Istruzioni-lettura-PR06_PR08 PR06A Atlante dell'analisi multicriteriale relativa alle Aree di Risorsa di quadro conoscitivo esterne al Parco Regionale delle Alpi Apuane A - Provincia di Arezzo: parte 1 - parte 2 - parte 3 B - Provincia di Firenze: parte 1 - parte 2 - parte 3 C - Provincia di Grosseto: parte 1 - parte 2 - parte 3 D - Provincia di Livorno E - Provincia di Lucca F - Provincia di Massa-Carrara G - Provincia di Pisa: parte 1 - parte 2 - parte 3 H - Provincia di Pistoia I - Provincia di Prato L - Provincia di Siena: parte 1 - parte 2 - parte 3 PR06B Schede di analisi e valutazione multicriteriale delle Aree di Risorsa di quadro conoscitivo esterne al Parco Regionale delle Alpi Apuane laddove siano stati individuati giacimenti o giacimenti potenziali A - Provincia di Arezzo B - Provincia di Firenze C - Provincia di Grosseto D - Provincia di Livorno E - Provincia di Lucca F - Provincia di Massa-Carrara G - Provincia di Pisa H - Provincia di Pistoia L - Provincia di Siena PR06C Schede di analisi delle Aree Contigue di Cava del Parco Regionale delle Alpi Apuane A - Provincia di Lucca B - Provincia di Massa-Carrara PR06D - Matrice di valutazione PR06E - Sintesi delle motivazioni che hanno portato alla non individuazione dei giacimenti nelle aree di risorsa A - Provincia di Arezzo B - Provincia di Firenze C - Provincia di Grosseto D - Provincia di Livorno E - Provincia di Lucca F - Provincia di Massa-Carrara G - Provincia di Pisa H - Provincia di Pistoia I - Provincia di Prato L - Provincia di Siena PR07 - GIACIMENTI Tavole di individuazione dei giacimenti a grande scala A - Quadro d'unione - Raggruppamento per prodotti B - Individuazione a grande scala - Intera Regione più dettagli delle aree di Campagnatico, Firenzuola, Laterina, Rapolano Terme e Sovicille C - Individuazione a grande scala - Dettaglio dell'area Apuo-Versiliese PR08 - GIACIMENTI Atlante delle tavole di dettaglio per la definizione dei giacimenti A - Provincia di Arezzo B - Provincia di Firenze C - Provincia di Grosseto D - Provincia di Livorno E - Provincia di Lucca F - Provincia di Massa-Carrara G - Provincia di Pisa H - Provincia di Pistoia L - Provincia di Siena PR09 - COMPRENSORI Quadro d'unione - Raggruppamento per prodotto Sezione valutativa PR10 - SEZIONE VALUTATIVA DEL PIANO PR1.10 – SEZIONE VALUTATIVA DEL PIANO PR2-10 – SEZIONE VALUTATIVA DEL PIANO Appendici del quadro progettuale PR11 - ANALISI MULTICRITERIALE Criteri escludenti e condizionanti le attività estrattive articolati per ambiti tematici PR12 - PROGETTO DI INDAGINE TRIDIMENSIONALE DELLA RISORSA MARMIFERA DEL SOTTOSUOLO DELLE ALPI APUANE Relazione Finale - Linee guida tecniche di supporto all'apertura e riattivazione di cave di pietre ornamentali Lo studio svolto dal CGT dell'Università di Siena ha riguardato 20 delle schede individuate dal PITPPR della Regione Toscana che comprendono 40 bacini estrattivi ed il bacino estrattivo di Carrara che per la sua complessità è stato suddiviso in quattro sottobacini. 01 - Solco di Equi e Cantonaccio 02 - Orto di Donna Valserenaia 03 - Acqua Bianca e Carcaraia 04 - Monte Sagro Morlungo e Monte Borla 05 - Monte Cavallo 06 - Fondone Cerignano 07 - Colubraia e Monte Pallerina 08 - Piastreta Sella e Monte Macina 09 - Valsora Giacceto 10 - Monte Pelato, Retro Altissimo e Canale delle Gobbie 11 - Monte Carchio, Caprara e Madielle 12 - Tacca Bianca, Mossa e Monte Altissimo est 13 - Monte Corchia e Borra Larga 14 - Piscinicchi e Pescina Boccanaglia Bassa 15 - Bacini di Carrara e Massa: Torano - Miseglia - Colonnata - Massa 16 - Fontana Baisa 17 - Combratta e Brugiana 18 - Tre Fiumi 19 - Canale delle Fredde 20 - La Risvolta e Mulina Monte di Stazzema PR13 - PROGETTO DI INDAGINE DEI MATERIALI ORNAMENTALI STORICI DELLA TOSCANA Studi svolti a cura delle Università degli studi di Siena, Firenze e Pisa con la collaborazione dell'ICVBC-CNR PR13A - Relazione PR13B - Quadro d'unione delle aree di reperimento dei M.O.S. PR13C - Atlante con individuazione dei siti di reperimento dei M.O.S. e schede di studio e classificazione A - Provincia di Arezzo B - Provincia di Firenze C - Provincia di Grosseto D - Provincia di Livorno E - Provincia di Lucca F - Provincia di Massa-Carrara G - Provincia di Pisa H - Provincia di Pistoia I - Provincia di Prato L - Provincia di Siena PR13D - Quadro d'unione delle possibili aree di reperimento M.O.S. da approfondire PR13E - A tlante delle possibili aree di reperimento M.O.S. da approfondire A - Provincia di Arezzo C - Provincia di Grosseto D - Provincia di Livorno E - Provincia di Lucca F - Provincia di Massa-Carrara G - Provincia di Pisa H - Provincia di Pistoia L - Provincia di Siena PR14 - LA COSTRUZIONE DI SCENARI SULLE QUANTITÀ DI ESTRAZIONE IN TOSCANA PR15 - INDIRIZZI E MISURE DI MITIGAZIONE PER LE CITICITÀ AMBIENTALI PR1.16 – APPORTI TECNICI E CONTRIBUTI PARTECIPATIVI PR1.17 – SCHEDE DI VALUTAZIONE DEI COMPRENSORI C. VALUTAZIONE AMBIENTALE STRATEGICA Rapporto Ambientale Rapporto Ambientale - Sintesi non Tecnica Dichiarazione di sintesi Studio di Incidenza Allegato allo Studio di Incidenza D. RELAZIONE DI CONFORMITÀ AL PIT-PPR E. RELAZIONE DEL RESPONSABILE DEL PROCEDIMENTO ​​​E1 RELAZIONE DEL RESPONSABILE DEL PROCEDIMENTO E2 RELAZIONE DEL RESPONSABILE DEL PROCEDIMENTO F. RAPPORTO DEL GARANTE DELLA PARTECIPAZIONE F2 RAPPORTO PRELIMINARE DEL GARANTE ATTI Delibera 81 del 6 ottobre 2026 (a breve disponibile ) ​​​​​​​Variante al Piano regionale cave (PRC) per ulteriore attività amministrativa ed approfondimenti istruttori sui giacimenti potenziali n. 09049006011001 e n. 09049006010001 denominati rispettivamente “il Romitorino” e “Valle delle Dispense”, siti nel Comune di Castagneto Carducci (LI). Approvazione ai sensi dell’articolo 19 della l.r. 65/2014 Delibera 76 del 31 luglio 2025 Approvazione della variante al Piano regionale cave (PRC) di cui alla deliberazione del Consiglio regionale 21 luglio 2020, n. 47, per l’aggiornamento degli obiettivi di produzione sostenibile. Delibera 225 del 15 marzo 2021 Linee Guida per l'adeguamento degli atti di governo del territorio al Piano Regionale Cave di cui all’art. 21, comma 3 della Disciplina del Piano Regionale Cave approvato con DCRT n.47 del 21 luglio 2020 BURT n. 34 parte II del 19 agosto 2020 sul quale è pubblicata la Deliberazione n. 47 del 21 luglio 2020 Deliberazione 21 luglio 2020, n. 47. Piano regionale cave di cui all'articolo 6 della l.r. 35/2015. Approvazione ai sensi dell'articolo 19 della l.r. 65/2014 Parere motivato del Nucleo Unificato Regionale di Valutazione e verifica degli investimenti pubblici (NURV) - Autorità competente per la VAS DGR n° 106 del 03.02.2020 - Piano Regionale Cave. Proposta di modifica agli elaborati di cui alla D.C.R. 61/2019 a seguito delle risultanze alle osservazioni secondo quanto previsto dall'art. 19 comma 2 L.R. 65/2014 e del'art. 25 della L.R. 10/2010 al fine dell'approvazione finale da parte del Consiglio Regionale Deliberazione 31 luglio 2019, n. 61. Piano regionale cave di cui all'articolo 6 della l.r. 35/2015. Adozione ai sensi dell'articolo 19 della l.r. 65/2014 Proposta di deliberazione al C.R. N 41 del 18-02-2019 Allegato 1 - Allegato A Decisione n. 8 del 24/09/2018 Proposta di Piano regionale cave di cui all'articolo 6 della l.r. 35/2015. Concertazione ai sensi dell'articolo 3 della l.r. 1/2015. DGR n° 811 del 01/08/2016 Avvio del Procedimento del Piano Regionale Cave si sensi dell'art. 17 LR 65/2014 Allegato A alla DGR n° 811 del 01/08/2016 Avvio del Procedimento del Piano Regionale Cave si sensi dell'art. 17 LR 65/2014 Documento preliminare di VAS NORMATIVA Legge Regionale n° 35 del 25/03/2015 e s.m.i. - Disposizioni in metria di cave Condividi Aggiornato al: 15.10.2026 Article ID: 25320626 Aggiornamenti Vedi tutti gli aggiornamenti Monitoraggio del Piano regionale cave 24 AGO 2026 Dal 18 settembre 2020 Attività estrattive Avvisi in materia di miniere 24 AGO 2026 Convocazioni conferenze dei servizi Attività estrattive Modelli per le istanze di cava 27 APR 2026 Modelli integrativi a supporto delle procedure GEA e STAR, senza modifica o sostituzione della ... Attività estrattive Rilevamento delle attività estrattive 17 DIC 2024 Attività estrattive Preferenze dei cookie Nascosta ",
+  "followed": [
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_AR.zip/00e38067-1d52-6a4f-f9ad-ba0c84433c3e?t=1595431371803",
+    "contentType": "application/zip",
+    "bytesTotal": 479820760,
+    "tooLarge": true,
+    "headHex": "504b0304140000000800684d484c2291cf5a23d83d00a438490018000000514330315f41522f3039303531303031303031302e706466ecbb65585c5bb636baa0",
+    "headText": null,
+    "zipHead": {
+     "member": "QC01_AR/090510010010.pdf",
+     "method": 8,
+     "compressedSize": 4053027,
+     "text": "%PDF-1.7\n��������\n2 0 obj\r\n[/ICCBased 3 0 R]\r\nendobj\r\n3 0 obj\r\n<<\r\n/Filter /FlateDecode \r\n/Length 2596 \r\n/N 3 \r\n>>\r\nstream\r\nx���wTS�\u0016�Ͻ7�P�\u0010���khR\u0002H\r�H�.*1\t\u0010J��\u0000\"6DTpDQ��\b2(���C��\"��\u0001Q��\u0004\u0019D�qp\u0014\u001b�Id�\u0019߼y�͛�\u001f�~k����g�}ֺ\u0000���\u0005�LX\t�\f�X\u0014��ň��g`\u0007\u0001\f�\u0000\u0003l\u0000�p��B\u0016�F\u0002�\u0002|،l�\u0013�\u0017��\u000e ��*�?��\u0000����Y\"1\u0000P������\\\u0019\u0017�8=W�%�Oɘ�4M�0J�\"Y�2V�s�,[|��e\u000f9�2�<\u0019�s��e���'�9\u0012���`\u0019\u0017�\b��2�&c�tI�@�o�\u0019|N6\u0000(��.�sSdl-c�(2�-�y\u0000�H�_��/X��\u0013�\u000f���Z.\u0012$��\u0019&\\S���\u0013����M���0\u000e7�#�1ؙ\u0019Y\u001c�r\u0000f��Y\u0014ym\u0019�\";�8980m-m�(�]����v�^��\u0019D\u001f���W~�\r\u0000��e����mi\u0015\u0000]�\u0001P����`/\u0000���u\u000e}q\u001e�|^R��,g+���\\K\u0001�k)/����\u000eC_|�R����ax�8�t1C^7nfz�D����p�\f柇�\u001f\u0007�u\u001e\u0016\u0011�$��/�ED˦L L��[�\u0013�\u0005�B�@����\u000f���ٹ����\u0011ЖX\u0002�!\u001a@~\u001e\u0000(*\u0011 \t{d+��}\u000b�G\u0003�͋љ���ς�}W�L��\u0016$�cGD2�\u0012Q���Z\u00024 \u0000E@\u0003�@\u001b�\u0003\u0013�\u0004��\u0011�\u0000\u000f�\u0003\u0002A(�\u0004q`1��\u0014�\u0001D \u0017\u0014���\u0018���`'�\u0006u�\u00114�6p\u0018t�c�48\u0007.��`\u0004�\u0001R0\u000e��)�\n�@\u0010���\u0010\u0015R�t C�\u001c��X�\u001b�\u0003\u0005C\u0011P\u001c�\b%CBH\u0002\u0015@�R�\u001c���f�[�(t\u001a�\u0000\rC��Qh\u0012�\u0015z\u0007#0\t��Z�\u0011l\u0005�`O8\b��\u0017���28\u001f.����p\u0003|\u0010�O×�\u0011X\n?��\u0011�\u0010\u0011:��0\u0011\u0016�FB�x$\t\u0011!��\u0012�\u0002i@ڐ\u001e�\u001f��H���[\u0014\u0006EE1PL�\u000b�\u001f\u0015�⢖�V�6��Q\u0007P��>�U�(j\n�\u0011MFk�����\u0000t,:\u0019��.FW���\u001d��\u0011�8�\u0015\u0006��c�1�\u0018L\u001c&\u0015�\u0002�\u0019�\u001bӎ9�\u0019ƌa��X�:�\u001c�\r�r�bl1�\n{\u0010{\u0012{\u0005;�}�#�tp�8_\\<N�+�U�Zp'pWp\u0013�\u0019�\u0012�\u0010�\u000f�����e�F|\u000f~\b?��!(\u0013�\t��HB*a-���F8K�KxA$\u0012��N�p����XI<D<O\u001c%�%QHf$6)�$!m!�'�\"�\"� ��Fd\u000fr<YL�Bn&�!�'�Q�*X*\u0004(�\u0014V+�(t*\\Qx��W4T�T\\���X�xDqH�\u0012^�H���QZ�T�tT�Ҵ2U�F9T9Cy�r��\u0005�G\u0014,ň�C�Q�(�(g(cT��OeS��u�F�Y�8\rC3�\u0005�Ri��oh��)\u0015���J�J�J��q\u0015)\u001d�\u001b�\u0003���2�a�u�;U-UOU��&�6�+����y���J���F�ީ3�}��Է�w���@i�i�k�j��8��t\u000em��\u001c9���ք5�4#4Wh��\u001cМ������Ҫ�:��T�������C����\u000eU�MG��C��c�\nÓ�Ψd�1�t5u�u%�����3z�zQz�z�z��\t�,�$�\u001d���S\u0006:\u0006!\u0006\u0005\u0006�\u0006�\r�,�\u0014�]�������b�6\u0018u\u0019=2V3\u000e0�7n5�kB6q7Yf�`r�\u0014c�2M3�mz�\f6�7K1�1\u001b2��\u001d�\u0005�͇-�\u0016N\u0016B�\u0006�\u001bL\u0012ӓ��le�Z�-�-\u000b-�,�Y\u0019X�[m���hmo�n�h}ǆb\u0013hSh�c󫭙-׶���\\�\\߹��v�}ngnǷ�cwӞj\u001fb���������ȡ�a���1ѱ��\u0006��\ncmf�wB;y9�v:�����Y�|��\u0017\u0017�K�K�ˣy����\u001a獹�r\\�]�n\f�D��nRw]w�{��\u0003\u000f}\u000f�G�Ǆ��g��A�g^�^\"�\u000e��lg�J�)o��ϻ�{Ї�\u0013�S�s�W�7ٷ�w���o��)���6�\u001b\u0001Z\u0001܀怩@����}A��\u0005A�A\u000f�͂E�=!pH`�����\r�\u000b�w��Ѐ����Ö�}\u001f�\t\u000f\u000b�\t\u0018a\u0013Q\u0010ѿ��`ɂ�\u0005�\"�\"�\"�D�DI�z�\u0015�\u0013���_�xǔ�Hc�bW�^�ӈ\u0013�u�c���\u0017�,ܹp<�>�8��\"�Ey�.,�X����\u0012�%�%G\u0012щ1�-��9��\u0006��Ҁ��K��l�.�\u0013�\u0007o\u0007o���/�O$�&�'=JvMޞ<��R��T�\u0016T\u000b����֥�N\u000bM۟�)=&�=\u0003���qTH\u0011�\t�2�3�2��̳���˜��\\6%\n\u00125eCً���4��Ԁ�D�^2��S��&7:�H�r�0o`���M�'�}�^�Z�]�[�[��`t����UЪ��zW�.Z=��ó���ik(�.,/|�.f]O�Vњ���~�[�\u0015�E�76�l�ۈ�(�8�iM\u001fKx%\u0017K�K+J�o�n����W�_}ڒ�e�̡l�V�V����ܷ\u001d(W.�/\u001f�\u001e��s\u0007cGɎ�;��PaWQ���K�KZ\u0019\\�]eP���}uJ�H�WM{�f���׻y������V�UWZ�n�`��z���\u0006���}�}9�\u001e6F7�����I�����~�~遈\u0003}͎��-�-e�p��u�`����x���l�o���\u001e\u0002�$�\u001e�����A�{����}g�]m\u0007���\u0013�\\�9Օ�%��\u001e>\u001ax��ǥ��{���\u001f�=Vs\\�x�\t�\u0013�N柜>�u�����c�Kz=s�/�o�l����|ϝ���?y����\u000b�\u0017�^d]��p�s�~��\u0007�\u001f:\u0006\u001d\u0006;�\u001c��/;]�\u0019�7|����W����\u0016p�������Q�o�H�!�ɻ��V���sn��Ys\u0017}��ҽ����\u001b~4��]� =>�=:�`��;cܱ'?e��~��!�ań�D�#�G�&}'/?^�x�I֓���?+�\\����w�x�20\u0015;5�\\��ӯ�_������e�t���W\u0019�f^��Qs�-�m���w\u00133���+?�~��\u0018��O�~\u0003����\r\nendstream\r\nendobj\r\n4 0 obj\r\n<<\r\n/CA 1 \r\n/Type /ExtGState \r\n/ca 1 \r\n>>\r\nendobj\r\n6 0 obj\r\n<<\r\n/Filter /FlateDecode \r\n/Length 120 \r\n>>\r\nstream\r\nx���9\u0011� \u0000\u0000@�\u0000\u001d\r*(1���\u0016\u000f�1�Lf�\u0000\u0005\u0018H\u0011\u0005�\b?g��\u0002\u0000�Zs���\u0018���Z����s\u0016B@\b1ƔR�ܶm\b��<\t!!�����:��\u0018#��1����f�)�RJ�sk���y\u001e����\u001f8�5�\r\nendstream\r\nendobj\r\n5 0 obj\r\n<<\r\n/BitsPerComponent 8 \r\n/ColorSpace [/Indexed 2 0 R 255 6 0 R] \r\n/Filter /FlateDecode \r\n/Height 256 \r\n/Interpolate false \r\n/Length 1445 \r\n/Subtype /Image \r\n/Type /XObject \r\n/Width 2479 \r\n>>\r\nstream\r\nx���KO�8\u0010\u0006�1MC��y���?�Z�n��af1��G:g\u0011%N�qvߢ�\u0006\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000���^\u001eW�U�[V�����ԑ��P��9���,g���x��rp8.ߒ�֙���P\u0003\u0000��5q\r\u0000���&�\u0001\u0000������ �\u0019�jj\u0019\"W?�<\u0014Q�ʑo�39�W�#Y6��:I,5���:OF�~~xx���e}pXp<��\u0012\u001b\u00000\u0005q-�\u0012�\u0000�\u0019�k���\u0006\u0000̨6���歡������SG2�\r�<\u00175�ͦ��J�\u001b�ط]hQ\u0013�\f�n������\\d&��횠\u0006\u0000LE\\k�\u001a\u000003q��k\u0000��\"���,j�Ɏ�PcS-n�\u001bm\u001c\u001d\u001d�E�\u001a�cڞ���l�'��.���qHc\u00111�2�>4�ՙ�n�[~8\u0000�,�5q\r\u0000���&�\u0001\u0000�!���1��/{$��ku��|��ǲ>k�����\u001aC�[\u001f\u001f�Y6��G\r\u001b�ԑ�\u0002r�\u0010\u0000�\u001f&�\r�5\u0000`.��@\\\u0003\u0000f�\rdU�+��:�V[��8�?\u0010ԑe�2~�2�|ؒ#o�>#9��Կ\u0014,��JD\u001b~���z�z\u001dl\u0000�Dĵ&�\u0001\u00003\u0013ך�\u0006\u0000�i\bd\u0011qb0��\"\u0006�1���\u001d\u0018�Z�ݪ�ꇞ�~̕dl�]<2u���Q>[ІXVG�[N�\u0016�k��Xɿw�\u0001\u0000�!�Z��&�\u0001\u0000�\u0011��7q\r\u0000�����\f������ח���89===;;�G��\u000ffYw~~��}����v�e}܍�\u0018�i��|���e������������\u0015��8i��quau%�u�v���\t\u0000���5q\r\u0000���&�\u0001\u0000�?\u0019h�{,�R���>\u0012���dvss�Q,;Ƣl����(�`����f�j�\u000f\u0004��l>���#www\u001973/�\ts�\u0011�����}]R�������!h\u0002\u0000LJ\\\u0013�\u0000���k�\u001a\u00000��==\u0000��j�z||������Q��<??g��>2\u000fE�z�� ����g��[�k�v�͖�\u0018���G����������\\���[������?\u0013|||��\u001c�TW7\u0016�w???c=6�\u0000\u0000�&��k\u0000�\u001f�\u0002���\r\nendstream\r\nendobj\r\n7 0 obj\r\n<<\r\n/BitsPerComponent 8 \r\n/ColorSpace /DeviceRGB \r\n/Filter /DCTDecode \r\n/Height 128 \r\n/Interpolate false \r\n/Length 11302 \r\n/Subtype /Image \r\n/Type /XObject \r\n/Width 620 \r\n>>\r\nstream\r\n����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\r\t\n\u000b\n\b\r\u000b\n\u000b\u000e\u000e\r\u000f\u0013 \u0015\u0013\u0012\u0012\u0013'\u001c\u001e\u0017 .)10.)-,3:J>36F7,-@WAFLNRSR2>ZaZP`JQRO��\u0000C\u0001\u000e\u000e\u000e\u0013\u0011\u0013&\u0015\u0015&O5-5OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO��\u0000\u0011\b\u0000�\u0002l\u0003\u0001\u0011\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000��\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u000f2�翷�<c-������Ue��c\u0000��\u0018�\u001a\u0000���\u001e�ิ{�1\u000by��e]��/�\u0004s׿\u0014\u0001\u001e�瓣%묗�k1��\nG�e,��\\g\u0000��\u0000u����zU�Y�'�dx�3a�!\u000e�o<\u001f_�@\u001ed\u001c�ڰ��x�M�q��\u0019�h\u0003{�\u000e�Y}��h��3���y|g�9�\f�^&�\rwl��+W���E\u001cE6ϕ��ƀ4%K��4ɣ�������'h�0F\u000f�?J\u0000봆�kC�C\u0019!țg���v}��ހ/P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0007\u001f\u0015����$�8�\u001e���ݘ��n\n��pN�\u0003��\u00002�\u001f\b��k(�\f�y��$��̈\u0002U𻲣9\u0014\u0001�\u001a�q,]c�ܦ�!-\u001b\u0017�I\u001dz�1$c��\bm�|2|�N'�Y�5�L�M$��\u001b�\u0003\u0012A�䎔\u0001&�c��V�gj�󧷜�H9\u0018"
+    }
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_FI.zip/172d8c62-ee6c-7b96-172f-e04c2d5690bf?t=1595431614902",
+    "contentType": "application/zip",
+    "bytesTotal": 496775885,
+    "tooLarge": true,
+    "headHex": "504b0304140000000800d15e484c0afd2eeb1395510053a45d0018000000514330315f46492f3039303438303031303031302e706466ecba655c9d4fd6257a08",
+    "headText": null,
+    "zipHead": {
+     "member": "QC01_FI/090480010010.pdf",
+     "method": 8,
+     "compressedSize": 5346579,
+     "text": "%PDF-1.7\n��������\n2 0 obj\r\n[/ICCBased 3 0 R]\r\nendobj\r\n3 0 obj\r\n<<\r\n/Filter /FlateDecode \r\n/Length 2596 \r\n/N 3 \r\n>>\r\nstream\r\nx���wTS�\u0016�Ͻ7�P�\u0010���khR\u0002H\r�H�.*1\t\u0010J��\u0000\"6DTpDQ��\b2(���C��\"��\u0001Q��\u0004\u0019D�qp\u0014\u001b�Id�\u0019߼y�͛�\u001f�~k����g�}ֺ\u0000���\u0005�LX\t�\f�X\u0014��ň��g`\u0007\u0001\f�\u0000\u0003l\u0000�p��B\u0016�F\u0002�\u0002|،l�\u0013�\u0017��\u000e ��*�?��\u0000����Y\"1\u0000P������\\\u0019\u0017�8=W�%�Oɘ�4M�0J�\"Y�2V�s�,[|��e\u000f9�2�<\u0019�s��e���'�9\u0012���`\u0019\u0017�\b��2�&c�tI�@�o�\u0019|N6\u0000(��.�sSdl-c�(2�-�y\u0000�H�_��/X��\u0013�\u000f���Z.\u0012$��\u0019&\\S���\u0013����M���0\u000e7�#�1ؙ\u0019Y\u001c�r\u0000f��Y\u0014ym\u0019�\";�8980m-m�(�]����v�^��\u0019D\u001f���W~�\r\u0000��e����mi\u0015\u0000]�\u0001P����`/\u0000���u\u000e}q\u001e�|^R��,g+���\\K\u0001�k)/����\u000eC_|�R����ax�8�t1C^7nfz�D����p�\f柇�\u001f\u0007�u\u001e\u0016\u0011�$��/�ED˦L L��[�\u0013�\u0005�B�@����\u000f���ٹ����\u0011ЖX\u0002�!\u001a@~\u001e\u0000(*\u0011 \t{d+��}\u000b�G\u0003�͋љ���ς�}W�L��\u0016$�cGD2�\u0012Q���Z\u00024 \u0000E@\u0003�@\u001b�\u0003\u0013�\u0004��\u0011�\u0000\u000f�\u0003\u0002A(�\u0004q`1��\u0014�\u0001D \u0017\u0014���\u0018���`'�\u0006u�\u00114�6p\u0018t�c�48\u0007.��`\u0004�\u0001R0\u000e��)�\n�@\u0010���\u0010\u0015R�t C�\u001c��X�\u001b�\u0003\u0005C\u0011P\u001c�\b%CBH\u0002\u0015@�R�\u001c���f�[�(t\u001a�\u0000\rC��Qh\u0012�\u0015z\u0007#0\t��Z�\u0011l\u0005�`O8\b��\u0017���28\u001f.����p\u0003|\u0010�O×�\u0011X\n?��\u0011�\u0010\u0011:��0\u0011\u0016�FB�x$\t\u0011!��\u0012�\u0002i@ڐ\u001e�\u001f��H���[\u0014\u0006EE1PL�\u000b�\u001f\u0015�⢖�V�6��Q\u0007P��>�U�(j\n�\u0011MFk�����\u0000t,:\u0019��.FW���\u001d��\u0011�8�\u0015\u0006��c�1�\u0018L\u001c&\u0015�\u0002�\u0019�\u001bӎ9�\u0019ƌa��X�:�\u001c�\r�r�bl1�\n{\u0010{\u0012{\u0005;�}�#�tp�8_\\<N�+�U�Zp'pWp\u0013�\u0019�\u0012�\u0010�\u000f�����e�F|\u000f~\b?��!(\u0013�\t��HB*a-���F8K�KxA$\u0012��N�p����XI<D<O\u001c%�%QHf$6)�$!m!�'�\"�\"� ��Fd\u000fr<YL�Bn&�!�'�Q�*X*\u0004(�\u0014V+�(t*\\Qx��W4T�T\\���X�xDqH�\u0012^�H���QZ�T�tT�Ҵ2U�F9T9Cy�r��\u0005�G\u0014,ň�C�Q�(�(g(cT��OeS��u�F�Y�8\rC3�\u0005�Ri��oh��)\u0015���J�J�J��q\u0015)\u001d�\u001b�\u0003���2�a�u�;U-UOU��&�6�+����y���J���F�ީ3�}��Է�w���@i�i�k�j��8��t\u000em��\u001c9���ք5�4#4Wh��\u001cМ������Ҫ�:��T�������C����\u000eU�MG��C��c�\nÓ�Ψd�1�t5u�u%�����3z�zQz�z�z��\t�,�$�\u001d���S\u0006:\u0006!\u0006\u0005\u0006�\u0006�\r�,�\u0014�]�������b�6\u0018u\u0019=2V3\u000e0�7n5�kB6q7Yf�`r�\u0014c�2M3�mz�\f6�7K1�1\u001b2��\u001d�\u0005�͇-�\u0016N\u0016B�\u0006�\u001bL\u0012ӓ��le�Z�-�-\u000b-�,�Y\u0019X�[m���hmo�n�h}ǆb\u0013hSh�c󫭙-׶���\\�\\߹��v�}ngnǷ�cwӞj\u001fb���������ȡ�a���1ѱ��\u0006��\ncmf�wB;y9�v:�����Y�|��\u0017\u0017�K�K�ˣy����\u001a獹�r\\�]�n\f�D��nRw]w�{��\u0003\u000f}\u000f�G�Ǆ��g��A�g^�^\"�\u000e��lg�J�)o��ϻ�{Ї�\u0013�S�s�W�7ٷ�w���o��)���6�\u001b\u0001Z\u0001܀怩@����}A��\u0005A�A\u000f�͂E�=!pH`�����\r�\u000b�w��Ѐ����Ö�}\u001f�\t\u000f\u000b�\t\u0018a\u0013Q\u0010ѿ��`ɂ�\u0005�\"�\"�\"�D�DI�z�\u0015�\u0013���_�xǔ�Hc�bW�^�ӈ\u0013�u�c���\u0017�,ܹp<�>�8��\"�Ey�.,�X����\u0012�%�%G\u0012щ1�-��9��\u0006��Ҁ��K��l�.�\u0013�\u0007o\u0007o���/�O$�&�'=JvMޞ<��R��T�\u0016T\u000b����֥�N\u000bM۟�)=&�=\u0003���qTH\u0011�\t�2�3�2��̳���˜��\\6%\n\u00125eCً���4��Ԁ�D�^2��S��&7:�H�r�0o`���M�'�}�^�Z�]�[�[��`t����UЪ��zW�.Z=��ó���ik(�.,/|�.f]O�Vњ���~�[�\u0015�E�76�l�ۈ�(�8�iM\u001fKx%\u0017K�K+J�o�n����W�_}ڒ�e�̡l�V�V����ܷ\u001d(W.�/\u001f�\u001e��s\u0007cGɎ�;��PaWQ���K�KZ\u0019\\�]eP���}uJ�H�WM{�f���׻y������V�UWZ�n�`��z���\u0006���}�}9�\u001e6F7�����I�����~�~遈\u0003}͎��-�-e�p��u�`����x���l�o���\u001e\u0002�$�\u001e�����A�{����}g�]m\u0007���\u0013�\\�9Օ�%��\u001e>\u001ax��ǥ��{���\u001f�=Vs\\�x�\t�\u0013�N柜>�u�����c�Kz=s�/�o�l����|ϝ���?y����\u000b�\u0017�^d]��p�s�~��\u0007�\u001f:\u0006\u001d\u0006;�\u001c��/;]�\u0019�7|����W����\u0016p�������Q�o�H�!�ɻ��V���sn��Ys\u0017}��ҽ����\u001b~4��]� =>�=:�`��;cܱ'?e��~��!�ań�D�#�G�&}'/?^�x�I֓���?+�\\����w�x�20\u0015;5�\\��ӯ�_������e�t���W\u0019�f^��Qs�-�m���w\u00133���+?�~��\u0018��O�~\u0003����\r\nendstream\r\nendobj\r\n4 0 obj\r\n<<\r\n/CA 1 \r\n/Type /ExtGState \r\n/ca 1 \r\n>>\r\nendobj\r\n5 0 obj\r\n<<\r\n/BitsPerComponent 8 \r\n/ColorSpace /DeviceRGB \r\n/Filter /DCTDecode \r\n/Height 128 \r\n/Interpolate false \r\n/Length 5918 \r\n/Subtype /Image \r\n/Type /XObject \r\n/Width 412 \r\n>>\r\nstream\r\n����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\r\t\n\u000b\n\b\r\u000b\n\u000b\u000e\u000e\r\u000f\u0013 \u0015\u0013\u0012\u0012\u0013'\u001c\u001e\u0017 .)10.)-,3:J>36F7,-@WAFLNRSR2>ZaZP`JQRO��\u0000C\u0001\u000e\u000e\u000e\u0013\u0011\u0013&\u0015\u0015&O5-5OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\u0011\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000��\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\n\u0017�Ŏ�<0^K\"I9�@B���\f\u0003��ր#\u0010i1�Ϩ=���7��p�|��\u0018ʟ��=h\u0002X5{)��^U�E.�,\u0012G�\u000e�n\u0002�!\u0010�Q��=�\b\u0014�3�/�d\u001c\u001c>6�F:��\t\u0006���P�s}�Wq���\u000b���\u0018��@\t\u0016���$H�<L�\"s\u001b*Hފ�mn��4\u0000X�e���v�j�6��b*U�\u0007\u0007�\u0007z\u0000���IU���?#E\u0018�<�w\u001dT\r��\u0000\\��-�^T��̇\u001eb<l���`\u000f?Ҁ-P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000r\u001e8���7�l�~��o�3��\u0014\u0001�L�s���wҶ/�/W�P�\u0004L%\\\u0000>��\u0000:=i���SK�!$���\"0���&���zv�\u0000K\u001d�v?\fl��.m��\u0018�?3fU�\u0004���M\u0000c���|O�y`\t��\u000eB�q��p~�\u0001���O�Vep�-��A�\b���=��\u0006a������5�gR����\u000b�\u0000=c��\u000fӓ@\u000f��[�\u0000�Fn�H\u0002}Rg���=@�\u000e�D�.�\u0006��\u001dH���#0��p\u000fn<�\u0006�\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u00075�I|>5\u0018\u001bW��K�D�Db!)\u0011�O�v\u0002\u0007C�Ҁ(�G����\u001ay��\\�s\\�y�\t\u0001?!�\u00039=1@\u001aP.��-z�3�,�9[��yh��>:��(\u0002���[��Oi$�\u0018W�2ZI�E\u001a( �*�`e��ɠ\t#o\u000eI�ǩ������2���)�j�\u0018#���\u000b��v�\u000e��P��ځ:Z�\u0018�y$\u0006\u000bӮ~�\u0000�\"�D�U��,n$7��y�>rq�\u000b\fs�x�\n&��&�ɺk{}\u001ewm��\u0010�Bw\u001cd\f�힢�6��*���k�1�U�,�\u0017$\u000e��A�\u0000hP\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000`��\u0018��5��\u000f5��\u0019��2@�M\u0000`^�?��\u0017,�E��T��d�\n\u0003��\u0000Z\u0000��6o񅍚\\5��fRYq�����P\u0006'�%�b��O�`\u0012]Al���9�\u000f12\u000f�8��\u001c�\u0000z���[-��\u0010b�?#8ȓ?.?�ݳ@\u001c$צ�ƶZ�x�\\���K,Eb���\u001b+�\u00068�}(\u0003K�:M����:@a�i�[�hɕ<��&;�\u0005\u00195[O\u0010��°�I\u0016�td�(\"2:\u0004�;\u000ep\u001fo>ƀ:\u000f\u0000��yᘡ�\f.,��J�0��L�q�(\u0003��\u0002�\n\u0000(\u0000�\u0002�*]j�u�\u0005����c�\u0012̨O�h\u0002�3E:o�T�\u000f�#\u0002?J\u0000}\u0000Rm_K[�nڕ���λ�,�.�\b�9\u0006�+A���]Iko{m-�Y�\"IU�0pr\u0001��\u0000�����\u0006��x��q�%p�3���\u0003V�լ�ط0�]��� ٴu;�b�)�\u0000�G��\u0000�oM�\u0000���\u0000ƀ%��t�ل6z��Ĥd$S��>��\u0003�5M;Oe[��[fq�\u0013L�X{d�\u0004P�5Ă85k\t\\�T�F?�4\u0001����\u0000d�Eo\u000bM<�\u0014h2��\u0014(�$�\u00046z����X^[܄8c\f��~�4\u0001f�#����\u0006��h�9i$`��Rh\u0002��$z\u000f�\u0006���\u000b��h\u0003B\u0019��7�*H����\u001f�\u0000Cy���\u0018������!\u0004Ҫn�\\d��~t\u0001f� �����ν���,��4�\u0017>�4\u0001O�\u0012=\u0007��zo�\u0005G�4\u0001~\u0019�M�K\u001c���`���\b��,����k�x�e\u0019HZU\u000eÞ�����\b�5m2�Q\u0015��im!]�&�P��zp*\u0000�@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0001SQ���m\u001e��\u0016��̂VM��� �ځ���M�iͦ����1�ZVf\\t�\u0013����J�9_b�xK��hn\u001aI��D��9i\u0018+\u0006\u000b�9\u0003#��\u0017A��\u0012[�l-+��t�Fbg"
+    }
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_GR.zip/bfc54925-5bf2-2da6-a3cf-cf4acf655bb1?t=1595431959656",
+    "contentType": "application/zip",
+    "bytesTotal": 645652810,
+    "tooLarge": true,
+    "headHex": "504b03041400000008001369484c20aa4a23de754d00b3c9580018000000514330315f47522f3039303533303032303031302e706466ecba655c9d4fd6257a08",
+    "headText": null,
+    "zipHead": {
+     "member": "QC01_GR/090530020010.pdf",
+     "method": 8,
+     "compressedSize": 5076446,
+     "text": "%PDF-1.7\n��������\n2 0 obj\r\n[/ICCBased 3 0 R]\r\nendobj\r\n3 0 obj\r\n<<\r\n/Filter /FlateDecode \r\n/Length 2596 \r\n/N 3 \r\n>>\r\nstream\r\nx���wTS�\u0016�Ͻ7�P�\u0010���khR\u0002H\r�H�.*1\t\u0010J��\u0000\"6DTpDQ��\b2(���C��\"��\u0001Q��\u0004\u0019D�qp\u0014\u001b�Id�\u0019߼y�͛�\u001f�~k����g�}ֺ\u0000���\u0005�LX\t�\f�X\u0014��ň��g`\u0007\u0001\f�\u0000\u0003l\u0000�p��B\u0016�F\u0002�\u0002|،l�\u0013�\u0017��\u000e ��*�?��\u0000����Y\"1\u0000P������\\\u0019\u0017�8=W�%�Oɘ�4M�0J�\"Y�2V�s�,[|��e\u000f9�2�<\u0019�s��e���'�9\u0012���`\u0019\u0017�\b��2�&c�tI�@�o�\u0019|N6\u0000(��.�sSdl-c�(2�-�y\u0000�H�_��/X��\u0013�\u000f���Z.\u0012$��\u0019&\\S���\u0013����M���0\u000e7�#�1ؙ\u0019Y\u001c�r\u0000f��Y\u0014ym\u0019�\";�8980m-m�(�]����v�^��\u0019D\u001f���W~�\r\u0000��e����mi\u0015\u0000]�\u0001P����`/\u0000���u\u000e}q\u001e�|^R��,g+���\\K\u0001�k)/����\u000eC_|�R����ax�8�t1C^7nfz�D����p�\f柇�\u001f\u0007�u\u001e\u0016\u0011�$��/�ED˦L L��[�\u0013�\u0005�B�@����\u000f���ٹ����\u0011ЖX\u0002�!\u001a@~\u001e\u0000(*\u0011 \t{d+��}\u000b�G\u0003�͋љ���ς�}W�L��\u0016$�cGD2�\u0012Q���Z\u00024 \u0000E@\u0003�@\u001b�\u0003\u0013�\u0004��\u0011�\u0000\u000f�\u0003\u0002A(�\u0004q`1��\u0014�\u0001D \u0017\u0014���\u0018���`'�\u0006u�\u00114�6p\u0018t�c�48\u0007.��`\u0004�\u0001R0\u000e��)�\n�@\u0010���\u0010\u0015R�t C�\u001c��X�\u001b�\u0003\u0005C\u0011P\u001c�\b%CBH\u0002\u0015@�R�\u001c���f�[�(t\u001a�\u0000\rC��Qh\u0012�\u0015z\u0007#0\t��Z�\u0011l\u0005�`O8\b��\u0017���28\u001f.����p\u0003|\u0010�O×�\u0011X\n?��\u0011�\u0010\u0011:��0\u0011\u0016�FB�x$\t\u0011!��\u0012�\u0002i@ڐ\u001e�\u001f��H���[\u0014\u0006EE1PL�\u000b�\u001f\u0015�⢖�V�6��Q\u0007P��>�U�(j\n�\u0011MFk�����\u0000t,:\u0019��.FW���\u001d��\u0011�8�\u0015\u0006��c�1�\u0018L\u001c&\u0015�\u0002�\u0019�\u001bӎ9�\u0019ƌa��X�:�\u001c�\r�r�bl1�\n{\u0010{\u0012{\u0005;�}�#�tp�8_\\<N�+�U�Zp'pWp\u0013�\u0019�\u0012�\u0010�\u000f�����e�F|\u000f~\b?��!(\u0013�\t��HB*a-���F8K�KxA$\u0012��N�p����XI<D<O\u001c%�%QHf$6)�$!m!�'�\"�\"� ��Fd\u000fr<YL�Bn&�!�'�Q�*X*\u0004(�\u0014V+�(t*\\Qx��W4T�T\\���X�xDqH�\u0012^�H���QZ�T�tT�Ҵ2U�F9T9Cy�r��\u0005�G\u0014,ň�C�Q�(�(g(cT��OeS��u�F�Y�8\rC3�\u0005�Ri��oh��)\u0015���J�J�J��q\u0015)\u001d�\u001b�\u0003���2�a�u�;U-UOU��&�6�+����y���J���F�ީ3�}��Է�w���@i�i�k�j��8��t\u000em��\u001c9���ք5�4#4Wh��\u001cМ������Ҫ�:��T�������C����\u000eU�MG��C��c�\nÓ�Ψd�1�t5u�u%�����3z�zQz�z�z��\t�,�$�\u001d���S\u0006:\u0006!\u0006\u0005\u0006�\u0006�\r�,�\u0014�]�������b�6\u0018u\u0019=2V3\u000e0�7n5�kB6q7Yf�`r�\u0014c�2M3�mz�\f6�7K1�1\u001b2��\u001d�\u0005�͇-�\u0016N\u0016B�\u0006�\u001bL\u0012ӓ��le�Z�-�-\u000b-�,�Y\u0019X�[m���hmo�n�h}ǆb\u0013hSh�c󫭙-׶���\\�\\߹��v�}ngnǷ�cwӞj\u001fb���������ȡ�a���1ѱ��\u0006��\ncmf�wB;y9�v:�����Y�|��\u0017\u0017�K�K�ˣy����\u001a獹�r\\�]�n\f�D��nRw]w�{��\u0003\u000f}\u000f�G�Ǆ��g��A�g^�^\"�\u000e��lg�J�)o��ϻ�{Ї�\u0013�S�s�W�7ٷ�w���o��)���6�\u001b\u0001Z\u0001܀怩@����}A��\u0005A�A\u000f�͂E�=!pH`�����\r�\u000b�w��Ѐ����Ö�}\u001f�\t\u000f\u000b�\t\u0018a\u0013Q\u0010ѿ��`ɂ�\u0005�\"�\"�\"�D�DI�z�\u0015�\u0013���_�xǔ�Hc�bW�^�ӈ\u0013�u�c���\u0017�,ܹp<�>�8��\"�Ey�.,�X����\u0012�%�%G\u0012щ1�-��9��\u0006��Ҁ��K��l�.�\u0013�\u0007o\u0007o���/�O$�&�'=JvMޞ<��R��T�\u0016T\u000b����֥�N\u000bM۟�)=&�=\u0003���qTH\u0011�\t�2�3�2��̳���˜��\\6%\n\u00125eCً���4��Ԁ�D�^2��S��&7:�H�r�0o`���M�'�}�^�Z�]�[�[��`t����UЪ��zW�.Z=��ó���ik(�.,/|�.f]O�Vњ���~�[�\u0015�E�76�l�ۈ�(�8�iM\u001fKx%\u0017K�K+J�o�n����W�_}ڒ�e�̡l�V�V����ܷ\u001d(W.�/\u001f�\u001e��s\u0007cGɎ�;��PaWQ���K�KZ\u0019\\�]eP���}uJ�H�WM{�f���׻y������V�UWZ�n�`��z���\u0006���}�}9�\u001e6F7�����I�����~�~遈\u0003}͎��-�-e�p��u�`����x���l�o���\u001e\u0002�$�\u001e�����A�{����}g�]m\u0007���\u0013�\\�9Օ�%��\u001e>\u001ax��ǥ��{���\u001f�=Vs\\�x�\t�\u0013�N柜>�u�����c�Kz=s�/�o�l����|ϝ���?y����\u000b�\u0017�^d]��p�s�~��\u0007�\u001f:\u0006\u001d\u0006;�\u001c��/;]�\u0019�7|����W����\u0016p�������Q�o�H�!�ɻ��V���sn��Ys\u0017}��ҽ����\u001b~4��]� =>�=:�`��;cܱ'?e��~��!�ań�D�#�G�&}'/?^�x�I֓���?+�\\����w�x�20\u0015;5�\\��ӯ�_������e�t���W\u0019�f^��Qs�-�m���w\u00133���+?�~��\u0018��O�~\u0003����\r\nendstream\r\nendobj\r\n4 0 obj\r\n<<\r\n/CA 1 \r\n/Type /ExtGState \r\n/ca 1 \r\n>>\r\nendobj\r\n5 0 obj\r\n<<\r\n/BitsPerComponent 8 \r\n/ColorSpace /DeviceRGB \r\n/Filter /DCTDecode \r\n/Height 128 \r\n/Interpolate false \r\n/Length 5918 \r\n/Subtype /Image \r\n/Type /XObject \r\n/Width 412 \r\n>>\r\nstream\r\n����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\r\t\n\u000b\n\b\r\u000b\n\u000b\u000e\u000e\r\u000f\u0013 \u0015\u0013\u0012\u0012\u0013'\u001c\u001e\u0017 .)10.)-,3:J>36F7,-@WAFLNRSR2>ZaZP`JQRO��\u0000C\u0001\u000e\u000e\u000e\u0013\u0011\u0013&\u0015\u0015&O5-5OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\u0011\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000��\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\n\u0017�Ŏ�<0^K\"I9�@B���\f\u0003��ր#\u0010i1�Ϩ=���7��p�|��\u0018ʟ��=h\u0002X5{)��^U�E.�,\u0012G�\u000e�n\u0002�!\u0010�Q��=�\b\u0014�3�/�d\u001c\u001c>6�F:��\t\u0006���P�s}�Wq���\u000b���\u0018��@\t\u0016���$H�<L�\"s\u001b*Hފ�mn��4\u0000X�e���v�j�6��b*U�\u0007\u0007�\u0007z\u0000���IU���?#E\u0018�<�w\u001dT\r��\u0000\\��-�^T��̇\u001eb<l���`\u000f?Ҁ-P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000r\u001e8���7�l�~��o�3��\u0014\u0001�L�s���wҶ/�/W�P�\u0004L%\\\u0000>��\u0000:=i���SK�!$���\"0���&���zv�\u0000K\u001d�v?\fl��.m��\u0018�?3fU�\u0004���M\u0000c���|O�y`\t��\u000eB�q��p~�\u0001���O�Vep�-��A�\b���=��\u0006a������5�gR����\u000b�\u0000=c��\u000fӓ@\u000f��[�\u0000�Fn�H\u0002}Rg���=@�\u000e�D�.�\u0006��\u001dH���#0��p\u000fn<�\u0006�\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u00075�I|>5\u0018\u001bW��K�D�Db!)\u0011�O�v\u0002\u0007C�Ҁ(�G����\u001ay��\\�s\\�y�\t\u0001?!�\u00039=1@\u001aP.��-z�3�,�9[��yh��>:��(\u0002���[��Oi$�\u0018W�2ZI�E\u001a( �*�`e��ɠ\t#o\u000eI�ǩ������2���)�j�\u0018#���\u000b��v�\u000e��P��ځ:Z�\u0018�y$\u0006\u000bӮ~�\u0000�\"�D�U��,n$7��y�>rq�\u000b\fs�x�\n&��&�ɺk{}\u001ewm��\u0010�Bw\u001cd\f�힢�6��*���k�1�U�,�\u0017$\u000e��A�\u0000hP\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000`��\u0018��5��\u000f5��\u0019��2@�M\u0000`^�?��\u0017,�E��T��d�\n\u0003��\u0000Z\u0000��6o񅍚\\5��fRYq�����P\u0006'�%�b��O�`\u0012]Al���9�\u000f12\u000f�8��\u001c�\u0000z���[-��\u0010b�?#8ȓ?.?�ݳ@\u001c$צ�ƶZ�x�\\���K,Eb���\u001b+�\u00068�}(\u0003K�:M����:@a�i�[�hɕ<��&;�\u0005\u00195[O\u0010��°�I\u0016�td�(\"2:\u0004�;\u000ep\u001fo>ƀ:\u000f\u0000��yᘡ�\f.,��J�0��L�q�(\u0003��\u0002�\n\u0000(\u0000�\u0002�*]j�u�\u0005����c�\u0012̨O�h\u0002�3E:o�T�\u000f�#\u0002?J\u0000}\u0000Rm_K[�nڕ���λ�,�.�\b�9\u0006�+A���]Iko{m-�Y�\"IU�0pr\u0001��\u0000�����\u0006��x��q�%p�3���\u0003V�լ�ط0�]��� ٴu;�b�)�\u0000�G��\u0000�oM�\u0000���\u0000ƀ%��t�ل6z��Ĥd$S��>��\u0003�5M;Oe[��[fq�\u0013L�X{d�\u0004P�5Ă85k\t\\�T�F?�4\u0001����\u0000d�Eo\u000bM<�\u0014h2��\u0014(�$�\u00046z����X^[܄8c\f��~�4\u0001f�#����\u0006��h�9i$`��Rh\u0002��$z\u000f�\u0006���\u000b��h\u0003B\u0019��7�*H����\u001f�\u0000Cy���\u0018������!\u0004Ҫn�\\d��~t\u0001f� �����ν���,��4�\u0017>�4\u0001O�\u0012=\u0007��zo�\u0005G�4\u0001~\u0019�M�K\u001c���`���\b��,����k�x�e\u0019HZU\u000eÞ�����\b�5m2�Q\u0015��im!]�&�P��zp*\u0000�@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0001SQ���m\u001e��\u0016��̂VM��� �ځ���M�iͦ����1�ZVf\\t�\u0013����J�9_b�xK��hn\u001aI��D��9i\u0018+\u0006\u000b�9\u0003#��\u0017A��\u0012[�l-+��t�Fbg"
+    }
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_LI.zip/2e8ead7e-0acc-4057-8631-cbdfbeef64df?t=1595432233602",
+    "contentType": "application/zip",
+    "bytesTotal": 194719043,
+    "tooLarge": true,
+    "headHex": "504b03041400000008007c4a494c46fdef31db735f0017426b0018000000514330315f4c492f3039303439303031303031302e706466ecba655c9d4fd6257a08",
+    "headText": null,
+    "zipHead": {
+     "member": "QC01_LI/090490010010.pdf",
+     "method": 8,
+     "compressedSize": 6255579,
+     "text": "%PDF-1.7\n��������\n2 0 obj\r\n[/ICCBased 3 0 R]\r\nendobj\r\n3 0 obj\r\n<<\r\n/Filter /FlateDecode \r\n/Length 2596 \r\n/N 3 \r\n>>\r\nstream\r\nx���wTS�\u0016�Ͻ7�P�\u0010���khR\u0002H\r�H�.*1\t\u0010J��\u0000\"6DTpDQ��\b2(���C��\"��\u0001Q��\u0004\u0019D�qp\u0014\u001b�Id�\u0019߼y�͛�\u001f�~k����g�}ֺ\u0000���\u0005�LX\t�\f�X\u0014��ň��g`\u0007\u0001\f�\u0000\u0003l\u0000�p��B\u0016�F\u0002�\u0002|،l�\u0013�\u0017��\u000e ��*�?��\u0000����Y\"1\u0000P������\\\u0019\u0017�8=W�%�Oɘ�4M�0J�\"Y�2V�s�,[|��e\u000f9�2�<\u0019�s��e���'�9\u0012���`\u0019\u0017�\b��2�&c�tI�@�o�\u0019|N6\u0000(��.�sSdl-c�(2�-�y\u0000�H�_��/X��\u0013�\u000f���Z.\u0012$��\u0019&\\S���\u0013����M���0\u000e7�#�1ؙ\u0019Y\u001c�r\u0000f��Y\u0014ym\u0019�\";�8980m-m�(�]����v�^��\u0019D\u001f���W~�\r\u0000��e����mi\u0015\u0000]�\u0001P����`/\u0000���u\u000e}q\u001e�|^R��,g+���\\K\u0001�k)/����\u000eC_|�R����ax�8�t1C^7nfz�D����p�\f柇�\u001f\u0007�u\u001e\u0016\u0011�$��/�ED˦L L��[�\u0013�\u0005�B�@����\u000f���ٹ����\u0011ЖX\u0002�!\u001a@~\u001e\u0000(*\u0011 \t{d+��}\u000b�G\u0003�͋љ���ς�}W�L��\u0016$�cGD2�\u0012Q���Z\u00024 \u0000E@\u0003�@\u001b�\u0003\u0013�\u0004��\u0011�\u0000\u000f�\u0003\u0002A(�\u0004q`1��\u0014�\u0001D \u0017\u0014���\u0018���`'�\u0006u�\u00114�6p\u0018t�c�48\u0007.��`\u0004�\u0001R0\u000e��)�\n�@\u0010���\u0010\u0015R�t C�\u001c��X�\u001b�\u0003\u0005C\u0011P\u001c�\b%CBH\u0002\u0015@�R�\u001c���f�[�(t\u001a�\u0000\rC��Qh\u0012�\u0015z\u0007#0\t��Z�\u0011l\u0005�`O8\b��\u0017���28\u001f.����p\u0003|\u0010�O×�\u0011X\n?��\u0011�\u0010\u0011:��0\u0011\u0016�FB�x$\t\u0011!��\u0012�\u0002i@ڐ\u001e�\u001f��H���[\u0014\u0006EE1PL�\u000b�\u001f\u0015�⢖�V�6��Q\u0007P��>�U�(j\n�\u0011MFk�����\u0000t,:\u0019��.FW���\u001d��\u0011�8�\u0015\u0006��c�1�\u0018L\u001c&\u0015�\u0002�\u0019�\u001bӎ9�\u0019ƌa��X�:�\u001c�\r�r�bl1�\n{\u0010{\u0012{\u0005;�}�#�tp�8_\\<N�+�U�Zp'pWp\u0013�\u0019�\u0012�\u0010�\u000f�����e�F|\u000f~\b?��!(\u0013�\t��HB*a-���F8K�KxA$\u0012��N�p����XI<D<O\u001c%�%QHf$6)�$!m!�'�\"�\"� ��Fd\u000fr<YL�Bn&�!�'�Q�*X*\u0004(�\u0014V+�(t*\\Qx��W4T�T\\���X�xDqH�\u0012^�H���QZ�T�tT�Ҵ2U�F9T9Cy�r��\u0005�G\u0014,ň�C�Q�(�(g(cT��OeS��u�F�Y�8\rC3�\u0005�Ri��oh��)\u0015���J�J�J��q\u0015)\u001d�\u001b�\u0003���2�a�u�;U-UOU��&�6�+����y���J���F�ީ3�}��Է�w���@i�i�k�j��8��t\u000em��\u001c9���ք5�4#4Wh��\u001cМ������Ҫ�:��T�������C����\u000eU�MG��C��c�\nÓ�Ψd�1�t5u�u%�����3z�zQz�z�z��\t�,�$�\u001d���S\u0006:\u0006!\u0006\u0005\u0006�\u0006�\r�,�\u0014�]�������b�6\u0018u\u0019=2V3\u000e0�7n5�kB6q7Yf�`r�\u0014c�2M3�mz�\f6�7K1�1\u001b2��\u001d�\u0005�͇-�\u0016N\u0016B�\u0006�\u001bL\u0012ӓ��le�Z�-�-\u000b-�,�Y\u0019X�[m���hmo�n�h}ǆb\u0013hSh�c󫭙-׶���\\�\\߹��v�}ngnǷ�cwӞj\u001fb���������ȡ�a���1ѱ��\u0006��\ncmf�wB;y9�v:�����Y�|��\u0017\u0017�K�K�ˣy����\u001a獹�r\\�]�n\f�D��nRw]w�{��\u0003\u000f}\u000f�G�Ǆ��g��A�g^�^\"�\u000e��lg�J�)o��ϻ�{Ї�\u0013�S�s�W�7ٷ�w���o��)���6�\u001b\u0001Z\u0001܀怩@����}A��\u0005A�A\u000f�͂E�=!pH`�����\r�\u000b�w��Ѐ����Ö�}\u001f�\t\u000f\u000b�\t\u0018a\u0013Q\u0010ѿ��`ɂ�\u0005�\"�\"�\"�D�DI�z�\u0015�\u0013���_�xǔ�Hc�bW�^�ӈ\u0013�u�c���\u0017�,ܹp<�>�8��\"�Ey�.,�X����\u0012�%�%G\u0012щ1�-��9��\u0006��Ҁ��K��l�.�\u0013�\u0007o\u0007o���/�O$�&�'=JvMޞ<��R��T�\u0016T\u000b����֥�N\u000bM۟�)=&�=\u0003���qTH\u0011�\t�2�3�2��̳���˜��\\6%\n\u00125eCً���4��Ԁ�D�^2��S��&7:�H�r�0o`���M�'�}�^�Z�]�[�[��`t����UЪ��zW�.Z=��ó���ik(�.,/|�.f]O�Vњ���~�[�\u0015�E�76�l�ۈ�(�8�iM\u001fKx%\u0017K�K+J�o�n����W�_}ڒ�e�̡l�V�V����ܷ\u001d(W.�/\u001f�\u001e��s\u0007cGɎ�;��PaWQ���K�KZ\u0019\\�]eP���}uJ�H�WM{�f���׻y������V�UWZ�n�`��z���\u0006���}�}9�\u001e6F7�����I�����~�~遈\u0003}͎��-�-e�p��u�`����x���l�o���\u001e\u0002�$�\u001e�����A�{����}g�]m\u0007���\u0013�\\�9Օ�%��\u001e>\u001ax��ǥ��{���\u001f�=Vs\\�x�\t�\u0013�N柜>�u�����c�Kz=s�/�o�l����|ϝ���?y����\u000b�\u0017�^d]��p�s�~��\u0007�\u001f:\u0006\u001d\u0006;�\u001c��/;]�\u0019�7|����W����\u0016p�������Q�o�H�!�ɻ��V���sn��Ys\u0017}��ҽ����\u001b~4��]� =>�=:�`��;cܱ'?e��~��!�ań�D�#�G�&}'/?^�x�I֓���?+�\\����w�x�20\u0015;5�\\��ӯ�_������e�t���W\u0019�f^��Qs�-�m���w\u00133���+?�~��\u0018��O�~\u0003����\r\nendstream\r\nendobj\r\n4 0 obj\r\n<<\r\n/CA 1 \r\n/Type /ExtGState \r\n/ca 1 \r\n>>\r\nendobj\r\n5 0 obj\r\n<<\r\n/BitsPerComponent 8 \r\n/ColorSpace /DeviceRGB \r\n/Filter /DCTDecode \r\n/Height 128 \r\n/Interpolate false \r\n/Length 5918 \r\n/Subtype /Image \r\n/Type /XObject \r\n/Width 412 \r\n>>\r\nstream\r\n����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\r\t\n\u000b\n\b\r\u000b\n\u000b\u000e\u000e\r\u000f\u0013 \u0015\u0013\u0012\u0012\u0013'\u001c\u001e\u0017 .)10.)-,3:J>36F7,-@WAFLNRSR2>ZaZP`JQRO��\u0000C\u0001\u000e\u000e\u000e\u0013\u0011\u0013&\u0015\u0015&O5-5OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\u0011\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000��\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\n\u0017�Ŏ�<0^K\"I9�@B���\f\u0003��ր#\u0010i1�Ϩ=���7��p�|��\u0018ʟ��=h\u0002X5{)��^U�E.�,\u0012G�\u000e�n\u0002�!\u0010�Q��=�\b\u0014�3�/�d\u001c\u001c>6�F:��\t\u0006���P�s}�Wq���\u000b���\u0018��@\t\u0016���$H�<L�\"s\u001b*Hފ�mn��4\u0000X�e���v�j�6��b*U�\u0007\u0007�\u0007z\u0000���IU���?#E\u0018�<�w\u001dT\r��\u0000\\��-�^T��̇\u001eb<l���`\u000f?Ҁ-P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000r\u001e8���7�l�~��o�3��\u0014\u0001�L�s���wҶ/�/W�P�\u0004L%\\\u0000>��\u0000:=i���SK�!$���\"0���&���zv�\u0000K\u001d�v?\fl��.m��\u0018�?3fU�\u0004���M\u0000c���|O�y`\t��\u000eB�q��p~�\u0001���O�Vep�-��A�\b���=��\u0006a������5�gR����\u000b�\u0000=c��\u000fӓ@\u000f��[�\u0000�Fn�H\u0002}Rg���=@�\u000e�D�.�\u0006��\u001dH���#0��p\u000fn<�\u0006�\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u00075�I|>5\u0018\u001bW��K�D�Db!)\u0011�O�v\u0002\u0007C�Ҁ(�G����\u001ay��\\�s\\�y�\t\u0001?!�\u00039=1@\u001aP.��-z�3�,�9[��yh��>:��(\u0002���[��Oi$�\u0018W�2ZI�E\u001a( �*�`e��ɠ\t#o\u000eI�ǩ������2���)�j�\u0018#���\u000b��v�\u000e��P��ځ:Z�\u0018�y$\u0006\u000bӮ~�\u0000�\"�D�U��,n$7��y�>rq�\u000b\fs�x�\n&��&�ɺk{}\u001ewm��\u0010�Bw\u001cd\f�힢�6��*���k�1�U�,�\u0017$\u000e��A�\u0000hP\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000`��\u0018��5��\u000f5��\u0019��2@�M\u0000`^�?��\u0017,�E��T��d�\n\u0003��\u0000Z\u0000��6o񅍚\\5��fRYq�����P\u0006'�%�b��O�`\u0012]Al���9�\u000f12\u000f�8��\u001c�\u0000z���[-��\u0010b�?#8ȓ?.?�ݳ@\u001c$צ�ƶZ�x�\\���K,Eb���\u001b+�\u00068�}(\u0003K�:M����:@a�i�[�hɕ<��&;�\u0005\u00195[O\u0010��°�I\u0016�td�(\"2:\u0004�;\u000ep\u001fo>ƀ:\u000f\u0000��yᘡ�\f.,��J�0��L�q�(\u0003��\u0002�\n\u0000(\u0000�\u0002�*]j�u�\u0005����c�\u0012̨O�h\u0002�3E:o�T�\u000f�#\u0002?J\u0000}\u0000Rm_K[�nڕ���λ�,�.�\b�9\u0006�+A���]Iko{m-�Y�\"IU�0pr\u0001��\u0000�����\u0006��x��q�%p�3���\u0003V�լ�ط0�]��� ٴu;�b�)�\u0000�G��\u0000�oM�\u0000���\u0000ƀ%��t�ل6z��Ĥd$S��>��\u0003�5M;Oe[��[fq�\u0013L�X{d�\u0004P�5Ă85k\t\\�T�F?�4\u0001����\u0000d�Eo\u000bM<�\u0014h2��\u0014(�$�\u00046z����X^[܄8c\f��~�4\u0001f�#����\u0006��h�9i$`��Rh\u0002��$z\u000f�\u0006���\u000b��h\u0003B\u0019��7�*H����\u001f�\u0000Cy���\u0018������!\u0004Ҫn�\\d��~t\u0001f� �����ν���,��4�\u0017>�4\u0001O�\u0012=\u0007��zo�\u0005G�4\u0001~\u0019�M�K\u001c���`���\b��,����k�x�e\u0019HZU\u000eÞ�����\b�5m2�Q\u0015��im!]�&�P��zp*\u0000�@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0001SQ���m\u001e��\u0016��̂VM��� �ځ���M�iͦ����1�ZVf\\t�\u0013����J�9_b�xK��hn\u001aI��D��9i\u0018+\u0006\u000b�9\u0003#��\u0017A��\u0012[�l-+��t�Fbg"
+    }
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_LU.zip/9bfcde4a-0b18-a664-7be8-93aa74ed6685?t=1595432462177",
+    "contentType": "application/zip",
+    "bytesTotal": 462988469,
+    "tooLarge": true,
+    "headHex": "504b03041400000000005379f65000000000000000000000000008000000514330315f4c552f504b03041400000008008455494c41e1ddd17c0b680099457300",
+    "headText": null,
+    "zipHead": {
+     "member": "QC01_LU/",
+     "method": 0,
+     "compressedSize": 0,
+     "text": "PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000�UILA���|\u000bh\u0000�Es\u0000\u0018\u0000\u0000\u0000QC01_LU/090460010010.pdf�ZUT\u001c]\u0012n���%$�;?���\u0012���-��\u0010�;����-\u0010��gg]�Y9��\u000f[�P=Wz�������K�,.���č��S��?�w��F�B�h�\u001e\u0005Q�YFLL����\u001dܦj��h�`��.�?�\u0011\u0010@Ad���s�p!g��3q�\u0010�0s4� \u00077�[8X�Y��q�r���\"9;X\t\t� ���X�أ ze�y��-�FNtrw*���|���V��F�Nfb`E@���\u0004Pr��;��$����o\u0006\u0015�%�RƄC��\u001eA\u0013��:;a\u0013�ɘW\u0013ltx��em��\u0005��uN�Y��Ϸ\u0001Iϡ0��\u0011��\u000b�������c��� ��\u0001(;`ө�^\u0014�^\u00122\u0003�o1�.\u0003�\u001e��\r���aF8�\u0007\u0000�}hաd\u0005�?��]�/�\u0013�\r�\bje�4+\rj�P\u0018g�\u001d��\ta�Lu�|��w�a��{�\u0016&@0�:���|g�n;�\u0017�+.٘\u0000o\u000f������,�M&Bd�q���O�\u000b�OYe�uU3�c4K�g\u000ba��\u00066���Χ��G'�F���Gu�0�K�\bh��\"�S�b�&&\u0014�b�GYP��~�.f\u0010�\u0010o�\u0000�\u0013�:���\u0004u���<�<,���]���\u0006�Y)w\u001ei�a��\u0004�d���Z\u0001\u0019(��%\u0016�K���68��\u0011�r�K�13\u0010S����L��g��������U}9�<�7��g�y��bF~\u0013�]kg?M��RyR�X�\f�\u001d,}J����8= ��Eޓ�����b<SwE1�\u0010\u001f)�'�Ok�\u001b��\u0010�\u0010��˼G�}-ZjM�^�ǘLӆ,� \u0014\t \u0005�\u00190�\u0011|��N��#\rHA=��Ne|�y�\by��j�\u001d¥\u000eL0�\u0012gk�T\u0019?�|օ� \u0007$D�\u000eE�����B7}�h\u0001�6� ���v6f�\f�N�\u0010'��\u000ej���\u0010RmLW\u0006랏�\u0011���\u0016l���\u0003�\u0014<b\f�\n�ʂ�\u001b��\u001cqT\u0004=,|\b\u001dG5ҍ\\l��.\\;�h\u0007\nF\fC��\u0003<���4$��Q�j\u0019qE�a���>�\u001ba\u001b�\"֜�b����\u0003GłPң�+�\u001dL��\u0012\u000f|B\u0018^��9\u001b\u000f\u0019SH�׏NP~�aJ��\u0018ڈ���\u0018A�\u0018|�cY0p�I�&{Q#`PT&a\u0016Aڈ,'�\u0016���H'�\u000e�a�JH�*�@�N�\u0013��sZ�f\u0001Wa�\n�rN�Ь�,�{�\u001b\f\u0005I��cS����;>��X&I���I���}�k�G\u001c��\u0002�8�\u0004�@ybZ�z�z�z��\u0004�p��8��Z�*�y�\u0018�~�_M�X�\u0010}�}1}a�\u0013�C�~�95�\u0018�\u000b(F�����u�s�r�j!��\\G?�C�:\u001f�����C\u000b�\u0017Nȣ�ǊC�\u0012&-�`�X�2)�#�\"��\u000b5�M�b��砖\bm\u0019\u0001q\u0001%b�.\u001a\u0015iKj�7��\u0014�\u0014't9�k���Ò�h.\u0002:��\u000e�y\u0014\u001bt�*�\f�\f���ؚog��\u0018�U�J��8ԯ���>�h\u0017x�;K_�c\u001a\u000eKGW���\u0016�\u0017��\u001fDL7�i,I��y׻�^����~�\u001f�ClK%���ފ�L=�B�B�u�}V�P�\u0007E��\u0004fRզ���:��\rNLL�l�l�l�wg�7$\u0005DSP�\u0007�l�&���\u001a�\u001aJ\u001a]��s\\so+j�v˼�.�dg��$g���g�ggf��=�7fDl>ل��?�⩼pC�O\u0018!>�N��[�\u000f�\u001c��в>�!�̞�����>]1�Wx���� ��S�)�\bUcPA*�^l�h�,\u0002�75y�����č��ŝ���-���g�G�'�����\u001a���\u000b�\u000b�c�\u001a,\u001f,\u0005,\fl5l3�EĻ^�^�������x�8.|w\u0002A6MvT�qn\u0007�.[Q.gn\u001d�ic�1l��l\n�k�>K�\\��r���Dl�c$�0��c����������D�3�\u0019�v\u0016\t�ӌ��H����t\b�����\u000f�\u001f��\u001ds\u001c֬�\u0007#L��լg̮*�3\u0018\u0017�\u0006n��/�7Z+�<&�\u001d�\u001c\u0006�W�<grߓ�v�t-���\u0016�\u000e\u0015��LO}e������\u001d@4����\u0014�����۽�_��9�[|��+�˔�\u001d)�\u001e���\"܋o=lu�?2(v@n\u0016o�tP�4�L�\r}�B�G˕J\u001d\f+-����e��pސ�\u0006�f���V���c��D{��d�\u000f��j'�\u001bZ\u0013�K�s��'�\u001d�7�\u00046\u0004&��@D\u0010�\u0010�A�A�\"�_?\u0006��R�\u000f���/h!c!\u0012=�\u0014N��C�I�W({H{��!�A�'\u0005w��z����\u0012\u0010Аj\u0010\u0002�M�TЧ��ڌ�C�`j(;)G(��3�e>�\u0014�\u0014b}�*4\u001a�\u001a�0(mVm�5`\u00183\u0013���>h�]����\u0014���j��@�P\u0001��#嶄w,ӻy���{�~�l\u001a)̩h�h��3ނl�����F��\u0016�S�S�\\8G8ǔ���{Jԭ�\u001f�\u0004e=\u0014�s\u00052~�&_��UG�-},�/�RDRXɻ}#H�)\b����Y]\u001a�\u0004ቭ���-�~�>��h$;�D��\u0006\u0011��Bl)����cib6�O�ΐ-s;M-�����N:�%��Ѹu�Ra������0X��`J/_��&c���\u001a�\u0015ŕ>ZG5L��]\u0003�c��a�6���\rL��Z�,\r��5�2?��\u0004\u001c����H�ss�ؕ�D-�/�؜�T(��y���U˽��p�u��8����9�����\u0002�\t�Qͭ����f\u0012z-�\tf�\u0015ҺNW83��t���\u000ee\u0013-���_���t\t��\f,�\u001b\u001b\u000f��eo��\u0014|�-OJ�\u0017ڽ�k�/\u0016g4K5�t�\u001cj���|�\u001f�a\u000b#b�?��>�rIr�\u0006�=���\u0014�7\u001c�\u0006l\u0005\u001c\u0004GA��%��1f2ZT;U\u0016�_\u001a�\u0019��\n�Y\u001b��t,mN'����$\r̺?���%�7�ׄ\u0006�{\u0003{���\"�C�u޹��4'\tG�B�^\r̓ť۾#gwd3����?��\u0010�E��S���\u0016��~xp�3c�)�s�\u001d-�Z���xn7�t��7�spw,�~�\\�4��`hnpܶ�T��5 \u001b\u000f�\u0004�?�8������ ���G���\u0019�Κ�v\\�����#�\u0005�u�\u0016�����}���fW��U\u001dW<����Θ��;�\u0000��Z�CrA�CA�s�P~��Z:a\u000b�u@�>ŃIظ�\u0015Պ� �?\u001d���׳�|jFi��[����Βg��3\u001b\u000b\u000e?����LM�QY�\"h����m��E����0�C%�u���\u001e���\u0013��������\u0007����8��\u0000������՜�/\u0018�\\~r�U�)�\u000b9+9X�{;Y�3Kx�I���\u000b��6����KH��s9�j����������������\u001b9�o��9�9��9����'n�acf�*%J�\u0017�������\\i\u000b\u001b+k7rV��͕q\u0000�pr���\u0005�&v�Y\ns��n������7������J��-��~۠ec\u000e�����753h\u0011�\t��J�H\u0002\u0010\u0010\u0000\u0000\u0001�\u0000�\u0015@\f@A@DB�GABDBEEA�\"����Ģ#&�#gz�����\u001d;��\u0010;���\u0018E�~��WTUSe\u0013�5�U6�UQU��M PQQ�0�hqph�8\u00199��m\u0001}\u00050�� �l(\b\f\u0000\u0012\u0003\u0002\n\u0003\u0002�\u0007��턁��\u0000\u0010\bH(h\u0018X8x���\u0001��\u0000$\u0004\u0014\u0014$4\u0014\f\f44��\u001f�\u000f@c�`R��\u0002��b\u0002G��\u0016�\\\u0000O%Zۃ�:uN�n�\u0012�����O@HCKG���������OL\\BRJZFVM]CSK[G�������潫������OhXxDdTtLJꇏi�22?\u0017\u0016\u0015����W��7465���}���\u001f\u0018\u001c\u001a�>=3;7������c{�����������������o��\u0000� �(��/\f�_���P�p`�����\u001d�\u0001\rC�\n���\n��3\u0016%[0<�hrAm\u000f\u0002\u0015��9���\u0014\".5�\u0016��o]��g��c!��gr��~-\u0003�P\u0010�?\u000f\n\u0003\u0010\u0006�\u000f\u0001z \u001f2\b�����A!�=�'�\b�\u0018�Q������t<\"C���\u0007Q\u0005�۰\u001eL�\t�x���q��k:����Wv*h\r�����4e�P#M�)�\u001d�T\u000bj�\u0003d\u0010E ��ʷ\u0019�\u0011x��\u000f�?͉���r%�n�\u0011`�Ks�\u000fr]�k������^����\u000eD\u0010p[Kƨ��\u0005�R�\u00121H����;�$r\u0000�G�\u0016/;�\u001e���\u001e�L\u00194���B�|���T\u0019���h�@*\t�'�\fO\u0012u��1@�~���P=xe4��T�.���1��t\u0010�2�\b\f�\r�7�\u000b)�U`c\u0007���U�ڥ�8{�\u00026Ĉ����Y��t\u0013�\u0017f�\u0013�\u0004hy\u001a}@(\u0007\u0004|\u000b�\u0013����P�;��>�>�d��[�=\u000el\u000e���\u0007�Hf=���~��1ٿ\u000e�\t�[j�C���+\u0000f�\u001d�~J���\bݿ���8?�;\u0005|�(�r�\u0014�i�T��X�K\u0002|��\u0001��IX�_[��[.8c�T��:A\u0002\u0001�f\u0013�h3�\"hm�z �^��X\u001a�_�*�� ]P$\u001f�]|��\u000b��\u000b\u0012���T*��\u0007'4�@�Iع\u0005�M�q���\u0013��'�ji��\u0015\u00127�x�\u0011�4�\u0001\t'�0\u001dD�&��t;K�]\u001a�_�_�=�\u0000!L�\u0003�+�*B��\u0014���sǞ��3�^i���ڭ\u0010��8=di�^q��\ru\u0002��\t��̮\u0004!=�)�Wc���|\u0004*GT�/��\u000f��#���lU\u0015�o��G�S\u001d��#�/{ģ~NSN�]\u000e����/�E��\u0012�\u0001X\u0003�N�jtN�s��n_��J\u0012rqNABvM��G�\u001d�\u001d\u001dn���'���\u001bF�\u0010�$6G�9��\u001c��p��}|�v%�u�Mc�]\n\u001e5꧉_�\u0000�\u0005�Q\u0019�Ï������y�DО�&�\u0000\u0018\u001b�\t7v�;���V�u�|\u0011\u0011�\u001e\u0004�\u0002��\\��\u0017�����y��:�IA�C�g\u001dʰtQ4\u000b�\u0011WJ�Ƙ\u0006�صt�򦡱�����l\u0013�U\u0003>\tEMz�]��?��x�R���\u001f��E��\u0017JV\u0006�t�>z%���Ƚ�0��\u0018!z�\u0004�3�O\u000f%�ǧ0:�~�'bRas��j=�Q�쎖\u0012��SO\t}��ۯ�2�\u0005n�)��l|����Nd�B\u0003A|h�ư�֧�\u0016d�w�Vd��|���s\u001e��*�sXb0x��\n����l�\u0015s�Li�\u001a��]��1D=\u0019�\nRX\u0016�\u0007T���\u001d�?~ʾ�\u001bo�~�\u001b�\u0014\u0002?�\u000b\u001b�����U\u0003\u0019[G_{�>�+J\u0019�\u001c\u0016'\u0017���\u0018 ��p}\u001c6��+?�9�Ʃ����$���\\��b3K�A��\u0016�R�;�i�\u001b��+�\u000f\u0002&\u001d\u0015@��\u0016\u00100\u0010D�8�V�\u0014���ȜZ��I(h\u0012�S�_�B��I���#�|����$��Q\u001bg_\b\u000f�-���z��p\u0012\u0007DAv\\\f`>#ሤ P�m�6~�MC=\t��\u0013\u001e�X�m��\u001a�c�\\�\u0014��\u0001a\u0019D��\u00121\u000f��k�\u0015�kCm\\ѭj\r\u0019�L��\u0002{���l\r%J�9���A:�>9��\u0018\u0010�.[\\��9i�M����p\u0018�7��\rp\u0003ߌ����6r��5b���\u0006G0�P\u0006\u0007��+� �k���+��+\u0007D\u0000�V�¹\u001cq�ˎq�u>���w\u0005�\t�#^�\u0016\u0004Һ\u001a����ٹ����g��l�Tpn\u000bm�)\fzhs���B|�\u0002\u0019�ֿg2��J}ì=��5n��h��B��\t��rp�z�B��XII�Q�\u0012k�����[/Vr���>��i�W�\\ʼ�\u0003���x�\b�\r�[X�v^(��~�_�?a��g�1��>�v%ij���_��V��;\u0015A��X\u001e[�su�\b\n�wPH��Y�Ǫ�\u0013\u000fUk�ֳ�\u0000/S��b��|0�l�،�\u0017%5�Ubҥ�K\u0013V�n\u001c�\bT>�E�B0�,��?�s��%3�l�^�Ġ\u0003^3�s\u0014tj\u001d<��M3�n8�S�9u����\\%�N���>\u0014�d?�'�u\u0015\r�\u0003\u0012؍�\u000e�S54u�\u000b\bH�_�ڱ!v\r�~=/�}�\u0003���(��g�V!�\f>\u0015\u0007Ĝ�!n�d��\u001d�¬�b*�\u0018�����\u0010\u001e����^G�\u001d�s�g�\u0007W�\b�w�!���!8 ���ϗ�Y^r��\u001d\u0004@\u0000o��\u0002�ʣ2L\r���x��`Z�+��!\b�\u001f%NӸ�%�#m�\u0018��}\u001c���\u0015e��\u001e��e�c\u001a\u001a��0.\u0013X������E�\b�Q�˵�� ւ\u001fuڼ�\r\"1\u0003\u0001����$̗��g��{��_0��u��2�F;�+4����i�:��(\u001cz�H�`�b}g\u001d����!\\���\u0010�\r��%\u0019��Ƨ5�\u001a�`\u0019gC\n��*h�w��0v\u000b\u0019�LJL��\u0015U�L��L=\u001b�m z����������Ƹ�x��z�ݐ樴'���S�D\u000bw�\u000b\b \u000eh���_A������:�\fC�5��I���Y\u0002�\u0000\\ׅA@2�\u001a\b�b\u000b\u0002\n\u0010��cl��\u001dva�wv�z�@s�ݝC����\t\u001f5H\u0019���\u000fe�\u0017��\"�S��Z'z�5�5\u0003NXE\u0004��\u0013\u0004�\u0011�=]�\u0000�}�ik���z\u0010@\u0019\u0003\u0002\u0016�\u0003i��݄�\u0014�D���ڶ��\u0018�c�J>�\u0003�\r��\t�����\\P)�p� gjǥ@�j�e?��\u0015���{��\r\u0005\u0001�X @,%���\u0019\u0004\f́m5�\u0001��\t����T���*��B��]h�\u0013�IA��d6�F���\u0001��Еԭ�j\u000e\u0004�\u0015ꯎ�v~���a~�\t|ڟ\u001a\u001d<.X\u00148\bܫ\u0004\u0001\u001b�\t���IB��_}�_�����\"���A@n\r\b�'���K��g�\u0000&��TaF����MD��\u001fz����[p�7��[��\u0004�P��\"���c�R�\u001f������e\u001e�ɒ\t2\u0015��'��\u0007�ap�e�2��EQ\u001d�\u000b��hHհCz44\u0006�\u001e\\lx�\u000fj�1v>7{h\u00059Dw�aJ)��\tx�#\u00192i�\bQ��u\u000eh.�S���\u000f����|41\u001b*鸪C*(gS/�\u0005\u000e�ĭ\r,����X�O�9M��_\u0005���/D�Q�?\u001f,���\u0007l�7_���u78nq�@~.��\u0004�/&"
+    }
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_MS.zip/d0ed0d60-c6fb-f36d-426a-3218bf04ce2a?t=1595432702043",
+    "contentType": "application/zip",
+    "bytesTotal": 495511284,
+    "tooLarge": true,
+    "headHex": "504b0304140000000800d95e494c6ce79e73a53ebc0049c4c90018000000514330315f4d532f3039303435303031303031302e706466ecba655c9d4fd6257a08",
+    "headText": null,
+    "zipHead": {
+     "member": "QC01_MS/090450010010.pdf",
+     "method": 8,
+     "compressedSize": 12336805,
+     "text": "%PDF-1.7\n��������\n2 0 obj\r\n[/ICCBased 3 0 R]\r\nendobj\r\n3 0 obj\r\n<<\r\n/Filter /FlateDecode \r\n/Length 2596 \r\n/N 3 \r\n>>\r\nstream\r\nx���wTS�\u0016�Ͻ7�P�\u0010���khR\u0002H\r�H�.*1\t\u0010J��\u0000\"6DTpDQ��\b2(���C��\"��\u0001Q��\u0004\u0019D�qp\u0014\u001b�Id�\u0019߼y�͛�\u001f�~k����g�}ֺ\u0000���\u0005�LX\t�\f�X\u0014��ň��g`\u0007\u0001\f�\u0000\u0003l\u0000�p��B\u0016�F\u0002�\u0002|،l�\u0013�\u0017��\u000e ��*�?��\u0000����Y\"1\u0000P������\\\u0019\u0017�8=W�%�Oɘ�4M�0J�\"Y�2V�s�,[|��e\u000f9�2�<\u0019�s��e���'�9\u0012���`\u0019\u0017�\b��2�&c�tI�@�o�\u0019|N6\u0000(��.�sSdl-c�(2�-�y\u0000�H�_��/X��\u0013�\u000f���Z.\u0012$��\u0019&\\S���\u0013����M���0\u000e7�#�1ؙ\u0019Y\u001c�r\u0000f��Y\u0014ym\u0019�\";�8980m-m�(�]����v�^��\u0019D\u001f���W~�\r\u0000��e����mi\u0015\u0000]�\u0001P����`/\u0000���u\u000e}q\u001e�|^R��,g+���\\K\u0001�k)/����\u000eC_|�R����ax�8�t1C^7nfz�D����p�\f柇�\u001f\u0007�u\u001e\u0016\u0011�$��/�ED˦L L��[�\u0013�\u0005�B�@����\u000f���ٹ����\u0011ЖX\u0002�!\u001a@~\u001e\u0000(*\u0011 \t{d+��}\u000b�G\u0003�͋љ���ς�}W�L��\u0016$�cGD2�\u0012Q���Z\u00024 \u0000E@\u0003�@\u001b�\u0003\u0013�\u0004��\u0011�\u0000\u000f�\u0003\u0002A(�\u0004q`1��\u0014�\u0001D \u0017\u0014���\u0018���`'�\u0006u�\u00114�6p\u0018t�c�48\u0007.��`\u0004�\u0001R0\u000e��)�\n�@\u0010���\u0010\u0015R�t C�\u001c��X�\u001b�\u0003\u0005C\u0011P\u001c�\b%CBH\u0002\u0015@�R�\u001c���f�[�(t\u001a�\u0000\rC��Qh\u0012�\u0015z\u0007#0\t��Z�\u0011l\u0005�`O8\b��\u0017���28\u001f.����p\u0003|\u0010�O×�\u0011X\n?��\u0011�\u0010\u0011:��0\u0011\u0016�FB�x$\t\u0011!��\u0012�\u0002i@ڐ\u001e�\u001f��H���[\u0014\u0006EE1PL�\u000b�\u001f\u0015�⢖�V�6��Q\u0007P��>�U�(j\n�\u0011MFk�����\u0000t,:\u0019��.FW���\u001d��\u0011�8�\u0015\u0006��c�1�\u0018L\u001c&\u0015�\u0002�\u0019�\u001bӎ9�\u0019ƌa��X�:�\u001c�\r�r�bl1�\n{\u0010{\u0012{\u0005;�}�#�tp�8_\\<N�+�U�Zp'pWp\u0013�\u0019�\u0012�\u0010�\u000f�����e�F|\u000f~\b?��!(\u0013�\t��HB*a-���F8K�KxA$\u0012��N�p����XI<D<O\u001c%�%QHf$6)�$!m!�'�\"�\"� ��Fd\u000fr<YL�Bn&�!�'�Q�*X*\u0004(�\u0014V+�(t*\\Qx��W4T�T\\���X�xDqH�\u0012^�H���QZ�T�tT�Ҵ2U�F9T9Cy�r��\u0005�G\u0014,ň�C�Q�(�(g(cT��OeS��u�F�Y�8\rC3�\u0005�Ri��oh��)\u0015���J�J�J��q\u0015)\u001d�\u001b�\u0003���2�a�u�;U-UOU��&�6�+����y���J���F�ީ3�}��Է�w���@i�i�k�j��8��t\u000em��\u001c9���ք5�4#4Wh��\u001cМ������Ҫ�:��T�������C����\u000eU�MG��C��c�\nÓ�Ψd�1�t5u�u%�����3z�zQz�z�z��\t�,�$�\u001d���S\u0006:\u0006!\u0006\u0005\u0006�\u0006�\r�,�\u0014�]�������b�6\u0018u\u0019=2V3\u000e0�7n5�kB6q7Yf�`r�\u0014c�2M3�mz�\f6�7K1�1\u001b2��\u001d�\u0005�͇-�\u0016N\u0016B�\u0006�\u001bL\u0012ӓ��le�Z�-�-\u000b-�,�Y\u0019X�[m���hmo�n�h}ǆb\u0013hSh�c󫭙-׶���\\�\\߹��v�}ngnǷ�cwӞj\u001fb���������ȡ�a���1ѱ��\u0006��\ncmf�wB;y9�v:�����Y�|��\u0017\u0017�K�K�ˣy����\u001a獹�r\\�]�n\f�D��nRw]w�{��\u0003\u000f}\u000f�G�Ǆ��g��A�g^�^\"�\u000e��lg�J�)o��ϻ�{Ї�\u0013�S�s�W�7ٷ�w���o��)���6�\u001b\u0001Z\u0001܀怩@����}A��\u0005A�A\u000f�͂E�=!pH`�����\r�\u000b�w��Ѐ����Ö�}\u001f�\t\u000f\u000b�\t\u0018a\u0013Q\u0010ѿ��`ɂ�\u0005�\"�\"�\"�D�DI�z�\u0015�\u0013���_�xǔ�Hc�bW�^�ӈ\u0013�u�c���\u0017�,ܹp<�>�8��\"�Ey�.,�X����\u0012�%�%G\u0012щ1�-��9��\u0006��Ҁ��K��l�.�\u0013�\u0007o\u0007o���/�O$�&�'=JvMޞ<��R��T�\u0016T\u000b����֥�N\u000bM۟�)=&�=\u0003���qTH\u0011�\t�2�3�2��̳���˜��\\6%\n\u00125eCً���4��Ԁ�D�^2��S��&7:�H�r�0o`���M�'�}�^�Z�]�[�[��`t����UЪ��zW�.Z=��ó���ik(�.,/|�.f]O�Vњ���~�[�\u0015�E�76�l�ۈ�(�8�iM\u001fKx%\u0017K�K+J�o�n����W�_}ڒ�e�̡l�V�V����ܷ\u001d(W.�/\u001f�\u001e��s\u0007cGɎ�;��PaWQ���K�KZ\u0019\\�]eP���}uJ�H�WM{�f���׻y������V�UWZ�n�`��z���\u0006���}�}9�\u001e6F7�����I�����~�~遈\u0003}͎��-�-e�p��u�`����x���l�o���\u001e\u0002�$�\u001e�����A�{����}g�]m\u0007���\u0013�\\�9Օ�%��\u001e>\u001ax��ǥ��{���\u001f�=Vs\\�x�\t�\u0013�N柜>�u�����c�Kz=s�/�o�l����|ϝ���?y����\u000b�\u0017�^d]��p�s�~��\u0007�\u001f:\u0006\u001d\u0006;�\u001c��/;]�\u0019�7|����W����\u0016p�������Q�o�H�!�ɻ��V���sn��Ys\u0017}��ҽ����\u001b~4��]� =>�=:�`��;cܱ'?e��~��!�ań�D�#�G�&}'/?^�x�I֓���?+�\\����w�x�20\u0015;5�\\��ӯ�_������e�t���W\u0019�f^��Qs�-�m���w\u00133���+?�~��\u0018��O�~\u0003����\r\nendstream\r\nendobj\r\n4 0 obj\r\n<<\r\n/CA 1 \r\n/Type /ExtGState \r\n/ca 1 \r\n>>\r\nendobj\r\n5 0 obj\r\n<<\r\n/BitsPerComponent 8 \r\n/ColorSpace /DeviceRGB \r\n/Filter /DCTDecode \r\n/Height 128 \r\n/Interpolate false \r\n/Length 5918 \r\n/Subtype /Image \r\n/Type /XObject \r\n/Width 412 \r\n>>\r\nstream\r\n����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\r\t\n\u000b\n\b\r\u000b\n\u000b\u000e\u000e\r\u000f\u0013 \u0015\u0013\u0012\u0012\u0013'\u001c\u001e\u0017 .)10.)-,3:J>36F7,-@WAFLNRSR2>ZaZP`JQRO��\u0000C\u0001\u000e\u000e\u000e\u0013\u0011\u0013&\u0015\u0015&O5-5OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\u0011\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000��\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\n\u0017�Ŏ�<0^K\"I9�@B���\f\u0003��ր#\u0010i1�Ϩ=���7��p�|��\u0018ʟ��=h\u0002X5{)��^U�E.�,\u0012G�\u000e�n\u0002�!\u0010�Q��=�\b\u0014�3�/�d\u001c\u001c>6�F:��\t\u0006���P�s}�Wq���\u000b���\u0018��@\t\u0016���$H�<L�\"s\u001b*Hފ�mn��4\u0000X�e���v�j�6��b*U�\u0007\u0007�\u0007z\u0000���IU���?#E\u0018�<�w\u001dT\r��\u0000\\��-�^T��̇\u001eb<l���`\u000f?Ҁ-P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000r\u001e8���7�l�~��o�3��\u0014\u0001�L�s���wҶ/�/W�P�\u0004L%\\\u0000>��\u0000:=i���SK�!$���\"0���&���zv�\u0000K\u001d�v?\fl��.m��\u0018�?3fU�\u0004���M\u0000c���|O�y`\t��\u000eB�q��p~�\u0001���O�Vep�-��A�\b���=��\u0006a������5�gR����\u000b�\u0000=c��\u000fӓ@\u000f��[�\u0000�Fn�H\u0002}Rg���=@�\u000e�D�.�\u0006��\u001dH���#0��p\u000fn<�\u0006�\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u00075�I|>5\u0018\u001bW��K�D�Db!)\u0011�O�v\u0002\u0007C�Ҁ(�G����\u001ay��\\�s\\�y�\t\u0001?!�\u00039=1@\u001aP.��-z�3�,�9[��yh��>:��(\u0002���[��Oi$�\u0018W�2ZI�E\u001a( �*�`e��ɠ\t#o\u000eI�ǩ������2���)�j�\u0018#���\u000b��v�\u000e��P��ځ:Z�\u0018�y$\u0006\u000bӮ~�\u0000�\"�D�U��,n$7��y�>rq�\u000b\fs�x�\n&��&�ɺk{}\u001ewm��\u0010�Bw\u001cd\f�힢�6��*���k�1�U�,�\u0017$\u000e��A�\u0000hP\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000`��\u0018��5��\u000f5��\u0019��2@�M\u0000`^�?��\u0017,�E��T��d�\n\u0003��\u0000Z\u0000��6o񅍚\\5��fRYq�����P\u0006'�%�b��O�`\u0012]Al���9�\u000f12\u000f�8��\u001c�\u0000z���[-��\u0010b�?#8ȓ?.?�ݳ@\u001c$צ�ƶZ�x�\\���K,Eb���\u001b+�\u00068�}(\u0003K�:M����:@a�i�[�hɕ<��&;�\u0005\u00195[O\u0010��°�I\u0016�td�(\"2:\u0004�;\u000ep\u001fo>ƀ:\u000f\u0000��yᘡ�\f.,��J�0��L�q�(\u0003��\u0002�\n\u0000(\u0000�\u0002�*]j�u�\u0005����c�\u0012̨O�h\u0002�3E:o�T�\u000f�#\u0002?J\u0000}\u0000Rm_K[�nڕ���λ�,�.�\b�9\u0006�+A���]Iko{m-�Y�\"IU�0pr\u0001��\u0000�����\u0006��x��q�%p�3���\u0003V�լ�ط0�]��� ٴu;�b�)�\u0000�G��\u0000�oM�\u0000���\u0000ƀ%��t�ل6z��Ĥd$S��>��\u0003�5M;Oe[��[fq�\u0013L�X{d�\u0004P�5Ă85k\t\\�T�F?�4\u0001����\u0000d�Eo\u000bM<�\u0014h2��\u0014(�$�\u00046z����X^[܄8c\f��~�4\u0001f�#����\u0006��h�9i$`��Rh\u0002��$z\u000f�\u0006���\u000b��h\u0003B\u0019��7�*H����\u001f�\u0000Cy���\u0018������!\u0004Ҫn�\\d��~t\u0001f� �����ν���,��4�\u0017>�4\u0001O�\u0012=\u0007��zo�\u0005G�4\u0001~\u0019�M�K\u001c���`���\b��,����k�x�e\u0019HZU\u000eÞ�����\b�5m2�Q\u0015��im!]�&�P��zp*\u0000�@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0001SQ���m\u001e��\u0016��̂VM��� �ځ���M�iͦ����1�ZVf\\t�\u0013����J�9_b�xK��hn\u001aI��D��9i\u0018+\u0006\u000b�9\u0003#��\u0017A��\u0012[�l-+��t�Fbg"
+    }
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_PI.zip/e096a028-a75b-27c9-0dce-22802b351223?t=1595433029472",
+    "contentType": "application/zip",
+    "bytesTotal": 545627852,
+    "tooLarge": true,
+    "headHex": "504b0304140000000800da63494c40b41c59e5d54700fa68550018000000514330315f50492f3039303530303038303036302e706466ecba655c9d4fd6257a08",
+    "headText": null,
+    "zipHead": {
+     "member": "QC01_PI/090500080060.pdf",
+     "method": 8,
+     "compressedSize": 4707813,
+     "text": "%PDF-1.7\n��������\n2 0 obj\r\n[/ICCBased 3 0 R]\r\nendobj\r\n3 0 obj\r\n<<\r\n/Filter /FlateDecode \r\n/Length 2596 \r\n/N 3 \r\n>>\r\nstream\r\nx���wTS�\u0016�Ͻ7�P�\u0010���khR\u0002H\r�H�.*1\t\u0010J��\u0000\"6DTpDQ��\b2(���C��\"��\u0001Q��\u0004\u0019D�qp\u0014\u001b�Id�\u0019߼y�͛�\u001f�~k����g�}ֺ\u0000���\u0005�LX\t�\f�X\u0014��ň��g`\u0007\u0001\f�\u0000\u0003l\u0000�p��B\u0016�F\u0002�\u0002|،l�\u0013�\u0017��\u000e ��*�?��\u0000����Y\"1\u0000P������\\\u0019\u0017�8=W�%�Oɘ�4M�0J�\"Y�2V�s�,[|��e\u000f9�2�<\u0019�s��e���'�9\u0012���`\u0019\u0017�\b��2�&c�tI�@�o�\u0019|N6\u0000(��.�sSdl-c�(2�-�y\u0000�H�_��/X��\u0013�\u000f���Z.\u0012$��\u0019&\\S���\u0013����M���0\u000e7�#�1ؙ\u0019Y\u001c�r\u0000f��Y\u0014ym\u0019�\";�8980m-m�(�]����v�^��\u0019D\u001f���W~�\r\u0000��e����mi\u0015\u0000]�\u0001P����`/\u0000���u\u000e}q\u001e�|^R��,g+���\\K\u0001�k)/����\u000eC_|�R����ax�8�t1C^7nfz�D����p�\f柇�\u001f\u0007�u\u001e\u0016\u0011�$��/�ED˦L L��[�\u0013�\u0005�B�@����\u000f���ٹ����\u0011ЖX\u0002�!\u001a@~\u001e\u0000(*\u0011 \t{d+��}\u000b�G\u0003�͋љ���ς�}W�L��\u0016$�cGD2�\u0012Q���Z\u00024 \u0000E@\u0003�@\u001b�\u0003\u0013�\u0004��\u0011�\u0000\u000f�\u0003\u0002A(�\u0004q`1��\u0014�\u0001D \u0017\u0014���\u0018���`'�\u0006u�\u00114�6p\u0018t�c�48\u0007.��`\u0004�\u0001R0\u000e��)�\n�@\u0010���\u0010\u0015R�t C�\u001c��X�\u001b�\u0003\u0005C\u0011P\u001c�\b%CBH\u0002\u0015@�R�\u001c���f�[�(t\u001a�\u0000\rC��Qh\u0012�\u0015z\u0007#0\t��Z�\u0011l\u0005�`O8\b��\u0017���28\u001f.����p\u0003|\u0010�O×�\u0011X\n?��\u0011�\u0010\u0011:��0\u0011\u0016�FB�x$\t\u0011!��\u0012�\u0002i@ڐ\u001e�\u001f��H���[\u0014\u0006EE1PL�\u000b�\u001f\u0015�⢖�V�6��Q\u0007P��>�U�(j\n�\u0011MFk�����\u0000t,:\u0019��.FW���\u001d��\u0011�8�\u0015\u0006��c�1�\u0018L\u001c&\u0015�\u0002�\u0019�\u001bӎ9�\u0019ƌa��X�:�\u001c�\r�r�bl1�\n{\u0010{\u0012{\u0005;�}�#�tp�8_\\<N�+�U�Zp'pWp\u0013�\u0019�\u0012�\u0010�\u000f�����e�F|\u000f~\b?��!(\u0013�\t��HB*a-���F8K�KxA$\u0012��N�p����XI<D<O\u001c%�%QHf$6)�$!m!�'�\"�\"� ��Fd\u000fr<YL�Bn&�!�'�Q�*X*\u0004(�\u0014V+�(t*\\Qx��W4T�T\\���X�xDqH�\u0012^�H���QZ�T�tT�Ҵ2U�F9T9Cy�r��\u0005�G\u0014,ň�C�Q�(�(g(cT��OeS��u�F�Y�8\rC3�\u0005�Ri��oh��)\u0015���J�J�J��q\u0015)\u001d�\u001b�\u0003���2�a�u�;U-UOU��&�6�+����y���J���F�ީ3�}��Է�w���@i�i�k�j��8��t\u000em��\u001c9���ք5�4#4Wh��\u001cМ������Ҫ�:��T�������C����\u000eU�MG��C��c�\nÓ�Ψd�1�t5u�u%�����3z�zQz�z�z��\t�,�$�\u001d���S\u0006:\u0006!\u0006\u0005\u0006�\u0006�\r�,�\u0014�]�������b�6\u0018u\u0019=2V3\u000e0�7n5�kB6q7Yf�`r�\u0014c�2M3�mz�\f6�7K1�1\u001b2��\u001d�\u0005�͇-�\u0016N\u0016B�\u0006�\u001bL\u0012ӓ��le�Z�-�-\u000b-�,�Y\u0019X�[m���hmo�n�h}ǆb\u0013hSh�c󫭙-׶���\\�\\߹��v�}ngnǷ�cwӞj\u001fb���������ȡ�a���1ѱ��\u0006��\ncmf�wB;y9�v:�����Y�|��\u0017\u0017�K�K�ˣy����\u001a獹�r\\�]�n\f�D��nRw]w�{��\u0003\u000f}\u000f�G�Ǆ��g��A�g^�^\"�\u000e��lg�J�)o��ϻ�{Ї�\u0013�S�s�W�7ٷ�w���o��)���6�\u001b\u0001Z\u0001܀怩@����}A��\u0005A�A\u000f�͂E�=!pH`�����\r�\u000b�w��Ѐ����Ö�}\u001f�\t\u000f\u000b�\t\u0018a\u0013Q\u0010ѿ��`ɂ�\u0005�\"�\"�\"�D�DI�z�\u0015�\u0013���_�xǔ�Hc�bW�^�ӈ\u0013�u�c���\u0017�,ܹp<�>�8��\"�Ey�.,�X����\u0012�%�%G\u0012щ1�-��9��\u0006��Ҁ��K��l�.�\u0013�\u0007o\u0007o���/�O$�&�'=JvMޞ<��R��T�\u0016T\u000b����֥�N\u000bM۟�)=&�=\u0003���qTH\u0011�\t�2�3�2��̳���˜��\\6%\n\u00125eCً���4��Ԁ�D�^2��S��&7:�H�r�0o`���M�'�}�^�Z�]�[�[��`t����UЪ��zW�.Z=��ó���ik(�.,/|�.f]O�Vњ���~�[�\u0015�E�76�l�ۈ�(�8�iM\u001fKx%\u0017K�K+J�o�n����W�_}ڒ�e�̡l�V�V����ܷ\u001d(W.�/\u001f�\u001e��s\u0007cGɎ�;��PaWQ���K�KZ\u0019\\�]eP���}uJ�H�WM{�f���׻y������V�UWZ�n�`��z���\u0006���}�}9�\u001e6F7�����I�����~�~遈\u0003}͎��-�-e�p��u�`����x���l�o���\u001e\u0002�$�\u001e�����A�{����}g�]m\u0007���\u0013�\\�9Օ�%��\u001e>\u001ax��ǥ��{���\u001f�=Vs\\�x�\t�\u0013�N柜>�u�����c�Kz=s�/�o�l����|ϝ���?y����\u000b�\u0017�^d]��p�s�~��\u0007�\u001f:\u0006\u001d\u0006;�\u001c��/;]�\u0019�7|����W����\u0016p�������Q�o�H�!�ɻ��V���sn��Ys\u0017}��ҽ����\u001b~4��]� =>�=:�`��;cܱ'?e��~��!�ań�D�#�G�&}'/?^�x�I֓���?+�\\����w�x�20\u0015;5�\\��ӯ�_������e�t���W\u0019�f^��Qs�-�m���w\u00133���+?�~��\u0018��O�~\u0003����\r\nendstream\r\nendobj\r\n4 0 obj\r\n<<\r\n/CA 1 \r\n/Type /ExtGState \r\n/ca 1 \r\n>>\r\nendobj\r\n5 0 obj\r\n<<\r\n/BitsPerComponent 8 \r\n/ColorSpace /DeviceRGB \r\n/Filter /DCTDecode \r\n/Height 128 \r\n/Interpolate false \r\n/Length 5918 \r\n/Subtype /Image \r\n/Type /XObject \r\n/Width 412 \r\n>>\r\nstream\r\n����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\r\t\n\u000b\n\b\r\u000b\n\u000b\u000e\u000e\r\u000f\u0013 \u0015\u0013\u0012\u0012\u0013'\u001c\u001e\u0017 .)10.)-,3:J>36F7,-@WAFLNRSR2>ZaZP`JQRO��\u0000C\u0001\u000e\u000e\u000e\u0013\u0011\u0013&\u0015\u0015&O5-5OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\u0011\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000��\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\n\u0017�Ŏ�<0^K\"I9�@B���\f\u0003��ր#\u0010i1�Ϩ=���7��p�|��\u0018ʟ��=h\u0002X5{)��^U�E.�,\u0012G�\u000e�n\u0002�!\u0010�Q��=�\b\u0014�3�/�d\u001c\u001c>6�F:��\t\u0006���P�s}�Wq���\u000b���\u0018��@\t\u0016���$H�<L�\"s\u001b*Hފ�mn��4\u0000X�e���v�j�6��b*U�\u0007\u0007�\u0007z\u0000���IU���?#E\u0018�<�w\u001dT\r��\u0000\\��-�^T��̇\u001eb<l���`\u000f?Ҁ-P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000r\u001e8���7�l�~��o�3��\u0014\u0001�L�s���wҶ/�/W�P�\u0004L%\\\u0000>��\u0000:=i���SK�!$���\"0���&���zv�\u0000K\u001d�v?\fl��.m��\u0018�?3fU�\u0004���M\u0000c���|O�y`\t��\u000eB�q��p~�\u0001���O�Vep�-��A�\b���=��\u0006a������5�gR����\u000b�\u0000=c��\u000fӓ@\u000f��[�\u0000�Fn�H\u0002}Rg���=@�\u000e�D�.�\u0006��\u001dH���#0��p\u000fn<�\u0006�\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u00075�I|>5\u0018\u001bW��K�D�Db!)\u0011�O�v\u0002\u0007C�Ҁ(�G����\u001ay��\\�s\\�y�\t\u0001?!�\u00039=1@\u001aP.��-z�3�,�9[��yh��>:��(\u0002���[��Oi$�\u0018W�2ZI�E\u001a( �*�`e��ɠ\t#o\u000eI�ǩ������2���)�j�\u0018#���\u000b��v�\u000e��P��ځ:Z�\u0018�y$\u0006\u000bӮ~�\u0000�\"�D�U��,n$7��y�>rq�\u000b\fs�x�\n&��&�ɺk{}\u001ewm��\u0010�Bw\u001cd\f�힢�6��*���k�1�U�,�\u0017$\u000e��A�\u0000hP\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000`��\u0018��5��\u000f5��\u0019��2@�M\u0000`^�?��\u0017,�E��T��d�\n\u0003��\u0000Z\u0000��6o񅍚\\5��fRYq�����P\u0006'�%�b��O�`\u0012]Al���9�\u000f12\u000f�8��\u001c�\u0000z���[-��\u0010b�?#8ȓ?.?�ݳ@\u001c$צ�ƶZ�x�\\���K,Eb���\u001b+�\u00068�}(\u0003K�:M����:@a�i�[�hɕ<��&;�\u0005\u00195[O\u0010��°�I\u0016�td�(\"2:\u0004�;\u000ep\u001fo>ƀ:\u000f\u0000��yᘡ�\f.,��J�0��L�q�(\u0003��\u0002�\n\u0000(\u0000�\u0002�*]j�u�\u0005����c�\u0012̨O�h\u0002�3E:o�T�\u000f�#\u0002?J\u0000}\u0000Rm_K[�nڕ���λ�,�.�\b�9\u0006�+A���]Iko{m-�Y�\"IU�0pr\u0001��\u0000�����\u0006��x��q�%p�3���\u0003V�լ�ط0�]��� ٴu;�b�)�\u0000�G��\u0000�oM�\u0000���\u0000ƀ%��t�ل6z��Ĥd$S��>��\u0003�5M;Oe[��[fq�\u0013L�X{d�\u0004P�5Ă85k\t\\�T�F?�4\u0001����\u0000d�Eo\u000bM<�\u0014h2��\u0014(�$�\u00046z����X^[܄8c\f��~�4\u0001f�#����\u0006��h�9i$`��Rh\u0002��$z\u000f�\u0006���\u000b��h\u0003B\u0019��7�*H����\u001f�\u0000Cy���\u0018������!\u0004Ҫn�\\d��~t\u0001f� �����ν���,��4�\u0017>�4\u0001O�\u0012=\u0007��zo�\u0005G�4\u0001~\u0019�M�K\u001c���`���\b��,����k�x�e\u0019HZU\u000eÞ�����\b�5m2�Q\u0015��im!]�&�P��zp*\u0000�@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0001SQ���m\u001e��\u0016��̂VM��� �ځ���M�iͦ����1�ZVf\\t�\u0013����J�9_b�xK��hn\u001aI��D��9i\u0018+\u0006\u000b�9\u0003#��\u0017A��\u0012[�l-+��t�Fbg"
+    }
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/25342335/QC01_PT.zip/1153f8c7-661f-a08e-7963-83f29be7d2cd?t=1595433208883",
+    "contentType": "application/zip",
+    "bytesTotal": 210853472,
+    "tooLarge": true,
+    "headHex": "504b0304140000000800f04e494cefe065dd41ed5e0055226a0018000000514330315f50542f3039303437303035303031302e706466ecba655c9d4fd6257a08",
+    "headText": null,
+    "zipHead": {
+     "member": "QC01_PT/090470050010.pdf",
+     "method": 8,
+     "compressedSize": 6221121,
+     "text": "%PDF-1.7\n��������\n2 0 obj\r\n[/ICCBased 3 0 R]\r\nendobj\r\n3 0 obj\r\n<<\r\n/Filter /FlateDecode \r\n/Length 2596 \r\n/N 3 \r\n>>\r\nstream\r\nx���wTS�\u0016�Ͻ7�P�\u0010���khR\u0002H\r�H�.*1\t\u0010J��\u0000\"6DTpDQ��\b2(���C��\"��\u0001Q��\u0004\u0019D�qp\u0014\u001b�Id�\u0019߼y�͛�\u001f�~k����g�}ֺ\u0000���\u0005�LX\t�\f�X\u0014��ň��g`\u0007\u0001\f�\u0000\u0003l\u0000�p��B\u0016�F\u0002�\u0002|،l�\u0013�\u0017��\u000e ��*�?��\u0000����Y\"1\u0000P������\\\u0019\u0017�8=W�%�Oɘ�4M�0J�\"Y�2V�s�,[|��e\u000f9�2�<\u0019�s��e���'�9\u0012���`\u0019\u0017�\b��2�&c�tI�@�o�\u0019|N6\u0000(��.�sSdl-c�(2�-�y\u0000�H�_��/X��\u0013�\u000f���Z.\u0012$��\u0019&\\S���\u0013����M���0\u000e7�#�1ؙ\u0019Y\u001c�r\u0000f��Y\u0014ym\u0019�\";�8980m-m�(�]����v�^��\u0019D\u001f���W~�\r\u0000��e����mi\u0015\u0000]�\u0001P����`/\u0000���u\u000e}q\u001e�|^R��,g+���\\K\u0001�k)/����\u000eC_|�R����ax�8�t1C^7nfz�D����p�\f柇�\u001f\u0007�u\u001e\u0016\u0011�$��/�ED˦L L��[�\u0013�\u0005�B�@����\u000f���ٹ����\u0011ЖX\u0002�!\u001a@~\u001e\u0000(*\u0011 \t{d+��}\u000b�G\u0003�͋љ���ς�}W�L��\u0016$�cGD2�\u0012Q���Z\u00024 \u0000E@\u0003�@\u001b�\u0003\u0013�\u0004��\u0011�\u0000\u000f�\u0003\u0002A(�\u0004q`1��\u0014�\u0001D \u0017\u0014���\u0018���`'�\u0006u�\u00114�6p\u0018t�c�48\u0007.��`\u0004�\u0001R0\u000e��)�\n�@\u0010���\u0010\u0015R�t C�\u001c��X�\u001b�\u0003\u0005C\u0011P\u001c�\b%CBH\u0002\u0015@�R�\u001c���f�[�(t\u001a�\u0000\rC��Qh\u0012�\u0015z\u0007#0\t��Z�\u0011l\u0005�`O8\b��\u0017���28\u001f.����p\u0003|\u0010�O×�\u0011X\n?��\u0011�\u0010\u0011:��0\u0011\u0016�FB�x$\t\u0011!��\u0012�\u0002i@ڐ\u001e�\u001f��H���[\u0014\u0006EE1PL�\u000b�\u001f\u0015�⢖�V�6��Q\u0007P��>�U�(j\n�\u0011MFk�����\u0000t,:\u0019��.FW���\u001d��\u0011�8�\u0015\u0006��c�1�\u0018L\u001c&\u0015�\u0002�\u0019�\u001bӎ9�\u0019ƌa��X�:�\u001c�\r�r�bl1�\n{\u0010{\u0012{\u0005;�}�#�tp�8_\\<N�+�U�Zp'pWp\u0013�\u0019�\u0012�\u0010�\u000f�����e�F|\u000f~\b?��!(\u0013�\t��HB*a-���F8K�KxA$\u0012��N�p����XI<D<O\u001c%�%QHf$6)�$!m!�'�\"�\"� ��Fd\u000fr<YL�Bn&�!�'�Q�*X*\u0004(�\u0014V+�(t*\\Qx��W4T�T\\���X�xDqH�\u0012^�H���QZ�T�tT�Ҵ2U�F9T9Cy�r��\u0005�G\u0014,ň�C�Q�(�(g(cT��OeS��u�F�Y�8\rC3�\u0005�Ri��oh��)\u0015���J�J�J��q\u0015)\u001d�\u001b�\u0003���2�a�u�;U-UOU��&�6�+����y���J���F�ީ3�}��Է�w���@i�i�k�j��8��t\u000em��\u001c9���ք5�4#4Wh��\u001cМ������Ҫ�:��T�������C����\u000eU�MG��C��c�\nÓ�Ψd�1�t5u�u%�����3z�zQz�z�z��\t�,�$�\u001d���S\u0006:\u0006!\u0006\u0005\u0006�\u0006�\r�,�\u0014�]�������b�6\u0018u\u0019=2V3\u000e0�7n5�kB6q7Yf�`r�\u0014c�2M3�mz�\f6�7K1�1\u001b2��\u001d�\u0005�͇-�\u0016N\u0016B�\u0006�\u001bL\u0012ӓ��le�Z�-�-\u000b-�,�Y\u0019X�[m���hmo�n�h}ǆb\u0013hSh�c󫭙-׶���\\�\\߹��v�}ngnǷ�cwӞj\u001fb���������ȡ�a���1ѱ��\u0006��\ncmf�wB;y9�v:�����Y�|��\u0017\u0017�K�K�ˣy����\u001a獹�r\\�]�n\f�D��nRw]w�{��\u0003\u000f}\u000f�G�Ǆ��g��A�g^�^\"�\u000e��lg�J�)o��ϻ�{Ї�\u0013�S�s�W�7ٷ�w���o��)���6�\u001b\u0001Z\u0001܀怩@����}A��\u0005A�A\u000f�͂E�=!pH`�����\r�\u000b�w��Ѐ����Ö�}\u001f�\t\u000f\u000b�\t\u0018a\u0013Q\u0010ѿ��`ɂ�\u0005�\"�\"�\"�D�DI�z�\u0015�\u0013���_�xǔ�Hc�bW�^�ӈ\u0013�u�c���\u0017�,ܹp<�>�8��\"�Ey�.,�X����\u0012�%�%G\u0012щ1�-��9��\u0006��Ҁ��K��l�.�\u0013�\u0007o\u0007o���/�O$�&�'=JvMޞ<��R��T�\u0016T\u000b����֥�N\u000bM۟�)=&�=\u0003���qTH\u0011�\t�2�3�2��̳���˜��\\6%\n\u00125eCً���4��Ԁ�D�^2��S��&7:�H�r�0o`���M�'�}�^�Z�]�[�[��`t����UЪ��zW�.Z=��ó���ik(�.,/|�.f]O�Vњ���~�[�\u0015�E�76�l�ۈ�(�8�iM\u001fKx%\u0017K�K+J�o�n����W�_}ڒ�e�̡l�V�V����ܷ\u001d(W.�/\u001f�\u001e��s\u0007cGɎ�;��PaWQ���K�KZ\u0019\\�]eP���}uJ�H�WM{�f���׻y������V�UWZ�n�`��z���\u0006���}�}9�\u001e6F7�����I�����~�~遈\u0003}͎��-�-e�p��u�`����x���l�o���\u001e\u0002�$�\u001e�����A�{����}g�]m\u0007���\u0013�\\�9Օ�%��\u001e>\u001ax��ǥ��{���\u001f�=Vs\\�x�\t�\u0013�N柜>�u�����c�Kz=s�/�o�l����|ϝ���?y����\u000b�\u0017�^d]��p�s�~��\u0007�\u001f:\u0006\u001d\u0006;�\u001c��/;]�\u0019�7|����W����\u0016p�������Q�o�H�!�ɻ��V���sn��Ys\u0017}��ҽ����\u001b~4��]� =>�=:�`��;cܱ'?e��~��!�ań�D�#�G�&}'/?^�x�I֓���?+�\\����w�x�20\u0015;5�\\��ӯ�_������e�t���W\u0019�f^��Qs�-�m���w\u00133���+?�~��\u0018��O�~\u0003����\r\nendstream\r\nendobj\r\n4 0 obj\r\n<<\r\n/CA 1 \r\n/Type /ExtGState \r\n/ca 1 \r\n>>\r\nendobj\r\n5 0 obj\r\n<<\r\n/BitsPerComponent 8 \r\n/ColorSpace /DeviceRGB \r\n/Filter /DCTDecode \r\n/Height 128 \r\n/Interpolate false \r\n/Length 5918 \r\n/Subtype /Image \r\n/Type /XObject \r\n/Width 412 \r\n>>\r\nstream\r\n����\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000��\u0000C\u0000\r\t\n\u000b\n\b\r\u000b\n\u000b\u000e\u000e\r\u000f\u0013 \u0015\u0013\u0012\u0012\u0013'\u001c\u001e\u0017 .)10.)-,3:J>36F7,-@WAFLNRSR2>ZaZP`JQRO��\u0000C\u0001\u000e\u000e\u000e\u0013\u0011\u0013&\u0015\u0015&O5-5OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO��\u0000\u0011\b\u0000�\u0001�\u0003\u0001\u0011\u0000\u0002\u0011\u0001\u0003\u0011\u0001��\u0000\u001f\u0000\u0000\u0001\u0005\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0010\u0000\u0002\u0001\u0003\u0003\u0002\u0004\u0003\u0005\u0005\u0004\u0004\u0000\u0000\u0001}\u0001\u0002\u0003\u0000\u0004\u0011\u0005\u0012!1A\u0006\u0013Qa\u0007\"q\u00142���\b#B��\u0015R��$3br�\t\n\u0016\u0017\u0018\u0019\u001a%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz���������������������������������������������������������������������������\u0000\u001f\u0001\u0000\u0003\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b��\u0000�\u0011\u0000\u0002\u0001\u0002\u0004\u0004\u0003\u0004\u0007\u0005\u0004\u0004\u0000\u0001\u0002w\u0000\u0001\u0002\u0003\u0011\u0004\u0005!1\u0006\u0012AQ\u0007aq\u0013\"2�\b\u0014B����\t#3R�\u0015br�\n\u0016$4�%�\u0017\u0018\u0019\u001a&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz��������������������������������������������������������������������������\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000��\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\u0002�\n\u0000(\u0000�\n\u0017�Ŏ�<0^K\"I9�@B���\f\u0003��ր#\u0010i1�Ϩ=���7��p�|��\u0018ʟ��=h\u0002X5{)��^U�E.�,\u0012G�\u000e�n\u0002�!\u0010�Q��=�\b\u0014�3�/�d\u001c\u001c>6�F:��\t\u0006���P�s}�Wq���\u000b���\u0018��@\t\u0016���$H�<L�\"s\u001b*Hފ�mn��4\u0000X�e���v�j�6��b*U�\u0007\u0007�\u0007z\u0000���IU���?#E\u0018�<�w\u001dT\r��\u0000\\��-�^T��̇\u001eb<l���`\u000f?Ҁ-P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000r\u001e8���7�l�~��o�3��\u0014\u0001�L�s���wҶ/�/W�P�\u0004L%\\\u0000>��\u0000:=i���SK�!$���\"0���&���zv�\u0000K\u001d�v?\fl��.m��\u0018�?3fU�\u0004���M\u0000c���|O�y`\t��\u000eB�q��p~�\u0001���O�Vep�-��A�\b���=��\u0006a������5�gR����\u000b�\u0000=c��\u000fӓ@\u000f��[�\u0000�Fn�H\u0002}Rg���=@�\u000e�D�.�\u0006��\u001dH���#0��p\u000fn<�\u0006�\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u00075�I|>5\u0018\u001bW��K�D�Db!)\u0011�O�v\u0002\u0007C�Ҁ(�G����\u001ay��\\�s\\�y�\t\u0001?!�\u00039=1@\u001aP.��-z�3�,�9[��yh��>:��(\u0002���[��Oi$�\u0018W�2ZI�E\u001a( �*�`e��ɠ\t#o\u000eI�ǩ������2���)�j�\u0018#���\u000b��v�\u000e��P��ځ:Z�\u0018�y$\u0006\u000bӮ~�\u0000�\"�D�U��,n$7��y�>rq�\u000b\fs�x�\n&��&�ɺk{}\u001ewm��\u0010�Bw\u001cd\f�힢�6��*���k�1�U�,�\u0017$\u000e��A�\u0000hP\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000`��\u0018��5��\u000f5��\u0019��2@�M\u0000`^�?��\u0017,�E��T��d�\n\u0003��\u0000Z\u0000��6o񅍚\\5��fRYq�����P\u0006'�%�b��O�`\u0012]Al���9�\u000f12\u000f�8��\u001c�\u0000z���[-��\u0010b�?#8ȓ?.?�ݳ@\u001c$צ�ƶZ�x�\\���K,Eb���\u001b+�\u00068�}(\u0003K�:M����:@a�i�[�hɕ<��&;�\u0005\u00195[O\u0010��°�I\u0016�td�(\"2:\u0004�;\u000ep\u001fo>ƀ:\u000f\u0000��yᘡ�\f.,��J�0��L�q�(\u0003��\u0002�\n\u0000(\u0000�\u0002�*]j�u�\u0005����c�\u0012̨O�h\u0002�3E:o�T�\u000f�#\u0002?J\u0000}\u0000Rm_K[�nڕ���λ�,�.�\b�9\u0006�+A���]Iko{m-�Y�\"IU�0pr\u0001��\u0000�����\u0006��x��q�%p�3���\u0003V�լ�ط0�]��� ٴu;�b�)�\u0000�G��\u0000�oM�\u0000���\u0000ƀ%��t�ل6z��Ĥd$S��>��\u0003�5M;Oe[��[fq�\u0013L�X{d�\u0004P�5Ă85k\t\\�T�F?�4\u0001����\u0000d�Eo\u000bM<�\u0014h2��\u0014(�$�\u00046z����X^[܄8c\f��~�4\u0001f�#����\u0006��h�9i$`��Rh\u0002��$z\u000f�\u0006���\u000b��h\u0003B\u0019��7�*H����\u001f�\u0000Cy���\u0018������!\u0004Ҫn�\\d��~t\u0001f� �����ν���,��4�\u0017>�4\u0001O�\u0012=\u0007��zo�\u0005G�4\u0001~\u0019�M�K\u001c���`���\b��,����k�x�e\u0019HZU\u000eÞ�����\b�5m2�Q\u0015��im!]�&�P��zp*\u0000�@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0000P\u0001@\u0005\u0000\u0014\u0001SQ���m\u001e��\u0016��̂VM��� �ځ���M�iͦ����1�ZVf\\t�\u0013����J�9_b�xK��hn\u001aI��D��9i\u0018+\u0006\u000b�9\u0003#��\u0017A��\u0012[�l-+��t�Fbg"
+    }
+   }
+  ]
+ }
+}

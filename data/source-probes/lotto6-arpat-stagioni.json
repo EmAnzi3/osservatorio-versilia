@@ -1,0 +1,3435 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-30T21:01:58Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)\\.(xlsx?|csv|zip|pdf)|stagione",
+ "result": {
+  "url": "https://www.arpat.toscana.it/datiemappe/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti/",
+  "contentType": "text/html; charset=UTF-8",
+  "bytes": 282744,
+  "sha256": "d8edd2986371afd81176d43093c46c4574d772325ffa5283ca8e5176d79e2098",
+  "forms": [
+   {
+    "action": "https://www.arpat.toscana.it/ricerca/",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "text",
+      "type": "text",
+      "value": "",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.arpat.toscana.it/ricerca/",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "text",
+      "type": "text",
+      "value": "",
+      "options": []
+     }
+    ]
+   }
+  ],
+  "scripts": [
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/menu.min.js?ver=1.14.2",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/autocomplete.min.js?ver=1.14.2",
+   "https://www.arpat.toscana.it/app/plugins/wp-elastic-facets/public/js/n7-elastic-utils.js?ver=1.3.0",
+   "https://www.arpat.toscana.it/app/plugins/wp-elastic-facets/public/js/n7-elastic-facets-public.js?ver=1.3.0",
+   "https://www.arpat.toscana.it/app/themes/arpat25/public/build/assets/app-BygyTbZw.js",
+   "https://www.arpat.toscana.it/app/themes/arpat25/resources/web-components/arpat-map.umd.cjs?ver=1793350670",
+   "https://www.arpat.toscana.it/app/plugins/3d-flipbook-dflip-lite/assets/js/dflip.min.js?ver=2.4.37",
+   "https://www.arpat.toscana.it/app/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1791867378"
+  ],
+  "inlineScript": "\n      var _paq = window._paq = window._paq || [];\n      /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n      _paq.push(['trackPageView']);\n      _paq.push(['enableLinkTracking']);\n      (function() {\n        var u=\"https://ingestion.webanalytics.italia.it/\";\n        _paq.push(['setTrackerUrl', u+'matomo.php']);\n        _paq.push(['setSiteId', '1239']);\n        var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n        g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n      })();\n    \n{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti\\/\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti\\/\",\"name\":\"Balneazione in Toscana - dati relativi alle stagioni 2011-2025 - ARPAT\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/datiemappe\\/dati\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti.gif\",\"datePublished\":\"2026-05-22T15:49:15+00:00\",\"dateModified\":\"2026-05-28T16:41:26+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti\\/#breadcrumb\"},\"inLanguage\":\"it-IT\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"it-IT\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti\\/#primaryimage\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/datiemappe\\/dati\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti.gif\",\"contentUrl\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/datiemappe\\/dati\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti.gif\",\"width\":1,\"height\":1},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.arpat.toscana.it\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Dati e Mappe\",\"item\":\"https:\\/\\/www.arpat.toscana.it\\/dati-e-mappe\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Balneazione in Toscana &#8211; dati relativi alle stagioni 2011-2025\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#website\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/\",\"name\":\"ARPAT\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.arpat.toscana.it\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"it-IT\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#organization\",\"name\":\"Arpat\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"it-IT\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/urp\\/logo\\/logo-verticale-colori.webp\",\"contentUrl\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/urp\\/logo\\/logo-verticale-colori.webp\",\"width\":200,\"height\":190,\"caption\":\"Arpat\"},\"image\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#\\/schema\\/logo\\/image\\/\"}}]}\nwindow.ARPAT_CAT_COMUNICATO_STAMPA_ID = 416;\n\n\n\njQuery.uiBackCompat = true;\n//# sourceURL=jquery-ui-core-js-before\n\n\n\n\njQuery(function(jQuery){jQuery.datepicker.setDefaults({\"closeText\":\"Chiudi\",\"currentText\":\"Oggi\",\"monthNames\":[\"Gennaio\",\"Febbraio\",\"Marzo\",\"Aprile\",\"Maggio\",\"Giugno\",\"Luglio\",\"Agosto\",\"Settembre\",\"Ottobre\",\"Novembre\",\"Dicembre\"],\"monthNamesShort\":[\"Gen\",\"Feb\",\"Mar\",\"Apr\",\"Mag\",\"Giu\",\"Lug\",\"Ago\",\"Set\",\"Ott\",\"Nov\",\"Dic\"],\"nextText\":\"Successivo\",\"prevText\":\"Precedente\",\"dayNames\":[\"domenica\",\"luned\\u00ec\",\"marted\\u00ec\",\"mercoled\\u00ec\",\"gioved\\u00ec\",\"venerd\\u00ec\",\"sabato\"],\"dayNamesShort\":[\"Dom\",\"Lun\",\"Mar\",\"Mer\",\"Gio\",\"Ven\",\"Sab\"],\"dayNamesMin\":[\"D\",\"L\",\"M\",\"M\",\"G\",\"V\",\"S\"],\"dateFormat\":\"d MM yy\",\"firstDay\":1,\"isRTL\":false});});\n//# sourceURL=jquery-ui-datepicker-js-after\n\n\n\n\n\n\nwp.i18n.setLocaleData( { 'text direction\\u0004ltr': [ 'ltr' ] } );\n//# sourceURL=wp-i18n-js-after\n\n\n( function( domain, translations ) {\n\tvar localeData = translations.locale_data[ domain ] || translations.locale_data.messages;\n\tlocaleData[\"\"].domain = domain;\n\twp.i18n.setLocaleData( localeData, domain );\n} )( \"default\", {\"translation-revision-date\":\"2026-10-28 21:04:43+0000\",\"generator\":\"GlotPress\\/4.1.0\",\"domain\":\"messages\",\"locale_data\":{\"messages\":{\"\":{\"domain\":\"messages\",\"plural-forms\":\"nplurals=2; plural=n != 1;\",\"lang\":\"it\"},\"Notifications\":[\"Notifiche\"]}},\"comment\":{\"reference\":\"wp-includes\\/js\\/dist\\/a11y.js\"}} );\n//# sourceURL=wp-a11y-js-translations\n\n\n\n\n\nvar options = {\"ajaxurl\":\"https://www.arpat.toscana.it/wp/wp-admin/admin-ajax.php\",\"facet_mode\":\"true\",\"is_search_page\":\"\"};\n//# sourceURL=n7-elastic-facets-js-extra\n\n\n\n\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/wp/wp-*.php\",\"/wp/wp-admin/*\",\"/app/uploads/*\",\"/app/*\",\"/app/plugins/*\",\"/app/themes/arpat25/*\",\"/*\\\\?(.+)\"]}},{\"not\":{\"selector_matches\":\"a[rel~=\\\"nofollow\\\"]\"}},{\"not\":{\"selector_matches\":\".no-prefetch, .no-prefetch a\"}}]},\"eagerness\":\"conservative\"}]}\n\n\r\n            window.dFlipLocation = 'https://www.arpat.toscana.it/app/plugins/3d-flipbook-dflip-lite/ass",
+  "links": [
+   {
+    "url": "https://www.arpat.toscana.it/datiemappe/toscana-superamenti-limiti-balneazione-in-corso-di-stagione/",
+    "text": "Superamenti nell'anno"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/datiemappe/balneazione-divieti-permanenti-stagione-in-corso/",
+    "text": "Divieti permanenti"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-fi.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-gr.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-li.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-lu.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-ms.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-pi.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-fi.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-gr.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-li.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-lu.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-ms.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-pi.xlsx",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-fi.xls%20",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-gr.xls%20",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-li.xls%20",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-lu.csv%20",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-lu.xls%20",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-pi.csv%20",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-pi.xls%20",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2019-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2018-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2017-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2016-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2015-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2014-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2013-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2012-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-fi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-fi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-gr.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-gr.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-li.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-li.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-lu.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-lu.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-ms.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-ms.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-pi.csv",
+    "text": "CSV"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2011-pi.xls",
+    "text": "XLS"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/banca-dati/balneazione-in-toscana-stagione-in-corso/%20",
+    "text": "i dati relativi alla stagione balneare in corso"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/06/informativa-privacy-sito-web.pdf",
+    "text": "Cookies"
+   }
+  ],
+  "text": "Balneazione in Toscana - dati relativi alle stagioni 2011-2025 - ARPAT Vai al contenuto News ed Eventi Lavora con noi FAQ Contatti Vai al profilo X di ARPAT Vai al profilo LinkedIn di ARPAT Vai al profilo Facebook di ARPAT Vai al profilo Flickr di ARPAT Vai al profilo YouTube di ARPAT Vai al profilo Issuu di ARPAT Vai al profilo Feed RSS di ARPAT Clear Invia ricerca Cerca Close search Menu Close menu Agenzia Chi siamo Organizzazione Sistema di gestione Qualità Soddisfazione dell’utente Comitato unico di garanzia - CUG Ufficio relazioni con il pubblico - URP Biblioteca e archivio Attività Monitoraggio e controllo ambientale Supporto Enti e Istituzioni Elaborazione e diffusione della conoscenza Progetti europei Temi ambientali Acque Acque sotterranee Acque superficiali Acque marino costiere Balneazione Aria Qualità dell'aria Emissioni Pollini e spore fungine Biodiversità Coralligeno Cetacei Tartarughe marine Pesci cartilaginei Spiaggiamenti Suolo Bonifica siti contaminati Cave Terre e rocce da scavo: produzione e riutilizzo Fattori di stress Amianto Campi elettromagnetici Rumore Rifiuti Fitofarmaci Aziende a rischio di incidente rilevante AIA - Autorizzazione integrata ambientale Geotermia Grandi opere Acque Aria Biodiversità Suolo Fattori di stress Acque Acque sotterranee Acque superficiali Acque marino costiere Balneazione Aria Qualità dell'aria Emissioni Pollini e spore fungine Biodiversità Coralligeno Cetacei Tartarughe marine Pesci cartilaginei Spiaggiamenti Suolo Bonifica siti contaminati Cave Terre e rocce da scavo: produzione e riutilizzo Fattori di stress Amianto Campi elettromagnetici Rumore Rifiuti Fitofarmaci Aziende a rischio di incidente rilevante AIA - Autorizzazione integrata ambientale Geotermia Grandi opere Dati ambientali Banche Dati Dati e mappe interattive Bollettini Pubblicazioni Cerca nel sito Chiudi ricerca Clear Invia ricerca Balneazione Menu Menu Subheader Chiudi menu Subheader Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Menu Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Home Dati e Mappe Acque Balneazione Balneazione in Toscana – dati relativi alle stagioni 2011-2025 Balneazione in Toscana – dati relativi alle stagioni 2011-2025 I dati dei campionamenti dell’acqua di mare finalizzati alla valutazione dell’idoneità alla balneazione Condividi Condividi Condividi su Facebook Condividi su X Condividi su LinkedIn Condividi su Whatsapp Anno Firenze Grosseto Livorno Lucca Massa Carrara Pisa 2025 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2024 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2023 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2022 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2021 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2020 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2019 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2018 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2017 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2016 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2015 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2014 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2013 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2012 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS 2011 CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS CSV XLS Oltre a quelli relativi alle stagioni passate, sono consultabili anche i dati relativi alla stagione balneare in corso . Contatti Via del Ponte alle Mosse, 211 - 50144 Firenze Telefono: 055 32061 Numero verde: 800-800400 PEC: arpat.protocollo@postacert.toscana.it Come usare la PEC? Amministrazione Amministrazione trasparente Albo on line Bandi di gara Lavora con noi Cosa puoi fare Accesso agli atti Segnalazioni ambientali Reclami e suggerimenti Ufficio stampa Ufficio Stampa Press kit Integrato con Codice fiscale e Partita IVA: 04686190481 Codice per fatturazione elettronica: UFNBJI Scarica la app Consulta rapidamente i dati ambientali. Newsletter Rimani aggiornato sui temi ambientali, concorsi e comunicati stampa. Iscriviti Sistema di Gestione Informativa Privacy Cookies Note legali Accessibilità Vai al profilo X di ARPAT Vai al profilo LinkedIn di ARPAT Vai al profilo Facebook di ARPAT Vai al profilo Flickr di ARPAT Vai al profilo YouTube di ARPAT Vai al profilo Issuu di ARPAT Vai al profilo Feed RSS di ARPAT Gestisci il consenso Per offrire la migliore esperienza possibile, utilizziamo tecnologie come i cookie per memorizzare e/o accedere alle informazioni dei dispositivi. Acconsentendo all'uso di queste tecnologie, ci autorizzi a trattare dati quali il comportamento di navigazione o gli ID univoci su questo sito. Il mancato consenso o la revoca del consenso potrebbero influire negativamente su alcune caratteristiche e funzioni. Funzionali Funzionali Sempre attivo La memorizzazione tecnica o l'accesso sono strettamente necessari per il legittimo scopo di consentire l'utilizzo di un servizio specifico esplicitamente richiesto dall'abbonato o dall'utente, o al solo scopo di effettuare la trasmissione di una comunicazione su una rete di comunicazione elettronica. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistiche Statistiche La memorizzazione tecnica o l'accesso utilizzati esclusivamente a fini statistici. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing La memorizzazione tecnica o l'accesso sono necessari per creare profili utente al fine di inviare pubblicità o tracciare l'utente su un sito web o su diversi siti web per scopi di marketing simili. Gestisci opzioni Gestisci servizi Gestisci {vendor_count} fornitori Per saperne di più su questi scopi Accetta Rifiuta Visualizza preferenze Salva preferenze Visualizza preferenze {title} {title} {title} Consenso",
+  "followed": [
+   {
+    "url": "https://www.arpat.toscana.it/datiemappe/toscana-superamenti-limiti-balneazione-in-corso-di-stagione/",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 254767,
+    "sha256": "5ea54df61440e95ebec4d893dba6bd8a3be2bc75ca79f501bec072e84e11db9a",
+    "forms": [
+     {
+      "action": "https://www.arpat.toscana.it/ricerca/",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "text",
+        "type": "text",
+        "value": "",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.arpat.toscana.it/ricerca/",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "text",
+        "type": "text",
+        "value": "",
+        "options": []
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/menu.min.js?ver=1.14.2",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/autocomplete.min.js?ver=1.14.2",
+     "https://www.arpat.toscana.it/app/plugins/wp-elastic-facets/public/js/n7-elastic-utils.js?ver=1.3.0",
+     "https://www.arpat.toscana.it/app/plugins/wp-elastic-facets/public/js/n7-elastic-facets-public.js?ver=1.3.0",
+     "https://www.arpat.toscana.it/app/themes/arpat25/public/build/assets/app-BygyTbZw.js",
+     "https://www.arpat.toscana.it/app/themes/arpat25/resources/web-components/arpat-map.umd.cjs?ver=1793350670",
+     "https://www.arpat.toscana.it/app/plugins/3d-flipbook-dflip-lite/assets/js/dflip.min.js?ver=2.4.37",
+     "https://www.arpat.toscana.it/app/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1791867378"
+    ],
+    "inlineScript": "\n      var _paq = window._paq = window._paq || [];\n      /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n      _paq.push(['trackPageView']);\n      _paq.push(['enableLinkTracking']);\n      (function() {\n        var u=\"https://ingestion.webanalytics.italia.it/\";\n        _paq.push(['setTrackerUrl', u+'matomo.php']);\n        _paq.push(['setSiteId', '1239']);\n        var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n        g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n      })();\n    \n{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/toscana-superamenti-limiti-balneazione-in-corso-di-stagione\\/\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/toscana-superamenti-limiti-balneazione-in-corso-di-stagione\\/\",\"name\":\"Toscana - Superamenti limiti balneazione in corso di stagione - ARPAT\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#website\"},\"datePublished\":\"2026-05-25T15:47:43+00:00\",\"dateModified\":\"2026-05-25T15:47:45+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/toscana-superamenti-limiti-balneazione-in-corso-di-stagione\\/#breadcrumb\"},\"inLanguage\":\"it-IT\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/toscana-superamenti-limiti-balneazione-in-corso-di-stagione\\/\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/toscana-superamenti-limiti-balneazione-in-corso-di-stagione\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.arpat.toscana.it\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Dati e Mappe\",\"item\":\"https:\\/\\/www.arpat.toscana.it\\/dati-e-mappe\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Toscana &#8211; Superamenti limiti balneazione in corso di stagione\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#website\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/\",\"name\":\"ARPAT\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.arpat.toscana.it\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"it-IT\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#organization\",\"name\":\"Arpat\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"it-IT\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/urp\\/logo\\/logo-verticale-colori.webp\",\"contentUrl\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/urp\\/logo\\/logo-verticale-colori.webp\",\"width\":200,\"height\":190,\"caption\":\"Arpat\"},\"image\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#\\/schema\\/logo\\/image\\/\"}}]}\nwindow.ARPAT_CAT_COMUNICATO_STAMPA_ID = 416;\n\n\n\njQuery.uiBackCompat = true;\n//# sourceURL=jquery-ui-core-js-before\n\n\n\n\njQuery(function(jQuery){jQuery.datepicker.setDefaults({\"closeText\":\"Chiudi\",\"currentText\":\"Oggi\",\"monthNames\":[\"Gennaio\",\"Febbraio\",\"Marzo\",\"Aprile\",\"Maggio\",\"Giugno\",\"Luglio\",\"Agosto\",\"Settembre\",\"Ottobre\",\"Novembre\",\"Dicembre\"],\"monthNamesShort\":[\"Gen\",\"Feb\",\"Mar\",\"Apr\",\"Mag\",\"Giu\",\"Lug\",\"Ago\",\"Set\",\"Ott\",\"Nov\",\"Dic\"],\"nextText\":\"Successivo\",\"prevText\":\"Precedente\",\"dayNames\":[\"domenica\",\"luned\\u00ec\",\"marted\\u00ec\",\"mercoled\\u00ec\",\"gioved\\u00ec\",\"venerd\\u00ec\",\"sabato\"],\"dayNamesShort\":[\"Dom\",\"Lun\",\"Mar\",\"Mer\",\"Gio\",\"Ven\",\"Sab\"],\"dayNamesMin\":[\"D\",\"L\",\"M\",\"M\",\"G\",\"V\",\"S\"],\"dateFormat\":\"d MM yy\",\"firstDay\":1,\"isRTL\":false});});\n//# sourceURL=jquery-ui-datepicker-js-after\n\n\n\n\n\n\nwp.i18n.setLocaleData( { 'text direction\\u0004ltr': [ 'ltr' ] } );\n//# sourceURL=wp-i18n-js-after\n\n\n( function( domain, translations ) {\n\tvar localeData = translations.locale_data[ domain ] || translations.locale_data.messages;\n\tlocaleData[\"\"].domain = domain;\n\twp.i18n.setLocaleData( localeData, domain );\n} )( \"default\", {\"translation-revision-date\":\"2026-10-28 21:04:43+0000\",\"generator\":\"GlotPress\\/4.1.0\",\"domain\":\"messages\",\"locale_data\":{\"messages\":{\"\":{\"domain\":\"messages\",\"plural-forms\":\"nplurals=2; plural=n != 1;\",\"lang\":\"it\"},\"Notifications\":[\"Notifiche\"]}},\"comment\":{\"reference\":\"wp-includes\\/js\\/dist\\/a11y.js\"}} );\n//# sourceURL=wp-a11y-js-translations\n\n\n\n\n\nvar options = {\"ajaxurl\":\"https://www.arpat.toscana.it/wp/wp-admin/admin-ajax.php\",\"facet_mode\":\"true\",\"is_search_page\":\"\"};\n//# sourceURL=n7-elastic-facets-js-extra\n\n\n\n\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/wp/wp-*.php\",\"/wp/wp-admin/*\",\"/app/uploads/*\",\"/app/*\",\"/app/plugins/*\",\"/app/themes/arpat25/*\",\"/*\\\\?(.+)\"]}},{\"not\":{\"selector_matches\":\"a[rel~=\\\"nofollow\\\"]\"}},{\"not\":{\"selector_matches\":\".no-prefetch, .no-prefetch a\"}}]},\"eagerness\":\"conservative\"}]}\n\n\r\n            window.dFlipLocation = 'https://www.arpat.toscana.it/app/plugins/3d-flipbook-dflip-lite/assets/';\r\n            window.dFlipWPGlobal = {\"text\":{\"toggleSound\":\"Turn on\\/off Sound\",\"toggleThumbnails\":\"Toggle Thumbnails\",\"toggleOutline\":\"Toggle Outline\\/Bookmark\",\"previousPage\":\"Previous Page\",\"nextPage\":\"Next Page\",\"toggleFullscreen\":\"Toggle Fullscreen\",\"zoomIn\":\"Zoom In\",\"zoomOut\":\"Zoom Out\",\"toggleHelp\":\"Toggle Help\",\"singlePageMode\":\"Single Page Mode\",\"doublePageMode\":\"Double Page Mode\",\"downloadPDFFile\":\"Download PDF File\",\"gotoFirstPage\":\"Goto First Page\",\"gotoLastPage\":\"Goto Last Page\",\"share\":\"Share\",\"mailSubject\":\"I wanted you to see this FlipBook\",\"mailBody\":\"Check out this site {{url}}\",\"loading\":\"DearFlip: Loading \"},\"viewerType\":\"flipbook\",\"moreControls\":\"download,pageMode,startPage,endPage,sound\",\"hideControls\":\"\",\"scrollWheel\":\"false\",\"backgroundColor\":\"#777\",\"backgroundImage\":\"\",\"height\":\"auto\",\"paddingLeft\":\"20\",\"paddingRight\":\"20\",\"controlsPosition\":\"bottom\",\"duration\":800,\"soundEnable\":\"tr",
+    "links": [
+     {
+      "url": "https://www.arpat.toscana.it/datiemappe/toscana-superamenti-limiti-balneazione-in-corso-di-stagione/#main",
+      "text": "Vai al contenuto"
+     },
+     {
+      "url": "https://www.arpat.toscana.it/datiemappe/toscana-superamenti-limiti-balneazione-in-corso-di-stagione/",
+      "text": "Fattori di stress"
+     },
+     {
+      "url": "https://www.arpat.toscana.it/datiemappe/balneazione-divieti-permanenti-stagione-in-corso/",
+      "text": "Divieti permanenti"
+     },
+     {
+      "url": "http://www.facebook.com/share.php?u=https://www.arpat.toscana.it/datiemappe/toscana-superamenti-limiti-balneazione-in-corso-di-stagione/&title=Toscana &#8211; Superamenti limiti balneazione in corso di stagione",
+      "text": "Condividi su Facebook"
+     },
+     {
+      "url": "https://twitter.com/intent/tweet/?text=Toscana &#8211; Superamenti limiti balneazione in corso di stagione&url=https://www.arpat.toscana.it/datiemappe/toscana-superamenti-limiti-balneazione-in-corso-di-stagione/",
+      "text": "Condividi su X"
+     },
+     {
+      "url": "https://linkedin.com/shareArticle?mini=true&url=https://www.arpat.toscana.it/datiemappe/toscana-superamenti-limiti-balneazione-in-corso-di-stagione/&title=Toscana &#8211; Superamenti limiti balneazione in corso di stagione",
+      "text": "Condividi su LinkedIn"
+     },
+     {
+      "url": "https://wa.me/?text=Guarda%20cosa%20ho%20trovato%20su%20arpat%20Toscana!%20-%20https://www.arpat.toscana.it/datiemappe/toscana-superamenti-limiti-balneazione-in-corso-di-stagione/%20-%20https://www.arpat.toscana.it/datiemappe/toscana-superamenti-limiti-balneazione-in-corso-di-stagione/",
+      "text": "Condividi su Whatsapp"
+     },
+     {
+      "url": "https://www.arpat.toscana.it/app/uploads/2026/06/informativa-privacy-sito-web.pdf",
+      "text": "Cookies"
+     }
+    ],
+    "text": "Toscana - Superamenti limiti balneazione in corso di stagione - ARPAT Vai al contenuto News ed Eventi Lavora con noi FAQ Contatti Vai al profilo X di ARPAT Vai al profilo LinkedIn di ARPAT Vai al profilo Facebook di ARPAT Vai al profilo Flickr di ARPAT Vai al profilo YouTube di ARPAT Vai al profilo Issuu di ARPAT Vai al profilo Feed RSS di ARPAT Clear Invia ricerca Cerca Close search Menu Close menu Agenzia Chi siamo Organizzazione Sistema di gestione Qualità Soddisfazione dell’utente Comitato unico di garanzia - CUG Ufficio relazioni con il pubblico - URP Biblioteca e archivio Attività Monitoraggio e controllo ambientale Supporto Enti e Istituzioni Elaborazione e diffusione della conoscenza Progetti europei Temi ambientali Acque Acque sotterranee Acque superficiali Acque marino costiere Balneazione Aria Qualità dell'aria Emissioni Pollini e spore fungine Biodiversità Coralligeno Cetacei Tartarughe marine Pesci cartilaginei Spiaggiamenti Suolo Bonifica siti contaminati Cave Terre e rocce da scavo: produzione e riutilizzo Fattori di stress Amianto Campi elettromagnetici Rumore Rifiuti Fitofarmaci Aziende a rischio di incidente rilevante AIA - Autorizzazione integrata ambientale Geotermia Grandi opere Acque Aria Biodiversità Suolo Fattori di stress Acque Acque sotterranee Acque superficiali Acque marino costiere Balneazione Aria Qualità dell'aria Emissioni Pollini e spore fungine Biodiversità Coralligeno Cetacei Tartarughe marine Pesci cartilaginei Spiaggiamenti Suolo Bonifica siti contaminati Cave Terre e rocce da scavo: produzione e riutilizzo Fattori di stress Amianto Campi elettromagnetici Rumore Rifiuti Fitofarmaci Aziende a rischio di incidente rilevante AIA - Autorizzazione integrata ambientale Geotermia Grandi opere Dati ambientali Banche Dati Dati e mappe interattive Bollettini Pubblicazioni Cerca nel sito Chiudi ricerca Clear Invia ricerca Balneazione Menu Menu Subheader Chiudi menu Subheader Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Menu Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Home Dati e Mappe Acque Balneazione Toscana – Superamenti limiti balneazione in corso di stagione Toscana – Superamenti limiti balneazione in corso di stagione Condividi Condividi Condividi su Facebook Condividi su X Condividi su LinkedIn Condividi su Whatsapp In questa pagina sono riassunti tutti gli episodi di inquinamento temporaneo registrati nel corso della stagione 2026 in Toscana, sulla base del monitoraggio effettuato da ARPAT (sono esclusi quindi eventuali divieti preventivi apposti in via cautelare). Contatti Via del Ponte alle Mosse, 211 - 50144 Firenze Telefono: 055 32061 Numero verde: 800-800400 PEC: arpat.protocollo@postacert.toscana.it Come usare la PEC? Amministrazione Amministrazione trasparente Albo on line Bandi di gara Lavora con noi Cosa puoi fare Accesso agli atti Segnalazioni ambientali Reclami e suggerimenti Ufficio stampa Ufficio Stampa Press kit Integrato con Codice fiscale e Partita IVA: 04686190481 Codice per fatturazione elettronica: UFNBJI Scarica la app Consulta rapidamente i dati ambientali. Newsletter Rimani aggiornato sui temi ambientali, concorsi e comunicati stampa. Iscriviti Sistema di Gestione Informativa Privacy Cookies Note legali Accessibilità Vai al profilo X di ARPAT Vai al profilo LinkedIn di ARPAT Vai al profilo Facebook di ARPAT Vai al profilo Flickr di ARPAT Vai al profilo YouTube di ARPAT Vai al profilo Issuu di ARPAT Vai al profilo Feed RSS di ARPAT Gestisci il consenso Per offrire la migliore esperienza possibile, utilizziamo tecnologie come i cookie per memorizzare e/o accedere alle informazioni dei dispositivi. Acconsentendo all'uso di queste tecnologie, ci autorizzi a trattare dati quali il comportamento di navigazione o gli ID univoci su questo sito. Il mancato consenso o la revoca del consenso potrebbero influire negativamente su alcune caratteristiche e funzioni. Funzionali Funzionali Sempre attivo La memorizzazione tecnica o l'accesso sono strettamente necessari per il legittimo scopo di consentire l'utilizzo di un servizio specifico esplicitamente richiesto dall'abbonato o dall'utente, o al solo scopo di effettuare la trasmissione di una comunicazione su una rete di comunicazione elettronica. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistiche Statistiche La memorizzazione tecnica o l'accesso utilizzati esclusivamente a fini statistici. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing La memorizzazione tecnica o l'accesso sono necessari per creare profili utente al fine di inviare pubblicità o tracciare l'utente su un sito web o su diversi siti web per scopi di marketing simili. Gestisci opzioni Gestisci servizi Gestisci {vendor_count} fornitori Per saperne di più su questi scopi Accetta Rifiuta Visualizza preferenze Salva preferenze Visualizza preferenze {title} {title} {title} Consenso"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/datiemappe/balneazione-divieti-permanenti-stagione-in-corso/",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 257653,
+    "sha256": "900f9a7a1ba1c1a07f65c60c7b1385798522bc7075d5059548b95a65374860fe",
+    "forms": [
+     {
+      "action": "https://www.arpat.toscana.it/ricerca/",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "text",
+        "type": "text",
+        "value": "",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.arpat.toscana.it/ricerca/",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "text",
+        "type": "text",
+        "value": "",
+        "options": []
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/menu.min.js?ver=1.14.2",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d",
+     "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/autocomplete.min.js?ver=1.14.2",
+     "https://www.arpat.toscana.it/app/plugins/wp-elastic-facets/public/js/n7-elastic-utils.js?ver=1.3.0",
+     "https://www.arpat.toscana.it/app/plugins/wp-elastic-facets/public/js/n7-elastic-facets-public.js?ver=1.3.0",
+     "https://www.arpat.toscana.it/app/themes/arpat25/public/build/assets/app-BygyTbZw.js",
+     "https://www.arpat.toscana.it/app/themes/arpat25/resources/web-components/arpat-map.umd.cjs?ver=1793350670",
+     "https://www.arpat.toscana.it/app/plugins/3d-flipbook-dflip-lite/assets/js/dflip.min.js?ver=2.4.37",
+     "https://www.arpat.toscana.it/app/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1791867378"
+    ],
+    "inlineScript": "\n      var _paq = window._paq = window._paq || [];\n      /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n      _paq.push(['trackPageView']);\n      _paq.push(['enableLinkTracking']);\n      (function() {\n        var u=\"https://ingestion.webanalytics.italia.it/\";\n        _paq.push(['setTrackerUrl', u+'matomo.php']);\n        _paq.push(['setSiteId', '1239']);\n        var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n        g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n      })();\n    \n{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-divieti-permanenti-stagione-in-corso\\/\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-divieti-permanenti-stagione-in-corso\\/\",\"name\":\"Balneazione - divieti permanenti - ARPAT\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-divieti-permanenti-stagione-in-corso\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-divieti-permanenti-stagione-in-corso\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/temi-ambientali\\/acqua\\/balneazione\\/divieti-di-balneazione\\/balneazione-divieti-permanenti-stagione-in-corso.gif\",\"datePublished\":\"2026-05-25T09:00:00+00:00\",\"dateModified\":\"2026-05-25T18:09:18+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-divieti-permanenti-stagione-in-corso\\/#breadcrumb\"},\"inLanguage\":\"it-IT\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-divieti-permanenti-stagione-in-corso\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"it-IT\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-divieti-permanenti-stagione-in-corso\\/#primaryimage\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/temi-ambientali\\/acqua\\/balneazione\\/divieti-di-balneazione\\/balneazione-divieti-permanenti-stagione-in-corso.gif\",\"contentUrl\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/temi-ambientali\\/acqua\\/balneazione\\/divieti-di-balneazione\\/balneazione-divieti-permanenti-stagione-in-corso.gif\",\"width\":1,\"height\":1},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/balneazione-divieti-permanenti-stagione-in-corso\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.arpat.toscana.it\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Dati e Mappe\",\"item\":\"https:\\/\\/www.arpat.toscana.it\\/dati-e-mappe\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Balneazione &#8211; divieti permanenti\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#website\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/\",\"name\":\"ARPAT\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.arpat.toscana.it\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"it-IT\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#organization\",\"name\":\"Arpat\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"it-IT\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/urp\\/logo\\/logo-verticale-colori.webp\",\"contentUrl\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/urp\\/logo\\/logo-verticale-colori.webp\",\"width\":200,\"height\":190,\"caption\":\"Arpat\"},\"image\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#\\/schema\\/logo\\/image\\/\"}}]}\nwindow.ARPAT_CAT_COMUNICATO_STAMPA_ID = 416;\n\n\n\njQuery.uiBackCompat = true;\n//# sourceURL=jquery-ui-core-js-before\n\n\n\n\njQuery(function(jQuery){jQuery.datepicker.setDefaults({\"closeText\":\"Chiudi\",\"currentText\":\"Oggi\",\"monthNames\":[\"Gennaio\",\"Febbraio\",\"Marzo\",\"Aprile\",\"Maggio\",\"Giugno\",\"Luglio\",\"Agosto\",\"Settembre\",\"Ottobre\",\"Novembre\",\"Dicembre\"],\"monthNamesShort\":[\"Gen\",\"Feb\",\"Mar\",\"Apr\",\"Mag\",\"Giu\",\"Lug\",\"Ago\",\"Set\",\"Ott\",\"Nov\",\"Dic\"],\"nextText\":\"Successivo\",\"prevText\":\"Precedente\",\"dayNames\":[\"domenica\",\"luned\\u00ec\",\"marted\\u00ec\",\"mercoled\\u00ec\",\"gioved\\u00ec\",\"venerd\\u00ec\",\"sabato\"],\"dayNamesShort\":[\"Dom\",\"Lun\",\"Mar\",\"Mer\",\"Gio\",\"Ven\",\"Sab\"],\"dayNamesMin\":[\"D\",\"L\",\"M\",\"M\",\"G\",\"V\",\"S\"],\"dateFormat\":\"d MM yy\",\"firstDay\":1,\"isRTL\":false});});\n//# sourceURL=jquery-ui-datepicker-js-after\n\n\n\n\n\n\nwp.i18n.setLocaleData( { 'text direction\\u0004ltr': [ 'ltr' ] } );\n//# sourceURL=wp-i18n-js-after\n\n\n( function( domain, translations ) {\n\tvar localeData = translations.locale_data[ domain ] || translations.locale_data.messages;\n\tlocaleData[\"\"].domain = domain;\n\twp.i18n.setLocaleData( localeData, domain );\n} )( \"default\", {\"translation-revision-date\":\"2026-10-28 21:04:43+0000\",\"generator\":\"GlotPress\\/4.1.0\",\"domain\":\"messages\",\"locale_data\":{\"messages\":{\"\":{\"domain\":\"messages\",\"plural-forms\":\"nplurals=2; plural=n != 1;\",\"lang\":\"it\"},\"Notifications\":[\"Notifiche\"]}},\"comment\":{\"reference\":\"wp-includes\\/js\\/dist\\/a11y.js\"}} );\n//# sourceURL=wp-a11y-js-translations\n\n\n\n\n\nvar options = {\"ajaxurl\":\"https://www.arpat.toscana.it/wp/wp-admin/admin-ajax.php\",\"facet_mode\":\"true\",\"is_search_page\":\"\"};\n//# sourceURL=n7-elastic-facets-js-extra\n\n\n\n\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/wp/wp-*.php\",\"/wp/wp-admin/*\",\"/app/uploads/*\",\"/app/*\",\"/app/plugins/*\",\"/app/themes/arpat25/*\",\"/*\\\\?(.+)\"]}},{\"not\":{\"selector_matches\":\"a[rel~=\\\"nofollow\\\"]\"}},{\"not\":{\"selector_matches\":\".no-prefetch, .no-prefetch a\"}}]},\"eagerness\":\"conservative\"}]}\n\n\r\n            window.dFlipLocation = 'https://www.arpat.toscana.it/app/plugins/3d-flipbook-dflip-lite/assets/';\r\n            window.dFlipWPGlobal = {\"text\":{\"toggleSound\":\"Turn on",
+    "links": [
+     {
+      "url": "https://www.arpat.toscana.it/datiemappe/balneazione-divieti-permanenti-stagione-in-corso/#main",
+      "text": "Vai al contenuto"
+     },
+     {
+      "url": "https://www.arpat.toscana.it/datiemappe/balneazione-divieti-permanenti-stagione-in-corso/",
+      "text": "Fattori di stress"
+     },
+     {
+      "url": "https://www.arpat.toscana.it/datiemappe/toscana-superamenti-limiti-balneazione-in-corso-di-stagione/",
+      "text": "Superamenti nell'anno"
+     },
+     {
+      "url": "http://www.facebook.com/share.php?u=https://www.arpat.toscana.it/datiemappe/balneazione-divieti-permanenti-stagione-in-corso/&title=Balneazione &#8211; divieti permanenti",
+      "text": "Condividi su Facebook"
+     },
+     {
+      "url": "https://twitter.com/intent/tweet/?text=Balneazione &#8211; divieti permanenti&url=https://www.arpat.toscana.it/datiemappe/balneazione-divieti-permanenti-stagione-in-corso/",
+      "text": "Condividi su X"
+     },
+     {
+      "url": "https://linkedin.com/shareArticle?mini=true&url=https://www.arpat.toscana.it/datiemappe/balneazione-divieti-permanenti-stagione-in-corso/&title=Balneazione &#8211; divieti permanenti",
+      "text": "Condividi su LinkedIn"
+     },
+     {
+      "url": "https://wa.me/?text=Guarda%20cosa%20ho%20trovato%20su%20arpat%20Toscana!%20-%20https://www.arpat.toscana.it/datiemappe/balneazione-divieti-permanenti-stagione-in-corso/%20-%20https://www.arpat.toscana.it/datiemappe/balneazione-divieti-permanenti-stagione-in-corso/",
+      "text": "Condividi su Whatsapp"
+     },
+     {
+      "url": "https://www.arpat.toscana.it/app/uploads/2026/06/informativa-privacy-sito-web.pdf",
+      "text": "Cookies"
+     }
+    ],
+    "text": "Balneazione - divieti permanenti - ARPAT Vai al contenuto News ed Eventi Lavora con noi FAQ Contatti Vai al profilo X di ARPAT Vai al profilo LinkedIn di ARPAT Vai al profilo Facebook di ARPAT Vai al profilo Flickr di ARPAT Vai al profilo YouTube di ARPAT Vai al profilo Issuu di ARPAT Vai al profilo Feed RSS di ARPAT Clear Invia ricerca Cerca Close search Menu Close menu Agenzia Chi siamo Organizzazione Sistema di gestione Qualità Soddisfazione dell’utente Comitato unico di garanzia - CUG Ufficio relazioni con il pubblico - URP Biblioteca e archivio Attività Monitoraggio e controllo ambientale Supporto Enti e Istituzioni Elaborazione e diffusione della conoscenza Progetti europei Temi ambientali Acque Acque sotterranee Acque superficiali Acque marino costiere Balneazione Aria Qualità dell'aria Emissioni Pollini e spore fungine Biodiversità Coralligeno Cetacei Tartarughe marine Pesci cartilaginei Spiaggiamenti Suolo Bonifica siti contaminati Cave Terre e rocce da scavo: produzione e riutilizzo Fattori di stress Amianto Campi elettromagnetici Rumore Rifiuti Fitofarmaci Aziende a rischio di incidente rilevante AIA - Autorizzazione integrata ambientale Geotermia Grandi opere Acque Aria Biodiversità Suolo Fattori di stress Acque Acque sotterranee Acque superficiali Acque marino costiere Balneazione Aria Qualità dell'aria Emissioni Pollini e spore fungine Biodiversità Coralligeno Cetacei Tartarughe marine Pesci cartilaginei Spiaggiamenti Suolo Bonifica siti contaminati Cave Terre e rocce da scavo: produzione e riutilizzo Fattori di stress Amianto Campi elettromagnetici Rumore Rifiuti Fitofarmaci Aziende a rischio di incidente rilevante AIA - Autorizzazione integrata ambientale Geotermia Grandi opere Dati ambientali Banche Dati Dati e mappe interattive Bollettini Pubblicazioni Cerca nel sito Chiudi ricerca Clear Invia ricerca Balneazione Menu Menu Subheader Chiudi menu Subheader Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Menu Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Home Dati e Mappe Acque Balneazione Balneazione – divieti permanenti Balneazione – divieti permanenti Aree della costa toscana in cui la balneazione risulta vietata in modo permanente a fronte di motivi vari Condividi Condividi Condividi su Facebook Condividi su X Condividi su LinkedIn Condividi su Whatsapp All’inizio di ciascuna stagione balneare sono individuate, con decreto dirigenziale della Regione i divieti permanenti. Tali divieti vengono apposti per motivi igienico-sanitari : la contaminazione microbiologica delle acque, sulla base delle conoscenze acquisite con il monitoraggio, è tanto frequente da renderle insicure ai fini della balneazione. Su queste aree ARPAT effettua comunque controlli periodici per monitorare l’andamento della situazione e lo stato di risanamento dell’area. presenza di aree portuali o per ragioni diverse in queste aree non viene eseguito alcun monitoraggio dal momento che la loro interdizione non è legata a situazioni di inquinamento da cui discenda un obbligo di risanarle. Contatti Via del Ponte alle Mosse, 211 - 50144 Firenze Telefono: 055 32061 Numero verde: 800-800400 PEC: arpat.protocollo@postacert.toscana.it Come usare la PEC? Amministrazione Amministrazione trasparente Albo on line Bandi di gara Lavora con noi Cosa puoi fare Accesso agli atti Segnalazioni ambientali Reclami e suggerimenti Ufficio stampa Ufficio Stampa Press kit Integrato con Codice fiscale e Partita IVA: 04686190481 Codice per fatturazione elettronica: UFNBJI Scarica la app Consulta rapidamente i dati ambientali. Newsletter Rimani aggiornato sui temi ambientali, concorsi e comunicati stampa. Iscriviti Sistema di Gestione Informativa Privacy Cookies Note legali Accessibilità Vai al profilo X di ARPAT Vai al profilo LinkedIn di ARPAT Vai al profilo Facebook di ARPAT Vai al profilo Flickr di ARPAT Vai al profilo YouTube di ARPAT Vai al profilo Issuu di ARPAT Vai al profilo Feed RSS di ARPAT Gestisci il consenso Per offrire la migliore esperienza possibile, utilizziamo tecnologie come i cookie per memorizzare e/o accedere alle informazioni dei dispositivi. Acconsentendo all'uso di queste tecnologie, ci autorizzi a trattare dati quali il comportamento di navigazione o gli ID univoci su questo sito. Il mancato consenso o la revoca del consenso potrebbero influire negativamente su alcune caratteristiche e funzioni. Funzionali Funzionali Sempre attivo La memorizzazione tecnica o l'accesso sono strettamente necessari per il legittimo scopo di consentire l'utilizzo di un servizio specifico esplicitamente richiesto dall'abbonato o dall'utente, o al solo scopo di effettuare la trasmissione di una comunicazione su una rete di comunicazione elettronica. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistiche Statistiche La memorizzazione tecnica o l'accesso utilizzati esclusivamente a fini statistici. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing La memorizzazione tecnica o l'accesso sono necessari per creare profili utente al fine di inviare pubblicità o tracciare l'utente su un sito web o su diversi siti web per scopi di marketing simili. Gestisci opzioni Gestisci servizi Gestisci {vendor_count} fornitori Per saperne di più su questi scopi Accetta Rifiuta Visualizza preferenze Salva preferenze Visualizza preferenze {title} {title} {title} Consenso"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-fi.csv",
+    "contentType": "application/octet-stream",
+    "bytes": 5808,
+    "sha256": "82cdbbc20b0fb649e30fbcd818688fcc9fbc98e726805539b3e23f98e82fdf67",
+    "csv": {
+     "separator": ";",
+     "rows": 31,
+     "head": [
+      [
+       "Anno",
+       "Prov.",
+       "Comune",
+       "Mare-Lago",
+       "Tipo area",
+       "Codice area",
+       "Denominazione area",
+       "Data",
+       "Rout. Suppl.",
+       "Temp (�C) aria",
+       "Temp. (�C) acqua",
+       "Direz. vento",
+       "Intensit� vento",
+       "Stato del mare",
+       "Direz. onde",
+       "Altezza onde",
+       "Intensit� corrente",
+       "Direz. corrente",
+       "Pioggia",
+       "Copertura nuvolosa",
+       "Operatore enteroc.",
+       "Enteroc. intest. (MPN/100ml)",
+       "Operatore E. coli",
+       "Escherichia coli (MPN/100ml)",
+       "Indice ordinamento"
+      ],
+      [
+       "2.025",
+       "FI",
+       "BARBERINO DI MUGELLO",
+       "LAGO",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009048002001",
+       "BILANCINO - NEBBIAIA EST",
+       "14/04/2025",
+       "Routinario",
+       "12",
+       "15",
+       "",
+       "DEBOLE",
+       "CALMO",
+       "",
+       "0.00",
+       "0.05",
+       "",
+       "ASSENTE",
+       "TOTALE",
+       "<",
+       "10",
+       "<",
+       "10",
+       "2.870"
+      ],
+      [
+       "2.025",
+       "FI",
+       "BARBERINO DI MUGELLO",
+       "LAGO",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009048002001",
+       "BILANCINO - NEBBIAIA EST",
+       "12/05/2025",
+       "Routinario",
+       "15",
+       "20",
+       "",
+       "DEBOLE",
+       "CALMO",
+       "",
+       "0.00",
+       "0.05",
+       "",
+       "ASSENTE",
+       "ASSENTE",
+       "<",
+       "10",
+       "<",
+       "10",
+       "2.870"
+      ],
+      [
+       "2.025",
+       "FI",
+       "BARBERINO DI MUGELLO",
+       "LAGO",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009048002001",
+       "BILANCINO - NEBBIAIA EST",
+       "09/06/2025",
+       "Routinario",
+       "25",
+       "25",
+       "",
+       "DEBOLE",
+       "CALMO",
+       "",
+       "0.00",
+       "0.05",
+       "",
+       "ASSENTE",
+       "ASSENTE",
+       "<",
+       "10",
+       "<",
+       "10",
+       "2.870"
+      ],
+      [
+       "2.025",
+       "FI",
+       "BARBERINO DI MUGELLO",
+       "LAGO",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009048002001",
+       "BILANCINO - NEBBIAIA EST",
+       "07/07/2025",
+       "Routinario",
+       "27.0",
+       "28.4",
+       "O",
+       "DEBOLE",
+       "CALMO",
+       "O",
+       "0.05",
+       "0.05",
+       "",
+       "ASSENTE",
+       "PARZIALE",
+       "=",
+       "23",
+       "<",
+       "10",
+       "2.870"
+      ],
+      [
+       "2.025",
+       "FI",
+       "BARBERINO DI MUGELLO",
+       "LAGO",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009048002001",
+       "BILANCINO - NEBBIAIA EST",
+       "04/08/2025",
+       "Routinario",
+       "25",
+       "25",
+       "",
+       "DEBOLE",
+       "CALMO",
+       "",
+       "0.00",
+       "0.05",
+       "",
+       "ASSENTE",
+       "PARZIALE",
+       "<",
+       "10",
+       "<",
+       "10",
+       "2.870"
+      ]
+     ],
+     "hits": []
+    }
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-fi.xlsx",
+    "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 12480,
+    "sha256": "cc05525d6fe26ad6287ec080afac738e087c3536a770cfec25fdb8d69dede74c",
+    "workbook": {
+     "sheets": [
+      {
+       "name": "Sheet 1",
+       "rows": 31,
+       "head": [
+        [
+         "Anno",
+         "Prov.",
+         "Comune",
+         "Mare-Lago",
+         "Tipo area",
+         "Codice area",
+         "Denominazione area",
+         "Data",
+         "Rout. Suppl.",
+         "Temp (°C) aria",
+         "Temp. (°C) acqua",
+         "Direz. vento",
+         "Intensità vento",
+         "Stato del mare",
+         "Direz. onde",
+         "Altezza onde",
+         "Intensità corrente",
+         "Direz. corrente",
+         "Pioggia",
+         "Copertura nuvolosa",
+         "Operatore enteroc.",
+         "Enteroc. intest. (MPN/100ml)",
+         "Operatore E. coli",
+         "Escherichia coli (MPN/100ml)",
+         "Indice ordinamento"
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002001",
+         "BILANCINO - NEBBIAIA EST",
+         "2025-04-14 00:00:00",
+         "Routinario",
+         "12",
+         "15",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "TOTALE",
+         "<",
+         10,
+         "<",
+         10,
+         2870
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002001",
+         "BILANCINO - NEBBIAIA EST",
+         "2025-05-12 00:00:00",
+         "Routinario",
+         "15",
+         "20",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "<",
+         10,
+         2870
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002001",
+         "BILANCINO - NEBBIAIA EST",
+         "2025-06-09 00:00:00",
+         "Routinario",
+         "25",
+         "25",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "<",
+         10,
+         2870
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002001",
+         "BILANCINO - NEBBIAIA EST",
+         "2025-07-07 00:00:00",
+         "Routinario",
+         "27.0",
+         "28.4",
+         "O",
+         "DEBOLE",
+         "CALMO",
+         "O",
+         "0.05",
+         "0.05",
+         null,
+         "ASSENTE",
+         "PARZIALE",
+         "=",
+         23,
+         "<",
+         10,
+         2870
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002001",
+         "BILANCINO - NEBBIAIA EST",
+         "2025-08-04 00:00:00",
+         "Routinario",
+         "25",
+         "25",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "PARZIALE",
+         "<",
+         10,
+         "<",
+         10,
+         2870
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002001",
+         "BILANCINO - NEBBIAIA EST",
+         "2025-09-01 00:00:00",
+         "Routinario",
+         "24",
+         "25",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "PARZIALE",
+         "<",
+         10,
+         "<",
+         10,
+         2870
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002003",
+         "BILANCINO - SIEVE",
+         "2025-04-14 00:00:00",
+         "Routinario",
+         "12",
+         "15",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "TOTALE",
+         "<",
+         10,
+         "<",
+         10,
+         2890
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002003",
+         "BILANCINO - SIEVE",
+         "2025-05-12 00:00:00",
+         "Routinario",
+         "17",
+         "20",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "=",
+         13,
+         "=",
+         16,
+         2890
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002003",
+         "BILANCINO - SIEVE",
+         "2025-06-09 00:00:00",
+         "Routinario",
+         "25",
+         "25",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "<",
+         10,
+         2890
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002003",
+         "BILANCINO - SIEVE",
+         "2025-07-07 00:00:00",
+         "Routinario",
+         "25.0",
+         "28.1",
+         "O",
+         "DEBOLE",
+         "CALMO",
+         "O",
+         "0.05",
+         "0.05",
+         null,
+         "ASSENTE",
+         "PARZIALE",
+         "<",
+         10,
+         "<",
+         10,
+         2890
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002003",
+         "BILANCINO - SIEVE",
+         "2025-08-04 00:00:00",
+         "Routinario",
+         "25",
+         "25",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "TOTALE",
+         "=",
+         12,
+         "<",
+         10,
+         2890
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002003",
+         "BILANCINO - SIEVE",
+         "2025-09-01 00:00:00",
+         "Routinario",
+         "25",
+         "26",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "PARZIALE",
+         "<",
+         10,
+         "=",
+         12,
+         2890
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002005",
+         "BILANCINO - PRETAGLIA",
+         "2025-04-14 00:00:00",
+         "Routinario",
+         "12",
+         "15",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "TOTALE",
+         "<",
+         10,
+         "<",
+         10,
+         2900
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002005",
+         "BILANCINO - PRETAGLIA",
+         "2025-05-12 00:00:00",
+         "Routinario",
+         "14",
+         "20",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "PARZIALE",
+         "<",
+         10,
+         "<",
+         10,
+         2900
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002005",
+         "BILANCINO - PRETAGLIA",
+         "2025-06-09 00:00:00",
+         "Routinario",
+         "29",
+         "26",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "<",
+         10,
+         2900
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002005",
+         "BILANCINO - PRETAGLIA",
+         "2025-07-07 00:00:00",
+         "Routinario",
+         "26.5",
+         "28.4",
+         "O",
+         "DEBOLE",
+         "CALMO",
+         "O",
+         "0.05",
+         "0.05",
+         null,
+         "ASSENTE",
+         "PARZIALE",
+         "=",
+         12,
+         "<",
+         10,
+         2900
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002005",
+         "BILANCINO - PRETAGLIA",
+         "2025-08-04 00:00:00",
+         "Routinario",
+         "25",
+         "25",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "TOTALE",
+         "<",
+         10,
+         "<",
+         10,
+         2900
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002005",
+         "BILANCINO - PRETAGLIA",
+         "2025-09-01 00:00:00",
+         "Routinario",
+         "28",
+         "25",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "<",
+         10,
+         2900
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002006",
+         "BILANCINO - RIVA NORD",
+         "2025-04-14 00:00:00",
+         "Routinario",
+         "12",
+         "15",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "TOTALE",
+         "<",
+         10,
+         "<",
+         10,
+         2910
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002006",
+         "BILANCINO - RIVA NORD",
+         "2025-05-12 00:00:00",
+         "Routinario",
+         "13",
+         "19",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "TOTALE",
+         "=",
+         10,
+         "<",
+         10,
+         2910
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002006",
+         "BILANCINO - RIVA NORD",
+         "2025-06-09 00:00:00",
+         "Routinario",
+         "28",
+         "26",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "<",
+         10,
+         2910
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002006",
+         "BILANCINO - RIVA NORD",
+         "2025-07-07 00:00:00",
+         "Routinario",
+         "27.0",
+         "28.2",
+         "O",
+         "DEBOLE",
+         "CALMO",
+         "O",
+         "0.05",
+         "0.05",
+         null,
+         "ASSENTE",
+         "PARZIALE",
+         "=",
+         12,
+         "=",
+         16,
+         2910
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002006",
+         "BILANCINO - RIVA NORD",
+         "2025-08-04 00:00:00",
+         "Routinario",
+         "25",
+         "25",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "TOTALE",
+         "<",
+         10,
+         "<",
+         10,
+         2910
+        ],
+        [
+         2025,
+         "FI",
+         "BARBERINO DI MUGELLO",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048002006",
+         "BILANCINO - RIVA NORD",
+         "2025-09-01 00:00:00",
+         "Routinario",
+         "27",
+         "25",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.05",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "<",
+         10,
+         2910
+        ],
+        [
+         2025,
+         "FI",
+         "SIGNA",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048044001",
+         "RENAI - LOTTO 1",
+         "2025-04-15 00:00:00",
+         "Routinario",
+         "15.0",
+         "16.3",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.00",
+         null,
+         "MODERATA",
+         "TOTALE",
+         "=",
+         152,
+         "=",
+         71,
+         2920
+        ],
+        [
+         2025,
+         "FI",
+         "SIGNA",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048044001",
+         "RENAI - LOTTO 1",
+         "2025-05-13 00:00:00",
+         "Routinario",
+         "23.0",
+         "22.3",
+         null,
+         "DEBOLE",
+         "CALMO",
+         "N",
+         "0.00",
+         "1.00",
+         "220",
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "<",
+         10,
+         2920
+        ],
+        [
+         2025,
+         "FI",
+         "SIGNA",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048044001",
+         "RENAI - LOTTO 1",
+         "2025-06-10 00:00:00",
+         "Routinario",
+         "29.5",
+         "27.7",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.00",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "=",
+         17,
+         2920
+        ],
+        [
+         2025,
+         "FI",
+         "SIGNA",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048044001",
+         "RENAI - LOTTO 1",
+         "2025-07-08 00:00:00",
+         "Routinario",
+         "29",
+         "28",
+         "NO",
+         "DEBOLE",
+         "CALMO",
+         "NO",
+         "0.00",
+         "0.00",
+         "290",
+         "ASSENTE",
+         "PARZIALE",
+         "=",
+         18,
+         "<",
+         10,
+         2920
+        ],
+        [
+         2025,
+         "FI",
+         "SIGNA",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048044001",
+         "RENAI - LOTTO 1",
+         "2025-08-05 00:00:00",
+         "Routinario",
+         "28",
+         "26",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.00",
+         "0.00",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "=",
+         41,
+         "=",
+         38,
+         2920
+        ],
+        [
+         2025,
+         "FI",
+         "SIGNA",
+         "LAGO",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009048044001",
+         "RENAI - LOTTO 1",
+         "2025-09-02 00:00:00",
+         "Routinario",
+         "25",
+         "25",
+         "NO",
+         "DEBOLE",
+         "CALMO",
+         "NO",
+         "0.10",
+         "0.10",
+         "0",
+         "ASSENTE",
+         "PARZIALE",
+         "=",
+         22,
+         "=",
+         21,
+         2920
+        ]
+       ],
+       "hits": []
+      }
+     ]
+    }
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-gr.csv",
+    "contentType": "application/octet-stream",
+    "bytes": 89839,
+    "sha256": "b1ba539564a874565e62f650592a715f9d5fe6f959c4182b1c51285ee6aad353",
+    "csv": {
+     "separator": ";",
+     "rows": 501,
+     "head": [
+      [
+       "Anno",
+       "Prov.",
+       "Comune",
+       "Mare-Lago",
+       "Tipo area",
+       "Codice area",
+       "Denominazione area",
+       "Data",
+       "Rout. Suppl.",
+       "Temp (�C) aria",
+       "Temp. (�C) acqua",
+       "Direz. vento",
+       "Intensit� vento",
+       "Stato del mare",
+       "Direz. onde",
+       "Altezza onde",
+       "Intensit� corrente",
+       "Direz. corrente",
+       "Pioggia",
+       "Copertura nuvolosa",
+       "Operatore enteroc.",
+       "Enteroc. intest. (MPN/100ml)",
+       "Operatore E. coli",
+       "Escherichia coli (MPN/100ml)",
+       "Indice ordinamento"
+      ],
+      [
+       "2.025",
+       "GR",
+       "FOLLONICA",
+       "MARE",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009053009009",
+       "OVEST FOCE CERVIA",
+       "14/04/2025",
+       "Routinario",
+       "14",
+       "14",
+       "",
+       "DEBOLE",
+       "CALMO",
+       "O",
+       "0.50",
+       "0.05",
+       "",
+       "MODERATA",
+       "PARZIALE",
+       "=",
+       "189",
+       "=",
+       "10",
+       "2.040"
+      ],
+      [
+       "2.025",
+       "GR",
+       "FOLLONICA",
+       "MARE",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009053009009",
+       "OVEST FOCE CERVIA",
+       "12/05/2025",
+       "Routinario",
+       "19",
+       "20",
+       "SO",
+       "DEBOLE",
+       "CALMO",
+       "SO",
+       "0.50",
+       "0.05",
+       "45",
+       "ASSENTE",
+       "ASSENTE",
+       "<",
+       "10",
+       "<",
+       "10",
+       "2.040"
+      ],
+      [
+       "2.025",
+       "GR",
+       "FOLLONICA",
+       "MARE",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009053009009",
+       "OVEST FOCE CERVIA",
+       "09/06/2025",
+       "Routinario",
+       "26",
+       "22",
+       "",
+       "DEBOLE",
+       "CALMO",
+       "",
+       "0.50",
+       "0.05",
+       "",
+       "ASSENTE",
+       "ASSENTE",
+       "=",
+       "10",
+       "<",
+       "10",
+       "2.040"
+      ],
+      [
+       "2.025",
+       "GR",
+       "FOLLONICA",
+       "MARE",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009053009009",
+       "OVEST FOCE CERVIA",
+       "07/07/2025",
+       "Routinario",
+       "30",
+       "27",
+       "O",
+       "FORTE",
+       "MOSSO",
+       "O",
+       "0.50",
+       "0.14",
+       "90",
+       "ASSENTE",
+       "ASSENTE",
+       "<",
+       "10",
+       "<",
+       "10",
+       "2.040"
+      ],
+      [
+       "2.025",
+       "GR",
+       "FOLLONICA",
+       "MARE",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009053009009",
+       "OVEST FOCE CERVIA",
+       "04/08/2025",
+       "Routinario",
+       "26",
+       "24",
+       "",
+       "DEBOLE",
+       "CALMO",
+       "",
+       "0.50",
+       "0.05",
+       "",
+       "ASSENTE",
+       "ASSENTE",
+       "=",
+       "20",
+       "<",
+       "10",
+       "2.040"
+      ]
+     ],
+     "hits": [
+      [
+       21,
+       [
+        "2.025",
+        "GR",
+        "FOLLONICA",
+        "MARE",
+        "AREA BALNEAZIONE OMOGENEA",
+        "IT009053009A003",
+        "FOLLONICA LUNGOMARE ITALIA",
+        "14/04/2025",
+        "Routinario",
+        "14",
+        "14",
+        "",
+        "DEBOLE",
+        "CALMO",
+        "O",
+        "0.50",
+        "0.05",
+        "",
+        "MODERATA",
+        "PARZIALE",
+        "=",
+        "96",
+        "=",
+        "187",
+        "2.060"
+       ]
+      ],
+      [
+       22,
+       [
+        "2.025",
+        "GR",
+        "FOLLONICA",
+        "MARE",
+        "AREA BALNEAZIONE OMOGENEA",
+        "IT009053009A003",
+        "FOLLONICA LUNGOMARE ITALIA",
+        "12/05/2025",
+        "Routinario",
+        "20",
+        "20",
+        "SO",
+        "DEBOLE",
+        "CALMO",
+        "SO",
+        "0.50",
+        "0.05",
+        "45",
+        "ASSENTE",
+        "ASSENTE",
+        "<",
+        "10",
+        "<",
+        "10",
+        "2.060"
+       ]
+      ],
+      [
+       23,
+       [
+        "2.025",
+        "GR",
+        "FOLLONICA",
+        "MARE",
+        "AREA BALNEAZIONE OMOGENEA",
+        "IT009053009A003",
+        "FOLLONICA LUNGOMARE ITALIA",
+        "09/06/2025",
+        "Routinario",
+        "28",
+        "23",
+        "",
+        "DEBOLE",
+        "CALMO",
+        "",
+        "0.50",
+        "0.05",
+        "",
+        "ASSENTE",
+        "ASSENTE",
+        "<",
+        "10",
+        "=",
+        "10",
+        "2.060"
+       ]
+      ],
+      [
+       24,
+       [
+        "2.025",
+        "GR",
+        "FOLLONICA",
+        "MARE",
+        "AREA BALNEAZIONE OMOGENEA",
+        "IT009053009A003",
+        "FOLLONICA LUNGOMARE ITALIA",
+        "07/07/2025",
+        "Routinario",
+        "30",
+        "27",
+        "O",
+        "FORTE",
+        "MOSSO",
+        "O",
+        "0.50",
+        "0.14",
+        "90",
+        "ASSENTE",
+        "ASSENTE",
+        "=",
+        "85",
+        "=",
+        "10",
+        "2.060"
+       ]
+      ],
+      [
+       25,
+       [
+        "2.025",
+        "GR",
+        "FOLLONICA",
+        "MARE",
+        "AREA BALNEAZIONE OMOGENEA",
+        "IT009053009A003",
+        "FOLLONICA LUNGOMARE ITALIA",
+        "04/08/2025",
+        "Routinario",
+        "26",
+        "23",
+        "",
+        "DEBOLE",
+        "CALMO",
+        "",
+        "0.50",
+        "0.05",
+        "",
+        "ASSENTE",
+        "ASSENTE",
+        "=",
+        "10",
+        "<",
+        "10",
+        "2.060"
+       ]
+      ],
+      [
+       26,
+       [
+        "2.025",
+        "GR",
+        "FOLLONICA",
+        "MARE",
+        "AREA BALNEAZIONE OMOGENEA",
+        "IT009053009A003",
+        "FOLLONICA LUNGOMARE ITALIA",
+        "01/09/2025",
+        "Routinario",
+        "22",
+        "26",
+        "E",
+        "DEBOLE",
+        "CALMO",
+        "",
+        "0.50",
+        "0.05",
+        "270",
+        "ASSENTE",
+        "PARZIALE",
+        "<",
+        "10",
+        "=",
+        "10",
+        "2.060"
+       ]
+      ],
+      [
+       219,
+       [
+        "2.025",
+        "GR",
+        "MAGLIANO IN TOSCANA",
+        "MARE",
+        "AREA BALNEAZIONE SINGOLA",
+        "IT009053013001",
+        "CALA DI FORNO",
+        "15/04/2025",
+        "Routinario",
+        "18",
+        "16",
+        "S",
+        "MEDIO",
+        "MOSSO",
+        "S",
+        "0.50",
+        "0.14",
+        "360",
+        "ASSENTE",
+        "TOTALE",
+        "=",
+        "10",
+        "<",
+        "10",
+        "2.390"
+       ]
+      ],
+      [
+       220,
+       [
+        "2.025",
+        "GR",
+        "MAGLIANO IN TOSCANA",
+        "MARE",
+        "AREA BALNEAZIONE SINGOLA",
+        "IT009053013001",
+        "CALA DI FORNO",
+        "13/05/2025",
+        "Routinario",
+        "20",
+        "20",
+        "N",
+        "DEBOLE",
+        "CALMO",
+        "O",
+        "0.50",
+        "0.05",
+        "90",
+        "ASSENTE",
+        "ASSENTE",
+        "=",
+        "10",
+        "<",
+        "10",
+        "2.390"
+       ]
+      ],
+      [
+       221,
+       [
+        "2.025",
+        "GR",
+        "MAGLIANO IN TOSCANA",
+        "MARE",
+        "AREA BALNEAZIONE SINGOLA",
+        "IT009053013001",
+        "CALA DI FORNO",
+        "10/06/2025",
+        "Routinario",
+        "29",
+        "26",
+        "",
+        "DEBOLE",
+        "CALMO",
+        "",
+        "0.50",
+        "0.05",
+        "",
+        "ASSENTE",
+        "ASSENTE",
+        "<",
+        "10",
+        "<",
+        "10",
+        "2.390"
+       ]
+      ],
+      [
+       222,
+       [
+        "2.025",
+        "GR",
+        "MAGLIANO IN TOSCANA",
+        "MARE",
+        "AREA BALNEAZIONE SINGOLA",
+        "IT009053013001",
+        "CALA DI FORNO",
+        "08/07/2025",
+        "Routinario",
+        "30",
+        "27",
+        "O",
+        "MEDIO",
+        "MOSSO",
+        "O",
+        "0.50",
+        "0.14",
+        "90",
+        "ASSENTE",
+        "ASSENTE",
+        "<",
+        "10",
+        "<",
+        "10",
+        "2.390"
+       ]
+      ],
+      [
+       223,
+       [
+        "2.025",
+        "GR",
+        "MAGLIANO IN TOSCANA",
+        "MARE",
+        "AREA BALNEAZIONE SINGOLA",
+        "IT009053013001",
+        "CALA DI FORNO",
+        "05/08/2025",
+        "Routinario",
+        "29",
+        "25",
+        "",
+        "DEBOLE",
+        "CALMO",
+        "",
+        "0.50",
+        "0.05",
+        "",
+        "ASSENTE",
+        "ASSENTE",
+        "<",
+        "10",
+        "<",
+        "10",
+        "2.390"
+       ]
+      ],
+      [
+       224,
+       [
+        "2.025",
+        "GR",
+        "MAGLIANO IN TOSCANA",
+        "MARE",
+        "AREA BALNEAZIONE SINGOLA",
+        "IT009053013001",
+        "CALA DI FORNO",
+        "02/09/2025",
+        "Routinario",
+        "24",
+        "24",
+        "",
+        "DEBOLE",
+        "MOSSO",
+        "SO",
+        "0.50",
+        "0.14",
+        "45",
+        "ASSENTE",
+        "PARZIALE",
+        "<",
+        "10",
+        "=",
+        "63",
+        "2.390"
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-gr.xlsx",
+    "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 63587,
+    "sha256": "23c231a351899d5e20e12a560c97e1b56e6aa1da0d0f7474800b5dc9cca7f88c",
+    "workbook": {
+     "sheets": [
+      {
+       "name": "Sheet 1",
+       "rows": 501,
+       "head": [
+        [
+         "Anno",
+         "Prov.",
+         "Comune",
+         "Mare-Lago",
+         "Tipo area",
+         "Codice area",
+         "Denominazione area",
+         "Data",
+         "Rout. Suppl.",
+         "Temp (°C) aria",
+         "Temp. (°C) acqua",
+         "Direz. vento",
+         "Intensità vento",
+         "Stato del mare",
+         "Direz. onde",
+         "Altezza onde",
+         "Intensità corrente",
+         "Direz. corrente",
+         "Pioggia",
+         "Copertura nuvolosa",
+         "Operatore enteroc.",
+         "Enteroc. intest. (MPN/100ml)",
+         "Operatore E. coli",
+         "Escherichia coli (MPN/100ml)",
+         "Indice ordinamento"
+        ],
+        [
+         2025,
+         "GR",
+         "FOLLONICA",
+         "MARE",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009053009009",
+         "OVEST FOCE CERVIA",
+         "2025-04-14 00:00:00",
+         "Routinario",
+         "14",
+         "14",
+         null,
+         "DEBOLE",
+         "CALMO",
+         "O",
+         "0.50",
+         "0.05",
+         null,
+         "MODERATA",
+         "PARZIALE",
+         "=",
+         189,
+         "=",
+         10,
+         2040
+        ],
+        [
+         2025,
+         "GR",
+         "FOLLONICA",
+         "MARE",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009053009009",
+         "OVEST FOCE CERVIA",
+         "2025-05-12 00:00:00",
+         "Routinario",
+         "19",
+         "20",
+         "SO",
+         "DEBOLE",
+         "CALMO",
+         "SO",
+         "0.50",
+         "0.05",
+         "45",
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "<",
+         10,
+         2040
+        ],
+        [
+         2025,
+         "GR",
+         "FOLLONICA",
+         "MARE",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009053009009",
+         "OVEST FOCE CERVIA",
+         "2025-06-09 00:00:00",
+         "Routinario",
+         "26",
+         "22",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.50",
+         "0.05",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "=",
+         10,
+         "<",
+         10,
+         2040
+        ],
+        [
+         2025,
+         "GR",
+         "FOLLONICA",
+         "MARE",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009053009009",
+         "OVEST FOCE CERVIA",
+         "2025-07-07 00:00:00",
+         "Routinario",
+         "30",
+         "27",
+         "O",
+         "FORTE",
+         "MOSSO",
+         "O",
+         "0.50",
+         "0.14",
+         "90",
+         "ASSENTE",
+         "ASSENTE",
+         "<",
+         10,
+         "<",
+         10,
+         2040
+        ],
+        [
+         2025,
+         "GR",
+         "FOLLONICA",
+         "MARE",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009053009009",
+         "OVEST FOCE CERVIA",
+         "2025-08-04 00:00:00",
+         "Routinario",
+         "26",
+         "24",
+         null,
+         "DEBOLE",
+         "CALMO",
+         null,
+         "0.50",
+         "0.05",
+         null,
+         "ASSENTE",
+         "ASSENTE",
+         "=",
+         20,
+         "<",
+         10,
+         2040
+        ]
+       ],
+       "hits": [
+        [
+         21,
+         [
+          2025,
+          "GR",
+          "FOLLONICA",
+          "MARE",
+          "AREA BALNEAZIONE OMOGENEA",
+          "IT009053009A003",
+          "FOLLONICA LUNGOMARE ITALIA",
+          "2025-04-14 00:00:00",
+          "Routinario",
+          "14",
+          "14",
+          null,
+          "DEBOLE",
+          "CALMO",
+          "O",
+          "0.50",
+          "0.05",
+          null,
+          "MODERATA",
+          "PARZIALE",
+          "=",
+          96,
+          "=",
+          187,
+          2060
+         ]
+        ],
+        [
+         22,
+         [
+          2025,
+          "GR",
+          "FOLLONICA",
+          "MARE",
+          "AREA BALNEAZIONE OMOGENEA",
+          "IT009053009A003",
+          "FOLLONICA LUNGOMARE ITALIA",
+          "2025-05-12 00:00:00",
+          "Routinario",
+          "20",
+          "20",
+          "SO",
+          "DEBOLE",
+          "CALMO",
+          "SO",
+          "0.50",
+          "0.05",
+          "45",
+          "ASSENTE",
+          "ASSENTE",
+          "<",
+          10,
+          "<",
+          10,
+          2060
+         ]
+        ],
+        [
+         23,
+         [
+          2025,
+          "GR",
+          "FOLLONICA",
+          "MARE",
+          "AREA BALNEAZIONE OMOGENEA",
+          "IT009053009A003",
+          "FOLLONICA LUNGOMARE ITALIA",
+          "2025-06-09 00:00:00",
+          "Routinario",
+          "28",
+          "23",
+          null,
+          "DEBOLE",
+          "CALMO",
+          null,
+          "0.50",
+          "0.05",
+          null,
+          "ASSENTE",
+          "ASSENTE",
+          "<",
+          10,
+          "=",
+          10,
+          2060
+         ]
+        ],
+        [
+         24,
+         [
+          2025,
+          "GR",
+          "FOLLONICA",
+          "MARE",
+          "AREA BALNEAZIONE OMOGENEA",
+          "IT009053009A003",
+          "FOLLONICA LUNGOMARE ITALIA",
+          "2025-07-07 00:00:00",
+          "Routinario",
+          "30",
+          "27",
+          "O",
+          "FORTE",
+          "MOSSO",
+          "O",
+          "0.50",
+          "0.14",
+          "90",
+          "ASSENTE",
+          "ASSENTE",
+          "=",
+          85,
+          "=",
+          10,
+          2060
+         ]
+        ],
+        [
+         25,
+         [
+          2025,
+          "GR",
+          "FOLLONICA",
+          "MARE",
+          "AREA BALNEAZIONE OMOGENEA",
+          "IT009053009A003",
+          "FOLLONICA LUNGOMARE ITALIA",
+          "2025-08-04 00:00:00",
+          "Routinario",
+          "26",
+          "23",
+          null,
+          "DEBOLE",
+          "CALMO",
+          null,
+          "0.50",
+          "0.05",
+          null,
+          "ASSENTE",
+          "ASSENTE",
+          "=",
+          10,
+          "<",
+          10,
+          2060
+         ]
+        ],
+        [
+         26,
+         [
+          2025,
+          "GR",
+          "FOLLONICA",
+          "MARE",
+          "AREA BALNEAZIONE OMOGENEA",
+          "IT009053009A003",
+          "FOLLONICA LUNGOMARE ITALIA",
+          "2025-09-01 00:00:00",
+          "Routinario",
+          "22",
+          "26",
+          "E",
+          "DEBOLE",
+          "CALMO",
+          null,
+          "0.50",
+          "0.05",
+          "270",
+          "ASSENTE",
+          "PARZIALE",
+          "<",
+          10,
+          "=",
+          10,
+          2060
+         ]
+        ],
+        [
+         219,
+         [
+          2025,
+          "GR",
+          "MAGLIANO IN TOSCANA",
+          "MARE",
+          "AREA BALNEAZIONE SINGOLA",
+          "IT009053013001",
+          "CALA DI FORNO",
+          "2025-04-15 00:00:00",
+          "Routinario",
+          "18",
+          "16",
+          "S",
+          "MEDIO",
+          "MOSSO",
+          "S",
+          "0.50",
+          "0.14",
+          "360",
+          "ASSENTE",
+          "TOTALE",
+          "=",
+          10,
+          "<",
+          10,
+          2390
+         ]
+        ],
+        [
+         220,
+         [
+          2025,
+          "GR",
+          "MAGLIANO IN TOSCANA",
+          "MARE",
+          "AREA BALNEAZIONE SINGOLA",
+          "IT009053013001",
+          "CALA DI FORNO",
+          "2025-05-13 00:00:00",
+          "Routinario",
+          "20",
+          "20",
+          "N",
+          "DEBOLE",
+          "CALMO",
+          "O",
+          "0.50",
+          "0.05",
+          "90",
+          "ASSENTE",
+          "ASSENTE",
+          "=",
+          10,
+          "<",
+          10,
+          2390
+         ]
+        ],
+        [
+         221,
+         [
+          2025,
+          "GR",
+          "MAGLIANO IN TOSCANA",
+          "MARE",
+          "AREA BALNEAZIONE SINGOLA",
+          "IT009053013001",
+          "CALA DI FORNO",
+          "2025-06-10 00:00:00",
+          "Routinario",
+          "29",
+          "26",
+          null,
+          "DEBOLE",
+          "CALMO",
+          null,
+          "0.50",
+          "0.05",
+          null,
+          "ASSENTE",
+          "ASSENTE",
+          "<",
+          10,
+          "<",
+          10,
+          2390
+         ]
+        ],
+        [
+         222,
+         [
+          2025,
+          "GR",
+          "MAGLIANO IN TOSCANA",
+          "MARE",
+          "AREA BALNEAZIONE SINGOLA",
+          "IT009053013001",
+          "CALA DI FORNO",
+          "2025-07-08 00:00:00",
+          "Routinario",
+          "30",
+          "27",
+          "O",
+          "MEDIO",
+          "MOSSO",
+          "O",
+          "0.50",
+          "0.14",
+          "90",
+          "ASSENTE",
+          "ASSENTE",
+          "<",
+          10,
+          "<",
+          10,
+          2390
+         ]
+        ],
+        [
+         223,
+         [
+          2025,
+          "GR",
+          "MAGLIANO IN TOSCANA",
+          "MARE",
+          "AREA BALNEAZIONE SINGOLA",
+          "IT009053013001",
+          "CALA DI FORNO",
+          "2025-08-05 00:00:00",
+          "Routinario",
+          "29",
+          "25",
+          null,
+          "DEBOLE",
+          "CALMO",
+          null,
+          "0.50",
+          "0.05",
+          null,
+          "ASSENTE",
+          "ASSENTE",
+          "<",
+          10,
+          "<",
+          10,
+          2390
+         ]
+        ],
+        [
+         224,
+         [
+          2025,
+          "GR",
+          "MAGLIANO IN TOSCANA",
+          "MARE",
+          "AREA BALNEAZIONE SINGOLA",
+          "IT009053013001",
+          "CALA DI FORNO",
+          "2025-09-02 00:00:00",
+          "Routinario",
+          "24",
+          "24",
+          null,
+          "DEBOLE",
+          "MOSSO",
+          "SO",
+          "0.50",
+          "0.14",
+          "45",
+          "ASSENTE",
+          "PARZIALE",
+          "<",
+          10,
+          "=",
+          63,
+          2390
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-li.csv",
+    "contentType": "application/octet-stream",
+    "bytes": 173377,
+    "sha256": "069f32f20a24502552605412fa47d34f8d15eb55082c874860809dc1a2c63940",
+    "csv": {
+     "separator": ";",
+     "rows": 981,
+     "head": [
+      [
+       "Anno",
+       "Prov.",
+       "Comune",
+       "Mare-Lago",
+       "Tipo area",
+       "Codice area",
+       "Denominazione area",
+       "Data",
+       "Rout. Suppl.",
+       "Temp (�C) aria",
+       "Temp. (�C) acqua",
+       "Direz. vento",
+       "Intensit� vento",
+       "Stato del mare",
+       "Direz. onde",
+       "Altezza onde",
+       "Intensit� corrente",
+       "Direz. corrente",
+       "Pioggia",
+       "Copertura nuvolosa",
+       "Operatore enteroc.",
+       "Enteroc. intest. (MPN/100ml)",
+       "Operatore E. coli",
+       "Escherichia coli (MPN/100ml)",
+       "Indice ordinamento"
+      ],
+      [
+       "2.025",
+       "LI",
+       "LIVORNO",
+       "MARE",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009049009001",
+       "BELLANA",
+       "22/04/2025",
+       "Routinario",
+       "18",
+       "16",
+       "O",
+       "DEBOLE",
+       "CALMO",
+       "O",
+       "0.20",
+       "0.05",
+       "85",
+       "ASSENTE",
+       "ASSENTE",
+       "=",
+       "383",
+       "=",
+       "1.354",
+       "640"
+      ],
+      [
+       "2.025",
+       "LI",
+       "LIVORNO",
+       "MARE",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009049009001",
+       "BELLANA",
+       "28/04/2025",
+       "Supplettivo",
+       "19",
+       "16",
+       "NE",
+       "DEBOLE",
+       "CALMO",
+       "NE",
+       "0.20",
+       "0.05",
+       "190",
+       "ASSENTE",
+       "ASSENTE",
+       "=",
+       "52",
+       "=",
+       "216",
+       "640"
+      ],
+      [
+       "2.025",
+       "LI",
+       "LIVORNO",
+       "MARE",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009049009001",
+       "BELLANA",
+       "12/05/2025",
+       "Supplettivo",
+       "18",
+       "17",
+       "SO",
+       "DEBOLE",
+       "CALMO",
+       "SO",
+       "0.10",
+       "0.05",
+       "225",
+       "ASSENTE",
+       "PARZIALE",
+       "=",
+       "41",
+       "=",
+       "20",
+       "640"
+      ],
+      [
+       "2.025",
+       "LI",
+       "LIVORNO",
+       "MARE",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009049009001",
+       "BELLANA",
+       "20/05/2025",
+       "Routinario",
+       "19",
+       "18",
+       "S",
+       "DEBOLE",
+       "CALMO",
+       "S",
+       "0.20",
+       "0.05",
+       "10",
+       "ASSENTE",
+       "TOTALE",
+       "<",
+       "10",
+       "<",
+       "10",
+       "640"
+      ],
+      [
+       "2.025",
+       "LI",
+       "LIVORNO",
+       "MARE",
+       "AREA BALNEAZIONE SINGOLA",
+       "IT009049009001",
+       "BELLANA",
+       "21/05/2025",
+       "Supplettivo",
+       "20",
+       "19",
+       "SO",
+       "DEBOLE",
+       "CALMO",
+       "SO",
+       "0.20",
+       "0.05",
+       "60",
+       "ASSENTE",
+       "ASSENTE",
+       "=",
+       "262",
+       "=",
+       "1.081",
+       "640"
+      ]
+     ],
+     "hits": []
+    }
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-li.xlsx",
+    "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 116348,
+    "sha256": "4aaa2feab175377c670dad7cc1fa553954020478e5e52f1159a25b73d3e5e384",
+    "workbook": {
+     "sheets": [
+      {
+       "name": "Sheet 1",
+       "rows": 981,
+       "head": [
+        [
+         "Anno",
+         "Prov.",
+         "Comune",
+         "Mare-Lago",
+         "Tipo area",
+         "Codice area",
+         "Denominazione area",
+         "Data",
+         "Rout. Suppl.",
+         "Temp (°C) aria",
+         "Temp. (°C) acqua",
+         "Direz. vento",
+         "Intensità vento",
+         "Stato del mare",
+         "Direz. onde",
+         "Altezza onde",
+         "Intensità corrente",
+         "Direz. corrente",
+         "Pioggia",
+         "Copertura nuvolosa",
+         "Operatore enteroc.",
+         "Enteroc. intest. (MPN/100ml)",
+         "Operatore E. coli",
+         "Escherichia coli (MPN/100ml)",
+         "Indice ordinamento"
+        ],
+        [
+         2025,
+         "LI",
+         "LIVORNO",
+         "MARE",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009049009001",
+         "BELLANA",
+         "2025-04-22 00:00:00",
+         "Routinario",
+         "18",
+         "16",
+         "O",
+         "DEBOLE",
+         "CALMO",
+         "O",
+         "0.20",
+         "0.05",
+         "85",
+         "ASSENTE",
+         "ASSENTE",
+         "=",
+         383,
+         "=",
+         1354,
+         640
+        ],
+        [
+         2025,
+         "LI",
+         "LIVORNO",
+         "MARE",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009049009001",
+         "BELLANA",
+         "2025-04-28 00:00:00",
+         "Supplettivo",
+         "19",
+         "16",
+         "NE",
+         "DEBOLE",
+         "CALMO",
+         "NE",
+         "0.20",
+         "0.05",
+         "190",
+         "ASSENTE",
+         "ASSENTE",
+         "=",
+         52,
+         "=",
+         216,
+         640
+        ],
+        [
+         2025,
+         "LI",
+         "LIVORNO",
+         "MARE",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009049009001",
+         "BELLANA",
+         "2025-05-12 00:00:00",
+         "Supplettivo",
+         "18",
+         "17",
+         "SO",
+         "DEBOLE",
+         "CALMO",
+         "SO",
+         "0.10",
+         "0.05",
+         "225",
+         "ASSENTE",
+         "PARZIALE",
+         "=",
+         41,
+         "=",
+         20,
+         640
+        ],
+        [
+         2025,
+         "LI",
+         "LIVORNO",
+         "MARE",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009049009001",
+         "BELLANA",
+         "2025-05-20 00:00:00",
+         "Routinario",
+         "19",
+         "18",
+         "S",
+         "DEBOLE",
+         "CALMO",
+         "S",
+         "0.20",
+         "0.05",
+         "10",
+         "ASSENTE",
+         "TOTALE",
+         "<",
+         10,
+         "<",
+         10,
+         640
+        ],
+        [
+         2025,
+         "LI",
+         "LIVORNO",
+         "MARE",
+         "AREA BALNEAZIONE SINGOLA",
+         "IT009049009001",
+         "BELLANA",
+         "2025-05-21 00:00:00",
+         "Supplettivo",
+         "20",
+         "19",
+         "SO",
+         "DEBOLE",
+         "CALMO",
+         "SO",
+         "0.20",
+         "0.05",
+         "60",
+         "ASSENTE",
+         "ASSENTE",
+         "=",
+         262,
+         "=",
+         1081,
+         640
+        ]
+       ],
+       "hits": []
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-30T21:03:27Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)\\.(zip|xlsx?|csv)|download|geoscopio",
+ "result": {
+  "url": "https://www.regione.toscana.it/sistema-aree-naturali-protette",
+  "contentType": "text/html;charset=UTF-8",
+  "bytes": 172558,
+  "sha256": "d15963930247a138857f200da9b5215532be880ef9411b9c3d95244946dff1a5",
+  "forms": [
+   {
+    "action": "https://www.regione.toscana.it/search",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "q",
+      "type": "text",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "scope",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.regione.toscana.it/search",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "q",
+      "type": "text",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "scope",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.regione.toscana.it/sistema-aree-naturali-protette",
+    "method": "post",
+    "fields": []
+   }
+  ],
+  "scripts": [
+   "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1795078513650&/o/frontend-js-jquery-web/jquery/jquery.min.js&/o/frontend-js-jquery-web/jquery/init.js&/o/frontend-js-jquery-web/jquery/ajax.js&/o/frontend-js-jquery-web/jquery/bootstrap.bundle.min.js&/o/frontend-js-jquery-web/jquery/collapsible_search.js&/o/frontend-js-jquery-web/jquery/fm.js&/o/frontend-js-jquery-web/jquery/form.js&/o/frontend-js-jquery-web/jquery/popper.min.js&/o/frontend-js-jquery-web/jquery/side_navigation.js",
+   "https://www.regione.toscana.it/o/frontend-js-loader-modules-extender/loader.js?&mac=9WaMmhziBCkScHZwrrVcOR7VZF4=&browserId=other&languageId=it_IT&minifierType=js",
+   "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1794644593962&/o/frontend-js-aui-web/aui/aui/aui-min.js&/o/frontend-js-aui-web/liferay/modules.js&/o/frontend-js-aui-web/liferay/aui_sandbox.js&/o/frontend-js-aui-web/aui/attribute-base/attribute-base-min.js&/o/frontend-js-aui-web/aui/attribute-complex/attribute-complex-min.js&/o/frontend-js-aui-web/aui/attribute-core/attribute-core-min.js&/o/frontend-js-aui-web/aui/attribute-observable/attribute-observable-min.js&/o/frontend-js-aui-web/aui/attribute-extras/attribute-extras-min.js&/o/frontend-js-aui-web/aui/event-custom-base/event-custom-base-min.js&/o/frontend-js-aui-web/aui/event-custom-complex/event-custom-complex-min.js&/o/frontend-js-aui-web/aui/oop/oop-min.js&/o/frontend-js-aui-web/aui/aui-base-lang/aui-base-lang-min.js&/o/frontend-js-aui-web/liferay/dependency.js&/o/frontend-js-aui-web/liferay/util.js&/o/frontend-js-web/liferay/dom_task_runner.js&/o/frontend-js-web/liferay/events.js&/o/frontend-js-web/liferay/lazy_load.js&/o/frontend-js-web/liferay/liferay.js&/o/frontend-js-web/liferay/global.bundle.js&/o/frontend-js-web/liferay/portlet.js&/o/frontend-js-web/liferay/workflow.js&/o/oauth2-provider-web/js/liferay.js",
+   "https://www.regione.toscana.it/combo?browserId=other&amp;minifierType=js&amp;themeId=regionetoscana_WAR_regionetoscanatheme&amp;languageId=it_IT&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fcookieconsent.js&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fjs.cookie.js&amp;t=1794644630000",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/slick.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/splide.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/tobii.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/componentsJs.min.js?t=202505261231",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/magnific-popup/jquery.magnific-popup.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;t=1794644630000"
+  ],
+  "inlineScript": "{\"imports\":{\"react-dom\":\"/o/frontend-js-react-web/__liferay__/exports/react-dom.js\",\"@clayui/breadcrumb\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$breadcrumb.js\",\"@clayui/charts\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$charts.js\",\"@clayui/empty-state\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$empty-state.js\",\"react\":\"/o/frontend-js-react-web/__liferay__/exports/react.js\",\"@clayui/navigation-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$navigation-bar.js\",\"@clayui/icon\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$icon.js\",\"@clayui/table\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$table.js\",\"@clayui/slider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$slider.js\",\"@clayui/multi-select\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-select.js\",\"@clayui/nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$nav.js\",\"@clayui/provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$provider.js\",\"@clayui/panel\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$panel.js\",\"@clayui/list\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$list.js\",\"@clayui/date-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$date-picker.js\",\"@clayui/label\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$label.js\",\"@liferay/frontend-js-api/data-set\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api$data-set.js\",\"@clayui/core\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$core.js\",\"@clayui/pagination-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination-bar.js\",\"@clayui/layout\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$layout.js\",\"@clayui/multi-step-nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-step-nav.js\",\"rt-mostra-volti-e-figure-advanced-element\":\"/o/rt-mostra-volti-e-figure-advanced-element/assets/index.js\",\"@liferay/frontend-js-api\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api.js\",\"@clayui/toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$toolbar.js\",\"@clayui/badge\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$badge.js\",\"@clayui/link\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$link.js\",\"@clayui/card\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$card.js\",\"@clayui/tooltip\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tooltip.js\",\"@clayui/button\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$button.js\",\"@clayui/tabs\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tabs.js\",\"rt-festival-delle-regioni-advanced-element\":\"/o/rt-festival-delle-regioni-advanced-element/assets/index.js\",\"@clayui/sticker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$sticker.js\",\"@clayui/form\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$form.js\",\"@clayui/popover\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$popover.js\",\"@clayui/shared\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$shared.js\",\"@clayui/localized-input\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$localized-input.js\",\"@clayui/modal\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$modal.js\",\"@clayui/color-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$color-picker.js\",\"@clayui/pagination\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination.js\",\"@clayui/autocomplete\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$autocomplete.js\",\"@clayui/management-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$management-toolbar.js\",\"@clayui/time-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$time-picker.js\",\"@clayui/upper-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$upper-toolbar.js\",\"@clayui/loading-indicator\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$loading-indicator.js\",\"@clayui/drop-down\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$drop-down.js\",\"@clayui/data-provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$data-provider.js\",\"@clayui/css\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$css.js\",\"@clayui/alert\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$alert.js\",\"@clayui/progress-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$progress-bar.js\"},\"scopes\":{}}\nvar Liferay = window.Liferay || {};Liferay.Icons = Liferay.Icons || {};Liferay.Icons.controlPanelSpritemap = 'https://www.regione.toscana.it/o/admin-theme/images/clay/icons.svg'; Liferay.Icons.spritemap = 'https://www.regione.toscana.it/o/regione-toscana-theme/images/clay/icons.svg';\n\nwindow.Liferay = window.Liferay || {}; window.Liferay.CSP = {nonce: ''};\n\n\t// <![CDATA[\n\t\tvar Liferay = Liferay || {};\n\n\t\tLiferay.Browser = {\n\t\t\tacceptsGzip: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\n\t\t\t\n\n\t\t\tgetMajorVersion: function() {\n\t\t\t\treturn 1.0;\n\t\t\t},\n\n\t\t\tgetRevision: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\t\t\tgetVersion: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\n\t\t\t\n\n\t\t\tisAir: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisChrome: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisEdge: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisFirefox: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisGecko: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIe: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIphone: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisLinux: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMac: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMobile: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMozilla: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisOpera: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisRtf: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSafari: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSun: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWebKit: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWindows: function() {\n\t\t\t\treturn false;\n\t\t\t}\n\t\t};\n\n\t\tLiferay.Data = Liferay.Data || {};\n\n\t\tLiferay.Data.ICONS_INLINE_SVG = true;\n\n\t\tLiferay.Data.NAV_SELECTOR = '#navigation';\n\n\t\tLiferay.Data.NAV_SELECTOR_MOBILE = '#navigationCollapse';\n\n\t\tLiferay.Data.isCustomizationView = functio",
+  "links": [
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/11332195/Parchi+Nazionali.pdf/e748d34c-2407-4a38-9482-a4d44f9b1a77",
+    "text": "Parchi nazionali"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/11332195/Riserve+statali.pdf/aa96e8e3-8afa-470b-8c98-eee9704e645b",
+    "text": "Riserve naturali statali"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/41067002/DOA+2022_DGR+408-2022_Allegato1+Elenco+ufficiale+aree+protette+regionali.+14+aggiornamento.pdf/7fb4f7c3-b0d0-0fb6-d3f2-4feb1955d0f3?t=1650968025792",
+    "text": "Allegato 1"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/41067002/DOA+2022_DGR+408-2022_Allegato2+Elenco+siti+Natura+2000.pdf/3a3e5f65-283f-0d30-b60e-946b5c95ae5c?t=1650968057200",
+    "text": "Allegato 2"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/41067002/DOA+2022_DGR+408-2022_Allegato3+Stato+degli+atti+di+pianificazione+e+regolamentazione+delle+aree+protette.pdf/a7efd954-76f8-669b-e1d0-8e6b2ebcfab2?t=1650968079883",
+    "text": "Allegato 3"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/23152659/Parco_Provinciale_Montioni_GR.pdf/bcef8d7f-5bb8-aea2-3cf8-8522346c6d63?t=1685367313326",
+    "text": "PARCO DI MONTIONI"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/23152659/Parco_Provinciale_Montioni_LI.pdf/afe494ab-40a7-d6ec-8435-0f5c33c98438?t=1685367341676",
+    "text": "PARCO DI MONTIONI"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/41067002/Piano+Parco+Montioni_NORME.pdf/fd68fe5d-eaf9-6073-5a33-ef3bee1e6ca9?t=1712305788696",
+    "text": "Norme"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/41067002/Piano+Parco+Montioni_Relazione+illustrativa.pdf/be476cf6-1b53-8e1a-4b6f-5b25e0250d80?t=1712305865944",
+    "text": "Relazione illustrativa"
+   },
+   {
+    "url": "https://www.regione.toscana.it/documents/10180/41067002/Regolamento+Parco+Montioni_Prov+Grosseto.pdf/d875b303-923c-8823-51e1-2627712466f4?t=1712305981957",
+    "text": "Regolamento del parco parte grossetana"
+   }
+  ],
+  "text": "Il sistema delle aree naturali protette - Regione Toscana Uffici URP PEC Mappa del sito Amministrazione trasparente Intranet Vai al profilo Facebook di Regione Toscana Vai al profilo Instagram di Regione Toscana Vai al profilo Youtube di Regione Toscana Cerca nel sito - apri la modale Cerca nel sito Chiudi Cerca servizi, informazioni, aiuti... Cerca nel sito Menu Esplora i temi Ambiente Agricoltura e alimentazione Attività internazionali Beni, servizi e lavori pubblici Cultura Diritti Economia Educazione e scuola Emergenza e sicurezza Europa Formazione Giovani Infrastrutture e mobilità Lavoro Salute Sociale Sport Territorio e paesaggio Turismo Università e ricerca La Regione Presidente Giunta Consiglio Archivi della Giunta Finanza e tributi Istituzioni Leggi, atti e normative Programmazione Toscana diffusa Politiche per la montagna Statuto, stemma e patrocini Avvisi pubblici BURT Banche dati Statistiche Approfondimenti Ufficio Relazioni con il Pubblico Bandi e opportunità Accesso veloce Concorsi e avvisi sul personale BURT Conti pubblici territoriali Servizio Sanitario Valutazione ambientale strategica Valutazione impatto ambientale Garante governo territorio Informazione territoriale Semplificazione Pubblicazioni Tributi regionali Modulistica Atti di notifica Banche dati Servizi online Profilo committente Osservatorio Contratti Pubblici Cerca servizi, informazioni, aiuti... Cerca nel sito Homepage del tema: Ambiente Torna al tema: / Parchi e aree protette Argomenti Tutti gli argomenti Acque Biodiversità Sviluppo sostenibile ed economia circolare Energia Inquinamento Mare Parchi e aree protette Rifiuti e bonifiche VAS Valutazione Ambientale Strategica VIA Valutazione impatto ambientale Approfondimenti Campagne/Eventi Servizi Il sistema delle aree naturali protette Circa il 10 per cento del territorio regionale in Toscana, per una superficie totale di circa 230mila ettari (escluso le aree a mare) è coperto da parchi e aree protette; un patrimonio \"verde\" di ricchezze naturalistiche e di biodiversità che attrae un numero sempre maggiore di visitatori e che si coniuga perfettamente con quello culturale contribuendo ad una valorizzazione diffusa e capillare del territorio regionale nonché allo sviluppo di un \"turismo sostenibile\". Tale sistema, complesso e strategico, risulta così costituito: Numero Tipologia area protetta 3 Parchi nazionali * 35 Riserve naturali statali * (di cui 28 non ricomprese nei Parchi) 3 Parchi regionali ** 2 Parchi provinciali ** 47 Riserve naturali regionali ** 53 Aree Naturali Protette di Interesse Locale ** (ANPIL) * Fonte dati: Elenco ufficiale delle aree protette di cui al DM 27 Aprile 2010 ** Fonte dati: quattordicesimo aggiornamento dell'elenco ufficiale delle aree protette regionali - DOA 2022, approvato con delibera di Giunta regionale 408/2022 Il sistema regionale delle aree protette, è attualmente disciplinato dalla legge regionale 30 del 19 marzo 2015 (Norme per la conservazione e la valorizzazione del patrimonio naturalistico- ambientale regionale) . Modifiche alla Legge regionale 24/94, alla Legge regionale 24/2000 ed alla legge regionale 10/2010. Dall’approvazione della legge regionale 49 del 11 aprile 1995 “Norme sui parchi, le riserve naturali e le aree naturali protette di interesse locale” l'estensione di questa \"oasi\" ricca di flora, fauna e biodiversità è più che raddoppiata. La Regione Toscana ha istituito il Parco della Maremma nel 1975, quello di Migliarino-San Rossore nel 1979 e quello delle Alpi Apuane fra il 1980 e il 1985. Gli Enti Parco regionali sono stati istituiti con legge regionale 24/94 e legge regionale 65/97 La legge regionale 30/2015 detta disposizioni per la conservazione, la valorizzazione e la promozione del patrimonio naturalistico-ambientale regionale, di cui è riconosciuto il valore per le generazioni presenti e future e di cui devono essere assicurate le condizioni di riproduzione, la sostenibilità degli usi e la durevolezza. Tale patrimonio è costituito, nelle sue componenti essenziali, dal “sistema regionale delle aree naturali protette” e dal “sistema regionale della biodiversità”; sono inoltre riconosciuti quali valori specifici del patrimonio stesso gli alberi monumentali , le specie di flora e fauna e gli habitat naturali e seminaturali nonché i geositi di interesse regionale. Il sistema regionale delle aree naturali protette , costituito dai parchi e dalle riserve naturali regionali , concorre alla formazione di un sistema integrato delle aree naturali protette della Toscana, insieme alle aree protette istituite ai sensi della legge 394/1991 ed ai Parchi istituiti ai sensi dell'articolo 114, comma 14, della legge 388/2000 (articolo 2 della legge regionale 30/2015). La Giunta Regionale Toscana, in attuazione della legge regionale 49/95 ha predisposto negli anni specifici \"programmi triennali dei parchi e delle aree protette\" che hanno puntato inizialmente a costruire il sistema e negli anni successivi a consolidarlo e migliorarlo, al fine di integrare maggiormente tutte le realtà che lo compongono. A partire dal primo gennaio 2016, per effetto della legge regionale 22/2015, la Regione ha riassunto le competenze sulle aree protette precedentemente in capo alle province e alla città metropolitana. Attualmente, gli strumenti di programmazione regionale in materia di cui all’articolo 12 della legge regionale 30/2015, fanno riferimento a: Programma regionale di Sviluppo (Prs) di cui all’articolo 7 della legge regionale 1/2015; Piano ambientale ed energetico regionale (PAER), di cui all’articolo 3, lettera h, della legge regionale 14 del 19 marzo 2007; approvato con deliberazione di Consiglio regionale 10 dell'11 febbraio 2015 - tra gli obiettivi previsti, è inserito l' Obiettivo B.1 – \"Conservare la biodiversità terrestre e marina e promuovere la fruibilità e la gestione sostenibile delle aree protette\". Il PAER rimane in vigore fino alla approvazione del Piano regionale per la transizione ecologica (PRTE) di cui alla legge regionale 35/2022; Documento Operativo Annuale (DOA) per la conservazione e valorizzazione del patrimonio naturalistico ambientale. L’ultimo aggiornamento degli elenchi delle aree protette regionali e dei Siti Rete Natura 2000 è stato approvato dalla Giunta Regionale con delibera 408 del'11 aprile 2022, contestualmente alla approvazione del DOA 2022. In particolare sono stati approvati: Allegato 1 - Elenco ufficiale aree protette regionali - 14º aggiornamento - contenente anche l’elenco delle Aree Naturali Protette di Interesse - Anpil e dei Parchi Provinciali, da sottoporre a verifica ai sensi dell’articolo 113 della legge regionale 30/2015; Allegato 2 - Elenco siti Natura 2000 , contenente anche l’elenco dei siti di interesse regionale-Sir, da sottoporre a verifica ai sensi dell’articolo 116 della legge regionale 30/2015; Allegato 3 - Stato degli atti di pianificazione e regolamentazione delle aree protette. La Regione e gli Enti Parco valorizzano e promuovono il Patrimonio Naturalistico della Toscana anche attraverso una gestione sostenibile delle attività economiche e sociali (articolo 57 della legge regionale 30/2015). Al fine di dare una riconoscibilità anche grafica dell’intero sistema e fornire a tutti i fruitori la percezione chiara ed immediata dei luoghi, con delibera di Giunta regionale 1312 del 21 novembre 2022 è stato approvato il “logotipo” denominato “Patrimonio naturalistico della Toscana” , comprensivo delle cinque categorie che compongono il sistema - di cui all’articolo 1 della legge regionale 30/2015, nonché il relativo manuale di immagine coordinata ed il disciplinare d’uso ; Per la richiesta di utilizzo del logotipo (nei casi previsti dal disciplinare d’uso), occorre trasmettere apposita richiesta al Settore competente, utilizzando il modulo previsto . LINK E DOCUMENTAZIONE PARCHI NAZIONALI PARCO DELL'ARCIPELAGO TOSCANO PARCO DELL'APPENNINO TOSCO-EMILIANO PARCO NAZIONALE DELLE FORESTE CASENTINESI, MONTE FALTERONA E CAMPIGNA PARCHI REGIONALI PARCO DELLA MAREMMA PARCO DI MIGLIARINO, SAN ROSSORE, MASSACIUCCOLI PARCO DELLA ALPI APUANE PARCHI PROVINCIALI PARCO DI MONTIONI (GR) PARCO DI MONTIONI (LI) Strumenti vigenti: Piano Parco Tavole cartografiche (file compresso) Norme Relazione illustrativa Regolamento del parco parte grossetana RISERVE REGIONALI LE RISERVE NATURALI REGIONALI INFORMAZIONI UTILI Per informazioni su iniziative ed eventi, consulta il calendario Manuale di immagine coordinata e disciplinare d’uso del logotipo approvato con con delibera di Giunta regionale 1312 del 21 novembre 2022 Condividi Aggiornato al: 05.04.2024 Article ID: 50068 Preferenze dei cookie Nascosta Siti collegati UFFICI URP PEC MAPPA DEL SITO INTRANET Accessibilità Atti di notifica Note legali Amministrazione Trasparente Segnala illeciti Pubblicità legale Privacy Redazione web Partita IVA 01386030488",
+  "followed": []
+ }
+}
