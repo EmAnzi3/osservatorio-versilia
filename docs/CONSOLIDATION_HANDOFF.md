@@ -1,5 +1,15 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Radar: blocco regionale del 29 novembre, contributi alle edicole (30 novembre 2026)
+
+Il run del 29 novembre (#680) si è fermato su `coverageHold=1` e `regionalCompleteness=fail`: «Contributi per
+distribuzione e commercio al dettaglio di giornali e pubblicazioni periodiche» (Regione Toscana, BURT 25/11, scadenza
+15/12) era un candidato regionale recente «con ruolo comunale esplicito» non risolto dopo 3 giorni. L'Allegato A del
+decreto 25585 del 18/11/2026 ammette solo imprese iscritte al Registro delle Imprese o con Partita IVA (edicole, punti
+vendita, distributori; art. 2.1) e la domanda è del legale rappresentante del richiedente (art. 4.2); i Comuni sono
+citati solo come territori (Toscana diffusa, Comuni privi di edicole, contributo per Comune servito). Risolto con una
+`publicationExclusions` motivata in `data/opportunity-audit-fixes-v1.json` (`auto-e96594a8380cd0eb`,
+`outside_municipal_call`); il controllo di completezza regionale resta attivo.
 ## Chiusura definitiva di storici e confronti: lotto 5 (2/3), PNRR e RUNTS (29 novembre 2026)
 
 - PNRR (decisione di Ema: fotografia del 19/11 con confronto Toscana, Italia non disponibile): `scripts/pnrr_toscana_benchmark.py --source <CSV>` scrive `pnrr-toscana-2026-11-19.json` (101 record normalizzati dei sette Comuni, stesso formato) e `pnrr-toscana-benchmark-2026-11-19.json` (qualityGate). Il CSV regionale risponde anche dal container (98 MB, 45.762 righe). Comuni toscani dalle localizzazioni del CSV (nome più frequente per codice: una riga di Vicopisano porta il codice di Calci); 273/273 con progetti come soggetti attuatori. Toscana 351,84 €/residente (1.287.468.718,50 € / 3.659.222 residenti al 1/1/2026), 80,81% conclusi (2.960/3.663); Versilia 231,41 € e 80,20% (81/101). Il confronto si applica in build (`materialize_closure_benchmarks.py`) e controlla che il metodo pubblicato citi la stessa fotografia.
