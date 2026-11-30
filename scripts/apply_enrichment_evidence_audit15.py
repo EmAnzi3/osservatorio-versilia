@@ -335,6 +335,24 @@ COMMUTING_FILE_REF = ("https://esploradati.istat.it/databrowser/DWL/PERMPOP/MUN/
     "pendolarismo 2021 (Massarosa 71,4% contro 62,9%). Un confronto con la stessa regola dei valori comunali non è "
     "costruibile dalle fonti pubbliche.", COMMUTING_FILE_REF)
 
+# Istat — Indice di fragilità comunale (verifica del 30/11/2026, lotto 6). Il flusso DF_COMP_FRA_IND_MUNICIPAL_02 diffonde le
+# edizioni 2018, 2019, 2021 e 2022, ma il tempo di accesso ai servizi essenziali ha lo stesso valore in tutte (riferimento
+# 2019, campo DATA_REF_PERIOD): non è una serie. Decili dell'IFC e ventili delle componenti sono posizioni nella graduatoria
+# dei Comuni italiani: per costruzione ogni classe raccoglie la stessa quota di Comuni italiani, e un decile «medio» della
+# Toscana o dell'Italia non è una misura.
+IFC_FLOW_REF = "https://esploradati.istat.it/SDMXWS/rest/data/DF_COMP_FRA_IND_MUNICIPAL_02/all?startPeriod=2015"
+(_revise_metric if "serie_storica" in METRIC_EVIDENCE.get("essentialServicesAccessibility", {}) else _add_metric)(
+    "essentialServicesAccessibility", "serie_storica", UNAVAILABLE,
+    "Il flusso Istat dell'IFC diffonde le edizioni 2018, 2019, 2021 e 2022, ma il tempo di accesso ai servizi essenziali è "
+    "lo stesso in tutte per ogni Comune (riferimento 2019 dichiarato in DATA_REF_PERIOD): le ripetizioni non descrivono un "
+    "cambiamento e una serie non esiste alla fonte.", IFC_FLOW_REF)
+for metric_id in ("municipalFragility", "lowProductivityEmployment"):
+    (_revise_metric if "benchmark_toscana_italia" in METRIC_EVIDENCE.get(metric_id, {}) else _add_metric)(
+        metric_id, "benchmark_toscana_italia", NOT_APPLICABLE,
+        "Il valore è una classe della graduatoria dei Comuni italiani (decile dell'IFC o ventile della componente): per "
+        "costruzione ogni classe contiene la stessa quota di Comuni italiani e una classe media della Toscana o dell'Italia "
+        "non è una misura confrontabile.", IFC_FLOW_REF)
+
 def main() -> None:
     ns["main"]()
 

@@ -6,21 +6,7 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [
-    {
-      "name": "lotto6-arpat-classificazioni",
-      "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-classificazioni/balneazione-qualita-aree-2010-2024.pdf"
-    },
-    {
-      "name": "lotto6-arpat-controlli",
-      "url": "https://www.arpat.toscana.it/datiemappe/aree-di-balneazione-controlli-e-superamenti/",
-      "follow": "(?i)\\.(csv|xlsx?|pdf)|classific"
-    },
-    {
-      "name": "lotto6-mit-dataset",
-      "url": "https://dati.mit.gov.it/catalog/dataset/concessioni-demaniali-marittime-a-agosto-2026"
-    }
-  ],
+  "sourceProbe": [],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -28,44 +14,7 @@
   "mimSchools": [],
   "gaiaWater": [],
   "erpArrears": [],
-  "sdmxProbe": [
-    {
-      "name": "lotto6-sdmx-fragilita",
-      "flow": "DF_COMP_FRA_IND_MUNICIPAL_02",
-      "key": "all",
-      "start": "2015"
-    },
-    {
-      "name": "lotto6-sdmx-agri2010-notgen",
-      "flow": "DF_BULK_CAG2010_DICA_NOTGEN",
-      "key": "all"
-    },
-    {
-      "name": "lotto6-sdmx-agri2010-utilterr",
-      "flow": "DF_BULK_CAG2010_DICA_UTILTERR",
-      "key": "all"
-    },
-    {
-      "name": "lotto6-sdmx-agri2010-irrigab",
-      "flow": "DF_BULK_CAG2010_DICA_IRRIGAB",
-      "key": "all"
-    },
-    {
-      "name": "lotto6-sdmx-agri2010-capoaz",
-      "flow": "DF_BULK_CAG2010_DICA_CAPOAZ",
-      "key": "all"
-    },
-    {
-      "name": "lotto6-sdmx-agri2010-attivcon",
-      "flow": "DF_BULK_CAG2010_DICA_ATTIVCON",
-      "key": "all"
-    },
-    {
-      "name": "lotto6-sdmx-agri2010-impenrin",
-      "flow": "DF_BULK_CAG2010_DICA_IMPENRIN",
-      "key": "all"
-    }
-  ],
+  "sdmxProbe": [],
   "bdiBranchesProbe": false,
   "bdiBranches": [],
   "opencivitasNeeds": [],
@@ -91,7 +40,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto6-3",
+  "pass": "lotto6-4",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,

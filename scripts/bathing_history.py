@@ -85,7 +85,12 @@ def exceeds(op: str, value: int | None, limit: int) -> bool:
 
 def samples(raw: bytes) -> list[dict[str, Any]]:
     """Campioni marini unici di un file provinciale (deduplica su area, data e tipo)."""
-    text = raw.decode("cp1252")
+    for encoding in ("utf-8", "cp1252", "latin-1"):
+        try:
+            text = raw.decode(encoding)
+            break
+        except UnicodeDecodeError:
+            continue
     rows = list(csv.reader(io.StringIO(text), delimiter=";"))
     if not rows:
         raise BathingError("file vuoto")
