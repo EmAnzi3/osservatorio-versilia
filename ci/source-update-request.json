@@ -8,106 +8,29 @@
   "mefFiscalProbe": [],
   "sourceProbe": [
     {
-      "name": "lotto6-arpat-stagioni",
-      "url": "https://www.arpat.toscana.it/datiemappe/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti/",
-      "follow": "(?i)\\.(xlsx?|csv|zip|pdf)|stagione"
+      "name": "lotto6-idrogeo-comune-46018",
+      "url": "https://idrogeo.isprambiente.it/api/pir/comuni/46018"
     },
     {
-      "name": "lotto6-arpat-2025",
-      "url": "https://www.arpat.toscana.it/pubblicazione/il-controllo-delle-acque-di-balneazione-stagione-2025/",
-      "follow": "(?i)\\.(xlsx?|csv|zip|pdf)"
+      "name": "lotto6-idrogeo-italia",
+      "url": "https://idrogeo.isprambiente.it/api/pir/italia"
     },
     {
-      "name": "lotto6-ispra-dinamica",
-      "url": "https://indicatoriambientali.isprambiente.it/it/coste/dinamica-litoranea",
-      "follow": "(?i)\\.(xlsx?|csv|zip)"
+      "name": "lotto6-idrogeo-nazione",
+      "url": "https://idrogeo.isprambiente.it/api/pir/nazioni/1"
     },
     {
-      "name": "lotto6-ispra-costa-protetta",
-      "url": "https://indicatoriambientali.isprambiente.it/it/coste/costa-protetta",
-      "follow": "(?i)\\.(xlsx?|csv|zip)"
+      "name": "lotto6-idrogeo-regioni",
+      "url": "https://idrogeo.isprambiente.it/api/pir/regioni"
     },
     {
-      "name": "lotto6-idrogeo-opendata",
+      "name": "lotto6-idrogeo-main-js",
       "url": "https://idrogeo.isprambiente.it/app/page/open-data",
-      "follow": "(?i)\\.(zip|xlsx?|csv)|download"
+      "match": "api/pir/[a-z_/]+"
     },
     {
-      "name": "lotto6-idrogeo-pir-toscana",
-      "url": "https://idrogeo.isprambiente.it/api/pir/regioni/9"
-    },
-    {
-      "name": "lotto6-foreste-uncem",
-      "url": "https://uncem.it/il-rapporto-foreste-in-comune-presentato-a-marcetelli-con-pefc-uncem-legambiente-caire/",
-      "follow": "(?i)\\.(xlsx?|csv|zip)|dati"
-    },
-    {
-      "name": "lotto6-mit-catalogo",
-      "url": "https://dati.mit.gov.it/catalog/dataset?q=concessioni+demaniali+marittime",
-      "follow": "(?i)/catalog/dataset/concessioni"
-    },
-    {
-      "name": "lotto6-pab-rt",
-      "url": "https://www.regione.toscana.it/-/manutenzione-del-reticolo-idrografico-piani-delle-attivit%C3%A0-dei-consorzi-di-bonifica",
-      "follow": "(?i)\\.(pdf|zip|xlsx?)|pab|piano"
-    },
-    {
-      "name": "lotto6-reticolo-rt",
-      "url": "https://www.regione.toscana.it/-/reticolo-idrografico-e-di-gestione",
-      "follow": "(?i)\\.(zip|xlsx?)|reticolo"
-    },
-    {
-      "name": "lotto6-prc-monitoraggio",
-      "url": "https://www.regione.toscana.it/it/-/monitoraggio-del-piano-regionale-cave",
-      "follow": "(?i)\\.(xlsx?|csv|pdf|zip)"
-    },
-    {
-      "name": "lotto6-prc",
-      "url": "https://www.regione.toscana.it/piano-regionale-cave",
-      "follow": "(?i)\\.(xlsx?|csv|zip)|allegat"
-    },
-    {
-      "name": "lotto6-rtcave",
-      "url": "https://cave.regione.toscana.it/api/v1/cave_public"
-    },
-    {
-      "name": "lotto6-sisbon",
-      "url": "https://sisbon.regione.toscana.it/api/v1/sisbon/map_public?format=csv"
-    },
-    {
-      "name": "lotto6-aree-protette",
-      "url": "https://www.regione.toscana.it/sistema-aree-naturali-protette",
-      "follow": "(?i)\\.(zip|xlsx?|csv)|download|geoscopio"
-    },
-    {
-      "name": "lotto6-ucs",
-      "url": "https://www502.regione.toscana.it/geonetwork/srv/api/records/r_toscan:0d4d6640-9a1c-47a4-9a5d-a85cdb36927c",
-      "follow": "(?i)\\.(zip|xlsx?|csv)|download"
-    },
-    {
-      "name": "lotto6-iternet",
-      "url": "https://www502.regione.toscana.it/geoscopio/download/grafo_stradale/",
-      "follow": "(?i)\\.zip"
-    },
-    {
-      "name": "lotto6-geografie-funzionali",
-      "url": "https://www.istat.it/comunicato-stampa/geografie-funzionali-per-lanalisi-territoriale/",
-      "follow": "(?i)\\.(xlsx?|zip|csv)"
-    },
-    {
-      "name": "lotto6-istat-agri-risultati",
-      "url": "https://www.istat.it/statistiche-per-temi/censimenti/agricoltura/7-censimento-generale/risultati/",
-      "follow": "(?i)\\.(xlsx?|zip|csv)|2010|confront"
-    },
-    {
-      "name": "lotto6-istat-fragilita",
-      "url": "https://www.istat.it/comunicato-stampa/la-fragilita-dei-comuni-italiani-anno-2022/",
-      "follow": "(?i)\\.(xlsx?|zip|csv)"
-    },
-    {
-      "name": "lotto6-lamma-dati",
-      "url": "https://dati.lamma.toscana.it/",
-      "follow": "(?i)clima|temperatur|precipit|\\.(zip|csv|nc)"
+      "name": "lotto6-mit-dataset",
+      "url": "https://dati.mit.gov.it/catalog/dataset/concessioni-demaniali-marittime-a-agosto-2026"
     }
   ],
   "ispraSoil": [],
@@ -121,12 +44,38 @@
     {
       "name": "lotto6-sdmx-fragilita",
       "flow": "IT1,DF_COMP_FRA_IND_MUNICIPAL_02,1.0",
-      "key": "A.046005+046033.",
+      "key": "all",
       "start": "2015"
     },
     {
-      "name": "lotto6-sdmx-agricoltura",
-      "find": "(?i)agricol|aziend|SAU|coltiv"
+      "name": "lotto6-sdmx-agri2010-notgen",
+      "flow": "IT1,DF_BULK_CAG2010_DICA_NOTGEN,1.0",
+      "key": "all"
+    },
+    {
+      "name": "lotto6-sdmx-agri2010-utilterr",
+      "flow": "IT1,DF_BULK_CAG2010_DICA_UTILTERR,1.0",
+      "key": "all"
+    },
+    {
+      "name": "lotto6-sdmx-agri2010-irrigab",
+      "flow": "IT1,DF_BULK_CAG2010_DICA_IRRIGAB,1.0",
+      "key": "all"
+    },
+    {
+      "name": "lotto6-sdmx-agri2010-capoaz",
+      "flow": "IT1,DF_BULK_CAG2010_DICA_CAPOAZ,1.0",
+      "key": "all"
+    },
+    {
+      "name": "lotto6-sdmx-agri2010-attivcon",
+      "flow": "IT1,DF_BULK_CAG2010_DICA_ATTIVCON,1.0",
+      "key": "all"
+    },
+    {
+      "name": "lotto6-sdmx-agri2010-impenrin",
+      "flow": "IT1,DF_BULK_CAG2010_DICA_IMPENRIN,1.0",
+      "key": "all"
     }
   ],
   "bdiBranchesProbe": false,
@@ -154,7 +103,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto6-sonde-1",
+  "pass": "lotto6-sonde-2",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
