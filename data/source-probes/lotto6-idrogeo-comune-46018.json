@@ -1,0 +1,17 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-30T21:56:39Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://idrogeo.isprambiente.it/api/pir/comuni/46018",
+  "contentType": "application/json; charset=utf-8",
+  "bytes": 2389,
+  "sha256": "81d7b56ad5b682594c6e24bb065c82ed161d97b7c15d86b057f4704df56db5a1",
+  "forms": [],
+  "scripts": [],
+  "inlineScript": "",
+  "links": [],
+  "text": "{\"uid\":46018,\"osmid\":42665,\"breadcrumb\":[{\"id\":3,\"name\":\"Centro\",\"t\":\"m\"},{\"id\":9,\"name\":\"Toscana\",\"t\":\"r\"},{\"id\":46,\"name\":\"LU\",\"t\":\"p\"}],\"nome\":\"Massarosa\",\"extent\":[[10.254995345,43.814300202],[10.396735293,43.924448122]],\"ar_kmq\":68.246,\"ar_id_p3\":35.512,\"ar_id_p2\":41.367,\"ar_id_p1\":42.021,\"aridp3_p\":52.035,\"aridp2_p\":60.615,\"aridp1_p\":61.573,\"pop_res011\":22330,\"pop_res021\":21823,\"pop_gio\":2566,\"pop_gio_p\":11.758,\"pop_adu\":13989,\"pop_adu_p\":64.102,\"pop_anz\":5268,\"pop_anz_p\":24.14,\"pop_idr_p3\":4663,\"pop_idr_p2\":16042,\"pop_idr_p1\":16648,\"popidp3_p\":20.882,\"popidp2_p\":71.841,\"popidp1_p\":74.554,\"fam_tot\":9030,\"fam_tot011\":8617,\"fam_idr_p3\":1752,\"fam_idr_p2\":6128,\"fam_idr_p1\":6365,\"famidp3_p\":20.332,\"famidp2_p\":71.115,\"famidp1_p\":73.866,\"ed_tot\":15075,\"ed_tot011\":7382,\"ed_idr_p3\":1580,\"ed_idr_p2\":4901,\"ed_idr_p1\":5147,\"edidp3_p\":21.403,\"edidp2_p\":66.391,\"edidp1_p\":69.724,\"im_tot\":1704,\"im_tot011\":1804,\"im_idr_p3\":500,\"im_idr_p2\":1331,\"im_idr_p1\":1432,\"imidp3_p\":27.716,\"imidp2_p\":73.78,\"imidp1_p\":79.379,\"n_vir\":40,\"n_vir019\":38,\"bbcc_id_p3\":9,\"bbcc_id_p2\":20,\"bbcc_id_p1\":20,\"bbccidp3_p\":23.684,\"bbccidp2_p\":52.632,\"bbccidp1_p\":52.632,\"ar_fr_p4\":2.382,\"ar_fr_p3\":13.358,\"ar_fr_p2\":10.595,\"ar_fr_p1\":1.612,\"ar_fr_aa\":0,\"ar_fr_p3p4\":15.74,\"ar_frp4_p\":3.49,\"ar_frp3_p\":19.573,\"ar_frp2_p\":15.525,\"ar_frp1_p\":2.362,\"ar_fraa_p\":0,\"ar_frp3p4p\":23.064,\"pop_fr_p4\":152,\"pop_fr_p3\":3382,\"pop_fr_p2\":2267,\"pop_fr_p1\":665,\"pop_fr_aa\":0,\"popfr_p3p4\":3534,\"popfrp4_p\":0.697,\"popfrp3_p\":15.497,\"popfrp2_p\":10.388,\"popfrp1_p\":3.047,\"popfraa_p\":0,\"popfrp3p4p\":16.194,\"fam_fr_p4\":64,\"fam_fr_p3\":1440,\"fam_fr_p2\":967,\"fam_fr_p1\":283,\"fam_fr_aa\":0,\"famfr_p3p4\":1504,\"famfrp4_p\":0.709,\"famfrp3_p\":15.947,\"famfrp2_p\":10.709,\"famfrp1_p\":3.134,\"famfraa_p\":0,\"famfrp3p4p\":16.656,\"ed_fr_p4\":192,\"ed_fr_p3\":2917,\"ed_fr_p2\":1806,\"ed_fr_p1\":624,\"ed_fr_aa\":0,\"ed_fr_p3p4\":3109,\"edfrp4_p\":1.274,\"edfrp3_p\":19.35,\"edfrp2_p\":11.98,\"edfrp1_p\":4.139,\"edfraa_p\":0,\"edfrp3p4p\":20.624,\"im_fr_p4\":31,\"im_fr_p3\":179,\"im_fr_p2\":195,\"im_fr_p1\":40,\"im_fr_aa\":0,\"imfr_p3p4\":210,\"imfrp4_p\":1.819,\"imfrp3_p\":10.505,\"imfrp2_p\":11.444,\"imfrp1_p\":2.347,\"imfraa_p\":0,\"imfrp3p4p\":12.324,\"bbcc_fr_p4\":0,\"bbcc_fr_p3\":8,\"bbcc_fr_p2\":14,\"bbcc_fr_p1\":4,\"bbcc_fr_aa\":0,\"bbccfrp3p4\":8,\"bbccfrp4_p\":0,\"bbccfrp3_p\":20,\"bbccfrp2_p\":35,\"bbccfrp1_p\":10,\"bbccfraa_p\":0,\"bbccfrp34p\":20,\"cod_rip\":3,\"cod_reg\":9,\"cod_prov\":46,\"pro_com\":46018}"
+ }
+}
