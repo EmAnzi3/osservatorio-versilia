@@ -8,25 +8,13 @@
   "mefFiscalProbe": [],
   "sourceProbe": [
     {
-      "name": "lotto6-idrogeo-comune-46018",
-      "url": "https://idrogeo.isprambiente.it/api/pir/comuni/46018"
+      "name": "lotto6-arpat-classificazioni",
+      "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-classificazioni/balneazione-qualita-aree-2010-2024.pdf"
     },
     {
-      "name": "lotto6-idrogeo-italia",
-      "url": "https://idrogeo.isprambiente.it/api/pir/italia"
-    },
-    {
-      "name": "lotto6-idrogeo-nazione",
-      "url": "https://idrogeo.isprambiente.it/api/pir/nazioni/1"
-    },
-    {
-      "name": "lotto6-idrogeo-regioni",
-      "url": "https://idrogeo.isprambiente.it/api/pir/regioni"
-    },
-    {
-      "name": "lotto6-idrogeo-main-js",
-      "url": "https://idrogeo.isprambiente.it/app/page/open-data",
-      "match": "api/pir/[a-z_/]+"
+      "name": "lotto6-arpat-controlli",
+      "url": "https://www.arpat.toscana.it/datiemappe/aree-di-balneazione-controlli-e-superamenti/",
+      "follow": "(?i)\\.(csv|xlsx?|pdf)|classific"
     },
     {
       "name": "lotto6-mit-dataset",
@@ -43,38 +31,38 @@
   "sdmxProbe": [
     {
       "name": "lotto6-sdmx-fragilita",
-      "flow": "IT1,DF_COMP_FRA_IND_MUNICIPAL_02,1.0",
+      "flow": "DF_COMP_FRA_IND_MUNICIPAL_02",
       "key": "all",
       "start": "2015"
     },
     {
       "name": "lotto6-sdmx-agri2010-notgen",
-      "flow": "IT1,DF_BULK_CAG2010_DICA_NOTGEN,1.0",
+      "flow": "DF_BULK_CAG2010_DICA_NOTGEN",
       "key": "all"
     },
     {
       "name": "lotto6-sdmx-agri2010-utilterr",
-      "flow": "IT1,DF_BULK_CAG2010_DICA_UTILTERR,1.0",
+      "flow": "DF_BULK_CAG2010_DICA_UTILTERR",
       "key": "all"
     },
     {
       "name": "lotto6-sdmx-agri2010-irrigab",
-      "flow": "IT1,DF_BULK_CAG2010_DICA_IRRIGAB,1.0",
+      "flow": "DF_BULK_CAG2010_DICA_IRRIGAB",
       "key": "all"
     },
     {
       "name": "lotto6-sdmx-agri2010-capoaz",
-      "flow": "IT1,DF_BULK_CAG2010_DICA_CAPOAZ,1.0",
+      "flow": "DF_BULK_CAG2010_DICA_CAPOAZ",
       "key": "all"
     },
     {
       "name": "lotto6-sdmx-agri2010-attivcon",
-      "flow": "IT1,DF_BULK_CAG2010_DICA_ATTIVCON,1.0",
+      "flow": "DF_BULK_CAG2010_DICA_ATTIVCON",
       "key": "all"
     },
     {
       "name": "lotto6-sdmx-agri2010-impenrin",
-      "flow": "IT1,DF_BULK_CAG2010_DICA_IMPENRIN,1.0",
+      "flow": "DF_BULK_CAG2010_DICA_IMPENRIN",
       "key": "all"
     }
   ],
@@ -103,9 +91,10 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto6-sonde-2",
+  "pass": "lotto6-3",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
-  "istatSocialSpendingHistory": false
+  "istatSocialSpendingHistory": false,
+  "lotto6Environment": true
 }

@@ -1472,6 +1472,44 @@ def update_social_spending_history(dry_run: bool, fetch=None) -> Changes:
     return changes
 
 
+def update_lotto6_environment(dry_run: bool, fetch=None) -> Changes:
+    """Lotto 6, ambiente: campioni di balneazione ARPAT (serie e Toscana), boscosità (Toscana/Italia), dinamica del litorale e
+    IdroGEO (Toscana/Italia). Ogni lettore controlla i valori pubblicati prima di scrivere lo snapshot."""
+    import bathing_history as bh
+    import forest_benchmark as fb
+    import idrogeo_benchmark as ib
+    import shoreline_benchmark as sb
+
+    fetch = fetch or probes.http_fetch
+    metrics = load(SITE)["metrics"]
+    evidence = {"script": "scripts/update_source_data.py lotto6-environment", "where": _where()}
+    changes = Changes()
+    out = []
+    try:
+        m = metrics[bh.METRIC]
+        series, bench = bh.split(bh.build_snapshot(fetch, bh.published_counts(m), int(m["meta"]["year"])))
+        out += [(bh.SNAPSHOT, series), (bh.BENCHMARK.format(year=bench["year"]), bench)]
+        changes.note(f"balneazione {series['years'][0]}–{series['years'][-1]}, Toscana {bench['year']}", None, round(bench["tuscany"]["all"], 2))
+        m = metrics[fb.METRIC]
+        snap = fb.build_snapshot(fetch, fb.published(m), str(m["meta"]["year"]))
+        out.append((fb.BENCHMARK, snap))
+        changes.note("boscosità Toscana/Italia", None, [round(snap["tuscany"]["value"], 2), round(snap["italy"]["value"], 2)])
+        snap = sb.build_snapshot(fetch)
+        out.append((sb.BENCHMARK, snap))
+        changes.note("litorale in erosione Toscana/Italia", None, [round(snap["tuscany"]["shares"][0], 2), round(snap["italy"]["shares"][0], 2)])
+        snap = ib.build_snapshot(fetch, metrics)
+        out.append((ib.BENCHMARK, snap))
+        changes.note("IdroGEO Toscana", None, [round(snap["indicators"][k]["tuscany"]["parts"][metrics[k]["meta"]["defaultScenario"]]["residentsPct"], 2) for k in ib.METRICS])
+    except (bh.BathingError, fb.ForestError, sb.ShorelineError, ib.IdrogeoError, KeyError, ValueError, StopIteration,
+            zipfile.BadZipFile, probes.ProbeError) as error:
+        raise UpdateError(f"Lotto 6 ambiente: {error}") from error
+    if not dry_run:
+        for rel, snap in out:
+            snap["acquisitionEvidence"] = evidence
+            save(ROOT / rel, snap)
+    return changes
+
+
 def update_school_sites_history(dry_run: bool, fetch=None) -> Changes:
     """Sedi scolastiche statali dall'a.s. 2015/16 all'anno pubblicato e confronto Toscana/Italia (richiede la serie POSAS)."""
     import school_sites_history as sh
@@ -2349,6 +2387,7 @@ def main() -> int:
     sub.add_parser("toscana-rsa-history", help="serie delle RSA accreditate (elenchi della Regione Toscana)").add_argument("--dry-run", action="store_true")
     sub.add_parser("istat-posas-history", help="serie delle fasce d'età e residenti Toscana/Italia (Istat POSAS 2019–2026)").add_argument("--dry-run", action="store_true")
     sub.add_parser("istat-social-spending-history", help="spesa sociale per area di utenza: serie e confronto Toscana/Italia (Istat 10a)").add_argument("--dry-run", action="store_true")
+    sub.add_parser("lotto6-environment", help="lotto 6 ambiente: balneazione, boscosità, litorale, IdroGEO (serie e confronti)").add_argument("--dry-run", action="store_true")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
     sub.add_parser("salute-hospitals", help="stabilimenti ospedalieri e posti letto 2010–2023 con confronto (Ministero della Salute)").add_argument("--dry-run", action="store_true")
     ih_p.add_argument("--dry-run", action="store_true")
@@ -2420,6 +2459,8 @@ def main() -> int:
             update_posas_history(args.dry_run).report("Serie POSAS:")
         elif args.updater == "istat-social-spending-history":
             update_social_spending_history(args.dry_run).report("Spesa sociale per area:")
+        elif args.updater == "lotto6-environment":
+            update_lotto6_environment(args.dry_run).report("Lotto 6 ambiente:")
         elif args.updater == "mim-school-sites-history":
             update_school_sites_history(args.dry_run).report("Sedi scolastiche:")
         elif args.updater == "salute-hospitals":

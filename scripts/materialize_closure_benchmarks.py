@@ -15,7 +15,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "site-data.json"
 MODULES = ("income_distribution_benchmark", "rgs_staff_history", "fuel_benchmark", "school_sites_history", "hospital_history",
-           "pnrr_toscana_benchmark", "turnout_benchmark", "social_spending_history")
+           "pnrr_toscana_benchmark", "turnout_benchmark", "social_spending_history",
+           "bathing_history", "forest_benchmark", "shoreline_benchmark", "idrogeo_benchmark")
 
 
 def main() -> None:

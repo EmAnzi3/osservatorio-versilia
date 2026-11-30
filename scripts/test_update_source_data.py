@@ -2161,6 +2161,79 @@ def source_probe_cases(tmp: Path) -> None:
         probe.fetch = orig_fetch
 
 
+def lotto6_environment_cases() -> None:
+    """Lotto 6 ambiente: lettori ARPAT, Foreste in Comune, ISPRA litorale e IdroGEO su file sintetici e ancore ufficiali."""
+    import io as _io
+    import json as _json
+    import bathing_history as bh
+    import forest_benchmark as fb
+    import idrogeo_benchmark as ib
+    import shoreline_benchmark as sb
+    from openpyxl import Workbook
+
+    # ARPAT: link con spazio finale, punto delle migliaia, solo MARE, deduplica, limiti 200/500.
+    page = ('<a href="/app/uploads/x/dati-balneazione-2024-lu.csv%20">CSV</a>'
+            '<a href="https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-lu.csv">CSV</a>')
+    assert bh.links(page) == {2024: {"lu": "https://www.arpat.toscana.it/app/uploads/x/dati-balneazione-2024-lu.csv"},
+                              2025: {"lu": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-lu.csv"}}
+    assert bh.count("1.354") == 1354 and bh.count("10") == 10 and bh.count("") is None
+    head = ("Anno;Prov.;Comune;Mare-Lago;Tipo area;Codice area;Denominazione area;Data;Rout. Suppl.;Operatore enteroc.;"
+            "Enteroc. intest. (MPN/100ml);Operatore E. coli;Escherichia coli (MPN/100ml)")
+    rows = ["2.025;LU;VIAREGGIO;MARE;A;IT1;X;01/06/2025;Routinario;=;300;<;10",
+            "2.025;LU;VIAREGGIO;MARE;A;IT1;X;01/06/2025;Routinario;=;300;<;10",
+            "2.025;LU;VIAREGGIO;MARE;A;IT1;X;02/06/2025;Supplettivo;<;10;=;1.354",
+            "2.025;LU;VIAREGGIO;MARE;A;IT1;X;03/06/2025;Routinario;=;200;=;500",
+            "2.025;LU;CAMAIORE;LAGO;A;IT2;Y;01/06/2025;Routinario;=;900;=;900"]
+    items = bh.samples(("\n".join([head] + rows) + "\n").encode("cp1252"))
+    assert bh.tally(items) == {"all": [2, 3], "routine": [1, 2], "supplementary": [1, 1]}, bh.tally(items)
+    bad = rows[:1] + ["2.025;LU;VIAREGGIO;MARE;A;IT1;X;01/06/2025;Routinario;<;10;<;10"]
+    try:
+        bh.samples(("\n".join([head] + bad) + "\n").encode("cp1252"))
+        raise AssertionError("campione duplicato con esiti diversi accettato")
+    except bh.BathingError:
+        pass
+
+    # Foreste in Comune: somme degli ettari, Comune ripetuto rifiutato.
+    def forest_wb(extra=()):
+        wb = Workbook(); ws = wb.active; ws.title = "NAZIONALE"
+        ws.append(["PRO_COM", "(PRO_COM)", "COMUNE", "PROVINCIA", "REGIONE", "AREA_COM.(HA)", "SUP.FOR.COM.(HA)", "IND.BOS.(%)"])
+        ws.append([46005, 46005, "Camaiore", "Lucca", "Toscana", 100.0, 50.0, 50.0])
+        ws.append([1001, 1001, "Agliè", "Torino", "Piemonte", 300.0, 30.0, 10.0])
+        for r in extra:
+            ws.append(r)
+        b = _io.BytesIO(); wb.save(b); return b.getvalue()
+    rows_f = fb.parse(forest_wb())
+    assert [r["code"] for r in rows_f] == ["046005", "001001"] and rows_f[0]["forest"] == 50.0
+    try:
+        fb.parse(forest_wb([[46005, 46005, "Camaiore", "Lucca", "Toscana", 100.0, 50.0, 50.0]]))
+        raise AssertionError("Comune ripetuto accettato")
+    except fb.ForestError:
+        pass
+
+    # ISPRA Tabella 2: universo = costa mobile = stabile + erosione + avanzamento.
+    def shore_wb(stable):
+        wb = Workbook(); ws = wb.active; ws.title = "Tabella 2"
+        ws.append(list(sb.HEADER) + [None])
+        ws.append([None] * 19)
+        ws.append(["Toscana", 653.0, 7.8, 605.5, 92.7, 289.7, 47.8, 375.3, 62.0, 230.0, 38.0, stable, 45.0, 126.0, 55.0, 60.0, 47.6, 66.0, 52.4])
+        ws.append(["Italia", 8341.0, 100, 7534.0, None, 4909.0, None, 4115.0, None, 3419.0, None, 1469.0, None, 1950.0, None, 950.0, None, 1000.0, None])
+        b = _io.BytesIO(); wb.save(b); return b.getvalue()
+    parsed = sb.parse(shore_wb(104.0))
+    assert abs(parsed["toscana"]["shares"][0] - 60 / 230 * 100) < 1e-9 and abs(sum(parsed["italia"]["shares"]) - 100) < 1e-9
+    try:
+        sb.parse(shore_wb(90.0))
+        raise AssertionError("classi che non sommano alla costa mobile accettate")
+    except sb.ShorelineError:
+        pass
+
+    # IdroGEO: quote dai campi dell'API; ancore del Rapporto ISPRA sul dissesto idrogeologico (Italia: 6,8 milioni di
+    # residenti in pericolosità idraulica media P2 = 11,5%; 1,3 milioni in frana P3+P4 = 2,2%).
+    italy = _json.loads(_json.loads((ROOT / "data/source-probes/lotto6-idrogeo-italia.json").read_text())["result"]["text"])
+    assert round(ib.shares(italy, "floodExposure")["parts"]["P2"]["residentsPct"], 1) == 11.5
+    assert round(ib.shares(italy, "landslideExposure")["parts"]["P3+P4"]["residentsPct"], 1) == 2.2
+    assert round(italy["pop_idr_p2"] / 1e6, 1) == 6.8 and round(italy["popfr_p3p4"] / 1e6, 1) == 1.3
+
+
 def sdmx_probe_cases() -> None:
     """Sonda SDMX: dimensioni in ordine con i nomi dei codici, righe dei Comuni della Versilia separate."""
     import probe_sdmx as probe
@@ -2442,6 +2515,7 @@ def main() -> None:
     infancy_history_cases()
     lotto5_history_cases()
     social_spending_history_cases()
+    lotto6_environment_cases()
     pharmacy_history_cases()
     imu_benchmark_cases()
     with tempfile.TemporaryDirectory() as tmp:
