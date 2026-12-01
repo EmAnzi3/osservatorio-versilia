@@ -1,0 +1,299 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-01T17:24:43Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)xls|zip|csv|comun|tavol|pdf",
+ "result": {
+  "url": "https://www.regione.toscana.it/-/censimento-agricoltura-2010-i-dati-definitivi",
+  "contentType": "text/html;charset=UTF-8",
+  "bytes": 185399,
+  "sha256": "afaf8f9c024e20999e6047ed2fb03a4fb10476de45602dca3220c9fd5bf73e59",
+  "forms": [
+   {
+    "action": "https://www.regione.toscana.it/search",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "q",
+      "type": "text",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "scope",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.regione.toscana.it/search",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "q",
+      "type": "text",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "scope",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.regione.toscana.it/-/censimento-agricoltura-2010-i-dati-definitivi",
+    "method": "post",
+    "fields": []
+   }
+  ],
+  "scripts": [
+   "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1796123603812&/o/frontend-js-jquery-web/jquery/jquery.min.js&/o/frontend-js-jquery-web/jquery/init.js&/o/frontend-js-jquery-web/jquery/ajax.js&/o/frontend-js-jquery-web/jquery/bootstrap.bundle.min.js&/o/frontend-js-jquery-web/jquery/collapsible_search.js&/o/frontend-js-jquery-web/jquery/fm.js&/o/frontend-js-jquery-web/jquery/form.js&/o/frontend-js-jquery-web/jquery/popper.min.js&/o/frontend-js-jquery-web/jquery/side_navigation.js",
+   "https://www.regione.toscana.it/o/frontend-js-loader-modules-extender/loader.js?&mac=9WaMmhziBCkScHZwrrVcOR7VZF4=&browserId=other&languageId=it_IT&minifierType=js",
+   "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1794645412673&/o/frontend-js-aui-web/aui/aui/aui-min.js&/o/frontend-js-aui-web/liferay/modules.js&/o/frontend-js-aui-web/liferay/aui_sandbox.js&/o/frontend-js-aui-web/aui/attribute-base/attribute-base-min.js&/o/frontend-js-aui-web/aui/attribute-complex/attribute-complex-min.js&/o/frontend-js-aui-web/aui/attribute-core/attribute-core-min.js&/o/frontend-js-aui-web/aui/attribute-observable/attribute-observable-min.js&/o/frontend-js-aui-web/aui/attribute-extras/attribute-extras-min.js&/o/frontend-js-aui-web/aui/event-custom-base/event-custom-base-min.js&/o/frontend-js-aui-web/aui/event-custom-complex/event-custom-complex-min.js&/o/frontend-js-aui-web/aui/oop/oop-min.js&/o/frontend-js-aui-web/aui/aui-base-lang/aui-base-lang-min.js&/o/frontend-js-aui-web/liferay/dependency.js&/o/frontend-js-aui-web/liferay/util.js&/o/frontend-js-web/liferay/dom_task_runner.js&/o/frontend-js-web/liferay/events.js&/o/frontend-js-web/liferay/lazy_load.js&/o/frontend-js-web/liferay/liferay.js&/o/frontend-js-web/liferay/global.bundle.js&/o/frontend-js-web/liferay/portlet.js&/o/frontend-js-web/liferay/workflow.js&/o/oauth2-provider-web/js/liferay.js",
+   "https://www.regione.toscana.it/combo?browserId=other&amp;minifierType=js&amp;themeId=regionetoscana_WAR_regionetoscanatheme&amp;languageId=it_IT&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fcookieconsent.js&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fjs.cookie.js&amp;t=1794645442000",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/slick.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/splide.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/tobii.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/componentsJs.min.js?t=202505261231",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/magnific-popup/jquery.magnific-popup.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;t=1794645442000"
+  ],
+  "inlineScript": "{\"imports\":{\"react-dom\":\"/o/frontend-js-react-web/__liferay__/exports/react-dom.js\",\"@clayui/breadcrumb\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$breadcrumb.js\",\"@clayui/charts\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$charts.js\",\"@clayui/empty-state\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$empty-state.js\",\"react\":\"/o/frontend-js-react-web/__liferay__/exports/react.js\",\"@clayui/navigation-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$navigation-bar.js\",\"@clayui/icon\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$icon.js\",\"@clayui/table\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$table.js\",\"@clayui/slider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$slider.js\",\"@clayui/multi-select\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-select.js\",\"@clayui/nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$nav.js\",\"@clayui/provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$provider.js\",\"@clayui/panel\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$panel.js\",\"@clayui/list\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$list.js\",\"@clayui/date-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$date-picker.js\",\"@clayui/label\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$label.js\",\"@liferay/frontend-js-api/data-set\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api$data-set.js\",\"@clayui/core\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$core.js\",\"@clayui/pagination-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination-bar.js\",\"@clayui/layout\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$layout.js\",\"@clayui/multi-step-nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-step-nav.js\",\"rt-mostra-volti-e-figure-advanced-element\":\"/o/rt-mostra-volti-e-figure-advanced-element/assets/index.js\",\"@liferay/frontend-js-api\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api.js\",\"@clayui/toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$toolbar.js\",\"@clayui/badge\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$badge.js\",\"@clayui/link\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$link.js\",\"@clayui/card\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$card.js\",\"@clayui/tooltip\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tooltip.js\",\"@clayui/button\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$button.js\",\"@clayui/tabs\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tabs.js\",\"rt-festival-delle-regioni-advanced-element\":\"/o/rt-festival-delle-regioni-advanced-element/assets/index.js\",\"@clayui/sticker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$sticker.js\",\"@clayui/form\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$form.js\",\"@clayui/popover\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$popover.js\",\"@clayui/shared\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$shared.js\",\"@clayui/localized-input\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$localized-input.js\",\"@clayui/modal\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$modal.js\",\"@clayui/color-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$color-picker.js\",\"@clayui/pagination\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination.js\",\"@clayui/autocomplete\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$autocomplete.js\",\"@clayui/management-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$management-toolbar.js\",\"@clayui/time-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$time-picker.js\",\"@clayui/upper-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$upper-toolbar.js\",\"@clayui/loading-indicator\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$loading-indicator.js\",\"@clayui/drop-down\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$drop-down.js\",\"@clayui/data-provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$data-provider.js\",\"@clayui/css\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$css.js\",\"@clayui/alert\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$alert.js\",\"@clayui/progress-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$progress-bar.js\"},\"scopes\":{}}\nvar Liferay = window.Liferay || {};Liferay.Icons = Liferay.Icons || {};Liferay.Icons.controlPanelSpritemap = 'https://www.regione.toscana.it/o/admin-theme/images/clay/icons.svg'; Liferay.Icons.spritemap = 'https://www.regione.toscana.it/o/regione-toscana-theme/images/clay/icons.svg';\n\nwindow.Liferay = window.Liferay || {}; window.Liferay.CSP = {nonce: ''};\n\n\t// <![CDATA[\n\t\tvar Liferay = Liferay || {};\n\n\t\tLiferay.Browser = {\n\t\t\tacceptsGzip: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\n\t\t\t\n\n\t\t\tgetMajorVersion: function() {\n\t\t\t\treturn 1.0;\n\t\t\t},\n\n\t\t\tgetRevision: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\t\t\tgetVersion: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\n\t\t\t\n\n\t\t\tisAir: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisChrome: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisEdge: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisFirefox: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisGecko: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIe: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIphone: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisLinux: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMac: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMobile: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMozilla: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisOpera: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisRtf: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSafari: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSun: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWebKit: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWindows: function() {\n\t\t\t\treturn false;\n\t\t\t}\n\t\t};\n\n\t\tLiferay.Data = Liferay.Data || {};\n\n\t\tLiferay.Data.ICONS_INLINE_SVG = true;\n\n\t\tLiferay.Data.NAV_SELECTOR = '#navigation';\n\n\t\tLiferay.Data.NAV_SELECTOR_MOBILE = '#navigationCollapse';\n\n\t\tLiferay.Data.isCustomizationView = functio",
+  "links": [
+   {
+    "url": "https://www.regione.toscana.it/statistiche/indicatori-comunali-per-le-politiche-locali",
+    "text": "Indicatori comunali per le politiche locali"
+   },
+   {
+    "url": "https://www.regione.toscana.it/-/avviso-utenti-chrome-per-scaricare-file-xls-e-csv",
+    "text": "Avviso agli utenti con browser Chrome"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/479267/Censimento agricoltura 2010 tavole dati/0234a63a-2749-4537-8cef-e3e88f4d11ef",
+    "text": "tavole dei dati in file excel"
+   }
+  ],
+  "text": "Censimento agricoltura 2010: i dati definitivi - Regione Toscana Uffici URP PEC Mappa del sito Amministrazione trasparente Intranet Vai al profilo Facebook di Regione Toscana Vai al profilo Instagram di Regione Toscana Vai al profilo Youtube di Regione Toscana Cerca nel sito - apri la modale Cerca nel sito Chiudi Cerca servizi, informazioni, aiuti... Cerca nel sito Menu Esplora i temi Ambiente Agricoltura e alimentazione Attività internazionali Beni, servizi e lavori pubblici Cultura Diritti Economia Educazione e scuola Emergenza e sicurezza Europa Formazione Giovani Infrastrutture e mobilità Lavoro Salute Sociale Sport Territorio e paesaggio Turismo Università e ricerca La Regione Presidente Giunta Consiglio Archivi della Giunta Finanza e tributi Istituzioni Leggi, atti e normative Programmazione Toscana diffusa Politiche per la montagna Statuto, stemma e patrocini Avvisi pubblici BURT Banche dati Statistiche Approfondimenti Ufficio Relazioni con il Pubblico Bandi e opportunità Accesso veloce Concorsi e avvisi sul personale BURT Conti pubblici territoriali Servizio Sanitario Valutazione ambientale strategica Valutazione impatto ambientale Garante governo territorio Informazione territoriale Semplificazione Pubblicazioni Tributi regionali Modulistica Atti di notifica Banche dati Servizi online Profilo committente Osservatorio Contratti Pubblici Cerca servizi, informazioni, aiuti... Cerca nel sito Statistiche Approfondimento | Regione Indice delle pagine Indice delle pagine Cos'è Calendario delle pubblicazioni Sistema statistico Informazioni statistiche Statistiche flash Dati statistici Dati statistici Agricoltura Ambiente territorio e trasporti Amministrazione pubblica e finanza locale Famiglia e società Imprese Lavoro istruzione e cultura Popolazione Sanità e salute Società dell'informazione Turismo Indicatori comunali per le politiche locali Banca dati Imprese WebGIS Imprese in Toscana Banca dati Demografia in Toscana Banca dati Occupazione imprese Banca dati Turismo Open data Avviso agli utenti con browser Chrome Istruzioni temporanee per il download di documenti con Chrome Censimento agricoltura 2010: i dati definitivi Censimento agricoltura 2010: i dati definitivi In dieci anni in Toscana, come in tutto il Centro Italia, le aziende agricole sono sensibilmente diminuite. Il numero di unità dedite al comparto agricolo è diminuito del 40% rispetto al Censimento precedente (2000). Sul territorio nazionale la diminuzione di aziende è del 32%. Nel 2010 le aziende in Toscana sono 72.686, occupano una superficie agricola totale di quasi 1.300.000 ettari ed una superficie effettivamente utilizzata (la Sau) di circa 750.000 ettari. Costituiscono il 4,5% delle aziende rilevate a livello nazionale ed il 29% di quelle localizzate nel Centro Italia. Sul totale delle aziende, meno del 10% svolge attività connesse all'agricoltura Questi i principali risultati emersi dal Censimento generale dell'Agricoltura 2010 , i cui dati definitivi sono pubblicati e analizzati nel volume \" La Toscana al 6° Censimento generale dell'Agricoltura Risultati definitivi \" (scarica le tavole dei dati in file excel ) . L'analisi fornisce un quadro di sintesi sullo stato attuale del comparto agricolo, nel confronto con il contesto italiano e con la situazione rilevata al Censimento precedente (2000). Le aziende toscane nel panorama Italia, la distribuzione di aziende e superfici, sul territorio regionale, l'utilizzazione dei terreni agricoli e la superficie boschiva, le aziende con allevamenti, le principali caratteristiche aziendali, l'irrigazione, la produzione biologica, la produzione di energia da fonti rinnovabili, l'informatizzazione delle aziende agricole, la manodopera aziendale e il ricambio generazionale, sono i temi trattati dall'analisi. Confronto dati 2010-dati 2000. Per rendere possibile il confronto dei dati 2010 con quelli del Censimento del 2000, questi ultimi sono ricalcolati sulla base dei criteri di rilevazione vigenti (Regolamento (CE) n. 1166/2008). Mentre l'applicazione delle soglie fisiche dimensionali non ha posto problemi di ricostruzione dei dati storici, per il settore zootecnico l'operazione è stata più complessa, poiché nel 2010 il Censimento ha rilevato solo i capi per la vendita o i cui prodotti fossero destinati alla vendita, mentre nel 2000 erano state rilevate anche le aziende che gestivano allevamenti per autoconsumo. Le aziende soggette a correzione al fine di eliminare i capi destinati all'autoconsumo sono state successivamente sottoposte alle regole di individuazione del campo di osservazione, pertanto, sulla base delle loro caratteristiche di utilizzazione del terreno, le stesse sono state tenute o meno nel campo di osservazione. Per questo motivo i dati riferiti al 2000 riportati nell'analisi differiscono con quelli già utilizzati nelle pubblicazioni precedenti. L'attività pre- censuaria e l'unità di rilevazione . A partire da una lista di aziende definita come integrazione di più fonti amministrative, nel corso del 2009 l'Istat ha realizzato un' indagine campionaria che aveva come obiettivo il controllo della copertura e della qualità del prototipo di registro statistico delle aziende agricole. La rilevazione è stata effettuata su un insieme di comuni selezionati, attraverso una procedura predisposta dall'Istat, in funzione delle specializzazioni agricole provinciali e della numerosità aziendale risultante al Censimento del 2000. La scelta finale dei comuni è stata fatta in collaborazione con le Regioni; in Toscana , la rilevazione precensuaria ha interessato alcuni comuni delle province di Livorno, Siena e Grosseto. I risultati della rilevazione sono stati confrontati (fase di \"riconciliazione\") con la Base Integrata di Fonti Amministrative (BIFA), al fine di una corretta definizione della lista di Censimento . L' unità di riferimento è l'azienda agricola , così definita: \" l'unità tecnico-economica costituita da terreni (anche in appezzamenti non contigui), da eventuali impianti e attrezzature varie in cui si attua, in via principale o secondaria, l'attività agricola e zootecnica ad opera di un conduttore (una persona fisica, una società o un ente), che ne sopporta il rischio da solo (come conduttore coltivatore o conduttore con salariati o compartecipanti) o in forma associata \". Il campo di osservazione del Censimento agricoltura 2010 . E' costituito dall'universo delle aziende agricole individuato secondo le direttive previste dal regolamento europeo: - tutte le aziende con almeno 1 ettaro (1 ha) di Superficie Agricola Utilizzata (SAU); le aziende con meno di 1 ettaro di SAU che hanno soddisfatto le condizioni poste nella griglia di soglie fisiche regionali stabilite dall'Istat tenendo conto delle specializzazioni regionali degli ordinamenti produttivi; le aziende zootecniche, purché allevino animali, in tutto o in parte, per la vendita. Non è stata applicata alcuna soglia minima per le aziende agricole operanti nei settori florovivaistico, viticolo e ortofrutticolo, in considerazione della loro possibile rilevanza economica anche per superfici limitate. Sono rientrate nel campo di osservazione purché aventi i requisiti di azienda agricola: - le aziende agricole gestiteda imprese, istituzioni pubbliche e istituzioni non profit, ad esempio le aziende agricole degli istituti di ricerca, degli ospedali, delle cliniche, delle comunità religiose, delle scuole, degli istituti penitenziari e delle imprese industriali, commerciali e dei servizi; - gli allevamenti di tori, verri, montoni e becchi per la riproduzione, gli allevamenti di cavalli (esclusa la gestione di scuderie di cavalli da corsa e le scuole di equitazione), gli impianti di incubazione per pollame; le unità zootecniche che praticano esclusivamente allevamento del bestiame anche se prive di terreno agrario (ad es. allevamenti di suini annessi a caseifici industriali, allevamenti avicoli intensivi); - le unità zootecniche che utilizzano terreni pascolativi che non si configurano come elementi costitutivi di dette unità agricole (ad es. terreni appartenenti a Comuni, ad altri Enti pubblici o a privati); - le proprietà collettive ad uso agricolo (\"common land\"). Sono state escluse dal campo di osservazione del Censimento: - le unità esclusivamente forestali; - le aziende agricole e/o zootecniche di piccole dimensioni inferiori alla griglia di soglie fisiche stabilita dall'Istat; - le unità che non svolgono, in via principale o secondaria, almeno una delle attività agricole e zootecniche elencate nell'allegato I del Regolamento (CE) n. 1166/2008. Condividi Aggiornato al: 11.06.2020 Article ID: 178237 Preferenze dei cookie Nascosta Siti collegati UFFICI URP PEC MAPPA DEL SITO INTRANET Accessibilità Atti di notifica Note legali Amministrazione Trasparente Segnala illeciti Pubblicità legale Privacy Redazione web Partita IVA 01386030488",
+  "followed": [
+   {
+    "url": "https://www.regione.toscana.it/statistiche/indicatori-comunali-per-le-politiche-locali",
+    "contentType": "text/html;charset=UTF-8",
+    "bytes": 173158,
+    "sha256": "50ac7364d987d05f264c749209556b93d0348391a29aea7844fc6b0a5cfd0b68",
+    "forms": [
+     {
+      "action": "https://www.regione.toscana.it/search",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "q",
+        "type": "text",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "scope",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.regione.toscana.it/search",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "q",
+        "type": "text",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "scope",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.regione.toscana.it/statistiche/indicatori-comunali-per-le-politiche-locali",
+      "method": "post",
+      "fields": []
+     }
+    ],
+    "scripts": [
+     "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1796123603812&/o/frontend-js-jquery-web/jquery/jquery.min.js&/o/frontend-js-jquery-web/jquery/init.js&/o/frontend-js-jquery-web/jquery/ajax.js&/o/frontend-js-jquery-web/jquery/bootstrap.bundle.min.js&/o/frontend-js-jquery-web/jquery/collapsible_search.js&/o/frontend-js-jquery-web/jquery/fm.js&/o/frontend-js-jquery-web/jquery/form.js&/o/frontend-js-jquery-web/jquery/popper.min.js&/o/frontend-js-jquery-web/jquery/side_navigation.js",
+     "https://www.regione.toscana.it/o/frontend-js-loader-modules-extender/loader.js?&mac=9WaMmhziBCkScHZwrrVcOR7VZF4=&browserId=other&languageId=it_IT&minifierType=js",
+     "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1794645412673&/o/frontend-js-aui-web/aui/aui/aui-min.js&/o/frontend-js-aui-web/liferay/modules.js&/o/frontend-js-aui-web/liferay/aui_sandbox.js&/o/frontend-js-aui-web/aui/attribute-base/attribute-base-min.js&/o/frontend-js-aui-web/aui/attribute-complex/attribute-complex-min.js&/o/frontend-js-aui-web/aui/attribute-core/attribute-core-min.js&/o/frontend-js-aui-web/aui/attribute-observable/attribute-observable-min.js&/o/frontend-js-aui-web/aui/attribute-extras/attribute-extras-min.js&/o/frontend-js-aui-web/aui/event-custom-base/event-custom-base-min.js&/o/frontend-js-aui-web/aui/event-custom-complex/event-custom-complex-min.js&/o/frontend-js-aui-web/aui/oop/oop-min.js&/o/frontend-js-aui-web/aui/aui-base-lang/aui-base-lang-min.js&/o/frontend-js-aui-web/liferay/dependency.js&/o/frontend-js-aui-web/liferay/util.js&/o/frontend-js-web/liferay/dom_task_runner.js&/o/frontend-js-web/liferay/events.js&/o/frontend-js-web/liferay/lazy_load.js&/o/frontend-js-web/liferay/liferay.js&/o/frontend-js-web/liferay/global.bundle.js&/o/frontend-js-web/liferay/portlet.js&/o/frontend-js-web/liferay/workflow.js&/o/oauth2-provider-web/js/liferay.js",
+     "https://www.regione.toscana.it/combo?browserId=other&amp;minifierType=js&amp;themeId=regionetoscana_WAR_regionetoscanatheme&amp;languageId=it_IT&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fcookieconsent.js&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fjs.cookie.js&amp;t=1794645442000",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/slick.js",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/splide.min.js",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/tobii.min.js",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/componentsJs.min.js?t=202505261231",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/magnific-popup/jquery.magnific-popup.min.js",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;t=1794645442000"
+    ],
+    "inlineScript": "{\"imports\":{\"react-dom\":\"/o/frontend-js-react-web/__liferay__/exports/react-dom.js\",\"@clayui/breadcrumb\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$breadcrumb.js\",\"@clayui/charts\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$charts.js\",\"@clayui/empty-state\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$empty-state.js\",\"react\":\"/o/frontend-js-react-web/__liferay__/exports/react.js\",\"@clayui/navigation-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$navigation-bar.js\",\"@clayui/icon\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$icon.js\",\"@clayui/table\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$table.js\",\"@clayui/slider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$slider.js\",\"@clayui/multi-select\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-select.js\",\"@clayui/nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$nav.js\",\"@clayui/provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$provider.js\",\"@clayui/panel\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$panel.js\",\"@clayui/list\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$list.js\",\"@clayui/date-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$date-picker.js\",\"@clayui/label\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$label.js\",\"@liferay/frontend-js-api/data-set\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api$data-set.js\",\"@clayui/core\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$core.js\",\"@clayui/pagination-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination-bar.js\",\"@clayui/layout\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$layout.js\",\"@clayui/multi-step-nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-step-nav.js\",\"rt-mostra-volti-e-figure-advanced-element\":\"/o/rt-mostra-volti-e-figure-advanced-element/assets/index.js\",\"@liferay/frontend-js-api\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api.js\",\"@clayui/toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$toolbar.js\",\"@clayui/badge\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$badge.js\",\"@clayui/link\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$link.js\",\"@clayui/card\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$card.js\",\"@clayui/tooltip\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tooltip.js\",\"@clayui/button\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$button.js\",\"@clayui/tabs\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tabs.js\",\"rt-festival-delle-regioni-advanced-element\":\"/o/rt-festival-delle-regioni-advanced-element/assets/index.js\",\"@clayui/sticker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$sticker.js\",\"@clayui/form\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$form.js\",\"@clayui/popover\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$popover.js\",\"@clayui/shared\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$shared.js\",\"@clayui/localized-input\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$localized-input.js\",\"@clayui/modal\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$modal.js\",\"@clayui/color-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$color-picker.js\",\"@clayui/pagination\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination.js\",\"@clayui/autocomplete\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$autocomplete.js\",\"@clayui/management-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$management-toolbar.js\",\"@clayui/time-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$time-picker.js\",\"@clayui/upper-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$upper-toolbar.js\",\"@clayui/loading-indicator\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$loading-indicator.js\",\"@clayui/drop-down\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$drop-down.js\",\"@clayui/data-provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$data-provider.js\",\"@clayui/css\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$css.js\",\"@clayui/alert\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$alert.js\",\"@clayui/progress-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$progress-bar.js\"},\"scopes\":{}}\nvar Liferay = window.Liferay || {};Liferay.Icons = Liferay.Icons || {};Liferay.Icons.controlPanelSpritemap = 'https://www.regione.toscana.it/o/admin-theme/images/clay/icons.svg'; Liferay.Icons.spritemap = 'https://www.regione.toscana.it/o/regione-toscana-theme/images/clay/icons.svg';\n\nwindow.Liferay = window.Liferay || {}; window.Liferay.CSP = {nonce: ''};\n\n\t// <![CDATA[\n\t\tvar Liferay = Liferay || {};\n\n\t\tLiferay.Browser = {\n\t\t\tacceptsGzip: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\n\t\t\t\n\n\t\t\tgetMajorVersion: function() {\n\t\t\t\treturn 1.0;\n\t\t\t},\n\n\t\t\tgetRevision: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\t\t\tgetVersion: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\n\t\t\t\n\n\t\t\tisAir: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisChrome: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisEdge: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisFirefox: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisGecko: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIe: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIphone: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisLinux: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMac: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMobile: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMozilla: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisOpera: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisRtf: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSafari: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSun: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWebKit: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWindows: function() {\n\t\t\t\treturn false;\n\t\t\t}\n\t\t};\n\n\t\tLiferay.Data = Liferay.Data || {};\n\n\t\tLiferay.Data.ICONS_INLINE_SVG = true;\n\n\t\tLiferay.Data.NAV_SELECTOR = '#navigation';\n\n\t\tLiferay.Data.NAV_SELECTOR_MOBILE = '#navigationCollapse';\n\n\t\tLiferay.Data.isCustomizationView = functio",
+    "links": [
+     {
+      "url": "https://www.regione.toscana.it/statistiche/indicatori-comunali-per-le-politiche-locali",
+      "text": "Indicatori comunali per le politiche locali"
+     },
+     {
+      "url": "https://www.regione.toscana.it/-/avviso-utenti-chrome-per-scaricare-file-xls-e-csv",
+      "text": "Avviso agli utenti con browser Chrome"
+     },
+     {
+      "url": "https://www.regione.toscana.it/-/indice-di-vulnerabilità-potenziale-dei-comuni-toscani",
+      "text": "vulnerabilità dei territori a livello sub-regionale"
+     },
+     {
+      "url": "https://www.regione.toscana.it/documents/d/guest/indicatori-politiche-locali-2023-aggiornato-gennaio-2026-csv",
+      "text": "Indicatori 2023"
+     },
+     {
+      "url": "https://www.regione.toscana.it/documents/10180/12228409/Indicatori+2022.csv/65f6cdca-8c07-b5a5-87b5-4870c2226692?t=1727340985500",
+      "text": "Indicatori 2022"
+     },
+     {
+      "url": "https://www.regione.toscana.it/documents/10180/479267/Indicatori+2021.csv/788a0584-9f03-3ae4-ec88-b44663a5163e?t=1711025304443",
+      "text": "Indicatori 2021"
+     },
+     {
+      "url": "https://www.regione.toscana.it/documents/10180/479267/Indicatori+2020.csv/8f3e35d8-f3ba-2393-874f-104ffe811813?t=1711025272014",
+      "text": "Indicatori 2020"
+     },
+     {
+      "url": "https://www.regione.toscana.it/documents/10180/479267/Indicatori+2019.csv/fe95e9b9-9511-2510-1080-1d38806418b1?t=1711025240326",
+      "text": "Indicatori 2019"
+     },
+     {
+      "url": "https://www.regione.toscana.it/documents/10180/479267/Indicatori+2018.csv/76a8ecdb-bfac-7280-28af-5ddfd9d16a3d?t=1711025218063",
+      "text": "Indicatori 2018"
+     },
+     {
+      "url": "https://servizi.toscana.it/RT/statistichedinamiche/indicatori_comunali_per_politiche_locali/",
+      "text": ">>> Interrogazione dinamica"
+     },
+     {
+      "url": "https://twitter.com/intent/tweet?text=Indicatori+comunali+per+le+politiche+locali&tw_p=tweetbutton&url=https://www.regione.toscana.it/-/indicatori-comunali-per-le-politiche-locali",
+      "text": ""
+     },
+     {
+      "url": "http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.regione.toscana.it%2F-%2Findicatori-comunali-per-le-politiche-locali",
+      "text": ""
+     },
+     {
+      "url": "http://www.linkedin.com/shareArticle?title=Indicatori+comunali+per+le+politiche+locali&mini=true&url=https%3A%2F%2Fwww.regione.toscana.it%2F-%2Findicatori-comunali-per-le-politiche-locali&summary=",
+      "text": ""
+     }
+    ],
+    "text": "Indicatori comunali per le politiche locali - Regione Toscana Uffici URP PEC Mappa del sito Amministrazione trasparente Intranet Vai al profilo Facebook di Regione Toscana Vai al profilo Instagram di Regione Toscana Vai al profilo Youtube di Regione Toscana Cerca nel sito - apri la modale Cerca nel sito Chiudi Cerca servizi, informazioni, aiuti... Cerca nel sito Menu Esplora i temi Ambiente Agricoltura e alimentazione Attività internazionali Beni, servizi e lavori pubblici Cultura Diritti Economia Educazione e scuola Emergenza e sicurezza Europa Formazione Giovani Infrastrutture e mobilità Lavoro Salute Sociale Sport Territorio e paesaggio Turismo Università e ricerca La Regione Presidente Giunta Consiglio Archivi della Giunta Finanza e tributi Istituzioni Leggi, atti e normative Programmazione Toscana diffusa Politiche per la montagna Statuto, stemma e patrocini Avvisi pubblici BURT Banche dati Statistiche Approfondimenti Ufficio Relazioni con il Pubblico Bandi e opportunità Accesso veloce Concorsi e avvisi sul personale BURT Conti pubblici territoriali Servizio Sanitario Valutazione ambientale strategica Valutazione impatto ambientale Garante governo territorio Informazione territoriale Semplificazione Pubblicazioni Tributi regionali Modulistica Atti di notifica Banche dati Servizi online Profilo committente Osservatorio Contratti Pubblici Cerca servizi, informazioni, aiuti... Cerca nel sito Statistiche Approfondimento | Regione Indice delle pagine Indice delle pagine Cos'è Calendario delle pubblicazioni Sistema statistico Informazioni statistiche Statistiche flash Dati statistici Indicatori comunali per le politiche locali Banca dati Imprese WebGIS Imprese in Toscana Banca dati Demografia in Toscana Banca dati Occupazione imprese Banca dati Turismo Open data Avviso agli utenti con browser Chrome Istruzioni temporanee per il download di documenti con Chrome Indicatori comunali per le politiche locali Aggiornamento del testo con il nuovo protocollo d'intesa e della dashboard aggiornata ai dati 2024, ultimo anno disponibile. Una batteria di indicatori elementari di contesto, a livello comunale, per la valutazione delle principali dinamiche demografiche, sociali, economiche, sanitarie e di sviluppo. L’ Ufficio regionale di Statistica mette a disposizione una batteria di indicatori elementari di contesto, a livello comunale, per la valutazione delle principali dinamiche demografiche, sociali, economiche, sanitarie e di sviluppo. Si tratta di un set di indicatori multi-fonte, in cui i dati della statistica ufficiale (Istat, Ministeri, Unioncamere ed Ispra) sono integrati con le basi dati amministrative , già in possesso dell’Amministrazione (direzione \"Sanità welfare e coesione sociale” e Agenzia regionale toscana per l'erogazione in agricoltura, Artea). L’Istat, le Regioni e le Province autonome, l’Anci e l’Upi hanno siglato il nuovo Protocollo d’intesa valido per 5 anni (approvato dalla Conferenza Unificata atto n. 107/CU del 30 luglio 2025), che rinnova e rafforza la collaborazione istituzionale per lo sviluppo della qualità e della coerenza del sistema informativo statistico nazionale. Nell’ambito di tale protocollo per la promozione della qualità dell’informazione statistica ufficiale, la produzione di analisi territoriali, la valorizzazione e la diffusione delle basi dati informative, l'Ufficio Regionale di Statistica diffonde annualmente a partire dal 2018 una batteria di indicatori di livello comunale. In particolare gli indicatori 2018-2021 sono stati stati utilizzati per la costruzione di un indice sintetico, sul grado di potenziale vulnerabilità dei territori a livello sub-regionale . Il lavoro svolto è divenuto parte integrante dell’ ebook Istat su “Statistica ufficiale ed esigenze informative del territorio. Buone pratiche dal Protocollo di intesa tra Istat, Regioni e Province autonome, Anci e Upi” ( pagina Istat dedicata ). Di seguito la batteria di indicatori (scaricabili in formato csv) e i relativi metadati (pdf): Metadati (.pdf) Indicatori 2024 (file.csv, aggiornamento 7 luglio 2026) Indicatori 2023 (file.csv) Indicatori 2022 (file.csv) Indicatori 2021 (file .csv) Indicatori 2020 (file .csv) Indicatori 2019 (file .csv) Indicatori 2018 (file .csv) Avvertenze : nei file csv degli indicatori elementari, compare la dicitura “nd” laddove il dato \"non è disponibile\" dalla fonte. Vai a >>> Interrogazione dinamica Funzionalità L'applicazione, sviluppata con il software R (R Project for Statistical Computing) , consente lo scarico degli indicatori per area tematica e la visualizzazione dei loro andamenti nel tempo. L' aggiornamento dei dati è annuale , ma la cadenza dell’aggiornamento dipende dalla disponibilità dei dati dalle fonti . Contenuti (consulta le Aree Tematiche file pdf) Zoom : l’utente può scegliere “Comune”, “Area Tematica” e “Anno” per visualizzare, ed eventualmente scaricare, i valori degli indicatori appartenenti a un’area specifica. Dinamica quinquennale : l’utente può scegliere “Comune” e “Area Tematica”, per visualizzare l’andamento temporale degli indicatori appartenenti a quell’area, secondo la definizione delle aree tematiche. L’applicazione consente il confronto fra un massimo di 3 Comuni e 2 Aree Tematiche; tutti i grafici contengono il valore regionale annuale. Nota bene: Il dato mancante si distingue dallo 0 per la mancanza della base delle barre, relativamente all’anno in ascissa. Avvertenze : è sempre necessario selezionare “Comune” e “Area Tematica”. Condividi Aggiornato al: 07.07.2026 Article ID: 195958925 Preferenze dei cookie Nascosta Siti collegati UFFICI URP PEC MAPPA DEL SITO INTRANET Accessibilità Atti di notifica Note legali Amministrazione Trasparente Segnala illeciti Pubblicità legale Privacy Redazione web Partita IVA 01386030488"
+   },
+   {
+    "url": "https://www.regione.toscana.it/-/avviso-utenti-chrome-per-scaricare-file-xls-e-csv",
+    "contentType": "text/html;charset=UTF-8",
+    "bytes": 181028,
+    "sha256": "479dfe5f04ad24e420c861008bacaaa9f73557e2d4c016c1c3e34e2921a1ed85",
+    "forms": [
+     {
+      "action": "https://www.regione.toscana.it/search",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "q",
+        "type": "text",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "scope",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.regione.toscana.it/search",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "q",
+        "type": "text",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "scope",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.regione.toscana.it/-/avviso-utenti-chrome-per-scaricare-file-xls-e-csv",
+      "method": "post",
+      "fields": []
+     }
+    ],
+    "scripts": [
+     "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1796123603812&/o/frontend-js-jquery-web/jquery/jquery.min.js&/o/frontend-js-jquery-web/jquery/init.js&/o/frontend-js-jquery-web/jquery/ajax.js&/o/frontend-js-jquery-web/jquery/bootstrap.bundle.min.js&/o/frontend-js-jquery-web/jquery/collapsible_search.js&/o/frontend-js-jquery-web/jquery/fm.js&/o/frontend-js-jquery-web/jquery/form.js&/o/frontend-js-jquery-web/jquery/popper.min.js&/o/frontend-js-jquery-web/jquery/side_navigation.js",
+     "https://www.regione.toscana.it/o/frontend-js-loader-modules-extender/loader.js?&mac=9WaMmhziBCkScHZwrrVcOR7VZF4=&browserId=other&languageId=it_IT&minifierType=js",
+     "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1794645412673&/o/frontend-js-aui-web/aui/aui/aui-min.js&/o/frontend-js-aui-web/liferay/modules.js&/o/frontend-js-aui-web/liferay/aui_sandbox.js&/o/frontend-js-aui-web/aui/attribute-base/attribute-base-min.js&/o/frontend-js-aui-web/aui/attribute-complex/attribute-complex-min.js&/o/frontend-js-aui-web/aui/attribute-core/attribute-core-min.js&/o/frontend-js-aui-web/aui/attribute-observable/attribute-observable-min.js&/o/frontend-js-aui-web/aui/attribute-extras/attribute-extras-min.js&/o/frontend-js-aui-web/aui/event-custom-base/event-custom-base-min.js&/o/frontend-js-aui-web/aui/event-custom-complex/event-custom-complex-min.js&/o/frontend-js-aui-web/aui/oop/oop-min.js&/o/frontend-js-aui-web/aui/aui-base-lang/aui-base-lang-min.js&/o/frontend-js-aui-web/liferay/dependency.js&/o/frontend-js-aui-web/liferay/util.js&/o/frontend-js-web/liferay/dom_task_runner.js&/o/frontend-js-web/liferay/events.js&/o/frontend-js-web/liferay/lazy_load.js&/o/frontend-js-web/liferay/liferay.js&/o/frontend-js-web/liferay/global.bundle.js&/o/frontend-js-web/liferay/portlet.js&/o/frontend-js-web/liferay/workflow.js&/o/oauth2-provider-web/js/liferay.js",
+     "https://www.regione.toscana.it/combo?browserId=other&amp;minifierType=js&amp;themeId=regionetoscana_WAR_regionetoscanatheme&amp;languageId=it_IT&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fcookieconsent.js&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fjs.cookie.js&amp;t=1794645442000",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/slick.js",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/splide.min.js",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/tobii.min.js",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/componentsJs.min.js?t=202505261231",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/magnific-popup/jquery.magnific-popup.min.js",
+     "https://www.regione.toscana.it/o/regione-toscana-theme/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;t=1794645442000"
+    ],
+    "inlineScript": "{\"imports\":{\"react-dom\":\"/o/frontend-js-react-web/__liferay__/exports/react-dom.js\",\"@clayui/breadcrumb\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$breadcrumb.js\",\"@clayui/charts\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$charts.js\",\"@clayui/empty-state\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$empty-state.js\",\"react\":\"/o/frontend-js-react-web/__liferay__/exports/react.js\",\"@clayui/navigation-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$navigation-bar.js\",\"@clayui/icon\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$icon.js\",\"@clayui/table\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$table.js\",\"@clayui/slider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$slider.js\",\"@clayui/multi-select\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-select.js\",\"@clayui/nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$nav.js\",\"@clayui/provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$provider.js\",\"@clayui/panel\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$panel.js\",\"@clayui/list\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$list.js\",\"@clayui/date-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$date-picker.js\",\"@clayui/label\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$label.js\",\"@liferay/frontend-js-api/data-set\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api$data-set.js\",\"@clayui/core\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$core.js\",\"@clayui/pagination-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination-bar.js\",\"@clayui/layout\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$layout.js\",\"@clayui/multi-step-nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-step-nav.js\",\"rt-mostra-volti-e-figure-advanced-element\":\"/o/rt-mostra-volti-e-figure-advanced-element/assets/index.js\",\"@liferay/frontend-js-api\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api.js\",\"@clayui/toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$toolbar.js\",\"@clayui/badge\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$badge.js\",\"@clayui/link\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$link.js\",\"@clayui/card\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$card.js\",\"@clayui/tooltip\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tooltip.js\",\"@clayui/button\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$button.js\",\"@clayui/tabs\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tabs.js\",\"rt-festival-delle-regioni-advanced-element\":\"/o/rt-festival-delle-regioni-advanced-element/assets/index.js\",\"@clayui/sticker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$sticker.js\",\"@clayui/form\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$form.js\",\"@clayui/popover\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$popover.js\",\"@clayui/shared\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$shared.js\",\"@clayui/localized-input\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$localized-input.js\",\"@clayui/modal\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$modal.js\",\"@clayui/color-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$color-picker.js\",\"@clayui/pagination\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination.js\",\"@clayui/autocomplete\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$autocomplete.js\",\"@clayui/management-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$management-toolbar.js\",\"@clayui/time-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$time-picker.js\",\"@clayui/upper-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$upper-toolbar.js\",\"@clayui/loading-indicator\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$loading-indicator.js\",\"@clayui/drop-down\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$drop-down.js\",\"@clayui/data-provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$data-provider.js\",\"@clayui/css\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$css.js\",\"@clayui/alert\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$alert.js\",\"@clayui/progress-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$progress-bar.js\"},\"scopes\":{}}\nvar Liferay = window.Liferay || {};Liferay.Icons = Liferay.Icons || {};Liferay.Icons.controlPanelSpritemap = 'https://www.regione.toscana.it/o/admin-theme/images/clay/icons.svg'; Liferay.Icons.spritemap = 'https://www.regione.toscana.it/o/regione-toscana-theme/images/clay/icons.svg';\n\nwindow.Liferay = window.Liferay || {}; window.Liferay.CSP = {nonce: ''};\n\n\t// <![CDATA[\n\t\tvar Liferay = Liferay || {};\n\n\t\tLiferay.Browser = {\n\t\t\tacceptsGzip: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\n\t\t\t\n\n\t\t\tgetMajorVersion: function() {\n\t\t\t\treturn 1.0;\n\t\t\t},\n\n\t\t\tgetRevision: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\t\t\tgetVersion: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\n\t\t\t\n\n\t\t\tisAir: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisChrome: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisEdge: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisFirefox: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisGecko: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIe: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIphone: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisLinux: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMac: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMobile: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMozilla: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisOpera: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisRtf: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSafari: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSun: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWebKit: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWindows: function() {\n\t\t\t\treturn false;\n\t\t\t}\n\t\t};\n\n\t\tLiferay.Data = Liferay.Data || {};\n\n\t\tLiferay.Data.ICONS_INLINE_SVG = true;\n\n\t\tLiferay.Data.NAV_SELECTOR = '#navigation';\n\n\t\tLiferay.Data.NAV_SELECTOR_MOBILE = '#navigationCollapse';\n\n\t\tLiferay.Data.isCustomizationView = functio",
+    "links": [
+     {
+      "url": "https://www.regione.toscana.it/statistiche/indicatori-comunali-per-le-politiche-locali",
+      "text": "Indicatori comunali per le politiche locali"
+     },
+     {
+      "url": "https://twitter.com/intent/tweet?text=Avviso+agli+utenti+con+browser+Chrome&tw_p=tweetbutton&url=https://www.regione.toscana.it/-/avviso-utenti-chrome-per-scaricare-file-xls-e-csv",
+      "text": ""
+     },
+     {
+      "url": "http://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.regione.toscana.it%2F-%2Favviso-utenti-chrome-per-scaricare-file-xls-e-csv",
+      "text": ""
+     },
+     {
+      "url": "http://www.linkedin.com/shareArticle?title=Avviso+agli+utenti+con+browser+Chrome&mini=true&url=https%3A%2F%2Fwww.regione.toscana.it%2F-%2Favviso-utenti-chrome-per-scaricare-file-xls-e-csv&summary=",
+      "text": ""
+     }
+    ],
+    "text": "Avviso agli utenti con browser Chrome - Regione Toscana Uffici URP PEC Mappa del sito Amministrazione trasparente Intranet Vai al profilo Facebook di Regione Toscana Vai al profilo Instagram di Regione Toscana Vai al profilo Youtube di Regione Toscana Cerca nel sito - apri la modale Cerca nel sito Chiudi Cerca servizi, informazioni, aiuti... Cerca nel sito Menu Esplora i temi Ambiente Agricoltura e alimentazione Attività internazionali Beni, servizi e lavori pubblici Cultura Diritti Economia Educazione e scuola Emergenza e sicurezza Europa Formazione Giovani Infrastrutture e mobilità Lavoro Salute Sociale Sport Territorio e paesaggio Turismo Università e ricerca La Regione Presidente Giunta Consiglio Archivi della Giunta Finanza e tributi Istituzioni Leggi, atti e normative Programmazione Toscana diffusa Politiche per la montagna Statuto, stemma e patrocini Avvisi pubblici BURT Banche dati Statistiche Approfondimenti Ufficio Relazioni con il Pubblico Bandi e opportunità Accesso veloce Concorsi e avvisi sul personale BURT Conti pubblici territoriali Servizio Sanitario Valutazione ambientale strategica Valutazione impatto ambientale Garante governo territorio Informazione territoriale Semplificazione Pubblicazioni Tributi regionali Modulistica Atti di notifica Banche dati Servizi online Profilo committente Osservatorio Contratti Pubblici Cerca servizi, informazioni, aiuti... Cerca nel sito Statistiche Approfondimento | Regione Indice delle pagine Indice delle pagine Cos'è Calendario delle pubblicazioni Sistema statistico Informazioni statistiche Statistiche flash Dati statistici Dati statistici Agricoltura Ambiente territorio e trasporti Amministrazione pubblica e finanza locale Famiglia e società Imprese Lavoro istruzione e cultura Popolazione Sanità e salute Società dell'informazione Turismo Indicatori comunali per le politiche locali Banca dati Imprese WebGIS Imprese in Toscana Banca dati Demografia in Toscana Banca dati Occupazione imprese Banca dati Turismo Open data Avviso agli utenti con browser Chrome Avviso agli utenti con browser Chrome Istruzioni temporanee per il download di documenti con Chrome Attenzione per problemi tecnici alcune risorse del sito “Statistiche” potrebbero non essere scaricabili utilizzando il browser Chrome. Gli utenti che alternativamente non dispongano di Mozilla Firefox, con il quale il download è immediato, possono accedere alle risorse del sito, tramite la procedura di seguito esemplificata : supponiamo di voler scaricare le tabelle standard (“Dati statistici”- https://www.regione.toscana.it/statistiche/dati-statistici ), della sezione “Agricoltura”, con riferimento ai dati 2016-2018 (articolo “Agricoltura in Toscana: dati sintetici 2016-2018”) all’interno dell’articolo, posizionarsi sul nome cliccabile della risorsa che si vuole scaricare (in questo caso: le tavole dati in un unico file.xls) cliccare col tasto destro del mouse sul nome della risorsa cliccare su “Copia indirizzo link” aprire una nuova scheda Chrome, posizionarsi sulla barra barra degli indirizzi, cliccare il tasto destro del mouse, selezionare “Incolla” e premere “Invio”. il file è automaticamente scaricato Condividi Aggiornato al: 22.12.2021 Article ID: 87991061 Preferenze dei cookie Nascosta Siti collegati UFFICI URP PEC MAPPA DEL SITO INTRANET Accessibilità Atti di notifica Note legali Amministrazione Trasparente Segnala illeciti Pubblicità legale Privacy Redazione web Partita IVA 01386030488"
+   },
+   {
+    "url": "http://www.regione.toscana.it/documents/10180/479267/Censimento agricoltura 2010 tavole dati/0234a63a-2749-4537-8cef-e3e88f4d11ef",
+    "error": "InvalidURL: URL can't contain control characters. '/documents/10180/479267/Censimento agricoltura 2010 tavole dati/0234a63a-2749-4537-8cef-e3e88f4d11ef' (found at least ' ')"
+   }
+  ]
+ }
+}

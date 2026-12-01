@@ -1,0 +1,17 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-01T17:24:09Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BULK_CAG2010_DICA_UTILTERR?references=all",
+  "contentType": "application/vnd.sdmx.structure+xml; version=2.1; charset=utf-8",
+  "bytes": 14859,
+  "sha256": "c411c96695533582ccc3458d0157d198e6e4565a780bbab7368e37ca03d1d889",
+  "forms": [],
+  "scripts": [],
+  "inlineScript": "",
+  "links": [],
+  "text": "IDREF1746 false 2026-12-01T18:24:17.6190057+01:00 NonProductionDataflow true ONLY_FILE DATAFLOW_CATALOG_TYPE ATTACHED_DATA_FILES https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERR-data.zip|DOWNLOAD_ZIP https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERR-data.zip|SCARICA_ZIP ONLY_FILE DATAFLOW_CATALOG_TYPE Land use Utilizzazione del terreno delle aziende Agricultural Census 2010 and previous censuses Censimento Agricoltura 2010 e censimenti precedenti ORDER 1 12 Data referred to the headquarter Dati per centro aziendale ORDER 8 9 Historical series Serie storiche ORDER 7 8 Typology of the farms Caratteristiche tipologiche ORDER 6 6 Other activities Altre attività ORDER 5 5 Labour force Manodopera ORDER 4 4 Livestock Allevamenti ORDER 3 3 Crops Coltivazioni ORDER 2 2 Farms structure Struttura delle aziende agricole ORDER 9 12 Data referred to the Municipality where the land/livestock are located Dati riferiti al Comune di localizzazione dei terreni/allevamenti ORDER 11 11 Livestock by location Allevamenti per ubicazione ORDER 10 10 Crops by location Coltivazioni per ubicazione ORDER 12 13 Agricultural Census 2000 Censimento agricoltura 2000 ORDER 0 0 CAT_DF_BULK_CAG2010_DICA_UTILTERR_60484 COMPONENT_ROLES FREQUENCY COUNT GEOGRAPHY IDENTITY NON_OBS_TIME Time Format UNIT_OF_MEASURE ENTITY Virtual DSD"
+ }
+}

@@ -1,0 +1,1132 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-01T17:27:51Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)clima|report|rapporto",
+ "result": {
+  "url": "https://www.lamma.toscana.it/",
+  "contentType": "text/html; charset=utf-8",
+  "bytes": 218660,
+  "sha256": "00bf4821e193cb2d7336001b0d7a784d533bde6ce32ead219be6d65973cfa02c",
+  "forms": [
+   {
+    "action": "https://www.lamma.toscana.it/",
+    "method": "post",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "form_build_id",
+      "type": "hidden",
+      "value": "form-_9LOORGQYyxXkbKOkBecdkFdocYRubhITgLEaif-pJE",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "form_id",
+      "type": "hidden",
+      "value": "citysearch_form",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "keys",
+      "type": "text",
+      "value": "",
+      "options": []
+     }
+    ]
+   }
+  ],
+  "scripts": [
+   "https://cdn.iubenda.com/cs/gpp/stub.js",
+   "https://cdn.iubenda.com/cs/iubenda_cs.js",
+   "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+   "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+   "https://www.lamma.toscana.it/sites/default/files/js/js_k7SZPOAxxwY-a37v_VwC6aYAXd13pfTxiI-D8YFibnw.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtilsOwjAMBC-UNkeqjNkWUycOTqyK2_PqJ1-rmVk2R756NNKZYhhbaYqBxJ8gdcDrO90fAX_Oq3lJiIXNdsHyPQtVRv4nk1IplFengsN8P3lTu5BOnV3a6D8Zks-durGQ9hs5XgLxPYM"
+  ],
+  "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n\n\n        function bootstrap_page($){\n            console.log(\"Bootstrap_page HOME\");\n        }\n\n        \n{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"meteo_home\",\"currentPathIsAdmin\":false,\"isFront\":true,\"currentLanguage\":\"it\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"ajaxPageState\":{\"libraries\":\"eJxtj1FuxDAIRC9kx0eKiDNJ6NomBdwot-_u1pX60R_QzDwxIosirdpPKhN1lyz1LHCE_Aq4ObQ9o4_PDr2nTbQG9DmLPBjzG2ZqGek_c16xUS8eCtVKKVPhRXmoTaniEn0MvRdZqETLyqfbMA-pOGl_Hu2qaD4beydnaQOo0tygSr8lF687PP59JWb2OxpI8_FDdU5jR5PMVOwgRbDbHDUtZAhfjMvSe05V1l7wDTy6dLE\",\"theme\":\"lamma\",\"theme_token\":null},\"ajaxTrustedUrl\":{\"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM\":true,\"\\/meteo_home?ajax_form=1\":true},\"jquery\":{\"ui\":{\"datepicker\":{\"isRTL\":null,\"firstDay\":null,\"langCode\":\"drupal-locale\"}}},\"eu_cookie_compliance\":{\"cookie_policy_version\":\"1.0.0\",\"popup_enabled\":true,\"popup_agreed_enabled\":false,\"popup_hide_agreed\":false,\"popup_clicking_confirmation\":false,\"popup_scrolling_confirmation\":false,\"popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"use_mobile_message\":false,\"mobile_popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"mobile_breakpoint\":768,\"popup_html_agreed\":false,\"popup_use_bare_css\":false,\"popup_height\":\"auto\",\"popup_width\":\"100%\",\"popup_delay\":1000,\"popup_link\":\"\\/privacy-policy\",\"popup_link_new_window\":true,\"popup_position\":false,\"fixed_top_position\":true,\"popup_language\":\"it\",\"store_consent\":false,\"better_support_for_screen_readers\":false,\"cookie_name\":\"\",\"reload_page\":false,\"domain\":\"\",\"domain_all_sites\":false,\"popup_eu_only\":false,\"popup_eu_only_js\":false,\"cookie_lifetime\":365,\"cookie_session\":0,\"set_cookie_session_zero_on_disagree\":null,\"disagree_do_not_show_popup\":false,\"method\":\"opt_in\",\"automatic_cookies_removal\":false,\"allowed_cookies\":\"\",\"withdraw_markup\":\"\\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-tab\\u0022\\u003EPrivacy settings\\u003C\\/button\\u003E\\n\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-withdraw-banner\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n    \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n    \\u003C\\/div\\u003E\\n  ",
+  "links": [
+   {
+    "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+    "text": "Report meteorologici"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze",
+    "text": "Climatologia"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/servizi-e-progetti/meteo-clima/servizio-meteo",
+    "text": "Servizio meteo"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/clima-e-energia/vocazionalita-eolica",
+    "text": "Potenziale eolico"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/climatologia-meteomarina",
+    "text": "Climatologia"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/meteo/modelli/cfs-info-sul-modello",
+    "text": "Modelli climatologici"
+   }
+  ],
+  "text": "Il Meteo in Toscana | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | Situazione attuale Arezzo 7 °C Lucca 8 °C Pistoia 8 °C Firenze 9 °C Massa 11 °C Prato 8 °C Grosseto 11 °C Pisa 9 °C Siena 8 °C Livorno 9 °C Situazione: Arezzo 7 °C Lucca 8 °C Pistoia 8 °C Firenze 9 °C Massa 11 °C Prato 8 °C Grosseto 11 °C Pisa 9 °C Siena 8 °C Livorno 9 °C Mare 27/11/2026 Resilienza costiera e Digital Twin: 15 e 16 dicembre a Firenze Dal progetto AMIS: modellistica, sistemi di supporto e Digital Twin per la gestione della costa. Ultime news Tutte le news Mare 27/11/2026 Resilienza costiera e Digital Twin: 15 e 16 dicembre a Firenze Dal progetto AMIS: modellistica, sistemi di supporto e Digital Twin per la gestione della costa. Consorzio 27/11/2026 COP31, ombre e luci ad Antalya Chiusa il 22 novembre senza intesa sul Patto finale, la COP31 lascia passi avanti sull'adattamento e nodi ancora aperti. Meteorologia 16/11/2026 Nuova perturbazione, martedì allerta arancione sul nord Toscana. Nuove piogge in arrivo: nuova allerta arancione sulle Apuane e sull’Appennino tosco-emiliano. Consorzio 27/11/2026 COP31, ombre e luci ad Antalya Chiusa il 22 novembre senza intesa sul Patto finale, la COP31 lascia passi avanti sull'adattamento e nodi ancora aperti. Meteorologia 16/11/2026 Nuova perturbazione, martedì allerta arancione sul nord Toscana. Nuove piogge in arrivo: nuova allerta arancione sulle Apuane e sull’Appennino tosco-emiliano. Meteorologia 20/10/2026 Temporali e vento sulla Toscana: allerta fino a mercoledì Una perturbazione atlantica porta da questa sera temporali anche di forte intensità e vento forte, soprattutto su Arcipelago e costa Meteorologia 16/11/2026 Nuova perturbazione, martedì allerta arancione sul nord Toscana. Nuove piogge in arrivo: nuova allerta arancione sulle Apuane e sull’Appennino tosco-emiliano. Meteorologia 20/10/2026 Temporali e vento sulla Toscana: allerta fino a mercoledì Una perturbazione atlantica porta da questa sera temporali anche di forte intensità e vento forte, soprattutto su Arcipelago e costa Consorzio 23/09/2026 60 anni dal 1966: Firenze riflette su come oggi affronta il rischio alluvione Il prossimo 4 novembre ricorreranno sessant'anni dall'alluvione del 1966, quando l'Arno travolse Firenze. Per ricordare questo anniversario sono in pr... Meteorologia 20/10/2026 Temporali e vento sulla Toscana: allerta fino a mercoledì Una perturbazione atlantica porta da questa sera temporali anche di forte intensità e vento forte, soprattutto su Arcipelago e costa Consorzio 23/09/2026 60 anni dal 1966: Firenze riflette su come oggi affronta il rischio alluvione Il prossimo 4 novembre ricorreranno sessant'anni dall'alluvione del 1966, quando l'Arno travolse Firenze. Per ricordare questo anniversario sono in pr... Consorzio 22/09/2026 BRIGHT-NIGHT 2026: il LaMMA scende in Piazza con la ricerca Presenti il 25 settembre in Pi.zza SS. Annunziata e al festival delle Cose Invisibili Consorzio 23/09/2026 60 anni dal 1966: Firenze riflette su come oggi affronta il rischio alluvione Il prossimo 4 novembre ricorreranno sessant'anni dall'alluvione del 1966, quando l'Arno travolse Firenze. Per ricordare questo anniversario sono in pr... Consorzio 22/09/2026 BRIGHT-NIGHT 2026: il LaMMA scende in Piazza con la ricerca Presenti il 25 settembre in Pi.zza SS. Annunziata e al festival delle Cose Invisibili Mare 27/11/2026 Resilienza costiera e Digital Twin: 15 e 16 dicembre a Firenze Dal progetto AMIS: modellistica, sistemi di supporto e Digital Twin per la gestione della costa. Consorzio 22/09/2026 BRIGHT-NIGHT 2026: il LaMMA scende in Piazza con la ricerca Presenti il 25 settembre in Pi.zza SS. Annunziata e al festival delle Cose Invisibili Mare 27/11/2026 Resilienza costiera e Digital Twin: 15 e 16 dicembre a Firenze Dal progetto AMIS: modellistica, sistemi di supporto e Digital Twin per la gestione della costa. Consorzio 27/11/2026 COP31, ombre e luci ad Antalya Chiusa il 22 novembre senza intesa sul Patto finale, la COP31 lascia passi avanti sull'adattamento e nodi ancora aperti. Previous Next Mare 27/11/2026 Resilienza costiera e Digital Twin: 15 e 16 dicembre a Firenze Dal progetto AMIS: modellistica, sistemi di supporto e Digital Twin per la gestione della costa. Consorzio 27/11/2026 COP31, ombre e luci ad Antalya Chiusa il 22 novembre senza intesa sul Patto finale, la COP31 lascia passi avanti sull'adattamento e nodi ancora aperti. Meteorologia 16/11/2026 Nuova perturbazione, martedì allerta arancione sul nord Toscana. Nuove piogge in arrivo: nuova allerta arancione sulle Apuane e sull’Appennino tosco-emiliano. Meteorologia 20/10/2026 Temporali e vento sulla Toscana: allerta fino a mercoledì Una perturbazione atlantica porta da questa sera temporali anche di forte intensità e vento forte, soprattutto su Arcipelago e costa Consorzio 23/09/2026 60 anni dal 1966: Firenze riflette su come oggi affronta il rischio alluvione Il prossimo 4 novembre ricorreranno sessant'anni dall'alluvione del 1966, quando l'Arno travolse Firenze. Per ricordare questo anniversario sono in pr... Consorzio 22/09/2026 BRIGHT-NIGHT 2026: il LaMMA scende in Piazza con la ricerca Presenti il 25 settembre in Pi.zza SS. Annunziata e al festival delle Cose Invisibili Previous Next Tutte le news Ultimi video Tutti i video Pubblicato il 27/11/26 Chiuso il passaggio alle perturbazioni. Settimana asciutta e fredda. Il meteo di oggi in Toscana Tutti i video Link rapidi Bollettino mare Bollettino Montagna Qualità aria Dati stazioni Radar Mappe satellitari Servizi e Progetti Mare Territorio Progetti Modellistica Consorzio Comunicazione Pubblicazioni scientifiche Convegni e workshop Didattica Siti collegati Regione Toscana Consiglio Nazionale delle Ricerche Allerta meteo Toscana Condividi Facebook Instagramr Google --> Linkedin Contatti Consorzio LaMMA c/o CNR-IBE Area della Ricerca di Firenze Via Madonna del Piano n.10 Edificio D - Piano Primo 50019 Sesto Fiorentino (FI) - Italy Tel +39 055 522 6.100 E-mail info@lamma.toscana.it PEC ammlamma@postacert.toscana.it Seguici su Facebook Youtube Instagram Linkedin APP e Widget LaMMA meteo su App Store Lamma Meteo su Google Play Store Widget LaMMA Bollettino meteo via email Ricevi via mail tutti i giorni i nostri bollettini meteorologici per la Toscana: il servizio è gratuito Iscriviti Amministrazione trasparente Come raggiungerci Privacy policy Disclaimer Area riservata",
+  "followed": [
+   {
+    "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 293205,
+    "sha256": "625b815cf7a2f8655b9d9900143320b4eb96c272e66e182562e4f5c127989905",
+    "forms": [
+     {
+      "action": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "select",
+        "name": "",
+        "type": "",
+        "value": "",
+        "options": [
+         [
+          "2005",
+          "2005"
+         ],
+         [
+          "2006",
+          "2006"
+         ],
+         [
+          "2007",
+          "2007"
+         ],
+         [
+          "2008",
+          "2008"
+         ],
+         [
+          "2009",
+          "2009"
+         ],
+         [
+          "2010",
+          "2010"
+         ],
+         [
+          "2011",
+          "2011"
+         ],
+         [
+          "2012",
+          "2012"
+         ],
+         [
+          "2013",
+          "2013"
+         ],
+         [
+          "2014",
+          "2014"
+         ],
+         [
+          "2015",
+          "2015"
+         ],
+         [
+          "2016",
+          "2016"
+         ],
+         [
+          "2017",
+          "2017"
+         ],
+         [
+          "2018",
+          "2018"
+         ],
+         [
+          "2019",
+          "2019"
+         ],
+         [
+          "2020",
+          "2020"
+         ],
+         [
+          "2021",
+          "2021"
+         ],
+         [
+          "2022",
+          "2022"
+         ],
+         [
+          "2023",
+          "2023"
+         ],
+         [
+          "2024",
+          "2024"
+         ],
+         [
+          "2025",
+          "2025"
+         ],
+         [
+          "2026",
+          "2026"
+         ]
+        ]
+       },
+       {
+        "tag": "select",
+        "name": "mese",
+        "type": "",
+        "value": "",
+        "options": [
+         [
+          "gennaio",
+          "Gennaio"
+         ],
+         [
+          "febbraio",
+          "Febbraio"
+         ],
+         [
+          "marzo",
+          "Marzo"
+         ],
+         [
+          "aprile",
+          "Aprile"
+         ],
+         [
+          "maggio",
+          "Maggio"
+         ],
+         [
+          "giugno",
+          "Giugno"
+         ],
+         [
+          "luglio",
+          "Luglio"
+         ],
+         [
+          "agosto",
+          "Agosto"
+         ],
+         [
+          "settembre",
+          "Settembre"
+         ],
+         [
+          "ottobre",
+          "Ottobre"
+         ],
+         [
+          "novembre",
+          "Novembre"
+         ],
+         [
+          "dicembre",
+          "Dicembre"
+         ]
+        ]
+       },
+       {
+        "tag": "input",
+        "name": "test0",
+        "type": "button",
+        "value": "Scarica Report",
+        "options": []
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://cdn.iubenda.com/cs/gpp/stub.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+     "https://www.lamma.toscana.it/clima/js/report.js",
+     "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+     "https://www.lamma.toscana.it/sites/default/files/js/js_-wivLwxDFsmOzHT34Ka4DkUzvcPaNZdYLmX-e4gHUtQ.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtyEEKgDAMBdELWXok-YaooYkpicXrK-jS1WOGx0zuTfjBugoO4so_c1KYoa4B48ujfb2pL9CSFNLPfOeQ-lnSSaC5I_gGv-sppg"
+    ],
+    "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n\n(function () {\n  // Elenco dei report stagionali. L'ordine in cui sono scritti qui NON conta:\n  // ogni report ha una stagione e un anno, e l'elenco viene ordinato in base a\n  // quando la stagione si conclude nella realta' (cronologia meteorologica),\n  // NON in base a quando e' stato pubblicato su Zenodo o come news sul sito.\n  // Convenzione: \"inverno\" YYYY = dicembre YYYY-1 - febbraio YYYY (etichettato con l'anno di fine).\n  // Per aggiungere un nuovo report basta inserire un oggetto in qualsiasi punto dell'array:\n  // l'ordinamento automatico lo colloca al posto giusto. I primi NUM_RECENTI dopo\n  // l'ordinamento diventano thumbnail, gli altri finiscono nel menu a tendina.\n  var reportStagionali = [\n    // TODO: sostituire img/zenodo/news con i link definitivi quando disponibili.\n    { stagione: \"primavera\", anno: 2026, titolo: \"Report PRIMAVERA 2026\", img: \"/sites/default/files/images/notizia/2026-09/PRIMAVERA_cover.png\",            zenodo: \"https://zenodo.org/records/23042124\",              news: null },\n    { stagione: \"inverno\",   anno: 2026, titolo: \"Report INVERNO 2026\",   img: \"/sites/default/files/images/notizia/2026-04/INVERNO_cover.png\",              zenodo: \"https://zenodo.org/records/19682701\",              news: \"/news/inverno-2025-2026-il-sesto-piu-caldo-toscana\" },\n    { stagione: \"autunno\",   anno: 2025, titolo: \"Report AUTUNNO 2025\",   img: \"/sites/default/files/images/notizia/2026-03/AUTUNNO_cover.png\",              zenodo: \"https://zenodo.org/records/18873626\",              news: null },\n    { stagione: \"estate\",    anno: 2025, titolo: \"Report ESTATE 2025\",    img: \"/sites/default/files/images/notizia/2025-10/ESTATE_cover.png\",               zenodo: \"https://zenodo.org/records/17514284\",              news: \"/news/estate-2025-la-quarta-piu-calda-tra-ondate-di-calore-e-piogge-irregolari\" },\n    { stagione: \"primavera\", anno: 2025, titolo: \"Report PRIMAVERA 2025\", img: \"/sites/default/files/images/notizia/2025-08/PRIMAVERA_cover.png\",            zenodo: \"https://zenodo.org/records/16926100\",              news: \"/news/primavera-2025-ci-e-sembrata-fresca-ma-e-stata-la-3deg-piu-calda\" },\n    { stagione: \"inverno\",   anno: 2025, titolo: \"Report INVERNO 2025\",   img: \"/sites/default/files/images/notizia/2025-05/INVERNO_cover.png\",              zenodo: \"https://zenodo.org/records/15342548\",              news: \"/news/inverno-2024-25-tra-i-piu-caldi-toscana-ma-con-piu-piogge-del-normale-0\" },\n    { stagione: \"autunno\",   anno: 2024, titolo: \"Report AUTUNNO 2024\",   img: \"/sites/default/files/images/notizia/2025-01/AUTUNNO%20cover.png\",            zenodo: \"https://zenodo.org/records/14643514\",              news: \"/news/report-autunno-2024-i-dati-e-le-tendenze-della-stagione\" },\n    { stagione: \"estate\",    anno: 2024, titolo: \"Report ESTATE 2024\",    img: \"/sites/default/files/images/notizia/2024-10/cover%20report%20estate.png\",    zenodo: \"https://zenodo.org/records/13897836\",              news: \"/news/estate-2024-i-dati-meteo-climatici-nel-report-online\" },\n    { stagione: \"primavera\", anno: 2024, titolo: \"Report PRIMAVERA 2024\", img: \"/sites/default/files/images/notizia/2024-07/PRIMAVERA%202024_0.png\",         zenodo: \"https://zenodo.org/records/12571516\",              news: \"/news/online-il-report-primavera-2024-la-piu-calda\" },\n    { stagione: \"inverno\",   anno: 2024, titolo: \"Report INVERNO 2024\",   img: \"/sites/default/files/doc/meteo/report/inverno_2024_COVER.jpg\",               zenodo: \"https://zenodo.org/records/10908606\",              news: \"/news/un-altro-inverno-con-valori-record-scarica-il-report\" },\n    { stagione: \"autunno\",   anno: 2023, titolo: \"Report AUTUNNO 2023\",   img: \"/sites/default/files/images/notizia/2024-01/AUTUNNO_1.png\",                  zenodo: \"https://zenodo.org/records/10436170\",              news: \"/news/autunno-2023-il-piu-caldo-di-sempre\" },\n    { stagione: \"estate\",    anno: 2023, titolo: \"Report ESTATE 2023\",    img: \"/sites/default/files/images/notizia/2023-10/Cover_Estate2023_REPORT_0.png\",  zenodo: \"https://zenodo.org/records/8367639\",               news: \"/news/unaltra-stagione-piu-calda-della-media-il-report-sullestate-2023\" },\n    { stagione: \"primavera\", anno: 2023, titolo: \"Report PRIMAVERA 2023\", img: \"/sites/default/files/images/meteo/primavera_2023.png\",                       zenodo: \"https://doi.org/10.5281/zenodo.8113147\",           news: null },\n    { stagione: \"inverno\",   anno: 2023, titolo: \"Report INVERNO 2023\",   img: \"/sites/default/files/images/notizia/2023-05/coverINVERNO_2023_0_0.png\",      zenodo: \"https://zenodo.org/record/7867821#.ZFEqEi8QMh8\",   news: \"/news/inverno-2023-il-secondo-piu-caldo-della-serie-storica\" },\n    { stagione: \"autunno\",   anno: 2022, titolo: \"Report AUTUNNO 2022\",   img: \"/sites/default/files/images/notizia/2023-05/coverAutunno_2022_0.png\",        zenodo: \"https://zenodo.org/record/7737577#.ZFjLAy8QMh8\",   news: \"/news/lautunno-2022-toscana-molto-caldo-ovunque-e-poca-pioggia-sulle-aree-settentrionali\" }\n  ];\n\n  // Peso della stagione basato sul mese in cui si conclude (inverno=febbraio, ..., autunno=novembre),\n  // cosi' l'ordinamento riflette la reale sequenza meteorologica e non l'ordine di scrittura sopra.\n  var PESO_STAGIONE = { inv",
+    "links": [
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana#main-content",
+      "text": "Salta al contenuto principale"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze",
+      "text": "Climatologia"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/servizi-e-progetti/meteo-clima/servizio-meteo",
+      "text": "Servizio meteo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/vocazionalita-eolica",
+      "text": "Potenziale eolico"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/climatologia-meteomarina",
+      "text": "Climatologia"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/meteo/modelli/cfs-info-sul-modello",
+      "text": "Modelli climatologici"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana#giornaliero",
+      "text": "Giornaliero"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana#mensile",
+      "text": "Mensile"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana#stagionale",
+      "text": "Stagionale"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana#eventi",
+      "text": "Eventi speciali"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/giornaliero/report_giornaliero.pdf",
+      "text": "Giorno precedente"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto",
+      "text": "Vedi anche news"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/INFOGRAFICA_ANNO_2023-big.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/news/clima-2022-anno-eccezionale-anche-toscana-oggi-alla-1200",
+      "text": "Vedi anche news"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/default/files/images/notizia/2022-01/recordclima2021_1.png",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/news/il-2021-toscana-dati-climatici-e-record",
+      "text": "Vedi anche news"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/news/record%20anno%202019%20ok.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/images/News/Report/record%202018.png",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/meteo/report/record_clima2017.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/meteo/report/record_clima2016_ok.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/meteo/report/record_clima2015_ok.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/meteo/recordclima2014.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/news/primavera-2017-analisi-climatologica",
+      "text": "Primavera 2017"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/news/primavera-2016-analisi-climatologica",
+      "text": "Primavera 2016"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/news/autunno-breve-analisi-climatica",
+      "text": "Autunno 2020"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_21082026.pdf",
+      "text": "Temporali 20-21 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_09092026.pdf",
+      "text": "Temporali 9-10 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_13112026.pdf",
+      "text": "Piogge 10-22 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_28012025.pdf",
+      "text": "Temporali 28 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14022025.pdf",
+      "text": "Piogge e temporali 14-15 febbraio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20082025.pdf",
+      "text": "Temporali 20 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_09092025.pdf",
+      "text": "Temporali 9-10 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_17102024.pdf",
+      "text": "Piogge e temporali 17 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_23092024.pdf",
+      "text": "Piogge e temporali 23 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_17092024.pdf",
+      "text": "Piogge 17-19 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04112023.pdf",
+      "text": "Piogge e temporali 4-5 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_02112023.pdf",
+      "text": "Piogge e temporali 2 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_29102023.pdf",
+      "text": "Piogge e temporali 29-30 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_26102023.pdf",
+      "text": "Piogge 26-27 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_25102023.pdf",
+      "text": "Piogge e temporali 25 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_24102023.pdf",
+      "text": "Piogge 24 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_18102023.pdf",
+      "text": "Temporali 18-19 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_18082022.pdf",
+      "text": "Temporali 18 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_15082022.pdf",
+      "text": "Temporali 15 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20210126.pdf",
+      "text": "Pioggia, mare e vento 25-26 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20210106.pdf",
+      "text": "Pioggia e neve 1-6 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_05122020.pdf",
+      "text": "Pioggia 4-6 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_25092020.pdf",
+      "text": "Tromba d'aria 25 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20122019.pdf",
+      "text": "Pioggia 20 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_15112019.pdf",
+      "text": "Pioggia 15-17 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_27072019.pdf",
+      "text": "Temporale 27-28 luglio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_29102018.pdf",
+      "text": "Vento, mareggiate e temporali 27-30 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_08052018.pdf",
+      "text": "Temporale 8 maggio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_01032018.pdf",
+      "text": "Neve, gelo, pioggia, 25 feb-2 marzo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_11122017.pdf",
+      "text": "Pioggia 11 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_09092017.pdf",
+      "text": "Temporale 9 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_01092017.pdf",
+      "text": "Temporale 1 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_05112016.pdf",
+      "text": "Temporale 5-6 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_09062016.pdf",
+      "text": "Temporale 9 giugno"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_07022016.pdf",
+      "text": "Pioggia 7-9 febbraio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_24082015.pdf",
+      "text": "Temporale 24 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_01082015.pdf",
+      "text": "Temporale 1 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04032015.pdf",
+      "text": "Vento 4-5 marzo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10112014.pdf",
+      "text": "Temporale 10-11 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04112014.pdf",
+      "text": "Temporale 4-5 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_19092014.pdf",
+      "text": "Temporale 19-20 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14102014.pdf",
+      "text": "Temporale 14 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10022014.pdf",
+      "text": "Pioggia 10-11 febbraio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_30012014.pdf",
+      "text": "Pioggia 30-31 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_17012014.pdf",
+      "text": "Pioggia 17-19 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_02012014.pdf",
+      "text": "Pioggia 2-5 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10112013.pdf",
+      "text": "Pioggia 10-11 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10112013_2_.pdf",
+      "text": "Vento 10-11 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_23102013.pdf",
+      "text": "Temporale 23-24 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20102013.pdf",
+      "text": "Temporale 20-21 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_05102013.pdf",
+      "text": "Temporale 5 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_29092013.pdf",
+      "text": "Temporale 29-30 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_30032013.pdf",
+      "text": "Pioggia 30 marzo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_11032013.pdf",
+      "text": "Pioggia 11-13 e 17-18 marzo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_19012013.pdf",
+      "text": "Pioggia 19-20 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_27112012.pdf",
+      "text": "Pioggia 27-28 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10112012.pdf",
+      "text": "Pioggia-Temporale 10-12 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_03112012.pdf",
+      "text": "Pioggia 3-5 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_26102012.pdf",
+      "text": "Temporale 26 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_09102012.pdf",
+      "text": "Temporale 9 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_24092012.pdf",
+      "text": "Temporale 24-26 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10022012.pdf",
+      "text": "Neve 10-15 febbraio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_17122011.pdf",
+      "text": "Tromba d'aria 17 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04112011.pdf",
+      "text": "Temporale 4-6 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_25102011.pdf",
+      "text": "Temporale 25 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_07062011.pdf",
+      "text": "Temporale 7-9 giugno"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_05062011.pdf",
+      "text": "Temporale 5 giugno"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_21122010.pdf",
+      "text": "Pioggia 21-25 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/neve_17122010.pdf",
+      "text": "Neve 17 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20112010.pdf",
+      "text": "Temporale 20-23 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_31102010.pdf",
+      "text": "Pioggia 31 ottobre-1 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04102010.pdf",
+      "text": "Temporale 4-5 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_29072010.pdf",
+      "text": "Temporale 29 luglio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_19062010.pdf",
+      "text": "Temporale 19-20 giugno"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04012010.pdf",
+      "text": "Pioggia 4-5 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_21122009.pdf",
+      "text": "Pioggia 21-25 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_29112009.pdf",
+      "text": "Pioggia 29-30 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14092009.pdf",
+      "text": "Temporale 14-16 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_21052009.pdf",
+      "text": "Temporale 31 maggio-1 giugno"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_28032009.pdf",
+      "text": "Pioggia 28-29 marzo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_18012009.pdf",
+      "text": "Pioggia 18-20 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_15122008.pdf",
+      "text": "Pioggia 15-16 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10122008.pdf",
+      "text": "Temporale 10 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_28112008.pdf",
+      "text": "Pioggia 28 novembre-5 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_28102008.pdf",
+      "text": "Pioggia 28-31 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_15012008.pdf",
+      "text": "Pioggia 15-16 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_22112007.pdf",
+      "text": "Pioggia 22-24 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_26102007.pdf",
+      "text": "Temporale 24-26 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_27052007.pdf",
+      "text": "Pioggia 27-29 maggio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_23012007.pdf",
+      "text": "Pioggia 23-25 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14092006.pdf",
+      "text": "Temporale 14-17 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_12082006.pdf",
+      "text": "Temporale 12-14 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_15022006.pdf",
+      "text": "Pioggia 15-16 febbraio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_17012006.pdf",
+      "text": "Pioggia 17-18 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14112005.pdf",
+      "text": "Temporale 14-15 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_25112005.pdf",
+      "text": "Pioggia 25-27 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_05112005.pdf",
+      "text": "Pioggia 5-6 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_19102005.pdf",
+      "text": "Pioggia 19-21 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_28082005.pdf",
+      "text": "Temporale 28 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_08042005.pdf",
+      "text": "Pioggia 8-11 aprile"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14102004.pdf",
+      "text": "Pioggia 14-17 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_26102004.pdf",
+      "text": "Pioggia 26 ottobre-2 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_03122004.pdf",
+      "text": "Pioggia 3-5 dicembre"
+     }
+    ],
+    "text": "Report meteorologici | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | Report meteorologici Report meteorologici Toscana Sintesi Toscana 6-15 Condividi Facebook Instagramr Google --> Linkedin Giornaliero Mensile Stagionale Eventi speciali Giorno precedente Data: Seleziona anno 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 Seleziona mese Gennaio Febbraio Marzo Aprile Maggio Giugno Luglio Agosto Settembre Ottobre Novembre Dicembre I report stagionali elaborati dal gruppo climatologia del Consorzio LaMMA sono stati pubblicati sotto forma di news fino al 2022; dal 2023 sono state realizzate delle pubblicazioni in formato pdf di facile lettura e che possono essere consultate e scaricate dal sito della repository Zenodo. Report stagionali precedenti: -- seleziona una stagione -- Infografiche annuali: trend climatici e record sulla Toscana (2012-2025) Qui di seguito le infografiche che sono state create come sintesi visiva dei record e trend meteo climatici dell'anno. Sono disponibili anche le news relative a ciascun anno nel link sotto la grafica. Anno 2025 Vedi anche news Anno 2023 Vedi anche news Anno 2022 Vedi anche news Anno 2021 Vedi anche news Anno 2020 Vedi anche: news Anno 2019 Vedi anche news Anno 2018 Vedi anche news Anno 2017 Vedi anche news Anno 2016 Vedi anche news Anno 2015 Vedi pdf Anno 2014 Vedi pdf Anno 2013 Vedi la news Anno 2012 Vedi la news Archivio news di analisi dell'andamento stagionale: Inverno 2020-2021 I nverno 2019-2020 (video) Inverno 2018-2019 Inverno 2017-2018 Inverno 2015-2016 Inverno 2013-2014 Primavera 2021 Primavera 2020 Primavera 2019 Primavera 2017 Primavera 2016 Primavera 2014 Estate 2022 Estate 2021 Estate 2016 Estate 2015 Estate 2014 Estate 2011 Autunno 2020 Autunno 2013 Bollettini di approfondimento pubblicati in occasione di eventi meteorologici di rilievo (piogge intense, temporali, neve, vento) che hanno interessato la Toscana. Elenco dal piu' recente al piu' vecchio, raggruppato per anno. Cerca: Vai all'anno: -- anno -- 2026 (3) 2025 (4) 2024 (3) 2023 (7) 2022 (2) 2021 (2) 2020 (2) 2019 (3) 2018 (3) 2017 (3) 2016 (3) 2015 (3) 2014 (8) 2013 (9) 2012 (7) 2011 (5) 2010 (8) 2009 (6) 2008 (5) 2007 (4) 2006 (4) 2005 (6) 2004 (3) Espandi tutti Comprimi tutti Anno 2026 (3 eventi) Temporali 20-21 agosto Temporali 9-10 settembre Piogge 10-22 novembre Anno 2025 (4 eventi) Temporali 28 gennaio Piogge e temporali 14-15 febbraio Temporali 20 agosto Temporali 9-10 settembre Anno 2024 (3 eventi) Piogge e temporali 17 ottobre Piogge e temporali 23 settembre Piogge 17-19 settembre Anno 2023 (7 eventi) Piogge e temporali 4-5 novembre Piogge e temporali 2 novembre Piogge e temporali 29-30 ottobre Piogge 26-27 ottobre Piogge e temporali 25 ottobre Piogge 24 ottobre Temporali 18-19 ottobre Anno 2022 (2 eventi) Temporali 18 agosto Temporali 15 agosto Anno 2021 (2 eventi) Pioggia, mare e vento 25-26 gennaio Pioggia e neve 1-6 gennaio Anno 2020 (2 eventi) Pioggia 4-6 dicembre Tromba d'aria 25 settembre Anno 2019 (3 eventi) Pioggia 20 dicembre Pioggia 15-17 novembre Temporale 27-28 luglio Anno 2018 (3 eventi) Vento, mareggiate e temporali 27-30 ottobre Temporale 8 maggio Neve, gelo, pioggia, 25 feb-2 marzo Anno 2017 (3 eventi) Pioggia 11 dicembre Temporale 9 settembre Temporale 1 settembre Anno 2016 (3 eventi) Temporale 5-6 novembre Temporale 9 giugno Pioggia 7-9 febbraio Anno 2015 (3 eventi) Temporale 24 agosto Temporale 1 agosto Vento 4-5 marzo Anno 2014 (8 eventi) Temporale 10-11 novembre Temporale 4-5 novembre Temporale 19-20 settembre Temporale 14 ottobre Pioggia 10-11 febbraio Pioggia 30-31 gennaio Pioggia 17-19 gennaio Pioggia 2-5 gennaio Anno 2013 (9 eventi) Pioggia 10-11 novembre Vento 10-11 novembre Temporale 23-24 ottobre Temporale 20-21 ottobre Temporale 5 ottobre Temporale 29-30 settembre Pioggia 30 marzo Pioggia 11-13 e 17-18 marzo Pioggia 19-20 gennaio Anno 2012 (7 eventi) Pioggia 27-28 novembre Pioggia-Temporale 10-12 novembre Pioggia 3-5 novembre Temporale 26 ottobre Temporale 9 ottobre Temporale 24-26 settembre Neve 10-15 febbraio Anno 2011 (5 eventi) Tromba d'aria 17 dicembre Temporale 4-6 novembre Temporale 25 ottobre Temporale 7-9 giugno Temporale 5 giugno Anno 2010 (8 eventi) Pioggia 21-25 dicembre Neve 17 dicembre Temporale 20-23 novembre Pioggia 31 ottobre-1 novembre Temporale 4-5 ottobre Temporale 29 luglio Temporale 19-20 giugno Pioggia 4-5 gennaio Anno 2009 (6 eventi) Pioggia 21-25 dicembre Pioggia 29-30 novembre Temporale 14-16 settembre Temporale 31 maggio-1 giugno Pioggia 28-29 marzo Pioggia 18-20 gennaio Anno 2008 (5 eventi) Pioggia 15-16 dicembre Temporale 10 dicembre Pioggia 28 novembre-5 dicembre Pioggia 28-31 ottobre Pioggia 15-16 gennaio Anno 2007 (4 eventi) Pioggia 22-24 novembre Temporale 24-26 ottobre Pioggia 27-29 maggio Pioggia 23-25 gennaio Anno 2006 (4 eventi) Temporale 14-17 settembre Temporale 12-14 agosto Pioggia 15-16 febbraio Pioggia 17-18 gennaio Anno 2005 (6 eventi) Temporale 14-15 novembre Pioggia 25-27 novembre Pioggia 5-6 novembre Pioggia 19-21 ottobre Temporale 28 agosto Pioggia 8-11 aprile Anno 2004 (3 eventi) Pioggia 14-17 ottobre Pioggia 26 ottobre-2 novembre Pioggia 3-5 dicembre Nessun evento trovato per la ricerca effettuata. Dati disponibili dal 16-8-2011 I report meteorologici mensili sono di norma disponibili entro il giorno 15 del mese successivo. Il report giornaliero viene pubblicato entro le ore 16 del giorno seguente. Fonte Dati: CONSORZIO LAMMA - SERVIZIO IDROLOGICO REGIONALE - CENTRO FUNZIONALE REGIONE TOSCANA - SERVIZIO METEOROLOGICO AERONAUTICA MILITARE Condividi Facebook Instagramr Google --> Linkedin Contatti Consorzio LaMMA c/o CNR-IBE Area della Ricerca di Firenze Via Madonna del Piano n.10 Edificio D - Piano Primo 50019 Sesto Fiorentino (FI) - Italy Tel +39 055 522 6.100 E-mail info@lamma.toscana.it PEC ammlamma@postacert.toscana.it Seguici su Facebook Youtube Instagram Linkedin APP e Widget LaMMA meteo su App Store Lamma Meteo su Google Play Store Widget LaMMA Bollettino meteo via email Ricevi via mail tutti i giorni i nostri bollettini meteorologici per la Toscana: il servizio è gratuito Iscriviti Amministrazione trasparente Come raggiungerci Privacy policy Disclaimer Area riservata"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 253265,
+    "sha256": "162bfb593e9de86e478a07e54ee6d3b4b32f9355f8f1876fb45ef5eefe93ebe9",
+    "forms": [
+     {
+      "action": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze",
+      "method": "post",
+      "fields": [
+       {
+        "tag": "select",
+        "name": "keys",
+        "type": "",
+        "value": "",
+        "options": [
+         [
+          "",
+          "- SCEGLI -"
+         ],
+         [
+          "/clima-e-energia/climatologia/clima-firenze",
+          "Firenze"
+         ],
+         [
+          "/clima-e-energia/climatologia/clima-arezzo",
+          "Arezzo"
+         ],
+         [
+          "/clima-e-energia/climatologia/clima-grosseto",
+          "Grosseto"
+         ],
+         [
+          "/clima-e-energia/climatologia/clima-livorno",
+          "Livorno"
+         ],
+         [
+          "/clima-e-energia/climatologia/clima-lucca",
+          "Lucca"
+         ],
+         [
+          "/clima-e-energia/climatologia/clima-massa",
+          "Massa"
+         ],
+         [
+          "/clima-e-energia/climatologia/clima-pisa",
+          "Pisa"
+         ],
+         [
+          "/clima-e-energia/climatologia/clima-pistoia",
+          "Pistoia"
+         ],
+         [
+          "/clima-e-energia/climatologia/clima-prato",
+          "Prato"
+         ],
+         [
+          "/clima-e-energia/climatologia/clima-siena",
+          "Siena"
+         ]
+        ]
+       },
+       {
+        "tag": "input",
+        "name": "form_build_id",
+        "type": "hidden",
+        "value": "form-c83L3eKWXIlWwh-VdsbbFFsTCH8PYtFRJKXRGrkDjvs",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "form_id",
+        "type": "hidden",
+        "value": "climaprovince_form",
+        "options": []
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://cdn.iubenda.com/cs/gpp/stub.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+     "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+     "https://www.lamma.toscana.it/sites/default/files/js/js_RW7MxHIuo6UVyPBFr0hSQISR87x6Y176hAmFnsUtryc.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtyEEOwjAMBdELNc2R0I_lUrd2XJxEwO1BIktWo3nkwVlq56jQ9XgMjve6edjC40bup_A3dqmgEud_uCjMkHHglfoeXgrHtC1g_PQ459_VCzQ1Crl6--GQPJuak0DbjuAPwFc7Qw"
+    ],
+    "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/13782\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"it\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"ajaxPageState\":{\"libraries\":\"eJxtjDESgzAMBD8E-EnM2RFBIFlEsifh90nhMtXObrHFnBLXRl4hy_Hq5PeymetEfS1mJ9MPegmjFkr_4vqgDV3aJFBFwoHP3Ha3nMlHKxDOzsM2h9Lb_Bz-FMuQOYrz1WJEtdqC3DG-ndPgHFYYEjucprijkaaMoC-U7E8N\",\"theme\":\"lamma\",\"theme_token\":null},\"ajaxTrustedUrl\":{\"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM\":true,\"\\/clima-e-energia\\/climatologia\\/clima-firenze?ajax_form=1\":true},\"jquery\":{\"ui\":{\"datepicker\":{\"isRTL\":null,\"firstDay\":null,\"langCode\":\"drupal-locale\"}}},\"eu_cookie_compliance\":{\"cookie_policy_version\":\"1.0.0\",\"popup_enabled\":true,\"popup_agreed_enabled\":false,\"popup_hide_agreed\":false,\"popup_clicking_confirmation\":false,\"popup_scrolling_confirmation\":false,\"popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"use_mobile_message\":false,\"mobile_popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"mobile_breakpoint\":768,\"popup_html_agreed\":false,\"popup_use_bare_css\":false,\"popup_height\":\"auto\",\"popup_width\":\"100%\",\"popup_delay\":1000,\"popup_link\":\"\\/privacy-policy\",\"popup_link_new_window\":true,\"popup_position\":false,\"fixed_top_position\":true,\"popup_language\":\"it\",\"store_consent\":false,\"better_support_for_screen_readers\":false,\"cookie_name\":\"\",\"reload_page\":false,\"domain\":\"\",\"domain_all_sites\":false,\"popup_eu_only\":false,\"popup_eu_only_js\":false,\"cookie_lifetime\":365,\"cookie_session\":0,\"set_cookie_session_zero_on_disagree\":null,\"disagree_do_not_show_popup\":false,\"method\":\"opt_in\",\"automatic_cookies_removal\":false,\"allowed_cookies\":\"\",\"withdraw_markup\":\"\\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-tab\\u0022\\u003EPrivacy settings\\u003C\\/button\\u003E\\n\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-withdraw-banner\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n    \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n    \\u003C\\/div\\u003E\\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n      \\u003Cbutton type=\\u0022button\\u0022 cla",
+    "links": [
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze#main-content",
+      "text": "Salta al contenuto principale"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "text": "Report meteorologici"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/servizi-e-progetti/meteo-clima/servizio-meteo",
+      "text": "Servizio meteo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/vocazionalita-eolica",
+      "text": "Potenziale eolico"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/climatologia-meteomarina",
+      "text": "Climatologia"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/meteo/modelli/cfs-info-sul-modello",
+      "text": "Modelli climatologici"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/anomalie-termiche-e-pluviometriche",
+      "text": "Anomalia temperature e piogge"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/tipi-di-circolazione-eobs",
+      "text": "Tipi di circolazione"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/anomalie-copernicus",
+      "text": "Anomalie Copernicus"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze-1971-2000",
+      "text": "Climatologia 1971-2000"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze-1981-2010",
+      "text": "Climatologia 1981-2010"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/legenda",
+      "text": "Legenda"
+     }
+    ],
+    "text": "Climatologia di Firenze 1991-2020 | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | Climatologia di Firenze 1991-2020 Climatologia di Firenze 1991-2020 Toscana Sintesi Toscana 6-15 Seleziona provincia - SCEGLI - Firenze Arezzo Grosseto Livorno Lucca Massa Pisa Pistoia Prato Siena Condividi Facebook Instagramr Google --> Linkedin Anomalia temperature e piogge Clima Toscana Tipi di circolazione Anomalie Copernicus Firenze Peretola Dati Servizio Meteorologico Aeronautica Militare Lat 43,80° N · Lon 11,20° E · Quota 40 m s.l.m. · Clima 1991-2020 Climatologia 1971-2000 Climatologia 1981-2010 Valori climatici medi Valori medi mensili e annui 1991-2020 Firenze 1991-2020 Gen Feb Mar Apr Mag Giu Lug Ago Set Ott Nov Dic Anno Temperatura minima (°C) 1ª decade 2,1 2,4 4,6 6,9 10,9 14,9 18,1 19,2 15,8 12,8 8,7 3,8 2ª decade 2,3 2,2 5,2 7,7 12,1 16,0 17,9 18,5 14,9 10,7 6,6 2,1 3ª decade 2,1 3,1 6,1 9,5 13,1 17,0 18,9 17,9 13,3 9,6 4,8 2,4 Media 2,1 2,5 5,3 8,0 12,1 16,0 18,3 18,5 14,7 11,0 6,7 2,8 9,8 Dev. std. 1,8 2,2 1,4 1,1 1,1 1,2 1,0 1,2 1,3 1,5 1,4 1,9 1,4 Temperatura massima (°C) 1ª decade 11,0 12,1 14,6 18,9 23,0 27,7 31,7 33,6 28,8 23,3 18,0 12,5 2ª decade 11,4 12,5 16,9 19,3 24,2 28,9 31,9 32,5 27,2 21,7 15,5 11,0 3ª decade 11,1 13,5 17,2 21,6 26,2 30,8 33,1 31,6 25,2 20,0 13,6 10,8 Media 11,2 12,7 16,3 19,9 24,5 29,1 32,2 32,5 27,1 21,6 15,7 11,4 21,2 Dev. std. 1,3 2,1 1,7 1,6 1,8 1,8 1,6 2,0 1,8 1,6 1,3 1,4 1,7 Temperatura media (°C) 1ª decade 6,6 7,3 9,6 12,9 17,0 21,3 24,9 26,4 22,3 18,0 13,3 8,2 2ª decade 6,8 7,3 11,0 13,5 18,2 22,5 24,9 25,5 21,1 16,2 11,0 6,6 3ª decade 6,6 8,3 11,6 15,5 19,6 23,9 26,0 24,7 19,3 14,8 9,2 6,6 Media 6,7 7,6 10,8 14,0 18,3 22,6 25,3 25,5 20,9 16,3 11,2 7,1 15,5 Dev. std. 1,5 2,0 1,4 1,2 1,4 1,4 1,2 1,5 1,5 1,3 1,2 1,6 1,4 Precipitazioni Pioggia (mm) 64 64 62 67 66 48 26 40 74 104 118 88 821 Giorni di pioggia 8,0 7,3 7,1 8,6 7,8 5,3 3,0 3,8 6,6 8,6 10,4 9,6 86,1 Estremi Estremi termici Parametro Valore Anno / data Tmin assoluta -10,2 °C 30/12/2005 Tmax assoluta 41,3 °C 01/08/2017 Giorni di ghiaccio (totali) 3 – Giorni di ghiaccio (max annuo) 2 2012 Giorni di gelo (media annua) 29 – Giorni di gelo (max annuo) 54 2005 Giorni con T>34 °C (media annua) 24 – Giorni con T>34 °C (max annuo) 69 2003 Indice di continentalità 18,9 – Estremi pluviometrici (mm) Periodo Media Massima Anno Minima Anno Anno 821 1275 2010 596 2011 Primavera 195 375 2013 105 2003 Estate 114 226 2010 43 2004 Autunno 295 572 1992 131 2007 Inverno 217 399 2014 59 1992 Ondate di calore e di freddo Numero di ondate di calore e di freddo per stagione Anno Ondate di calore Ondate di freddo MAM GLA SON DGF Anno MAM GLA SON DGF Anno 1991 0 0 0 0 0 2 0 2 1 6 1992 0 0 0 0 0 0 1 0 1 1 1993 0 0 0 0 0 2 0 1 0 3 1994 0 0 0 0 0 1 0 1 1 3 1995 0 0 0 0 1 0 1 1 0 2 1996 0 1 0 1 2 0 1 0 0 1 1997 0 0 1 1 1 1 0 0 0 1 1998 0 0 0 0 0 0 0 0 0 0 1999 0 0 0 0 0 0 0 0 0 0 2000 0 0 0 0 1 0 1 0 0 1 2001 1 0 1 2 3 0 0 0 0 0 2002 0 1 0 0 1 0 1 1 1 3 2003 0 5 0 1 6 0 0 0 2 2 2004 0 0 1 0 1 1 0 0 0 1 2005 0 0 0 0 0 1 1 0 0 2 2006 0 2 0 0 2 1 1 0 0 2 2007 2 0 0 1 3 0 0 0 0 0 2008 0 0 0 0 0 0 0 0 0 0 2009 2 2 0 0 4 0 0 0 1 1 2010 0 1 0 0 1 1 2 0 0 3 2011 1 0 2 0 3 0 1 0 0 1 2012 0 1 0 0 1 1 0 0 1 2 2013 0 0 1 0 1 0 1 0 0 1 2014 0 1 1 1 5 0 0 0 0 0 2015 0 2 0 2 2 0 0 0 0 0 2016 1 0 0 0 1 0 0 0 1 1 2017 1 0 0 0 1 0 0 0 0 0 2018 1 1 1 0 3 1 0 0 0 1 2019 0 1 0 0 2 1 0 0 1 2 2020 0 0 1 2 2 0 0 0 0 0 Totale 9 18 9 11 47 13 11 6 10 40 MAM = marzo-maggio · GLA = giugno-agosto · SON = settembre-novembre · DGF = dicembre-febbraio Dettaglio annuale 1991-2020 Nelle tabelle annuali, per ogni mese: valore più alto valore più basso del trentennio. Temperatura media mensile (°C) · giorni di gelo e con T>34 °C Temperatura media mensile (°C) Anno Gen Feb Mar Apr Mag Giu Lug Ago Set Ott Nov Dic Giorni gelo Giorni T>34 °C 1991 7,0 5,3 13,2 11,7 14,4 20,9 25,5 26,3 22,1 13,3 8,5 2,6 48 26 1992 6,1 7,2 9,9 13,3 18,9 19,8 23,4 25,6 20,5 14,8 11,7 7,6 19 18 1993 6,5 5,5 7,7 12,9 19,1 23,2 23,6 25,9 20,3 16,0 8,7 7,4 43 20 1994 7,1 6,7 12,4 11,6 17,4 21,8 25,6 26,7 20,3 14,0 10,8 7,1 18 26 1995 6,5 9,0 9,0 13,2 17,2 19,3 25,0 22,7 17,4 16,0 9,9 8,9 16 5 1996 8,3 6,7 10,0 14,8 18,2 22,3 23,5 23,2 18,0 15,6 12,0 7,4 24 3 1997 8,3 9,7 12,4 12,4 18,9 22,4 24,2 25,3 22,5 16,5 11,5 7,8 18 7 1998 7,7 8,8 9,7 13,2 17,7 23,0 25,9 26,6 20,6 15,6 9,5 4,8 28 29 1999 6,2 5,6 10,2 13,8 20,1 22,9 25,7 26,5 22,6 17,2 10,2 7,5 46 16 2000 5,7 8,9 11,1 14,6 20,6 23,7 23,5 25,7 21,4 17,3 12,1 9,4 22 13 2001 8,8 9,0 13,6 12,5 19,6 22,2 25,0 26,4 18,3 18,6 9,8 4,6 17 22 2002 4,5 9,4 11,3 14,1 18,9 24,2 24,7 23,5 18,9 15,9 12,5 8,1 25 12 2003 5,9 3,9 10,4 13,1 20,3 27,0 27,5 29,1 21,2 15,7 12,7 7,7 42 69 2004 5,5 8,2 10,0 14,0 16,7 22,6 25,0 25,8 21,7 18,1 11,0 8,7 25 15 2005 5,5 4,2 10,2 13,4 19,4 23,0 25,0 23,3 20,5 16,1 9,9 5,0 54 12 2006 5,3 7,2 9,3 14,7 17,9 22,2 27,5 23,7 22,2 18,0 11,7 9,4 30 28 2007 9,1 10,3 11,7 16,9 19,2 22,7 25,6 24,0 19,8 16,5 10,4 6,8 14 20 2008 9,0 9,2 10,8 13,7 18,5 22,5 24,8 25,5 20,1 17,2 11,4 6,4 17 33 2009 6,5 6,3 10,5 15,3 20,1 22,0 25,8 27,6 22,3 15,4 11,9 6,8 27 40 2010 5,0 7,1 9,4 13,6 16,7 21,6 26,2 23,3 19,3 14,5 10,9 5,2 37 14 2011 5,6 7,2 10,0 15,2 19,0 22,6 23,7 25,8 23,4 15,5 10,8 8,5 30 18 2012 5,5 4,3 12,8 13,7 17,4 23,5 26,0 27,3 21,7 17,1 12,4 5,6 48 42 2013 5,9 5,7 9,6 15,2 16,6 21,2 25,3 25,6 21,6 18,3 12,4 7,3 32 21 2014 9,1 11,2 12,3 14,8 17,5 23,2 23,7 23,5 20,7 18,0 13,6 8,8 9 9 2015 7,3 7,6 10,8 13,8 18,3 23,1 27,8 25,4 20,5 16,1 11,6 7,6 28 34 2016 7,1 9,9 10,9 14,9 17,5 21,6 25,7 25,0 22,0 15,9 11,1 6,1 35 23 2017 4,0 9,2 12,4 14,1 18,6 24,2 25,6 26,9 19,6 15,9 9,9 6,3 42 42 2018 8,5 5,3 9,6 16,5 19,3 22,3 26,0 26,0 22,5 18,1 12,2 6,7 31 28 2019 4,5 9,2 11,8 13,5 15,7 24,2 26,3 26,7 21,9 17,4 12,5 8,7 31 45 2020 7,3 10,1 10,2 14,2 19,0 21,6 25,4 26,7 22,3 14,7 12,1 8,0 24 30 Media 6,7 7,6 10,8 14,0 18,3 22,6 25,3 25,5 20,9 16,3 11,2 7,1 29 24 Massimo – – – – – – – – – – – – 54 69 Dev. std. 1,5 2,0 1,4 1,2 1,4 1,4 1,2 1,5 1,5 1,3 1,2 1,6 – – Media + dev. std. 8,1 9,6 12,2 15,2 19,7 24,0 26,5 27,0 22,4 17,6 12,4 8,7 – – Media − dev. std. 5,2 5,6 9,4 12,7 16,9 21,1 24,1 24,0 19,4 15,0 10,0 5,5 – – Temperatura minima media mensile (°C) Temperatura minima media mensile (°C) Anno Gen Feb Mar Apr Mag Giu Lug Ago Set Ott Nov Dic 1991 2,3 0,2 7,6 5,6 9,1 14,2 18,0 19,2 16,0 8,2 4,6 -3,1 1992 1,5 1,3 4,1 8,2 12,3 14,4 16,9 18,6 13,8 10,8 7,2 3,6 1993 2,4 -1,8 1,9 7,4 12,6 16,7 16,5 18,4 14,7 12,0 4,9 3,3 1994 2,9 2,4 6,2 6,2 11,3 15,5 18,5 19,4 14,9 8,3 6,6 3,0 1995 2,4 3,9 3,3 7,6 11,6 13,3 19,0 16,8 11,7 8,8 4,6 5,1 1996 3,9 2,3 5,0 9,0 12,0 16,0 16,9 16,7 12,0 10,1 7,5 3,3 1997 3,5 4,6 5,8 6,2 12,5 16,7 17,6 18,6 15,7 11,2 7,2 3,7 1998 3,8 2,8 3,6 8,2 11,5 16,2 19,1 19,8 14,5 10,6 5,9 0,6 1999 1,3 0,1 4,6 8,6 14,2 16,3 19,3 20,7 16,9 12,4 5,1 3,6 2000 1,2 3,1 5,9 9,7 14,4 17,2 17,2 18,6 15,2 12,7 8,4 5,6 2001 5,6 4,1 9,7 6,6 13,8 15,4 18,8 19,4 12,0 12,9 5,3 0,2 2002 -1,4 4,5 4,6 8,8 13,3 17,7 18,7 17,6 13,2 10,8 8,7 5,4 2003 1,9 -2,0 4,1 7,6 13,1 19,5 20,5 22,1 14,9 10,7 8,5 3,4 2004 1,0 4,3 4,7 8,5 10,9 16,4 18,1 19,6 15,7 14,1 6,2 4,6 2005 1,3 -0,7 4,8 7,6 12,7 16,4 17,5 16,5 14,9 11,3 5,4 0,7 2006 0,6 2,2 4,5 8,2 11,1 14,7 20,2 17,3 15,6 12,1 6,4 4,8 2007 4,8 5,4 7,1 9,3 12,7 16,7 17,7 17,7 13,6 11,2 5,5 1,9 2008 4,8 4,3 6,3 8,2 11,9 16,1 17,5 17,6 13,8 11,3 6,7 2,4 2009 2,0 0,7 4,9 9,7 12,5 15,8 18,4 19,9 16,4 9,7 6,9 2,6 2010 1,2 2,6 4,6 7,2 11,1 15,1 19,3 17,2 12,9 9,5 6,9 1,2 2011 2,0 3,3 5,4 9,3 12,5 16,9 17,7 17,9 16,7 9,6 5,2 4,3 2012 -0,7 0,3 6,0 8,5 11,1 16,6 18,9 19,0 15,9 11,9 8,0 1,4 2013 2,2 1,0 5,3 9,3 11,1 14,6 18,2 18,3 15,4 13,9 8,2 2,6 2014 5,2 7,0 6,7 9,0 11,0 16,1 17,8 17,4 14,7 12,4 9,6 4,6 2015 2,4 2,6 5,6 7,0 11,9 15,9 20,2 18,0 14,6 11,6 6,8 3,2 2016 2,5 5,6 5,8 8,1 11,4 15,5 18,2 17,9 15,2 10,5 6,3 -0,4 2017 -1,2 3,8 5,5 7,0 11,8 17,0 17,6 18,3 14,1 8,6 4,8 1,2 2018 3,8 1,2 5,2 9,8 13,6 15,8 18,7 18,2 15,0 12,0 7,9 1,6 2019 -0,8 2,5 5,7 6,9 10,7 16,2 18,9 18,8 15,0 11,3 8,7 4,1 2020 2,0 4,2 4,5 6,8 12,8 15,0 17,8 19,4 15,4 9,3 6,9 4,1 Media 2,1 2,5 5,3 8,0 12,1 16,0 18,3 18,5 14,7 11,0 6,7 2,8 Minimo -1,4 -2,0 1,9 5,6 9,1 13,3 16,5 16,5 11,7 8,2 4,6 -3,1 Dev. std. 1,8 2,2 1,4 1,1 1,1 1,2 1,0 1,2 1,3 1,5 1,4 1,9 Media + dev. std. 4,0 4,7 6,7 9,1 13,2 17,2 19,3 19,7 16,0 12,5 8,1 4,7 Media − dev. std. 0,3 0,3 3,9 6,9 10,9 14,8 17,3 17,3 13,3 9,4 5,3 0,8 Temperatura massima media mensile (°C) Temperatura massima media mensile (°C) Anno Gen Feb Mar Apr Mag Giu Lug Ago Set Ott Nov Dic 1991 11,7 10,5 18,8 17,8 19,6 27,6 32,9 33,3 28,3 18,5 12,4 8,4 1992 10,7 13,0 15,6 18,4 25,5 25,2 30,0 32,5 27,2 18,9 16,1 11,5 1993 10,7 12,7 13,6 18,3 25,6 29,7 30,7 33,4 26,0 20,0 12,5 11,6 1994 11,3 11,1 18,6 17,0 23,5 28,1 32,6 34,0 25,6 19,6 15,1 11,3 1995 10,7 14,1 14,7 18,8 22,8 25,3 31,0 28,7 23,1 23,2 15,3 12,7 1996 12,7 11,2 15,0 20,5 24,5 28,6 30,0 29,7 24,0 21,1 16,4 11,5 1997 13,2 14,8 19,0 18,6 25,3 28,0 30,7 32,0 29,3 21,7 15,8 11,8 1998 11,7 14,7 15,8 18,1 23,9 29,8 32,7 33,3 26,7 20,5 13,1 9,0 1999 11,1 11,2 15,9 19,0 26,1 29,5 32,1 32,3 28,3 21,9 15,3 11,4 2000 10,2 14,7 16,3 19,5 26,8 30,2 29,8 32,8 27,6 22,0 15,9 13,1 2001 12,0 13,8 17,6 18,4 25,5 28,9 31,3 33,4 24,6 24,3 14,4 9,0 2002 10,4 14,2 18,0 19,4 24,6 30,8 30,6 29,4 24,5 20,9 16,4 10,7 2003 9,9 9,7 16,7 18,6 27,5 34,5 34,6 36,2 27,6 20,6 16,8 12,0 2004 10,0 12,2 15,3 19,6 22,6 28,8 31,8 31,9 27,8 22,1 15,9 12,8 2005 9,8 9,2 15,6 19,3 26,2 29,6 32,5 30,1 26,1 20,9 14,5 9,3 2006 9,9 12,3 14,0 21,1 24,7 29,6 34,9 30,2 28,8 23,9 17,0 13,9 2007 13,5 15,2 16,3 24,5 25,8 28,7 33,5 30,2 26,1 21,7 15,3 11,6 2008 13,1 14,1 15,4 19,2 25,1 28,9 32,0 33,4 26,4 23,1 16,1 10,4 2009 11,0 11,9 16,2 20,9 27,7 28,2 33,2 35,3 28,3 21,1 16,8 10,9 2010 8,9 11,6 14,2 20,0 22,2 28,0 33,1 29,5 25,8 19,5 14,8 9,2 2011 9,2 11,1 14,6 21,2 25,6 28,4 29,8 33,6 30,2 21,5 16,4 12,8 2012 11,8 8,3 19,6 18,9 23,6 30,5 33,1 35,5 27,4 22,4 16,7 9,7 2013 9,7 10,3 13,9 21,1 22,1 27,8 32,5 32,8 27,9 22,7 16,6 12,1 2014 13,0 15,4 17,9 20,7 24,1 30,2 29,5 29,6 26,7 23,5 17,7 13,0 2015 12,2 12,6 16,1 20,5 24,6 30,3 35,5 32,8 26,3 20,7 16,5 12,0 2016 11,7 14,2 16,0 21,7 23,5 27,7 33,2 32,1 28,9 21,4 15,9 12,5 2017 9,3 14,5 19,3 21,3 25,3 31,5 33,5 35,4 25,1 23,2 14,9 11,4 2018 13,1 9,4 13,9 23,1 25,1 28,9 33,4 33,8 30,1 24,2 16,5 11,8 2019 9,9 15,8 18,0 20,1 20,7 32,1 33,7 34,6 28,8 23,5 16,3 13,2 2020 12,5 15,9 15,9 21,5 25,2 28,3 33,1 34,0 29,3 20,1 17,2 12,0 Media 11,2 12,7 16,3 19,9 24,5 29,1 32,2 32,5 27,1 21,6 15,7 11,4 Massimo 13,5 15,9 1"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/servizi-e-progetti/meteo-clima/servizio-meteo",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 198939,
+    "sha256": "f639f6dda81212cc3cab6ce8efec9753a228e252012de42eee25d5f550115a6b",
+    "forms": [],
+    "scripts": [
+     "https://cdn.iubenda.com/cs/gpp/stub.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+     "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+     "https://www.lamma.toscana.it/sites/default/files/js/js_-wivLwxDFsmOzHT34Ka4DkUzvcPaNZdYLmX-e4gHUtQ.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtyEEKgDAMBdELWXok-YaooYkpicXrK-jS1WOGx0zuTfjBugoO4so_c1KYoa4B48ujfb2pL9CSFNLPfOeQ-lnSSaC5I_gGv-sppg"
+    ],
+    "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/13305\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"it\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"jquery\":{\"ui\":{\"datepicker\":{\"isRTL\":null,\"firstDay\":null,\"langCode\":\"drupal-locale\"}}},\"eu_cookie_compliance\":{\"cookie_policy_version\":\"1.0.0\",\"popup_enabled\":true,\"popup_agreed_enabled\":false,\"popup_hide_agreed\":false,\"popup_clicking_confirmation\":false,\"popup_scrolling_confirmation\":false,\"popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"use_mobile_message\":false,\"mobile_popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"mobile_breakpoint\":768,\"popup_html_agreed\":false,\"popup_use_bare_css\":false,\"popup_height\":\"auto\",\"popup_width\":\"100%\",\"popup_delay\":1000,\"popup_link\":\"\\/privacy-policy\",\"popup_link_new_window\":true,\"popup_position\":false,\"fixed_top_position\":true,\"popup_language\":\"it\",\"store_consent\":false,\"better_support_for_screen_readers\":false,\"cookie_name\":\"\",\"reload_page\":false,\"domain\":\"\",\"domain_all_sites\":false,\"popup_eu_only\":false,\"popup_eu_only_js\":false,\"cookie_lifetime\":365,\"cookie_session\":0,\"set_cookie_session_zero_on_disagree\":null,\"disagree_do_not_show_popup\":false,\"method\":\"opt_in\",\"automatic_cookies_removal\":false,\"allowed_cookies\":\"\",\"withdraw_markup\":\"\\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-tab\\u0022\\u003EPrivacy settings\\u003C\\/button\\u003E\\n\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-withdraw-banner\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n    \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n    \\u003C\\/div\\u003E\\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n      \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-button \\u0022\\u003EWithdraw consent\\u003C\\/button\\u003E\\n    \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"withdraw_enabled\":false,\"reload_options\":null,\"reload_routes_list\":null,\"withdraw_button_on_info_popup\":false,\"cookie_categories\":[],\"cookie_categories_details\":[],\"enable_save_preferences_button\":true,\"cookie_value_disagreed\":\"0\",\"coo",
+    "links": [
+     {
+      "url": "https://www.lamma.toscana.it/servizi-e-progetti/meteo-clima/servizio-meteo#main-content",
+      "text": "Salta al contenuto principale"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/servizi-e-progetti/meteo-clima/servizio-meteo",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "text": "Report meteorologici"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze",
+      "text": "Climatologia"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/vocazionalita-eolica",
+      "text": "Potenziale eolico"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/climatologia-meteomarina",
+      "text": "Climatologia"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/meteo/modelli/cfs-info-sul-modello",
+      "text": "Modelli climatologici"
+     }
+    ],
+    "text": "Servizio Meteo | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | Servizio Meteo Servizio Meteo Toscana Sintesi Toscana 6-15 Condividi Facebook Instagramr Google --> Linkedin Il LaMMA è il Servizio meteo-oceanografico operativo a supporto del sistema di Protezione Civile regionale, come indicato nella L.R. n.° 39/2019; è la componente meteo del Centro Funzionale Regionale, insieme al Servizio Idrologico Regionale (SIR), secondo la delibera n. 395/2015. Il servizio meteo del LaMMA è composto da un team di 10 previsori che garantiscono la copertura del servizio 365 giorni l'anno. E' operativo tutti i giorni dalle ore 7:00 alle 13:00 con due previsori in turno (feriali e festivi); dalle 13:00 alle 17:00 con un previsore in turno pomeridiano nei giorni feriali. Al di fuori di questo orario viene garantito un servizio di reperibilità h24 . In caso di allerta, la sala meteo è presidiata in presenza o da remoto a seconda della tipologia di rischio, in accordo con quanto previsto dalle procedure del sistema di allertamento meteo regionale. ​ Attività principali Il servizio meteo produce quotidianamente dati, prodotti e servizi previsionali resi disponibili sul sito web del LaMMA e del Centro Funzionale Regionale, ridiffusi tramite molti altri canali. In particolare le attività principali possono essere raggruppate in: elaborazione bollettini meteo: bollettini di previsione meteorologica per la Toscana, per la montagna, per il mare, per le singole località toscane; servizi per i media : informazione meteo per la Toscana all'interno della trasmissione Buongiorno Regione e le previsioni per la settimana al TG3 delle 19:30 del venerdì; registrazioni di previsioni in video per le emittenti TV locali e servizi informativi radiofonici, sia registrati che in diretta, sulle emittenti toscane e intervento in diretta nelle due edizioni del GR Toscano su RAI Radio 1; sorveglianz a meteo per la Protezione Civile: attività di previsione, monitoraggio e sorveglianza delle forzanti meteorologiche che possono generare scenari di rischio sul territorio; manutenzione della modellistica operativa: aggiornamento e manutenzione delle configurazioni dei modelli meteo-marini operativi a scala locale che sono fatti girare tutti i giorni 4 volte al giorno, nel Centro di Calcolo presso la nostra sede ; reportistica meteorologica : produzione di report meteorologici quotidiani che permettono il confronto tra quanto previsto e quanto effettivamente verificatosi sul territorio; report a livello mensile sull'andamento delle principali variabili meteorologiche con elaborazione di analisi climatiche; report speciali prodotti in caso di eventi particolarmente intensi; partecipazione ad incontri scientifici, tavoli tecnici con gruppi di stakeholder e ad eventi divulgativi aperti al pubblico o diretti agli studenti . La sorveglianza meteorologica per la protezione civile Secondo quanto previsto dalla legge regionale n.° 395/2015, il LaMMA è individuato quale servizio meteo operativo ai fini di protezione civile per la Toscana; in pratica il LaMMA ha la responsabilità della previsione, del monitoraggio e della sorveglianza dei fenomeni meteorologici valutandone la pericolosità ed i possibili scenari di rischio per il territorio e la popolazione toscana. Ogni giorni i previsori predispongono un bollettino di vigilanza meteorologica dove sono indicati i fenomeni previsti sul territorio toscano per le successive 36 ore, con indicazioni relative all'intensità dei fenomeni nelle diverse aree di allertamento. In Toscana il Centro Funzionale Regionale effettua la sorveglianza meteo su sette tipologie di rischio , che possono dar luogo ad eventuali allerte: vento forte; mareggiate; neve; ghiaccio; temporali; rischio idrogeologico e idraulico reticolo minore (frane e esondazioni di corsi d'acqua secondari) rischio idraulico (esondazione dei fiumi dei bacini principali). Per questi ultimi due rischi, il LaMMA valuta la componente meteo del fenomeno , quindi la probabilità, l'estensione e l'intensità delle piogge previste, mentre la valutazione del rischio idrogeologico e idraulico è compito del servizio idrologico regionale. Viene inoltre pubblicato un Bollettino di valutazione delle criticità , che per le successive 36 ore indica le tipologie di fenomeni previsti e il livello di rischio, dando indicazione delle aree interessate e delle tempistiche di validità. Il bollettino viene diramato a tutti i soggetti parte della catena di protezione civile regionale. Durante l’allerta il LaMMA è operativo per fornire aggiornamenti meteo (bollettini di monitoraggio) a supporto della Sala Operativa Regionale e di tutte le componenti sul territorio. Maggior informazioni sul sistema di Allerta Meteo sono disponibili sul sito di Regione Toscana: www.regione.toscana.it/allertameteo&nbsp ; Qualche altra informazione Puntata dedicata al LaMMA su SestoTV - Alla scoperta del Polo Scientifico Trasmissione su TeleGranducato dedicata alle attività della Protezione Civile (LaMMA dal minuto 25 circa) LaMMA presenta la nuova sala meteo - 8 giugno 2021 Condividi Facebook Instagramr Google --> Linkedin Vedi anche Allerta Meteo Regione Toscana Centro Funzionale Regionale Centro Funzionale Nazionale - Dipartimento Protezione Civile Contatti Consorzio LaMMA c/o CNR-IBE Area della Ricerca di Firenze Via Madonna del Piano n.10 Edificio D - Piano Primo 50019 Sesto Fiorentino (FI) - Italy Tel +39 055 522 6.100 E-mail info@lamma.toscana.it PEC ammlamma@postacert.toscana.it Seguici su Facebook Youtube Instagram Linkedin APP e Widget LaMMA meteo su App Store Lamma Meteo su Google Play Store Widget LaMMA Bollettino meteo via email Ricevi via mail tutti i giorni i nostri bollettini meteorologici per la Toscana: il servizio è gratuito Iscriviti Amministrazione trasparente Come raggiungerci Privacy policy Disclaimer Area riservata"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/clima-e-energia/vocazionalita-eolica",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 191763,
+    "sha256": "1b714e6c38c8f0992c0ba4fd0e6a61795106605fd7ccc2a6175960ffeecad30e",
+    "forms": [],
+    "scripts": [
+     "https://cdn.iubenda.com/cs/gpp/stub.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+     "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+     "https://www.lamma.toscana.it/sites/default/files/js/js_-wivLwxDFsmOzHT34Ka4DkUzvcPaNZdYLmX-e4gHUtQ.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtyEEKgDAMBdELWXok-YaooYkpicXrK-jS1WOGx0zuTfjBugoO4so_c1KYoa4B48ujfb2pL9CSFNLPfOeQ-lnSSaC5I_gGv-sppg"
+    ],
+    "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/78\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"it\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"jquery\":{\"ui\":{\"datepicker\":{\"isRTL\":null,\"firstDay\":null,\"langCode\":\"drupal-locale\"}}},\"eu_cookie_compliance\":{\"cookie_policy_version\":\"1.0.0\",\"popup_enabled\":true,\"popup_agreed_enabled\":false,\"popup_hide_agreed\":false,\"popup_clicking_confirmation\":false,\"popup_scrolling_confirmation\":false,\"popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"use_mobile_message\":false,\"mobile_popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"mobile_breakpoint\":768,\"popup_html_agreed\":false,\"popup_use_bare_css\":false,\"popup_height\":\"auto\",\"popup_width\":\"100%\",\"popup_delay\":1000,\"popup_link\":\"\\/privacy-policy\",\"popup_link_new_window\":true,\"popup_position\":false,\"fixed_top_position\":true,\"popup_language\":\"it\",\"store_consent\":false,\"better_support_for_screen_readers\":false,\"cookie_name\":\"\",\"reload_page\":false,\"domain\":\"\",\"domain_all_sites\":false,\"popup_eu_only\":false,\"popup_eu_only_js\":false,\"cookie_lifetime\":365,\"cookie_session\":0,\"set_cookie_session_zero_on_disagree\":null,\"disagree_do_not_show_popup\":false,\"method\":\"opt_in\",\"automatic_cookies_removal\":false,\"allowed_cookies\":\"\",\"withdraw_markup\":\"\\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-tab\\u0022\\u003EPrivacy settings\\u003C\\/button\\u003E\\n\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-withdraw-banner\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n    \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n    \\u003C\\/div\\u003E\\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n      \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-button \\u0022\\u003EWithdraw consent\\u003C\\/button\\u003E\\n    \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"withdraw_enabled\":false,\"reload_options\":null,\"reload_routes_list\":null,\"withdraw_button_on_info_popup\":false,\"cookie_categories\":[],\"cookie_categories_details\":[],\"enable_save_preferences_button\":true,\"cookie_value_disagreed\":\"0\",\"cookie",
+    "links": [
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/vocazionalita-eolica#main-content",
+      "text": "Salta al contenuto principale"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/vocazionalita-eolica",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "text": "Report meteorologici"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze",
+      "text": "Climatologia"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/servizi-e-progetti/meteo-clima/servizio-meteo",
+      "text": "Servizio meteo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/climatologia-meteomarina",
+      "text": "Climatologia"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/meteo/modelli/cfs-info-sul-modello",
+      "text": "Modelli climatologici"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/en/climate-energy/vocazionalita-eolica",
+      "text": "ENG"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/consorzio/pubblicazioni/aria/WIND-GIS_2008.pdf#page=77",
+      "text": "Mappa del potenziale eolico della Regione Toscana"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/consorzio/pubblicazioni/aria/WIND-GIS_2008.pdf#page=68",
+      "text": "Mappa della velocità del vento medio"
+     }
+    ],
+    "text": "Vocazionalità eolica | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | Vocazionalità eolica Vocazionalità eolica Toscana Sintesi Toscana 6-15 Condividi Facebook Instagramr Google --> Linkedin Il sistema WIND-GIS consente di valutare il potenziale eolico di un generico sito ubicato all'interno della regione Toscana. Sulla base anemologica costituita dai dati dell'Archivio meteorologico, il sistema fornisce alla quota di 75 m dal suolo le mappe di sintesi delle grandezze anemologiche ed energetiche per il territorio della Toscana ed un'analisi di dettaglio sui punti del dominio di studio, effettuata con una risoluzione di 2 Km. Il sistema non è consultabile da mappa interattiva, ma è possibile accedere alla documentazione tecnica riportata sotto. Mappa del potenziale eolico della Regione Toscana Mappa della velocità del vento medio Condividi Facebook Instagramr Google --> Linkedin Contatti Consorzio LaMMA c/o CNR-IBE Area della Ricerca di Firenze Via Madonna del Piano n.10 Edificio D - Piano Primo 50019 Sesto Fiorentino (FI) - Italy Tel +39 055 522 6.100 E-mail info@lamma.toscana.it PEC ammlamma@postacert.toscana.it Seguici su Facebook Youtube Instagram Linkedin APP e Widget LaMMA meteo su App Store Lamma Meteo su Google Play Store Widget LaMMA Bollettino meteo via email Ricevi via mail tutti i giorni i nostri bollettini meteorologici per la Toscana: il servizio è gratuito Iscriviti Amministrazione trasparente Come raggiungerci Privacy policy Disclaimer Area riservata"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/climatologia-meteomarina",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 195552,
+    "sha256": "8c44db618faa2ee27bf4617f476d8d9be392972fb1481e73405e8532c0f252d1",
+    "forms": [],
+    "scripts": [
+     "https://cdn.iubenda.com/cs/gpp/stub.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+     "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+     "https://www.lamma.toscana.it/sites/default/files/js/js_-wivLwxDFsmOzHT34Ka4DkUzvcPaNZdYLmX-e4gHUtQ.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtyEEKgDAMBdELWXok-YaooYkpicXrK-jS1WOGx0zuTfjBugoO4so_c1KYoa4B48ujfb2pL9CSFNLPfOeQ-lnSSaC5I_gGv-sppg"
+    ],
+    "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/13396\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"it\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"jquery\":{\"ui\":{\"datepicker\":{\"isRTL\":null,\"firstDay\":null,\"langCode\":\"drupal-locale\"}}},\"eu_cookie_compliance\":{\"cookie_policy_version\":\"1.0.0\",\"popup_enabled\":true,\"popup_agreed_enabled\":false,\"popup_hide_agreed\":false,\"popup_clicking_confirmation\":false,\"popup_scrolling_confirmation\":false,\"popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"use_mobile_message\":false,\"mobile_popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"mobile_breakpoint\":768,\"popup_html_agreed\":false,\"popup_use_bare_css\":false,\"popup_height\":\"auto\",\"popup_width\":\"100%\",\"popup_delay\":1000,\"popup_link\":\"\\/privacy-policy\",\"popup_link_new_window\":true,\"popup_position\":false,\"fixed_top_position\":true,\"popup_language\":\"it\",\"store_consent\":false,\"better_support_for_screen_readers\":false,\"cookie_name\":\"\",\"reload_page\":false,\"domain\":\"\",\"domain_all_sites\":false,\"popup_eu_only\":false,\"popup_eu_only_js\":false,\"cookie_lifetime\":365,\"cookie_session\":0,\"set_cookie_session_zero_on_disagree\":null,\"disagree_do_not_show_popup\":false,\"method\":\"opt_in\",\"automatic_cookies_removal\":false,\"allowed_cookies\":\"\",\"withdraw_markup\":\"\\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-tab\\u0022\\u003EPrivacy settings\\u003C\\/button\\u003E\\n\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-withdraw-banner\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n    \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n    \\u003C\\/div\\u003E\\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n      \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-button \\u0022\\u003EWithdraw consent\\u003C\\/button\\u003E\\n    \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"withdraw_enabled\":false,\"reload_options\":null,\"reload_routes_list\":null,\"withdraw_button_on_info_popup\":false,\"cookie_categories\":[],\"cookie_categories_details\":[],\"enable_save_preferences_button\":true,\"cookie_value_disagreed\":\"0\",\"coo",
+    "links": [
+     {
+      "url": "https://www.lamma.toscana.it/climatologia-meteomarina#main-content",
+      "text": "Salta al contenuto principale"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/climatologia-meteomarina",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "text": "Report meteorologici"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze",
+      "text": "Climatologia"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/servizi-e-progetti/meteo-clima/servizio-meteo",
+      "text": "Servizio meteo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/vocazionalita-eolica",
+      "text": "Potenziale eolico"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/meteo/modelli/cfs-info-sul-modello",
+      "text": "Modelli climatologici"
+     }
+    ],
+    "text": "Climatologia meteomarina | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | Climatologia meteomarina Climatologia meteomarina Toscana Sintesi Toscana 6-15 Condividi Facebook Instagramr Google --> Linkedin Griglia non strutturata usata nel modello WW3 I modelli meteo-marini ed oceanografici oltre che per la previsioni possono essere utilizzati per fare delle ricostruzioni delle condizioni meteorologiche su un periodo lungo (fino a qualche decina di anni) di dati quali il vento, il moto ondoso o le correnti marine. Queste ricostruzioni hanno diversi obiettivi: Costituiscono una base di dat i che, se validati con le osservazioni disponibili (boe) permettono di spazializzare, con elevato dettaglio, parametri quali il moto ondoso su tutte le aree marine e costiere, limitando il ricorso a modelli di trasposizione, e fornendo quindi dati utilizzabili anche per gli studi e la progettazione di opere a mare (difese costiere e non solo). Permettono di identificare i parametri statistici legati agli eventi estremi e, in abbinamento ai modelli operativi, di prevedere in tempo reale l’impatto delle mareggiate sulla costa. Possono essere analizzati per identificare i possibili trend evolutivi del moto ondoso o delle correnti marine, e quindi evidenziare alcuni degli effetti dei cambiamenti climatici sull’ambiente marino e costiero . La ricostruzione del clima meteomarino del Mediterraneo 1990-2018 Una climatologia recente sul Mediterraneo è stata realizzata tramite un progetto supportato da ECMWF con risorse di calcolo (“Evaluation of coastal climate trends in the Mediterranean area by means of high-resolution and multi-model downscaling of ERA5 reanalysis”). In questo progetto si è ricostruito il clima meteomarino (hindcast) per il periodo 1990-2018 , ad alta risoluzione lungo le coste del Mar Mediterraneo. Questa ricostruzione è stata ottenuta utilizzando in cascata modelli atmosferici e di moto ondoso (BOLAM-> MOLOCH-> WW3), innestati i sui dati di rianalisi dell'ECMWF (ERA5). Il dominio del modello d’onda WW3 copre l’intero Mar Mediterraneo ed è basato su una griglia non strutturata con risoluzione variabile con risoluzione costiera fino a 500m. per maggiori dettagli si veda la sezione Modellistica/Rianalisi Questa ricostruzione può fornire molti input importanti per la gestione integrata delle zone costiere (ICZM), con particolare attenzione al Nord-Ovest Mar Mediterraneo, sia in termini di parametri medi dell’onda (altezza, periodo e direzione), sia in termini spettrali. Questi dati sono stati utilizzati in molti progetti in corso presso il Consorzio LaMMA, quali la modellistica delle acque di balneazione , finanziata dalla Regione Toscana, e i progetti MAREGOT , SINAPSI e GIAS , finanziati dall'UE nel quadro del programma transfrontaliero Italia-Francia. Condividi Facebook Instagramr Google --> Linkedin Vedi anche Modellistica Rianalisi Progetto MAREGOT Progetto SINAPSI Progetto GIAS Contatti Consorzio LaMMA c/o CNR-IBE Area della Ricerca di Firenze Via Madonna del Piano n.10 Edificio D - Piano Primo 50019 Sesto Fiorentino (FI) - Italy Tel +39 055 522 6.100 E-mail info@lamma.toscana.it PEC ammlamma@postacert.toscana.it Seguici su Facebook Youtube Instagram Linkedin APP e Widget LaMMA meteo su App Store Lamma Meteo su Google Play Store Widget LaMMA Bollettino meteo via email Ricevi via mail tutti i giorni i nostri bollettini meteorologici per la Toscana: il servizio è gratuito Iscriviti Amministrazione trasparente Come raggiungerci Privacy policy Disclaimer Area riservata"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/meteo/modelli/cfs-info-sul-modello",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 203026,
+    "sha256": "e481bbfd671f0ebf46eb29459ffa7313126237c7e94e8ce7918384215b6f3522",
+    "forms": [],
+    "scripts": [
+     "https://cdn.iubenda.com/cs/gpp/stub.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+     "https://www.lamma.toscana.it/models/js/jquery-1.4.4.min.js",
+     "https://www.lamma.toscana.it/models/js/cfs.js",
+     "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+     "https://www.lamma.toscana.it/sites/default/files/js/js_-wivLwxDFsmOzHT34Ka4DkUzvcPaNZdYLmX-e4gHUtQ.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtyEEKgDAMBdELWXok-YaooYkpicXrK-jS1WOGx0zuTfjBugoO4so_c1KYoa4B48ujfb2pL9CSFNLPfOeQ-lnSSaC5I_gGv-sppg"
+    ],
+    "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n\n\n{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/11363\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"it\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"jquery\":{\"ui\":{\"datepicker\":{\"isRTL\":null,\"firstDay\":null,\"langCode\":\"drupal-locale\"}}},\"eu_cookie_compliance\":{\"cookie_policy_version\":\"1.0.0\",\"popup_enabled\":true,\"popup_agreed_enabled\":false,\"popup_hide_agreed\":false,\"popup_clicking_confirmation\":false,\"popup_scrolling_confirmation\":false,\"popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"use_mobile_message\":false,\"mobile_popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"mobile_breakpoint\":768,\"popup_html_agreed\":false,\"popup_use_bare_css\":false,\"popup_height\":\"auto\",\"popup_width\":\"100%\",\"popup_delay\":1000,\"popup_link\":\"\\/privacy-policy\",\"popup_link_new_window\":true,\"popup_position\":false,\"fixed_top_position\":true,\"popup_language\":\"it\",\"store_consent\":false,\"better_support_for_screen_readers\":false,\"cookie_name\":\"\",\"reload_page\":false,\"domain\":\"\",\"domain_all_sites\":false,\"popup_eu_only\":false,\"popup_eu_only_js\":false,\"cookie_lifetime\":365,\"cookie_session\":0,\"set_cookie_session_zero_on_disagree\":null,\"disagree_do_not_show_popup\":false,\"method\":\"opt_in\",\"automatic_cookies_removal\":false,\"allowed_cookies\":\"\",\"withdraw_markup\":\"\\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-tab\\u0022\\u003EPrivacy settings\\u003C\\/button\\u003E\\n\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-withdraw-banner\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n    \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n    \\u003C\\/div\\u003E\\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n      \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-button \\u0022\\u003EWithdraw consent\\u003C\\/button\\u003E\\n    \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"withdraw_enabled\":false,\"reload_options\":null,\"reload_routes_list\":null,\"withdraw_button_on_info_popup\":false,\"cookie_categories\":[],\"cookie_categories_details\":[],\"enable_save_preferences_button\":true,\"cookie_value_disagreed\":\"0\",\"c",
+    "links": [
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "text": "Report meteorologici"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/clima-firenze",
+      "text": "Climatologia"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/servizi-e-progetti/meteo-clima/servizio-meteo",
+      "text": "Servizio meteo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/vocazionalita-eolica",
+      "text": "Potenziale eolico"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/climatologia-meteomarina",
+      "text": "Climatologia"
+     },
+     {
+      "url": "http://www.lamma.rete.toscana.it/clima-e-energia/climatologia/tipi-di-circolazione-eobs",
+      "text": "Tipi di circolazione"
+     },
+     {
+      "url": "http://meetingorganizer.copernicus.org/EMS2017/EMS2017-443-2.pdf",
+      "text": "abstract"
+     },
+     {
+      "url": "http://www.lamma.rete.toscana.it/sites/all/files/doc/meteo/Poster-EMS-06092017-Vallo_LAST.pdf",
+      "text": "poster"
+     },
+     {
+      "url": "http://www.lamma.rete.toscana.it/meteo/modelli/cfs",
+      "text": "Modello climatologico LaMMA"
+     }
+    ],
+    "text": "CFS - Info sul modello | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | CFS - Info sul modello CFS - Info sul modello Toscana Sintesi Toscana 6-15 Condividi Facebook Instagramr Google --> Linkedin MODELLO CLIMATOLOGICO SPERIMENTALE La catena previsionale operativa a partire da giugno 2017 presso il centro di elaborazione dati del Consorzio LaMMA, seppure ancora in fase sperimentale, costituisce uno degli elementi che sono alla base delle previsioni stagionali rilasciate dal Consorzio mensilmente. Il modello gira tutti i giorni per i 3 mesi successivi e la risoluzione spaziale è a 25 chilometri. Il dominio di calcolo si estende all'intero continente europeo, anche se la catena previsionale è stata ottimizzata per la penisola Italiana. Il modello fornisce informazioni sulla probabilità di precipitazione e di temperatura per i 3 mesi successivi. La catena previsionale e alcuni casi studio sono stati illustrati in un articolo scientifico pubblicato il 3 agosto 2018 sulla rivista internazione \"Advances in Science and Research\": articolo Le osservazioni La banca dati europea che sta alla base del modello numerico del Consorzio LAMMA è costituita dal dataset di osservazioni dell’ECA&D (European Climate Assessment & Dataset project), noto come E-obs , contenente le principali variabili atmosferiche osservate in Europa a livello giornaliero e spazializzate su griglia regolare a 25 chilometri di risoluzione. Il modello di partenza: CFS Il modello numerico climatologico del Consorzio LaMMA ha come modello globale di partenza il modello climatico americano CFS ( CFSv2 ) , che è sviluppato dal centro di modellistica ambientale ( NCEP-NOAA ) , e che costituisce uno dei principali modelli climatici a livello internazionale assieme a quello sviluppato dal Centro Europeo ECMWF (European Centre for Medium-Range Weather Forecasts). Il CFSv2 è un modello globale probabilistico, di tipo “ensemble” a fisica consistente che simula le principali variabili meteorologiche con orizzonte temporale di 6 mesi , tenendo in considerazione tutti i meccanismi di accoppiamento tra atmosfera, superficie terrestre, oceani ed estensione dei ghiacci ( output del modello CFSv2 ). La catena operativa LaMMA Diagramma a blocchi del framework di previsioni numeriche stagionali del Consorzio LaMMA La catena previsionale, operativa presso il LaMMA, estrae quotidianamente dal modello globale CFSv2 le 40 possibili evoluzioni (“membri” dell’ensemble) del geopotenziale a 500 hPa e della pressione al livello del mare con orizzonte temporale di 3 mesi e le classifica in una delle 9 tipologie di circolazione atmosferica ritenute rappresentative per l'Italia. La classificazione in tipi di circolazione atmosferica (CTCs - Circulation Type Classifications) avviene secondo due metodi che derivano da un'analisi condotta dal Consorzio LaMMA per individuare le migliori classificazioni per il territorio italiano tra tutte quelle sviluppate in ambito dell’azione COST733, per poter descrivere al meglio le 2 variabili meteorologiche di maggiore interesse, ovvero la precipitazione e la temperatura superficiale. Le caratteristiche delle due classificazioni scelte per l’Italia sono descritte approfonditamente al link Tipi di circolazione e lo studio di riferimento è \"Circulation Type Classifications for temperature and precipitation stratification in Italy\" ed è stato pubblicato sulla rivista internazionale \"International Journal of Climatology\", DOI:10.1002/joc.5219. I metodi di classificazione usati sono due: per la temperatura viene usato il metodo di classificazione SAN (Simulated Annealing) su 9 tipi di circolazione ed applicato al geopotenziale a 500 hPa. per la precipitazione il metodo è il PCT (Principal Component Transversal), su 9 tipi di circolazione, ed applicato alla pressione al livello del mare. In pratica, per ogni giorno e per ogni membro “ensemble”, viene previsto il tipo di circolazione più prossimo all’evoluzione fornita dal modello climatico CFSv2 e vengono calcolati, per ogni mese di previsione, le occorrenze di ciascun tipo di circolazione. Successivamente, vengono calcolati gli output probabilistici, combinando, attraverso un algoritmo statistico di tipo bayesiano sviluppato “ad hoc” dal gruppo di climatologia del Consorzio LaMMA, l’intera distribuzione climatologica dei dati giornalieri di temperatura e precipitazione con quella derivante dalla 40 evoluzioni dei tipi di circolazione. Output del modello Gli output del modello consistono in mappe probabilistiche ottenute attraverso uno specifico metodo basato sulla statistica bayesiana, che confronta in sostanza la distribuzione climatologica con quella dei 40 membri del modello globale americano CFSv2. Le mappe di probabilità esprimono la probabilità percentuale di avere temperature (massime, medie e minime) superiori al terzile superiore della distribuzione climatologica (detto anche 66° quantile), inferiori al terzile inferiore (33° quantile) o comprese nel terzile mediano (tra il 33° e 66° quantile). Maggiore risulta la percentuale, maggiore sarà la probabilità che si verifichino anomalie negative, neutre o positive (Fig.1). L’incertezza sulla previsione aumenta sensibilmente nel caso in cui le 3 probabilità forniscono valori inferiori al 40%; in questo caso la previsione equivale ad attenersi all’informazione climatologica (Fig.2). In merito alle precipitazioni (Fig.3), al momento viene elaborata la probabilità giornaliera di occorrenza di pioggia, ovvero la probabilità di avere ogni giorno una precipitazione con cumulati anche poco rilevanti (superiore a 0.4 millimetri). Da questa informazione probabilistica viene determinata la mappa del numero di giorni al mese con precipitazione e la corrispondente mappa di anomalia climatologica (il trentennio climatologico di riferimento è il 1981-2010). Fig. 1 Mappe di probabilità di temperatura. La prima in alto a sx riassume le 3 probabilità in un’unica mappa, riportando in bianco la probabilità inferiori al 40%. Fig. 2 Mappe di probabilità di temperatura con valori inferiori al 40% per tutti e 3 i terzili. Fig. 3 A sinistra, la mappe di probabilità di occorrenza dei giorni con pioggia superiore a 0.1 millimetri e a destra quella di anomalia climatologica del numero di giorni di pioggia. Sviluppi Le procedure di test e validazione del modello sono in atto e verranno pubblicate non appena saranno terminate. E’ attualmente in fase di sviluppo l’implementazione di una procedura per la previsione mensile del rischio di precipitazioni intense, ondate di calore e serie siccitose, in modo da fornire informazioni complementari molto utili in ambito agronomico, energetico, idrico e per scopi di Protezione Civile. Per approfondire Il modello è stato presentato alla European Conference for Applied Meteorology and Climatology tenutasi a Dublino dal 4 al 8 settembre del 2017 e in data 3 agosto 2018 è stato pubblicato un articolo scientifico sulla rivista internazione \"Advances in Science and Research\": articolo abstract poster Tipi di circolazione Previsioni stagionali - metodologia Modello climatologico LaMMA Modello CFS - Climate Forecast System CFSv2 E-Obs -Dataset di osservazioni dell’ECA&D Condividi Facebook Instagramr Google --> Linkedin Contatti Consorzio LaMMA c/o CNR-IBE Area della Ricerca di Firenze Via Madonna del Piano n.10 Edificio D - Piano Primo 50019 Sesto Fiorentino (FI) - Italy Tel +39 055 522 6.100 E-mail info@lamma.toscana.it PEC ammlamma@postacert.toscana.it Seguici su Facebook Youtube Instagram Linkedin APP e Widget LaMMA meteo su App Store Lamma Meteo su Google Play Store Widget LaMMA Bollettino meteo via email Ricevi via mail tutti i giorni i nostri bollettini meteorologici per la Toscana: il servizio è gratuito Iscriviti Amministrazione trasparente Come raggiungerci Privacy policy Disclaimer Area riservata"
+   }
+  ]
+ }
+}

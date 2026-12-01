@@ -1,0 +1,915 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-01T17:33:26Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://www.istat.it/wp-content/uploads/2026/03/Tavole_FUA_degurba_ZoneCostiere.xlsx",
+  "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "bytes": 24270,
+  "sha256": "de9bacb7e2d8487a989f488a481a7aecb4320540e6acea148cce1d8031cbdb9e",
+  "workbook": {
+   "sheets": [
+    {
+     "name": "Tavola 1",
+     "rows": 55,
+     "head": [
+      [
+       "Tavola 1: Popolazione per grado di urbanizzazione del comune di residenza e corrispondente numero di comuni per regione "
+      ],
+      [],
+      [
+       "Regione",
+       "Popolazione",
+       null,
+       null,
+       null,
+       null,
+       "Comuni (al 1° gennaio 2025)"
+      ],
+      [
+       null,
+       "in Zone densamente popolate",
+       "in Zone a densità intermedia di popolazione",
+       "in Zone scarsamente popolate",
+       "Totale",
+       null,
+       "in Zone densamente popolate",
+       "in Zone a densità intermedia di popolazione",
+       "in  Zone scarsamente popolate"
+      ],
+      [
+       null,
+       "%",
+       "%",
+       "%",
+       "%",
+       null,
+       "N.",
+       "N.",
+       "N."
+      ],
+      [
+       "Piemonte",
+       26.374031366919198,
+       47.84908656618691,
+       25.77688206689389,
+       100,
+       null,
+       4,
+       224,
+       952
+      ],
+      [
+       "Valle d'Aosta/Vallée d'Aoste",
+       0,
+       51.28701074005158,
+       48.71298925994842,
+       100,
+       null,
+       0,
+       11,
+       63
+      ],
+      [
+       "Lombardia",
+       44.178425615995664,
+       45.26842854406424,
+       10.553145839940091,
+       99.99999999999999,
+       null,
+       118,
+       735,
+       649
+      ],
+      [
+       "Provincia Aut. Bolzano-Bozen",
+       19.74655304356849,
+       30.971929610008914,
+       49.281517346422596,
+       100,
+       null,
+       1,
+       15,
+       100
+      ],
+      [
+       "Provincia Aut. Trento",
+       21.706158189299508,
+       36.36769470866655,
+       41.926147102033944,
+       100,
+       null,
+       1,
+       29,
+       136
+      ],
+      [
+       "Trentino-Alto Adige/Südtirol",
+       20.732574025180163,
+       33.68693452348074,
+       45.5804914513391,
+       100,
+       null,
+       2,
+       44,
+       236
+      ],
+      [
+       "Veneto",
+       18.70951351939395,
+       63.049421115440666,
+       18.24106536516539,
+       100,
+       null,
+       5,
+       269,
+       286
+      ],
+      [
+       "Friuli-Venezia Giulia",
+       29.245426905916784,
+       43.395201812812374,
+       27.359371281270846,
+       100,
+       null,
+       3,
+       59,
+       153
+      ],
+      [
+       "Liguria",
+       47.3708119032436,
+       41.67009349445715,
+       10.959094602299253,
+       100,
+       null,
+       3,
+       76,
+       155
+      ],
+      [
+       "Emilia-Romagna",
+       38.46505534067922,
+       40.77169017108479,
+       20.763254488235987,
+       100,
+       null,
+       11,
+       112,
+       207
+      ],
+      [
+       "Toscana",
+       26.767551116598447,
+       53.9754043233537,
+       19.257044560047856,
+       100,
+       null,
+       6,
+       100,
+       167
+      ],
+      [
+       "Umbria",
+       31.517147343485934,
+       36.987902141347995,
+       31.49495051516607,
+       100,
+       null,
+       2,
+       15,
+       75
+      ],
+      [
+       "Marche",
+       13.157249526356848,
+       61.11796669469689,
+       25.724783778946264,
+       100,
+       null,
+       2,
+       59,
+       164
+      ],
+      [
+       "Lazio",
+       55.34611112142589,
+       33.84756965013177,
+       10.806319228442343,
+       100.00000000000001,
+       null,
+       7,
+       96,
+       275
+      ],
+      [
+       "Abruzzo",
+       21.10977860214732,
+       43.25476433239462,
+       35.63545706545806,
+       100,
+       null,
+       4,
+       36,
+       265
+      ],
+      [
+       "Molise",
+       16.520044195209408,
+       27.88363317976193,
+       55.59632262502866,
+       100,
+       null,
+       1,
+       6,
+       129
+      ],
+      [
+       "Campania",
+       60.887295052233505,
+       26.325067798665685,
+       12.787637149100817,
+       100,
+       null,
+       91,
+       145,
+       314
+      ],
+      [
+       "Puglia",
+       35.00669908533951,
+       59.9229121613867,
+       5.070388753273783,
+       100,
+       null,
+       13,
+       173,
+       71
+      ],
+      [
+       "Basilicata",
+       23.300201507913147,
+       26.463573859819927,
+       50.236224632266925,
+       100,
+       null,
+       2,
+       13,
+       116
+      ],
+      [
+       "Calabria",
+       19.192421862310223,
+       44.07308003832892,
+       36.734498099360856,
+       100,
+       null,
+       4,
+       74,
+       326
+      ],
+      [
+       "Sicilia",
+       36.57734172482292,
+       52.54729612586399,
+       10.87536214931309,
+       100,
+       null,
+       17,
+       162,
+       212
+      ],
+      [
+       "Sardegna",
+       21.469731134723222,
+       45.48243994262603,
+       33.04782892265075,
+       100,
+       null,
+       3,
+       53,
+       321
+      ],
+      [
+       "Italia",
+       36.82184677846555,
+       45.39210657860217,
+       17.786046642932284,
+       100,
+       null,
+       298,
+       2462,
+       5136
+      ],
+      [],
+      [
+       "Fonte: Istat, elaborazioni su dati Censimento permanente della popolazione e delle abitazioni 2024; Situas, geografia de"
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+     ],
+     "hits": [
+      [
+       16,
+       [
+        "Toscana",
+        26.767551116598447,
+        53.9754043233537,
+        19.257044560047856,
+        100,
+        null,
+        6,
+        100,
+        167
+       ]
+      ],
+      [
+       28,
+       [
+        "Italia",
+        36.82184677846555,
+        45.39210657860217,
+        17.786046642932284,
+        100,
+        null,
+        298,
+        2462,
+        5136
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Tavola 2",
+     "rows": 12,
+     "head": [
+      [
+       "Tavola 2. FUA 2021 e relativa popolazione residente per ripartizione geografica - Anno 2024. Valori assoluti e % "
+      ],
+      [],
+      [
+       "Ripartizione geografica",
+       "FUA 2021 "
+      ],
+      [
+       null,
+       "N.",
+       "% popolazione"
+      ],
+      [
+       "Nord-ovest",
+       16,
+       63.897803939715025
+      ],
+      [
+       "Nord-est",
+       21,
+       55.570070425146824
+      ],
+      [
+       "Centro",
+       12,
+       60.71986010323012
+      ],
+      [
+       "Sud ",
+       25,
+       56.812477459239055
+      ],
+      [
+       "Isole",
+       9,
+       51.91176185723864
+      ],
+      [
+       "Italia",
+       83,
+       58.72915273523795
+      ],
+      [],
+      [
+       "Fonte: Istat, elaborazioni su dati Censimento permanente della popolazione e delle abitazioni 2024 e Situas; geografia d"
+      ]
+     ],
+     "hits": [
+      [
+       10,
+       [
+        "Italia",
+        83,
+        58.72915273523795
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Tavola 3",
+     "rows": 11,
+     "head": [
+      [
+       "Tavola 3: FUA 2021 per classe di dimensione demografica e ripartizione geografica. Anno 2024 - Composizione %"
+      ],
+      [],
+      [
+       "Regione",
+       "< 100mila ab.",
+       "da 100.000 a 249.999 ab.",
+       "da 250.000 a 499.999 ab.",
+       "da 500.000 a 999.999 ab.",
+       "≥ 1mln \nab.",
+       "Totale"
+      ],
+      [
+       "Nord-ovest",
+       6.25,
+       62.5,
+       6.25,
+       12.5,
+       12.5,
+       100
+      ],
+      [
+       "Nord-est",
+       9.523809523809524,
+       42.857142857142854,
+       28.57142857142857,
+       19.047619047619047,
+       0,
+       100
+      ],
+      [
+       "Centro",
+       0,
+       66.66666666666666,
+       16.666666666666664,
+       8.333333333333332,
+       8.333333333333332,
+       99.99999999999997
+      ],
+      [
+       "Sud",
+       44,
+       32,
+       16,
+       4,
+       4,
+       100
+      ],
+      [
+       "Isole",
+       22.22222222222222,
+       33.33333333333333,
+       22.22222222222222,
+       22.22222222222222,
+       0,
+       100
+      ],
+      [
+       "Italia",
+       19.27710843373494,
+       45.78313253012048,
+       18.072289156626507,
+       12.048192771084338,
+       4.819277108433735,
+       100
+      ],
+      [],
+      [
+       "Fonte: Istat, elaborazioni su dati Censimento permanente della popolazione e delle abitazioni 2024 e Situas; geografia d"
+      ]
+     ],
+     "hits": [
+      [
+       9,
+       [
+        "Italia",
+        19.27710843373494,
+        45.78313253012048,
+        18.072289156626507,
+        12.048192771084338,
+        4.819277108433735,
+        100
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Tavola 4",
+     "rows": 12,
+     "head": [
+      [
+       "Tavola 4: FUA 2021 per classe di variazione della popolazione e ripartizione geografica - Anni 2024-2011. Composizione %"
+      ],
+      [],
+      [
+       "Ripartizione geografica",
+       "Classe di variazione della popolazione"
+      ],
+      [
+       null,
+       "Fino a -5%",
+       "da -5%  \na -2%",
+       "da -2% \na 0% ",
+       "da 0% \na 2%",
+       "da 2%  \na 5%",
+       "Oltre 5%",
+       "Totale"
+      ],
+      [
+       "Nord-ovest",
+       0,
+       18.75,
+       37.5,
+       18.75,
+       18.75,
+       6.25,
+       100
+      ],
+      [
+       "Nord-est",
+       0,
+       4.761904761904762,
+       14.285714285714285,
+       33.33333333333333,
+       23.809523809523807,
+       23.809523809523807,
+       100
+      ],
+      [
+       "Centro",
+       0,
+       25,
+       16.666666666666664,
+       8.333333333333332,
+       25,
+       25,
+       100
+      ],
+      [
+       "Sud",
+       24,
+       32,
+       28.000000000000004,
+       4,
+       12,
+       0,
+       100
+      ],
+      [
+       "Isole",
+       33.33333333333333,
+       33.33333333333333,
+       11.11111111111111,
+       0,
+       11.11111111111111,
+       11.11111111111111,
+       100
+      ],
+      [
+       "Italia",
+       10.843373493975903,
+       21.686746987951807,
+       22.89156626506024,
+       14.457831325301203,
+       18.072289156626507,
+       12.048192771084338,
+       100
+      ],
+      [],
+      [
+       "Fonte: Istat Censimento permanente della popolazione e delle abitazioni 2024, 15° Censimento generale della popolazione "
+      ]
+     ],
+     "hits": [
+      [
+       10,
+       [
+        "Italia",
+        10.843373493975903,
+        21.686746987951807,
+        22.89156626506024,
+        14.457831325301203,
+        18.072289156626507,
+        12.048192771084338,
+        100
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Tavola 5",
+     "rows": 13,
+     "head": [
+      [
+       "Tavola 5: Distribuzione della popolazione nelle FUA 2021 per classe di variazione di popolazione - Anni 2024-2011. Compo"
+      ],
+      [],
+      [],
+      [
+       "Ripartizione geografica",
+       "Distribuzione della popolazione per classe di variazione della popolazione"
+      ],
+      [
+       null,
+       "Fino a -5%",
+       "da -5%  \na -2%",
+       "da -2% \na 0% ",
+       "da 0% \na 2%",
+       "da 2%  \na 5%",
+       "Oltre 5%",
+       "Totale"
+      ],
+      [
+       "Nord-ovest",
+       0,
+       8.817512270937746,
+       25.29302140355036,
+       4.570856741531623,
+       11.474936151417996,
+       49.84367343256228,
+       100
+      ],
+      [
+       "Nord-est",
+       0,
+       3.5234458368154704,
+       15.744137491100918,
+       15.471823225727391,
+       45.67682636859262,
+       19.583767077763596,
+       100
+      ],
+      [
+       "Centro",
+       0,
+       6.890186338275162,
+       7.020899101980479,
+       14.497432397653204,
+       2.8779359279126298,
+       68.71354623417852,
+       100
+      ],
+      [
+       "Sud",
+       13.6334805277998,
+       16.65417876514169,
+       62.62765750770539,
+       2.9472147691532204,
+       4.1374684301998945,
+       0,
+       100
+      ],
+      [
+       "Isole",
+       13.752330450544184,
+       43.3020648465559,
+       14.94640531504724,
+       25.015072038439072,
+       0,
+       2.984127349413606,
+       100
+      ],
+      [
+       "Italia",
+       4.311781104921727,
+       12.453103631403026,
+       27.00309707319752,
+       10.222785172973284,
+       13.356613783450278,
+       32.652619234054164,
+       100
+      ],
+      [],
+      [
+       "Fonte: Istat Censimento permanente della popolazione e delle abitazioni 2024, 15° Censimento generale della popolazione "
+      ]
+     ],
+     "hits": [
+      [
+       11,
+       [
+        "Italia",
+        4.311781104921727,
+        12.453103631403026,
+        27.00309707319752,
+        10.222785172973284,
+        13.356613783450278,
+        32.652619234054164,
+        100
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Tavola 6",
+     "rows": 14,
+     "head": [
+      [
+       "Tavola 6: Comuni e popolazione in Zone costiere 2021 per ripartizione geografica - Anni 2024 e 2011. Valori %"
+      ],
+      [],
+      [],
+      [],
+      [
+       "Ripartizione geografica",
+       "Comuni \n2024",
+       "Popolazione 2024",
+       "Popolazione \n2011"
+      ],
+      [
+       null,
+       "%",
+       "%",
+       "%"
+      ],
+      [
+       "Nord-ovest",
+       4.682274247491638,
+       8.75499836322117,
+       9.159867196657121
+      ],
+      [
+       "Nord-est",
+       6.92141312184571,
+       15.236042137451244,
+       15.446762893080388
+      ],
+      [
+       "Centro",
+       12.190082644628099,
+       45.325514030706444,
+       44.188012559002345
+      ],
+      [
+       "Sud",
+       28.154795288839036,
+       52.86394893655436,
+       52.14027527662272
+      ],
+      [
+       "Isole",
+       40.625,
+       72.24871574108735,
+       70.68690112681425
+      ],
+      [
+       "Italia",
+       14.792299898682879,
+       34.141854981580316,
+       34.19077552980677
+      ],
+      [],
+      [
+       "Fonte: Istat Censimento permanente della popolazione e delle abitazioni 2024, 15° Censimento generale della popolazione "
+      ]
+     ],
+     "hits": [
+      [
+       12,
+       [
+        "Italia",
+        14.792299898682879,
+        34.141854981580316,
+        34.19077552980677
+       ]
+      ]
+     ]
+    },
+    {
+     "name": "Tavola 7",
+     "rows": 22,
+     "head": [
+      [
+       "Tavola 7: Popolazione nei Comuni delle Zone costiere e non costiere delle regioni che si affacciano sul mare.  Anni 2024"
+      ],
+      [],
+      [],
+      [
+       "Regione",
+       "Popolazione delle Zone costiere",
+       "Popolazione delle Zone non costiere"
+      ],
+      [
+       null,
+       "Var. %",
+       "Var. % "
+      ],
+      [
+       "Veneto",
+       -1.8816366250194057,
+       0.3070172740281744
+      ],
+      [
+       "Friuli-Venezia Giulia",
+       -1.5308627711504577,
+       -2.5226931598884996
+      ],
+      [
+       "Liguria",
+       -3.493097801060172,
+       -7.984106043969065
+      ],
+      [
+       "Emilia-Romagna",
+       3.1292813969106783,
+       2.630059306697109
+      ],
+      [
+       "Toscana",
+       -2.2826632304462477,
+       0.23563910752051218
+      ],
+      [
+       "Marche",
+       -0.42582955026610997,
+       -6.937988947375727
+      ],
+      [
+       "Lazio",
+       5.832528615068546,
+       0.22015747769424934
+      ],
+      [
+       "Abruzzo",
+       2.363673830833579,
+       -6.624940155284029
+      ],
+      [
+       "Molise",
+       -2.537107932030358,
+       -9.576787457104178
+      ],
+      [
+       "Campania",
+       -2.871416342651936,
+       -3.602702104028836
+      ],
+      [
+       "Puglia",
+       -3.6742843810701005,
+       -5.071888149987471
+      ],
+      [
+       "Basilicata",
+       -0.42132891283326424,
+       -9.438816879793373
+      ],
+      [
+       "Calabria",
+       -4.255864703972463,
+       -10.122641927610234
+      ],
+      [
+       "Sicilia",
+       -2.561167148908885,
+       -8.843264026134525
+      ],
+      [
+       "Sardegna",
+       -1.3917185545549797,
+       -11.13205070338448
+      ],
+      [],
+      [
+       "Fonte: Istat Censimento permanente della popolazione e delle abitazioni 2024, 15° Censimento generale della popolazione "
+      ]
+     ],
+     "hits": [
+      [
+       10,
+       [
+        "Toscana",
+        -2.2826632304462477,
+        0.23563910752051218
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}
