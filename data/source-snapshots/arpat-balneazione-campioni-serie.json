@@ -2,11 +2,26 @@
   "schemaVersion": 1,
   "metric": "bathingNonCompliantSamples",
   "years": [
+    2023,
     2024,
     2025
   ],
   "towns": {
     "046005": {
+      "2023": {
+        "all": [
+          4,
+          22
+        ],
+        "routine": [
+          2,
+          18
+        ],
+        "supplementary": [
+          2,
+          4
+        ]
+      },
       "2024": {
         "all": [
           0,
@@ -37,6 +52,20 @@
       }
     },
     "046013": {
+      "2023": {
+        "all": [
+          0,
+          18
+        ],
+        "routine": [
+          0,
+          18
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
       "2024": {
         "all": [
           0,
@@ -67,6 +96,20 @@
       }
     },
     "046024": {
+      "2023": {
+        "all": [
+          7,
+          64
+        ],
+        "routine": [
+          5,
+          54
+        ],
+        "supplementary": [
+          2,
+          10
+        ]
+      },
       "2024": {
         "all": [
           4,
@@ -97,6 +140,20 @@
       }
     },
     "046033": {
+      "2023": {
+        "all": [
+          4,
+          40
+        ],
+        "routine": [
+          3,
+          36
+        ],
+        "supplementary": [
+          1,
+          4
+        ]
+      },
       "2024": {
         "all": [
           1,
@@ -128,6 +185,20 @@
     }
   },
   "versilia": {
+    "2023": {
+      "all": [
+        15,
+        144
+      ],
+      "routine": [
+        10,
+        126
+      ],
+      "supplementary": [
+        5,
+        18
+      ]
+    },
     "2024": {
       "all": [
         5,
@@ -158,6 +229,20 @@
     }
   },
   "tuscany": {
+    "2023": {
+      "all": [
+        75,
+        1806
+      ],
+      "routine": [
+        63,
+        1694
+      ],
+      "supplementary": [
+        12,
+        112
+      ]
+    },
     "2024": {
       "all": [
         39,
@@ -188,12 +273,44 @@
     }
   },
   "stoppedAt": {
-    "year": 2023,
-    "reason": "colonna town non trovata in modo univoco: ['Prov.,\"Comune\",\"Mare-Lago\",\"Tipo area\",\"Codice area\",\"Denominazione area\",\"Data\",\"Rout. Suppl.\",\"Temp (°C) aria\",\"Temp. (°C) acqua\",\"Direz. vento\",\"Intensità vento\",\"Stato del mare\",\"Direz. onde\",\"Altezza onde\",\"Intensità corrente\",\"Direz. corrente\",\"Pioggia\",\"Copertura nuvolosa\",\"Operatore enteroc.\",\"Enteroc. intest. (MPN/100ml)\",\"Operatore E. coli\",\"Escherichia coli (MPN/100ml)\",\"Indice ordinamento\"']"
+    "year": 2022,
+    "reason": "colonna prov non trovata in modo univoco: ['\"Prov.\"', '\"Comune\"', '\"Mare-Lago\"', '\"Tipo area\"', '\"Codice area\"', '\"Denominazione area\"', '\"Data\"', '\"Rout. Suppl.\"', '\"Temp (°C) aria\"', '\"Temp. (°C) acqua\"', '\"Direz. vento\"', '\"Intensità vento\"', '\"Stato del mare\"', '\"Direz. onde\"', '\"Altezza onde\"', '\"Intensità corrente\"', '\"Direz. corrente\"', '\"Pioggia\"', '\"Copertura nuvolosa\"', '\"Operatore enteroc.\"', '\"Enteroc. intest. (MPN/100ml)\"', '\"Operatore E. coli\"', '\"Escherichia coli (MPN/100ml)\"', '\"Indice ordinamento\"']"
   },
   "source": {
     "page": "https://www.arpat.toscana.it/datiemappe/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti/",
     "files": {
+      "2023": {
+        "fi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-fi.csv",
+          "sha256": "9ac9236945ebff09646c2fe44933839ec3249888c22e6759333189d3db9daed8",
+          "bytes": 23552
+        },
+        "gr": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-gr.csv",
+          "sha256": "8a147e16cd5bf586402dcdb6998174c0a2764d800a5a8844fc2d92780253c428",
+          "bytes": 105364
+        },
+        "li": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-li.csv",
+          "sha256": "8b5a878385c2c7ad50e0159ee32c2318fe540903c893cc9d4e5c09ad286f4800",
+          "bytes": 197123
+        },
+        "lu": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-lu.csv",
+          "sha256": "dfdfbab00dc4cb6fc0cb81f97278aaf8136cd3be88204cfba1dab44b01dbbff3",
+          "bytes": 57856
+        },
+        "ms": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-ms.csv",
+          "sha256": "7a579b8997c695776287bba96670db85af8342723633b0a4486c6f35a6b9eeac",
+          "bytes": 30837
+        },
+        "pi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-pi.csv",
+          "sha256": "0f8b689be0ef99a40e76cf89847d1b919dfbd132f3231334361d26fc20747409",
+          "bytes": 18685
+        }
+      },
       "2024": {
         "fi": {
           "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-fi.csv",
@@ -268,7 +385,7 @@
       "stagioni consecutive con le stesse colonne"
     ]
   },
-  "createdAt": "2026-12-01T04:52:45Z",
+  "createdAt": "2026-12-01T05:51:43Z",
   "acquisitionEvidence": {
     "script": "scripts/update_source_data.py lotto6-environment",
     "where": "runner GitHub Actions"
