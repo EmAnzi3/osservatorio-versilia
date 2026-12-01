@@ -6,7 +6,68 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [],
+  "sourceProbe": [
+    {
+      "name": "lotto6b-agri2010-struttura",
+      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BULK_CAG2010_DICA_UTILTERR?references=all",
+      "match": "(?i)https?://[^<\"' ]+"
+    },
+    {
+      "name": "lotto6b-agri2010-tavole",
+      "url": "https://www.istat.it/wp-content/uploads/2024/02/Tavole-censAgric.zip",
+      "match": "(?i)camaiore|massarosa|viareggio|lucca"
+    },
+    {
+      "name": "lotto6b-agri2010-pagina",
+      "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/",
+      "follow": "(?i)tavole|dati|comun|xls|zip|csv"
+    },
+    {
+      "name": "lotto6b-agri2010-rt",
+      "url": "https://www.regione.toscana.it/-/censimento-agricoltura-2010-i-dati-definitivi",
+      "follow": "(?i)xls|zip|csv|comun|tavol|pdf"
+    },
+    {
+      "name": "lotto6b-ispra-temperatura",
+      "url": "https://indicatoriambientali.isprambiente.it/it/clima/temperatura-media",
+      "follow": "(?i)\\.(csv|xlsx?|zip)|scia|dati"
+    },
+    {
+      "name": "lotto6b-ispra-clima",
+      "url": "https://indicatoriambientali.isprambiente.it/it/clima",
+      "follow": "(?i)/it/clima/"
+    },
+    {
+      "name": "lotto6b-snpa-clima-2025",
+      "url": "https://www.snpambiente.it/",
+      "follow": "(?i)clima.*2025|rapporto.*clima"
+    },
+    {
+      "name": "lotto6b-lamma-clima",
+      "url": "https://www.lamma.toscana.it/",
+      "follow": "(?i)clima|report|rapporto"
+    },
+    {
+      "name": "lotto6b-mit-dataset",
+      "url": "https://dati.mit.gov.it/catalog/dataset/concessioni-demaniali-marittime-a-agosto-2026",
+      "follow": "(?i)\\.(csv|xlsx?|zip)|download|resource"
+    },
+    {
+      "name": "lotto6b-pab-rt",
+      "url": "https://www.regione.toscana.it/-/manutenzione-del-reticolo-idrografico-piani-delle-attivit%C3%A0-dei-consorzi-di-bonifica",
+      "follow": "(?i)pab|piano|attivit|delibera|documents|\\.pdf"
+    },
+    {
+      "name": "lotto6b-geografie-tavole",
+      "url": "https://www.istat.it/wp-content/uploads/2026/03/Tavole_FUA_degurba_ZoneCostiere.xlsx",
+      "match": "(?i)toscana|italia|camaiore|lucca"
+    },
+    {
+      "name": "lotto6b-istat-classificazioni",
+      "url": "https://www.istat.it/classificazione/principali-statistiche-geografiche-sui-comuni/",
+      "follow": "(?i)\\.(zip|xlsx?|csv)|degurba|urbanizzazione|sll|litoran"
+    }
+  ],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -40,7 +101,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto6-12",
+  "pass": "lotto6b-1",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
