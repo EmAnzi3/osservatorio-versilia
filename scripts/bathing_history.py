@@ -109,9 +109,17 @@ def table(raw: bytes) -> list[list[str]]:
     return list(csv.reader(text.splitlines(), delimiter=";"))
 
 
+def unfold(rows: list[list[str]]) -> list[list[str]]:
+    """Fogli in cui ogni riga è un'intera riga CSV con la virgola in una sola cella (stagioni ARPAT più vecchie)."""
+    filled = [[c for c in r if norm(c)] for r in rows]
+    if rows and all(len(r) <= 1 for r in filled) and "," in (filled[0] or [""])[0]:
+        return list(csv.reader([r[0] if r else "" for r in filled], delimiter=","))
+    return rows
+
+
 def samples(raw: bytes) -> list[dict[str, Any]]:
     """Campioni marini unici di un file provinciale (deduplica su area, data e tipo)."""
-    rows = table(raw)
+    rows = unfold(table(raw))
     if not rows:
         raise BathingError("file vuoto")
     col = columns(rows[0])

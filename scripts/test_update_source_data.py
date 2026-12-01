@@ -2202,6 +2202,13 @@ def lotto6_environment_cases() -> None:
     ws_b.append(["LU", "VIAREGGIO", "MARE", "IT009046033001", 45020.0, "Routine", "", 20.0, "", 30.0])
     b_b = _io.BytesIO(); wb_b.save(b_b)
     assert [x["bad"] for x in bh.samples(b_b.getvalue())] == [True, True, False]
+    # ARPAT 2023: foglio con un'intera riga CSV (virgole) in una sola cella.
+    wb_c = Workbook(); ws_c = wb_c.active
+    ws_c.append(['Prov.,"Comune","Mare-Lago","Codice area","Data","Rout. Suppl.","Operatore enterococchi","Enterococchi","Operatore E. coli","Escherichia coli"'])
+    ws_c.append(['LU,"VIAREGGIO","MARE","A","01/06/2023","Routine","","250","","10"'])
+    ws_c.append(['LU,"VIAREGGIO","MARE","A","08/06/2023","Routine","","10","","10"'])
+    b_c = _io.BytesIO(); wb_c.save(b_c)
+    assert [x["bad"] for x in bh.samples(b_c.getvalue())] == [True, False]
     # Foreste in Comune: somme degli ettari, Comune ripetuto rifiutato.
     def forest_wb(extra=()):
         wb = Workbook(); ws = wb.active; ws.title = "NAZIONALE"
@@ -2217,6 +2224,8 @@ def lotto6_environment_cases() -> None:
     filler = [[2000 + i, 2000 + i, f"C{i}", "X", "Piemonte", 10.0, 1.0, 10.0] for i in range(100)]
     rows_m = fb.parse(forest_wb(filler + [[3001, 3001, "Vuoto", "X", "Piemonte", None, None, None]]))
     assert len(rows_m) == 102 and fb.parse.missing == ["003001"]
+    rows_i = fb.parse(forest_wb(filler + [[3002, 3002, "Oltre", "X", "Piemonte", 10.0, 12.0, 120.0]]))
+    assert len(rows_i) == 102 and fb.parse.incoherent == ["003002"] and fb.parse.missing == []
     try:
         fb.parse(forest_wb([[3001, 3001, "Vuoto", "X", "Piemonte", None, None, None]]))
         raise AssertionError("troppi Comuni senza superfici accettati")
