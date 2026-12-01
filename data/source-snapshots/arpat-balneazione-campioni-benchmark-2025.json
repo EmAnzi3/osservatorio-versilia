@@ -64,7 +64,7 @@
       "stagioni consecutive con le stesse colonne"
     ]
   },
-  "createdAt": "2026-12-01T05:51:43Z",
+  "createdAt": "2026-12-01T06:52:01Z",
   "acquisitionEvidence": {
     "script": "scripts/update_source_data.py lotto6-environment",
     "where": "runner GitHub Actions"
