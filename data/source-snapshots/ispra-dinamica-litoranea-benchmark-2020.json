@@ -39,7 +39,7 @@
       "erosione + avanzamento = costa modificata entro 0,1 km per Toscana e Italia"
     ]
   },
-  "createdAt": "2026-12-01T07:51:50Z",
+  "createdAt": "2026-12-01T10:19:46Z",
   "acquisitionEvidence": {
     "script": "scripts/update_source_data.py lotto6-environment",
     "where": "runner GitHub Actions"
