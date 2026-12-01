@@ -2211,23 +2211,33 @@ def lotto6_environment_cases() -> None:
         pass
 
     # ISPRA Tabella 2: universo = costa mobile = stabile + erosione + avanzamento.
-    def shore_wb(stable):
+    def shore_wb(stable, modified=126.0):
         wb = Workbook(); ws = wb.active; ws.title = "Tabella 2"
         ws.append(list(sb.HEADER) + [None])
         ws.append([None] * 19)
-        ws.append(["Toscana", 653.0, 7.8, 605.5, 92.7, 289.7, 47.8, 375.3, 62.0, 230.0, 38.0, stable, 45.0, 126.0, 55.0, 60.0, 47.6, 66.0, 52.4])
+        ws.append(["Toscana", 653.0, 7.8, 605.5, 92.7, 289.7, 47.8, 375.3, 62.0, 230.0, 38.0, stable, 45.0, modified, 55.0, 60.0, 47.6, 66.0, 52.4])
         ws.append(["Italia", 8341.0, 100, 7534.0, None, 4909.0, None, 4115.0, None, 3419.0, None, 1469.0, None, 1950.0, None, 950.0, None, 1000.0, None])
         b = _io.BytesIO(); wb.save(b); return b.getvalue()
     parsed = sb.parse(shore_wb(104.0))
     assert abs(parsed["toscana"]["shares"][0] - 60 / 230 * 100) < 1e-9 and abs(sum(parsed["italia"]["shares"]) - 100) < 1e-9
+    assert parsed["italia"]["analysedKm"] == 1469.0 + 950.0 + 1000.0 and parsed["italia"]["mobileKm"] == 3419.0
     try:
-        sb.parse(shore_wb(90.0))
-        raise AssertionError("classi che non sommano alla costa mobile accettate")
+        sb.parse(shore_wb(104.0, modified=140.0))
+        raise AssertionError("erosione + avanzamento diverso dalla costa modificata accettato")
     except sb.ShorelineError:
         pass
 
     # IdroGEO: quote dai campi dell'API; ancore del Rapporto ISPRA sul dissesto idrogeologico (Italia: 6,8 milioni di
     # residenti in pericolosità idraulica media P2 = 11,5%; 1,3 milioni in frana P3+P4 = 2,2%).
+    massarosa = _json.loads(_json.loads((ROOT / "data/source-probes/lotto6-idrogeo-comune-46018.json").read_text())["result"]["text"])
+    hazard = _json.loads((ROOT / ib.HAZARD).read_text())["hazardsByTown"]["Massarosa"]
+    for key in ib.METRICS:
+        ib.check_town(hazard, massarosa, key, "Massarosa")
+    try:
+        ib.check_town(hazard, dict(massarosa, pop_idr_p2=massarosa["pop_idr_p2"] + 1), "floodExposure", "Massarosa")
+        raise AssertionError("residenti esposti diversi accettati")
+    except ib.IdrogeoError:
+        pass
     italy = _json.loads(_json.loads((ROOT / "data/source-probes/lotto6-idrogeo-italia.json").read_text())["result"]["text"])
     assert round(ib.shares(italy, "floodExposure")["parts"]["P2"]["residentsPct"], 1) == 11.5
     assert round(ib.shares(italy, "landslideExposure")["parts"]["P3+P4"]["residentsPct"], 1) == 2.2

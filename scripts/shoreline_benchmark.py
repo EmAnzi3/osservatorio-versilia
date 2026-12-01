@@ -4,7 +4,8 @@
 La Tabella 2 dell'indicatore «Dinamica litoranea» dà per regione e Italia i km di costa mobile analizzata e quelli
 stabili (variazione entro ±5 m), in erosione e in avanzamento (oltre 5 m) tra 2006 e 2020: è la stessa
 classificazione delle righe comunali pubblicate (universo = km stabili + erosione + avanzamento). Quote = km della
-classe / km analizzati × 100. Controlli: stabile + erosione + avanzamento = costa mobile, entro 0,1 km.
+classe / km analizzati × 100. Controllo: erosione + avanzamento = costa modificata, entro 0,1 km. Per l'Italia la
+«costa mobile» della tabella supera di circa 36 km la somma delle classi: resta registrata ma non è l'universo.
 """
 from __future__ import annotations
 
@@ -43,10 +44,11 @@ def parse(raw: bytes) -> dict[str, dict[str, float]]:
         if name not in ("toscana", "italia"):
             continue
         mobile, stable, modified, erosion, advance = (float(r[i]) for i in (9, 11, 13, 15, 17))
-        if abs(stable + erosion + advance - mobile) > 0.1 or abs(erosion + advance - modified) > 0.1:
-            raise ShorelineError(f"{name}: classi non sommano alla costa mobile")
-        out[name] = {"analysedKm": mobile, "erosionKm": erosion, "stableKm": stable, "advanceKm": advance,
-                     "shares": [erosion / mobile * 100, stable / mobile * 100, advance / mobile * 100]}
+        if abs(erosion + advance - modified) > 0.1:
+            raise ShorelineError(f"{name}: erosione + avanzamento diverso dalla costa modificata")
+        analysed = stable + erosion + advance
+        out[name] = {"analysedKm": analysed, "mobileKm": mobile, "erosionKm": erosion, "stableKm": stable, "advanceKm": advance,
+                     "shares": [erosion / analysed * 100, stable / analysed * 100, advance / analysed * 100]}
     if set(out) != {"toscana", "italia"}:
         raise ShorelineError("righe Toscana o Italia mancanti")
     return out
@@ -61,8 +63,8 @@ def build_snapshot(fetch: Callable[[str], bytes]) -> dict[str, Any]:
     data = parse(raw)
     return {"schemaVersion": 1, "metric": METRIC, "year": "2006–2020", "tuscany": data["toscana"], "italy": data["italia"],
             "source": {"page": PAGE, "url": url, "sha256": hashlib.sha256(raw).hexdigest(), "sheet": "Tabella 2"},
-            "rule": "Quota = km della classe / km di costa mobile analizzata (stabile + erosione + avanzamento) × 100.",
-            "qualityGate": {"status": "PASS", "checks": ["classi = costa mobile entro 0,1 km per Toscana e Italia"]},
+            "rule": "Quota = km della classe / (stabile + erosione + avanzamento) × 100, come per le righe comunali.",
+            "qualityGate": {"status": "PASS", "checks": ["erosione + avanzamento = costa modificata entro 0,1 km per Toscana e Italia"]},
             "createdAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
 
 
@@ -76,6 +78,6 @@ def apply_benchmark(key: str, metric: dict[str, Any], snap: dict[str, Any], path
         "year": snap["year"], "tuscany": t["shares"][0], "italy": i["shares"][0], "sourceSnapshot": path,
         "source": "ISPRA — Dinamica litoranea, Tabella 2 (dati per regione)", "url": snap["source"]["page"],
         "part": label, "parts": {"tuscany": t["shares"], "italy": i["shares"]},
-        "note": (f"Confronto riferito a «{label}». Toscana {fmt(t['analysedKm'])} km di costa mobile analizzata, Italia "
+        "note": (f"Confronto riferito a «{label}». Toscana {fmt(t['analysedKm'])} km di costa bassa classificata, Italia "
                  f"{fmt(i['analysedKm'])} km; stesse classi (±5 m) delle righe comunali."),
     }

@@ -50,7 +50,7 @@ def parse(raw: bytes) -> list[dict[str, Any]]:
     return out
 
 
-def build_snapshot(fetch: Callable[[str], bytes], published: dict[str, float], year: str) -> dict[str, Any]:
+def build_snapshot(fetch: Callable[[str], bytes], published: dict[str, float]) -> dict[str, Any]:
     page = fetch(PAGE).decode("utf-8", "replace")
     links = sorted(set(LINK.findall(page)))
     if len(links) != 1:
@@ -67,7 +67,7 @@ def build_snapshot(fetch: Callable[[str], bytes], published: dict[str, float], y
     agg = lambda rs: {"municipalities": len(rs), "forestHa": sum(r["forest"] for r in rs), "areaHa": sum(r["area"] for r in rs),
                       "value": sum(r["forest"] for r in rs) / sum(r["area"] for r in rs) * 100}
     return {
-        "schemaVersion": 1, "metric": METRIC, "year": year,
+        "schemaVersion": 1, "metric": METRIC, "townIndex": {c: by[c]["index"] for c in TOWNS},
         "tuscany": agg(tus), "italy": agg(rows),
         "source": {"page": PAGE, "url": links[0], "sha256": hashlib.sha256(raw).hexdigest(), "sheet": "NAZIONALE"},
         "rule": "Σ superficie forestale / Σ superficie comunale × 100 sui Comuni del territorio (foglio NAZIONALE).",
@@ -76,13 +76,18 @@ def build_snapshot(fetch: Callable[[str], bytes], published: dict[str, float], y
     }
 
 
-def published(metric: dict[str, Any]) -> dict[str, float]:
-    return {r["code"]: r["value"] for r in metric["rows"]}
+SOURCE = "data/source-snapshots/foreste-in-comune-v136.json"
+
+
+def published(snapshot: dict[str, Any]) -> dict[str, float]:
+    """Indici comunali dello snapshot da cui si materializza l'indicatore pubblicato."""
+    return {v["istatCode"]: v["forestCoverPct"] for v in snapshot["municipalities"].values()}
 
 
 def apply_benchmark(key: str, metric: dict[str, Any], snap: dict[str, Any], path: str) -> None:
-    if snap["year"] != str(metric["meta"]["year"]):
-        raise ForestError("confronto non allineato all'edizione pubblicata")
+    for row in metric["rows"]:
+        if not math.isclose(row["value"], snap["townIndex"][row["code"]], rel_tol=0, abs_tol=5e-4):
+            raise ForestError(f"{row['town']}: indice pubblicato diverso dal file del confronto")
     t, i = snap["tuscany"], snap["italy"]
     metric["meta"]["benchmark"] = {
         "year": str(metric["meta"]["year"]), "tuscany": t["value"], "italy": i["value"], "sourceSnapshot": path,

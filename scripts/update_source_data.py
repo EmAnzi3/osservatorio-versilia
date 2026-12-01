@@ -1481,7 +1481,11 @@ def update_lotto6_environment(dry_run: bool, fetch=None) -> Changes:
     import idrogeo_benchmark as ib
     import shoreline_benchmark as sb
 
-    fetch = fetch or probes.http_fetch
+    if fetch is None:
+        import probe_source_files as psf  # stesso client delle sonde: ARPAT rifiuta (403) quello generico
+
+        def fetch(url: str) -> bytes:
+            return psf.fetch(url)[0]
     metrics = load(SITE)["metrics"]
     evidence = {"script": "scripts/update_source_data.py lotto6-environment", "where": _where()}
     changes, failures = Changes(), []
@@ -1493,8 +1497,7 @@ def update_lotto6_environment(dry_run: bool, fetch=None) -> Changes:
         return [(bh.SNAPSHOT, series), (bh.BENCHMARK.format(year=bench["year"]), bench)]
 
     def forest():
-        m = metrics[fb.METRIC]
-        snap = fb.build_snapshot(fetch, fb.published(m), str(m["meta"]["year"]))
+        snap = fb.build_snapshot(fetch, fb.published(load(ROOT / fb.SOURCE)))
         changes.note("boscosità Toscana/Italia", None, [round(snap["tuscany"]["value"], 2), round(snap["italy"]["value"], 2)])
         return [(fb.BENCHMARK, snap)]
 
@@ -1504,9 +1507,9 @@ def update_lotto6_environment(dry_run: bool, fetch=None) -> Changes:
         return [(sb.BENCHMARK, snap)]
 
     def idrogeo():
-        snap = ib.build_snapshot(fetch, metrics)
-        changes.note("IdroGEO Toscana", None, [round(snap["indicators"][k]["tuscany"]["parts"][metrics[k]["meta"]["defaultScenario"]]["residentsPct"], 2)
-                                              for k in ib.METRICS])
+        snap = ib.build_snapshot(fetch, load(ROOT / ib.HAZARD))
+        changes.note("IdroGEO Toscana P2 / P3+P4", None, [round(snap["indicators"]["floodExposure"]["tuscany"]["parts"]["P2"]["residentsPct"], 2),
+                                                         round(snap["indicators"]["landslideExposure"]["tuscany"]["parts"]["P3+P4"]["residentsPct"], 2)])
         return [(ib.BENCHMARK, snap)]
 
     for name, reader in (("balneazione", bathing), ("boscosità", forest), ("litorale", shoreline), ("IdroGEO", idrogeo)):

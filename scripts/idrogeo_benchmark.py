@@ -42,16 +42,22 @@ def shares(record: dict[str, Any], key: str) -> dict[str, Any]:
     return out
 
 
-def check_town(row: dict[str, Any], record: dict[str, Any], key: str) -> None:
-    if row["populationBase"] != record[POPULATION[key][0]] or abs(row["municipalAreaKm2"] - record["ar_kmq"]) > 5e-4:
-        raise IdrogeoError(f"{row['town']} {key}: residenti o superficie diversi dal pubblicato")
-    for part in row["parts"]:
-        a, p = FIELDS[key][part["key"]]
-        if part["residents"] != record[p] or abs(part["areaKm2"] - record[a]) > 5e-4:
-            raise IdrogeoError(f"{row['town']} {key} {part['key']}: valori diversi dal pubblicato")
+HAZARD = "data/source-snapshots/fragilita-comunale-v133.json"
+KIND = {"floodExposure": "flood", "landslideExposure": "landslide"}
 
 
-def build_snapshot(fetch: Callable[[str], bytes], metrics: dict[str, Any]) -> dict[str, Any]:
+def check_town(published: dict[str, Any], record: dict[str, Any], key: str, town: str) -> None:
+    """`published` è la voce del Comune nello snapshot da cui si materializzano le righe pubblicate."""
+    pop = published[f"population{POPULATION[key][1]}"]
+    if pop != record[POPULATION[key][0]] or abs(published["municipalAreaKm2"] - record["ar_kmq"]) > 5e-4:
+        raise IdrogeoError(f"{town} {key}: residenti o superficie diversi dal pubblicato")
+    for part, item in published[KIND[key]].items():
+        a, p = FIELDS[key][part]
+        if item["residents"] != record[p] or abs(item["areaKm2"] - record[a]) > 5e-4:
+            raise IdrogeoError(f"{town} {key} {part}: valori diversi dal pubblicato")
+
+
+def build_snapshot(fetch: Callable[[str], bytes], hazard: dict[str, Any]) -> dict[str, Any]:
     raw, records = {}, {}
     for scope, path in [("tuscany", "regioni/9"), ("italy", "italia")] + [(c, f"comuni/{int(c)}") for c in TOWNS]:
         body = fetch(API + path)
@@ -59,10 +65,14 @@ def build_snapshot(fetch: Callable[[str], bytes], metrics: dict[str, Any]) -> di
         records[scope] = json.loads(body)
     if records["tuscany"].get("nome") != "Toscana" or records["italy"].get("nome") != "Italia":
         raise IdrogeoError("ambiti regionale o nazionale inattesi")
-    for key in METRICS:
-        for row in metrics[key]["rows"]:
-            check_town(row, records[row["code"]], key)
-    out = {"schemaVersion": 1, "years": {k: metrics[k]["meta"]["year"] for k in METRICS},
+    codes = {v["code"]: town for town, v in hazard["istatByTown"].items()}
+    towns = {}
+    for code in TOWNS:
+        town = codes[code]
+        for key in METRICS:
+            check_town(hazard["hazardsByTown"][town], records[code], key, town)
+        towns[code] = {k: shares(records[code], k) for k in METRICS}
+    out = {"schemaVersion": 1, "towns": towns,
            "indicators": {k: {"tuscany": shares(records["tuscany"], k), "italy": shares(records["italy"], k),
                               "populationReference": POPULATION[k][1]} for k in METRICS},
            "source": {"api": API, "responses": raw},
@@ -72,8 +82,10 @@ def build_snapshot(fetch: Callable[[str], bytes], metrics: dict[str, Any]) -> di
 
 
 def apply_benchmark(key: str, metric: dict[str, Any], snap: dict[str, Any], path: str) -> None:
-    if snap["years"][key] != metric["meta"]["year"]:
-        raise IdrogeoError(f"{key}: confronto non allineato all'anno pubblicato")
+    for row in metric["rows"]:
+        mine = snap["towns"][row["code"]][key]
+        if row["populationBase"] != mine["population"] or any(p["residents"] != mine["parts"][p["key"]]["residents"] for p in row["parts"]):
+            raise IdrogeoError(f"{key} {row['town']}: righe pubblicate diverse dai campi IdroGEO del confronto")
     block = snap["indicators"][key]
     order = [p["key"] for p in metric["rows"][0]["parts"]]
     default = metric["meta"]["defaultScenario"]
