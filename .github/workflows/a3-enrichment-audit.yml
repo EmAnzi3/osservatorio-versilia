@@ -890,6 +890,9 @@ jobs:
               # Lotto 5 (3/3): confronto Eligendo Toscana/Italia per consultazione.
               ('voterTurnout', 'benchmark_toscana_italia'): 'structured:meta.benchmark',
               ('voterTurnout', 'dettaglio_territoriale'): 'structured:meta.benchmark.italy',
+              # Lotto 6: boscosità Toscana/Italia dallo stesso file Foreste in Comune (UNCEM).
+              ('forestCoverIndex', 'benchmark_toscana_italia'): 'structured:meta.benchmark',
+              ('forestCoverIndex', 'dettaglio_territoriale'): 'structured:meta.benchmark.italy',
           }
           frame_sbs_acquired_expected = {
               ('businessTurnover', 'categorie_specifiche'): 'frameSbsCategories',
@@ -915,7 +918,6 @@ jobs:
           }
           final_available_missing_expected = {
               ('incomeVsInflation', 'numeratore_denominatore'),
-              ('forestCoverIndex', 'dettaglio_territoriale'),
               ('erpArrears', 'dettaglio_territoriale'),
               ('municipalSurface', 'serie_storica'),
           }
