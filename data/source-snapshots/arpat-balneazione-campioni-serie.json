@@ -529,7 +529,7 @@
   },
   "stoppedAt": {
     "year": 2019,
-    "reason": "colonna date non trovata in modo univoco: ['Prov.', 'Comune', 'Mare-Lago', 'Tipo area', 'codice Area', 'Denominazione area', 'data ggmmaa', 'Rout.-Suppl.', 'Temp. (°C) Aria', 'Temp. (°C) Acqua', 'Direz. vento', 'Intensità vento', 'Stato del mare', 'Direz. Onde', 'Altezza onde', 'Intensità corrente', 'Direz. Corrente', 'Pioggia', 'Copertura nuvolosa', 'Operatore Enteroc.', 'Enterococchi intest. (MPN/100ml)', 'Operatore E. coli', 'Escherichia coli (MPN/100ml)']"
+    "reason": "tipo di campione 'R'"
   },
   "source": {
     "page": "https://www.arpat.toscana.it/datiemappe/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti/",
@@ -736,7 +736,7 @@
       "stagioni consecutive con le stesse colonne"
     ]
   },
-  "createdAt": "2026-12-01T06:52:01Z",
+  "createdAt": "2026-12-01T07:51:41Z",
   "acquisitionEvidence": {
     "script": "scripts/update_source_data.py lotto6-environment",
     "where": "runner GitHub Actions"

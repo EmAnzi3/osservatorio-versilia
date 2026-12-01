@@ -665,7 +665,7 @@
       "7/7 Comuni: residenti, superfici e campi per scenario identici al pubblicato"
     ]
   },
-  "createdAt": "2026-12-01T06:52:16Z",
+  "createdAt": "2026-12-01T07:51:55Z",
   "acquisitionEvidence": {
     "script": "scripts/update_source_data.py lotto6-environment",
     "where": "runner GitHub Actions"

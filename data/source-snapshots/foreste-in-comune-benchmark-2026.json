@@ -69,7 +69,7 @@
       "Toscana 273/273 Comuni"
     ]
   },
-  "createdAt": "2026-12-01T06:52:08Z",
+  "createdAt": "2026-12-01T07:51:48Z",
   "acquisitionEvidence": {
     "script": "scripts/update_source_data.py lotto6-environment",
     "where": "runner GitHub Actions"
