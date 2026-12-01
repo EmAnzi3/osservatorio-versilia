@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "year": 2025,
+  "normal": "1991–2020",
+  "indicators": {
+    "climateTemperatureTrend50y": {
+      "measure": "Anomalia della temperatura media nel 2025",
+      "unit": "celsius",
+      "tuscany": {
+        "value": 1.11,
+        "source": "Consorzio LaMMA, «dati climatici 2025»",
+        "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf"
+      },
+      "italy": {
+        "value": 1.03,
+        "source": "ISPRA, indicatori ambientali · Temperatura media",
+        "url": "https://indicatoriambientali.isprambiente.it/it/clima/temperatura-media"
+      }
+    },
+    "climatePrecipitationTrend50y": {
+      "measure": "Scarto delle precipitazioni nel 2025",
+      "unit": "percent",
+      "tuscany": {
+        "value": 20.0,
+        "source": "Consorzio LaMMA, «dati climatici 2025»",
+        "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf"
+      },
+      "italy": {
+        "value": 1.0,
+        "source": "ISPRA, indicatori ambientali · Precipitazione cumulata",
+        "url": "https://indicatoriambientali.isprambiente.it/it/clima"
+      }
+    },
+    "climateTminTrend": {
+      "measure": "Anomalia delle temperature minime nel 2025",
+      "unit": "celsius",
+      "tuscany": {
+        "value": 1.1,
+        "source": "Consorzio LaMMA, «dati climatici 2025»",
+        "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf"
+      },
+      "italy": {
+        "value": 1.05,
+        "source": "Rapporto SNPA «Il clima in Italia nel 2025»",
+        "url": "https://www.snpambiente.it/wp-content/uploads/2026/07/Rapporto-SNPA-clima-2025.pdf"
+      }
+    },
+    "climateTmaxTrend": {
+      "measure": "Anomalia delle temperature massime nel 2025",
+      "unit": "celsius",
+      "tuscany": {
+        "value": 1.14,
+        "source": "Consorzio LaMMA, «dati climatici 2025»",
+        "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf"
+      },
+      "italy": {
+        "value": 1.01,
+        "source": "Rapporto SNPA «Il clima in Italia nel 2025»",
+        "url": "https://www.snpambiente.it/wp-content/uploads/2026/07/Rapporto-SNPA-clima-2025.pdf"
+      }
+    }
+  },
+  "sources": {
+    "https://indicatoriambientali.isprambiente.it/it/clima": {
+      "sha256": "b197ff3b5a2d6d1150c6e973b41774595a507329abd4d57dc4d964129eff472c",
+      "bytes": 81456
+    },
+    "https://indicatoriambientali.isprambiente.it/it/clima/temperatura-media": {
+      "sha256": "72aab0ea2e5b72e2b67c96abb2697bbe461044a1a7ea0124fb6bb83cec551436",
+      "bytes": 67037
+    },
+    "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf": {
+      "sha256": "ae88cfd6156aa3cf1f87e596517776ba1ad9f8c0cb5aee421832f02281f7ed8b",
+      "bytes": 2260916
+    },
+    "https://www.snpambiente.it/wp-content/uploads/2026/07/Rapporto-SNPA-clima-2025.pdf": {
+      "sha256": "bab38a7e618b1e8b4f309c0465f1485fb19721b0a6329eb73d213118727108ab",
+      "bytes": 11313018
+    }
+  },
+  "context": {
+    "lammaNews": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto"
+  },
+  "rule": "Valori letti come scritti dalle fonti; nessun ricalcolo. Toscana e Italia usano reti di stazioni e metodi propri.",
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "8/8 valori letti, ciascuno univoco nella fonte",
+      "valori entro gli intervalli di plausibilità"
+    ]
+  },
+  "createdAt": "2026-12-01T21:59:29Z",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py lotto6b-environment",
+    "where": "runner GitHub Actions"
+  }
+}
