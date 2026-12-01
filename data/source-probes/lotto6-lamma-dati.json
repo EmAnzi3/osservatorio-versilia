@@ -1,0 +1,147 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-30T21:04:09Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)clima|temperatur|precipit|\\.(zip|csv|nc)",
+ "result": {
+  "url": "https://dati.lamma.toscana.it/",
+  "contentType": "text/html; charset=utf-8",
+  "bytes": 10732,
+  "sha256": "3642237559a1a10bb08c1ef9855c5ca51aecf2d39f9b3abac202ba1cad8ffa89",
+  "forms": [
+   {
+    "action": "https://dati.lamma.toscana.it/dataset",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "q",
+      "type": "text",
+      "value": "",
+      "options": []
+     }
+    ]
+   }
+  ],
+  "scripts": [
+   "https://dati.lamma.toscana.it/fanstatic/vendor/:version:2015-02-09T14:01:31.25/html5.min.js",
+   "https://dati.lamma.toscana.it/fanstatic/vendor/:version:2015-02-09T14:01:31.25/jquery.min.js",
+   "https://dati.lamma.toscana.it/fanstatic/vendor/:version:2015-02-09T14:01:31.25/:bundle:bootstrap/js/bootstrap.min.js;jed.min.js;select2/select2.min.js",
+   "https://dati.lamma.toscana.it/fanstatic/base/:version:2015-02-09T14:01:31.24/:bundle:plugins/jquery.inherit.min.js;plugins/jquery.proxy-all.min.js;plugins/jquery.url-helpers.min.js;plugins/jquery.date-helpers.min.js;plugins/jquery.slug.min.js;plugins/jquery.slug-preview.min.js;plugins/jquery.truncator.min.js;plugins/jquery.masonry.min.js;plugins/jquery.form-warning.min.js;sandbox.min.js;module.min.js;pubsub.min.js;client.min.js;notify.min.js;i18n.min.js;main.min.js;modules/select-switch.min.js;modules/slug-preview.min.js;modules/basic-form.min.js;modules/confirm-action.min.js;modules/api-info.min.js;modules/autocomplete.min.js;modules/custom-fields.min.js;modules/related-item.min.js;modules/data-viewer.min.js;modules/table-selectable-rows.min.js;modules/resource-form.min.js;modules/resource-upload-field.min.js;modules/resource-reorder.min.js;modules/follow.min.js;modules/activity-stream.min.js;modules/dashboard.min.js;modules/table-toggle-more.min.js;modules/dataset-visibility.min.js;modules/media-grid.min.js;modules/image-upload.min.js"
+  ],
+  "inlineScript": "\ndocument.getElementsByTagName('html')[0].className += ' js';\n\n\n",
+  "links": [
+   {
+    "url": "https://dati.lamma.toscana.it/group/clima-ed-energia",
+    "text": "Visualizza Climatologia"
+   }
+  ],
+  "text": "Benvenuti - LaMMA CKAN Accedi Dataset Organizzazioni Categorie Informazioni Ricerca Datasets Ricerca i tuoi dati Cerca Tags popolari NDVI 00:00:00 GIZC Territorio In questa categoria sono immagazzinati i dati relativi agli elementi... 63 Dataset Visualizza Territorio Climatologia In questa categoria sono immagazzinati i dati relativi a elaborazioni e... 14 Dataset Visualizza Climatologia Meteo In questa categoria sono immagazzinati i dati relativi a bollettini,... 12 Dataset Visualizza Meteo Mare In questa categoria sono immagazzinati i dati relativi alla modellistica... 10 Dataset Visualizza Mare DOIs Digital Object Identification datasets 9 Dataset Visualizza DOIs Informazioni LaMMA CKAN Fatto con CKAN",
+  "followed": [
+   {
+    "url": "https://dati.lamma.toscana.it/group/clima-ed-energia",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 40110,
+    "sha256": "ab52bac942737e8d16f4dd7a7faf211a0d0bbcf5a0fdc4232c502bced3a1a464",
+    "forms": [
+     {
+      "action": "https://dati.lamma.toscana.it/group/clima-ed-energia",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "q",
+        "type": "text",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "select",
+        "name": "sort",
+        "type": "",
+        "value": "",
+        "options": [
+         [
+          "metadata-date desc",
+          "Data Metadato"
+         ],
+         [
+          "score desc, metadata_modified desc",
+          "Rilevanza"
+         ],
+         [
+          "title_string asc",
+          "Nome Crescente"
+         ],
+         [
+          "title_string desc",
+          "Nome Decrescente"
+         ],
+         [
+          "metadata_modified desc",
+          "Ultima modifica"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://dati.lamma.toscana.it/fanstatic/vendor/:version:2015-02-09T14:01:31.25/html5.min.js",
+     "https://dati.lamma.toscana.it/fanstatic/vendor/:version:2015-02-09T14:01:31.25/jquery.min.js",
+     "https://dati.lamma.toscana.it/fanstatic/vendor/:version:2015-02-09T14:01:31.25/:bundle:bootstrap/js/bootstrap.min.js;jed.min.js;select2/select2.min.js",
+     "https://dati.lamma.toscana.it/fanstatic/base/:version:2015-02-09T14:01:31.24/:bundle:plugins/jquery.inherit.min.js;plugins/jquery.proxy-all.min.js;plugins/jquery.url-helpers.min.js;plugins/jquery.date-helpers.min.js;plugins/jquery.slug.min.js;plugins/jquery.slug-preview.min.js;plugins/jquery.truncator.min.js;plugins/jquery.masonry.min.js;plugins/jquery.form-warning.min.js;sandbox.min.js;module.min.js;pubsub.min.js;client.min.js;notify.min.js;i18n.min.js;main.min.js;modules/select-switch.min.js;modules/slug-preview.min.js;modules/basic-form.min.js;modules/confirm-action.min.js;modules/api-info.min.js;modules/autocomplete.min.js;modules/custom-fields.min.js;modules/related-item.min.js;modules/data-viewer.min.js;modules/table-selectable-rows.min.js;modules/resource-form.min.js;modules/resource-upload-field.min.js;modules/resource-reorder.min.js;modules/follow.min.js;modules/activity-stream.min.js;modules/dashboard.min.js;modules/table-toggle-more.min.js;modules/dataset-visibility.min.js;modules/media-grid.min.js;modules/image-upload.min.js",
+     "https://dati.lamma.toscana.it/fanstatic/ckanext-mapstore/:version:2016-02-12T11:34:37/:bundle:basket.js;basket_utils.js;mapstore_utils.js;preview_config.js"
+    ],
+    "inlineScript": "\ndocument.getElementsByTagName('html')[0].className += ' js';\n\n\n\n",
+    "links": [
+     {
+      "url": "https://dati.lamma.toscana.it/group/clima-ed-energia",
+      "text": "Climatologia"
+     },
+     {
+      "url": "https://dati.lamma.toscana.it/group/activity/clima-ed-energia/0",
+      "text": "Flusso di attività"
+     },
+     {
+      "url": "https://dati.lamma.toscana.it/group/about/clima-ed-energia",
+      "text": "Informazioni"
+     },
+     {
+      "url": "https://dati.lamma.toscana.it/dataset/temperature-massime-giornaliere-toscana",
+      "text": "Temperature massime giornaliere toscana"
+     },
+     {
+      "url": "https://dati.lamma.toscana.it/dataset/temperature-minime-giornaliere-toscana",
+      "text": "Temperature minime giornaliere toscana"
+     },
+     {
+      "url": "https://dati.lamma.toscana.it/dataset/precipitazione-climatologia",
+      "text": "Precipitazione climatologica"
+     },
+     {
+      "url": "https://dati.lamma.toscana.it/dataset/temperatura-massima-climatologia",
+      "text": "Temperatura massima climatologica"
+     },
+     {
+      "url": "https://dati.lamma.toscana.it/dataset/temperatura-minima-climatologia",
+      "text": "Temperatura minima climatologica"
+     },
+     {
+      "url": "https://dati.lamma.toscana.it/dataset/temperatura-media-climatologia",
+      "text": "Temperatura media climatologica"
+     },
+     {
+      "url": "https://dati.lamma.toscana.it/group/62045c17-71ff-4b37-a1b8-05822deaf4c2?groups=clima-ed-energia",
+      "text": "Climatologia (14)"
+     },
+     {
+      "url": "https://dati.lamma.toscana.it/group/62045c17-71ff-4b37-a1b8-05822deaf4c2?tags=clima",
+      "text": "clima (8)"
+     }
+    ],
+    "text": "Climatologia - LaMMA CKAN Accedi Dataset Organizzazioni Categorie Informazioni Ricerca Datasets Home Categorie Climatologia Dataset Flusso di attività Informazioni Invia Ordina per Data Metadato Rilevanza Nome Crescente Nome Decrescente Ultima modifica Vai 14 dataset trovati Temperature massime giornaliere toscana Grigliato regolare a 1km della temperatura massima giornaliera sulla Regione Toscana ottenuto spazializzando le temperature massime giornaliere misurate dalle stazioni... zip (tiff) Temperature minime giornaliere toscana Grigliato regolare a 1km della temperatura minima giornaliera sulla Regione Toscana ottenuto spazializzando le temperature minime giornaliere misurate dalle stazioni... zip (tiff) Precipitazione climatologica Media della Precipitazione Giornaliera sulla Regione Toscana riferita al periodo climatico 1995-2014. Riguarda i periodi decade, mese, stagione, anno. Tali dati derivano dal... zip (tiff) Temperatura massima climatologica Media della Temperatura Massima Giornaliera sulla Regione Toscana riferita al periodo climatico 1995-2014. Riguarda i periodi decade, mese, stagione, anno. Tali dati derivano... zip (tiff) Temperatura minima climatologica Media della Temperatura Minima Giornaliera sulla Regione Toscana riferita al periodo climatico 1995-2014. Riguarda i periodi decade, mese, stagione, anno. Tali dati derivano dal... zip (tiff) Temperatura media climatologica Media della Temperatura (ottenuta a partire dai dati minimi e massimi giornalieri) sulla Regione Toscana riferita al periodo climatico 1995-2014. Riguarda i periodi decade,... zip (tiff) Bollettino siccità 2017 Bollettino mensile di allerta siccità PDF Report meteorologici mensili Report meteorologici mensili PDF Report eventi Rapporto meteorologico di eventi di particolare rilievo PDF Bollettino siccità 2016 Bollettino mensile di allerta siccità PDF Bollettino siccità 2015 Bollettino mensile di allerta siccità PDF Bollettino siccità 2014 Bollettino mensile di allerta siccità PDF Bollettino siccità 2013 Bollettino mensile di allerta siccità PDF Bollettino siccità 2012 Bollettino mensile di allerta siccità PDF Climatologia In questa categoria sono immagazzinati i dati relativi a elaborazioni e analisi su anomalie climatologiche, indicatori di siccità, vocazionalità eolica, ecc.. leggi di più Sostenitori 0 Dataset 14 Map Preview List Show Layers Organizzazioni Consorzio LaMMA (14) Categorie Climatologia (14) Meteo (4) Tag clima (8) 2014 (7) siccità (6) bollettino (6) 1995 (6) stagione (4) mese (4) decade (4) anno (4) Toscana (4) Mostra altro Tag Formati PDF (8) zip (tiff) (6) Licenze Creative Commons At... (14) Informazioni LaMMA CKAN Fatto con CKAN"
+   }
+  ]
+ }
+}

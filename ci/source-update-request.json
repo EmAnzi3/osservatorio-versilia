@@ -40,9 +40,10 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto5-3c",
+  "pass": "lotto6-12",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
-  "istatSocialSpendingHistory": false
+  "istatSocialSpendingHistory": false,
+  "lotto6Environment": false
 }

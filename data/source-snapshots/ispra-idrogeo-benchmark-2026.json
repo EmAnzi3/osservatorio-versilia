@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "towns": {
+    "046005": {
+      "floodExposure": {
+        "population": 32083,
+        "areaKm2": 84.692,
+        "parts": {
+          "P3": {
+            "areaKm2": 5.98,
+            "residents": 3980,
+            "residentsPct": 12.405323691674718,
+            "areaPct": 7.060879421905258
+          },
+          "P2": {
+            "areaKm2": 13.111,
+            "residents": 9523,
+            "residentsPct": 29.68238631050712,
+            "areaPct": 15.480801020167196
+          },
+          "P1": {
+            "areaKm2": 20.74,
+            "residents": 24119,
+            "residentsPct": 75.17688495464888,
+            "areaPct": 24.488735653898832
+          }
+        }
+      },
+      "landslideExposure": {
+        "population": 31821,
+        "areaKm2": 84.692,
+        "parts": {
+          "P3+P4": {
+            "areaKm2": 26.446,
+            "residents": 5750,
+            "residentsPct": 18.06982810093963,
+            "areaPct": 31.226089831389036
+          },
+          "P4": {
+            "areaKm2": 6.116,
+            "residents": 909,
+            "residentsPct": 2.8566041293485434,
+            "areaPct": 7.221461295045577
+          },
+          "P3": {
+            "areaKm2": 20.329,
+            "residents": 4841,
+            "residentsPct": 15.21322397159109,
+            "areaPct": 24.00344778727625
+          },
+          "P2": {
+            "areaKm2": 29.647,
+            "residents": 1613,
+            "residentsPct": 5.068979604663587,
+            "areaPct": 35.0056675955226
+          },
+          "P1": {
+            "areaKm2": 5.178,
+            "residents": 1206,
+            "residentsPct": 3.7899500329970777,
+            "areaPct": 6.113918670004251
+          },
+          "AA": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          }
+        }
+      }
+    },
+    "046013": {
+      "floodExposure": {
+        "population": 7660,
+        "areaKm2": 9.187,
+        "parts": {
+          "P3": {
+            "areaKm2": 0.66,
+            "residents": 277,
+            "residentsPct": 3.6161879895561357,
+            "areaPct": 7.184064438881029
+          },
+          "P2": {
+            "areaKm2": 1.191,
+            "residents": 532,
+            "residentsPct": 6.945169712793733,
+            "areaPct": 12.9639708283444
+          },
+          "P1": {
+            "areaKm2": 9.179,
+            "residents": 7658,
+            "residentsPct": 99.97389033942558,
+            "areaPct": 99.91292043104387
+          }
+        }
+      },
+      "landslideExposure": {
+        "population": 6943,
+        "areaKm2": 9.187,
+        "parts": {
+          "P3+P4": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          },
+          "P4": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          },
+          "P3": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          },
+          "P2": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          },
+          "P1": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          },
+          "AA": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          }
+        }
+      }
+    },
+    "046018": {
+      "floodExposure": {
+        "population": 22330,
+        "areaKm2": 68.246,
+        "parts": {
+          "P3": {
+            "areaKm2": 35.512,
+            "residents": 4663,
+            "residentsPct": 20.882221227048813,
+            "areaPct": 52.03528411921579
+          },
+          "P2": {
+            "areaKm2": 41.367,
+            "residents": 16042,
+            "residentsPct": 71.84057321988357,
+            "areaPct": 60.614541511590424
+          },
+          "P1": {
+            "areaKm2": 42.021,
+            "residents": 16648,
+            "residentsPct": 74.55441110613525,
+            "areaPct": 61.57283943381297
+          }
+        }
+      },
+      "landslideExposure": {
+        "population": 21823,
+        "areaKm2": 68.246,
+        "parts": {
+          "P3+P4": {
+            "areaKm2": 15.74,
+            "residents": 3534,
+            "residentsPct": 16.193923841818265,
+            "areaPct": 23.06362277642646
+          },
+          "P4": {
+            "areaKm2": 2.382,
+            "residents": 152,
+            "residentsPct": 0.6965128534115383,
+            "areaPct": 3.4903144506637758
+          },
+          "P3": {
+            "areaKm2": 13.358,
+            "residents": 3382,
+            "residentsPct": 15.497410988406726,
+            "areaPct": 19.573308325762685
+          },
+          "P2": {
+            "areaKm2": 10.595,
+            "residents": 2267,
+            "residentsPct": 10.388122622920772,
+            "areaPct": 15.524719397473847
+          },
+          "P1": {
+            "areaKm2": 1.612,
+            "residents": 665,
+            "residentsPct": 3.04724373367548,
+            "areaPct": 2.3620431966708675
+          },
+          "AA": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          }
+        }
+      }
+    },
+    "046024": {
+      "floodExposure": {
+        "population": 24179,
+        "areaKm2": 42.269,
+        "parts": {
+          "P3": {
+            "areaKm2": 2.444,
+            "residents": 1295,
+            "residentsPct": 5.355887340253939,
+            "areaPct": 5.782015188435969
+          },
+          "P2": {
+            "areaKm2": 6.389,
+            "residents": 3559,
+            "residentsPct": 14.719384589933412,
+            "areaPct": 15.11509616976981
+          },
+          "P1": {
+            "areaKm2": 24.271,
+            "residents": 19442,
+            "residentsPct": 80.40861904958848,
+            "areaPct": 57.42033168515934
+          }
+        }
+      },
+      "landslideExposure": {
+        "population": 23066,
+        "areaKm2": 42.269,
+        "parts": {
+          "P3+P4": {
+            "areaKm2": 5.735,
+            "residents": 1202,
+            "residentsPct": 5.21113326974768,
+            "areaPct": 13.567862972864276
+          },
+          "P4": {
+            "areaKm2": 1.215,
+            "residents": 232,
+            "residentsPct": 1.005809416457123,
+            "areaPct": 2.874446994251106
+          },
+          "P3": {
+            "areaKm2": 4.52,
+            "residents": 970,
+            "residentsPct": 4.205323853290557,
+            "areaPct": 10.693415978613167
+          },
+          "P2": {
+            "areaKm2": 9.184,
+            "residents": 1500,
+            "residentsPct": 6.503078123645192,
+            "areaPct": 21.727507156544984
+          },
+          "P1": {
+            "areaKm2": 1.761,
+            "residents": 462,
+            "residentsPct": 2.002948062082719,
+            "areaPct": 4.166173791667652
+          },
+          "AA": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          }
+        }
+      }
+    },
+    "046028": {
+      "floodExposure": {
+        "population": 13238,
+        "areaKm2": 39.468,
+        "parts": {
+          "P3": {
+            "areaKm2": 0.01,
+            "residents": 2,
+            "residentsPct": 0.015108022359873092,
+            "areaPct": 0.025336981858720988
+          },
+          "P2": {
+            "areaKm2": 0.751,
+            "residents": 800,
+            "residentsPct": 6.043208943949237,
+            "areaPct": 1.9028073375899461
+          },
+          "P1": {
+            "areaKm2": 6.148,
+            "residents": 10405,
+            "residentsPct": 78.59948632723976,
+            "areaPct": 15.577176446741662
+          }
+        }
+      },
+      "landslideExposure": {
+        "population": 12441,
+        "areaKm2": 39.468,
+        "parts": {
+          "P3+P4": {
+            "areaKm2": 5.678,
+            "residents": 492,
+            "residentsPct": 3.9546660236315407,
+            "areaPct": 14.386338299381777
+          },
+          "P4": {
+            "areaKm2": 1.208,
+            "residents": 125,
+            "residentsPct": 1.0047423840527288,
+            "areaPct": 3.0607074085334953
+          },
+          "P3": {
+            "areaKm2": 4.47,
+            "residents": 367,
+            "residentsPct": 2.9499236395788118,
+            "areaPct": 11.32563089084828
+          },
+          "P2": {
+            "areaKm2": 21.448,
+            "residents": 2036,
+            "residentsPct": 16.365243951450847,
+            "areaPct": 54.342758690584766
+          },
+          "P1": {
+            "areaKm2": 6.212,
+            "residents": 147,
+            "residentsPct": 1.1815770436460091,
+            "areaPct": 15.739333130637476
+          },
+          "AA": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          }
+        }
+      }
+    },
+    "046030": {
+      "floodExposure": {
+        "population": 3318,
+        "areaKm2": 80.64,
+        "parts": {
+          "P3": {
+            "areaKm2": 0.274,
+            "residents": 18,
+            "residentsPct": 0.5424954792043399,
+            "areaPct": 0.33978174603174605
+          },
+          "P2": {
+            "areaKm2": 0.282,
+            "residents": 18,
+            "residentsPct": 0.5424954792043399,
+            "areaPct": 0.34970238095238093
+          },
+          "P1": {
+            "areaKm2": 0.282,
+            "residents": 18,
+            "residentsPct": 0.5424954792043399,
+            "areaPct": 0.34970238095238093
+          }
+        }
+      },
+      "landslideExposure": {
+        "population": 2890,
+        "areaKm2": 80.64,
+        "parts": {
+          "P3+P4": {
+            "areaKm2": 26.617,
+            "residents": 1600,
+            "residentsPct": 55.36332179930796,
+            "areaPct": 33.00719246031746
+          },
+          "P4": {
+            "areaKm2": 6.007,
+            "residents": 217,
+            "residentsPct": 7.508650519031142,
+            "areaPct": 7.449156746031746
+          },
+          "P3": {
+            "areaKm2": 20.611,
+            "residents": 1383,
+            "residentsPct": 47.85467128027682,
+            "areaPct": 25.559275793650794
+          },
+          "P2": {
+            "areaKm2": 24.357,
+            "residents": 709,
+            "residentsPct": 24.53287197231834,
+            "areaPct": 30.20461309523809
+          },
+          "P1": {
+            "areaKm2": 29.666,
+            "residents": 581,
+            "residentsPct": 20.103806228373703,
+            "areaPct": 36.78819444444444
+          },
+          "AA": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          }
+        }
+      }
+    },
+    "046033": {
+      "floodExposure": {
+        "population": 61857,
+        "areaKm2": 32.726,
+        "parts": {
+          "P3": {
+            "areaKm2": 9.232,
+            "residents": 1720,
+            "residentsPct": 2.780606883618669,
+            "areaPct": 28.20998594389782
+          },
+          "P2": {
+            "areaKm2": 13.037,
+            "residents": 9016,
+            "residentsPct": 14.575553292270882,
+            "areaPct": 39.836826987716194
+          },
+          "P1": {
+            "areaKm2": 32.477,
+            "residents": 61842,
+            "residentsPct": 99.97575052136379,
+            "areaPct": 99.23913707755301
+          }
+        }
+      },
+      "landslideExposure": {
+        "population": 61045,
+        "areaKm2": 32.726,
+        "parts": {
+          "P3+P4": {
+            "areaKm2": 0.486,
+            "residents": 6,
+            "residentsPct": 0.009828814808747645,
+            "areaPct": 1.4850577522459207
+          },
+          "P4": {
+            "areaKm2": 0.486,
+            "residents": 6,
+            "residentsPct": 0.009828814808747645,
+            "areaPct": 1.4850577522459207
+          },
+          "P3": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          },
+          "P2": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          },
+          "P1": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          },
+          "AA": {
+            "areaKm2": 0,
+            "residents": 0,
+            "residentsPct": 0.0,
+            "areaPct": 0.0
+          }
+        }
+      }
+    }
+  },
+  "indicators": {
+    "floodExposure": {
+      "tuscany": {
+        "population": 3672202,
+        "areaKm2": 22989.789,
+        "parts": {
+          "P3": {
+            "areaKm2": 1413.173,
+            "residents": 271208,
+            "residentsPct": 7.385432500717553,
+            "areaPct": 6.146959417504876
+          },
+          "P2": {
+            "areaKm2": 2794.512,
+            "residents": 938199,
+            "residentsPct": 25.548676243844977,
+            "areaPct": 12.155448664622368
+          },
+          "P1": {
+            "areaKm2": 4877.196,
+            "residents": 2359397,
+            "residentsPct": 64.25019647611978,
+            "areaPct": 21.21461836818076
+          }
+        }
+      },
+      "italy": {
+        "population": 59433744,
+        "areaKm2": 302109.578,
+        "parts": {
+          "P3": {
+            "areaKm2": 16223.869,
+            "residents": 2431847,
+            "residentsPct": 4.091694105624575,
+            "areaPct": 5.37019352627079
+          },
+          "P2": {
+            "areaKm2": 30195.631,
+            "residents": 6818375,
+            "residentsPct": 11.47222863833044,
+            "areaPct": 9.99492674144876
+          },
+          "P1": {
+            "areaKm2": 42375.676,
+            "residents": 12257427,
+            "residentsPct": 20.62368307135421,
+            "areaPct": 14.026591371426168
+          }
+        }
+      },
+      "populationReference": 2011
+    },
+    "landslideExposure": {
+      "tuscany": {
+        "population": 3663191,
+        "areaKm2": 22989.789,
+        "parts": {
+          "P3+P4": {
+            "areaKm2": 4838.968,
+            "residents": 181571,
+            "residentsPct": 4.956634802826279,
+            "areaPct": 21.048335850320328
+          },
+          "P4": {
+            "areaKm2": 1059.34,
+            "residents": 35006,
+            "residentsPct": 0.9556149269857891,
+            "areaPct": 4.607871781685338
+          },
+          "P3": {
+            "areaKm2": 3779.635,
+            "residents": 146565,
+            "residentsPct": 4.00101987584049,
+            "areaPct": 16.440494516935324
+          },
+          "P2": {
+            "areaKm2": 4899.113,
+            "residents": 346263,
+            "residentsPct": 9.452496470972985,
+            "areaPct": 21.309951996514627
+          },
+          "P1": {
+            "areaKm2": 6729.412,
+            "residents": 612269,
+            "residentsPct": 16.71408889135183,
+            "areaPct": 29.271308231667547
+          },
+          "AA": {
+            "areaKm2": 129.819,
+            "residents": 5286,
+            "residentsPct": 0.1443004200436177,
+            "areaPct": 0.5646811286523769
+          }
+        }
+      },
+      "italy": {
+        "population": 59030133,
+        "areaKm2": 302109.578,
+        "parts": {
+          "P3+P4": {
+            "areaKm2": 28801.078,
+            "residents": 1284960,
+            "residentsPct": 2.1767865574688776,
+            "areaPct": 9.533321714149693
+          },
+          "P4": {
+            "areaKm2": 10598.455,
+            "residents": 477054,
+            "residentsPct": 0.808153354491002,
+            "areaPct": 3.508149284826713
+          },
+          "P3": {
+            "areaKm2": 18202.652,
+            "residents": 807906,
+            "residentsPct": 1.3686332029778756,
+            "areaPct": 6.025182028489014
+          },
+          "P2": {
+            "areaKm2": 18074.432,
+            "residents": 1711206,
+            "residentsPct": 2.8988686168130435,
+            "areaPct": 5.982740474385093
+          },
+          "P1": {
+            "areaKm2": 15488.993,
+            "residents": 2014125,
+            "residentsPct": 3.4120285651397735,
+            "areaPct": 5.1269453628510915
+          },
+          "AA": {
+            "areaKm2": 7165.137,
+            "residents": 697978,
+            "residentsPct": 1.1824096686348309,
+            "areaPct": 2.3717013698916887
+          }
+        }
+      },
+      "populationReference": 2021
+    }
+  },
+  "source": {
+    "api": "https://idrogeo.isprambiente.it/api/pir/",
+    "responses": {
+      "tuscany": {
+        "url": "https://idrogeo.isprambiente.it/api/pir/regioni/9",
+        "sha256": "2d5cc4ab40888e640b71f52f6c596648b25cc99c8d0741c8de9d777d8e60403f"
+      },
+      "italy": {
+        "url": "https://idrogeo.isprambiente.it/api/pir/italia",
+        "sha256": "24469f9c6f59b5a1b9370483de920d10a3b10a3ae846cb91cbeb7e7dc100973a"
+      },
+      "046005": {
+        "url": "https://idrogeo.isprambiente.it/api/pir/comuni/46005",
+        "sha256": "74fbaf0321743020bb38e22072ff69c3d9a992ad45caeacbb1de40779aaecb3a"
+      },
+      "046013": {
+        "url": "https://idrogeo.isprambiente.it/api/pir/comuni/46013",
+        "sha256": "821e70b8049cfdced12699ea39413cd91a12422b019c608fb2ad46254df384b7"
+      },
+      "046018": {
+        "url": "https://idrogeo.isprambiente.it/api/pir/comuni/46018",
+        "sha256": "81d7b56ad5b682594c6e24bb065c82ed161d97b7c15d86b057f4704df56db5a1"
+      },
+      "046024": {
+        "url": "https://idrogeo.isprambiente.it/api/pir/comuni/46024",
+        "sha256": "e116c3a2cd8c27c27dc0c6f3f51e7e93b739789d76fa0baba4d855cb85020a66"
+      },
+      "046028": {
+        "url": "https://idrogeo.isprambiente.it/api/pir/comuni/46028",
+        "sha256": "6d4f72967e4cc58cb9ff6b7ec5168f23e69091541ad593e8bac83cec285e6741"
+      },
+      "046030": {
+        "url": "https://idrogeo.isprambiente.it/api/pir/comuni/46030",
+        "sha256": "c2665fecd588c1dad037e101898b93f352f012104c33e88eda64ebf11c766434"
+      },
+      "046033": {
+        "url": "https://idrogeo.isprambiente.it/api/pir/comuni/46033",
+        "sha256": "46b4773eac375e5b5c965dc7a716f46639aa2597f14e710adb3d9c028aff6294"
+      }
+    }
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "7/7 Comuni: residenti, superfici e campi per scenario identici al pubblicato"
+    ]
+  },
+  "createdAt": "2026-12-01T10:19:50Z",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py lotto6-environment",
+    "where": "runner GitHub Actions"
+  }
+}

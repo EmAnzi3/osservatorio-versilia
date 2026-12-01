@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "metric": "forestCoverIndex",
+  "townIndex": {
+    "046005": 53.754,
+    "046013": 2.566,
+    "046018": 22.178,
+    "046024": 27.852,
+    "046028": 73.538,
+    "046030": 85.991,
+    "046033": 17.725
+  },
+  "tuscany": {
+    "municipalities": 273,
+    "forestHa": 1195260.4989999998,
+    "areaHa": 2298980.318156178,
+    "value": 51.99089742354208
+  },
+  "italy": {
+    "municipalities": 7867,
+    "forestHa": 10036591.644263634,
+    "areaHa": 30167460.327366423,
+    "value": 33.2695942427707,
+    "excludedWithoutData": [
+      "016013",
+      "006011",
+      "002011",
+      "016047",
+      "002030",
+      "015055",
+      "006054",
+      "002052",
+      "015098",
+      "040015",
+      "040016",
+      "001120",
+      "002067",
+      "002071",
+      "002082",
+      "002091",
+      "002104",
+      "008050",
+      "002115",
+      "002127",
+      "002131",
+      "040041",
+      "002142",
+      "004225",
+      "006173",
+      "002150",
+      "059033",
+      "006185"
+    ],
+    "excludedIncoherent": [
+      "022165"
+    ]
+  },
+  "source": {
+    "page": "https://uncem.it/il-rapporto-foreste-in-comune-presentato-a-marcetelli-con-pefc-uncem-legambiente-caire/",
+    "url": "https://uncem.it/wp-content/uploads/2026/06/Foreste-in-Comune-TUTTI-I-DATI-dei-Comuni-giu2026.xlsx",
+    "sha256": "0484e7fd183b32f238cd58e0fdd1febe9f8a8e57a660d44a07e760ceb99ebf5d",
+    "sheet": "NAZIONALE"
+  },
+  "rule": "Σ superficie forestale / Σ superficie comunale × 100 sui Comuni del territorio (foglio NAZIONALE).",
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "7/7 indici comunali identici al pubblicato",
+      "Toscana 273/273 Comuni"
+    ]
+  },
+  "createdAt": "2026-12-01T10:19:45Z",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py lotto6-environment",
+    "where": "runner GitHub Actions"
+  }
+}

@@ -1,0 +1,744 @@
+{
+  "schemaVersion": 1,
+  "metric": "bathingNonCompliantSamples",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "towns": {
+    "046005": {
+      "2020": {
+        "all": [
+          1,
+          17
+        ],
+        "routine": [
+          1,
+          15
+        ],
+        "supplementary": [
+          0,
+          2
+        ]
+      },
+      "2021": {
+        "all": [
+          0,
+          18
+        ],
+        "routine": [
+          0,
+          18
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
+      "2022": {
+        "all": [
+          0,
+          18
+        ],
+        "routine": [
+          0,
+          18
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
+      "2023": {
+        "all": [
+          4,
+          22
+        ],
+        "routine": [
+          2,
+          18
+        ],
+        "supplementary": [
+          2,
+          4
+        ]
+      },
+      "2024": {
+        "all": [
+          0,
+          18
+        ],
+        "routine": [
+          0,
+          18
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
+      "2025": {
+        "all": [
+          8,
+          28
+        ],
+        "routine": [
+          7,
+          18
+        ],
+        "supplementary": [
+          1,
+          10
+        ]
+      }
+    },
+    "046013": {
+      "2020": {
+        "all": [
+          0,
+          15
+        ],
+        "routine": [
+          0,
+          15
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
+      "2021": {
+        "all": [
+          1,
+          20
+        ],
+        "routine": [
+          1,
+          18
+        ],
+        "supplementary": [
+          0,
+          2
+        ]
+      },
+      "2022": {
+        "all": [
+          0,
+          18
+        ],
+        "routine": [
+          0,
+          18
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
+      "2023": {
+        "all": [
+          0,
+          18
+        ],
+        "routine": [
+          0,
+          18
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
+      "2024": {
+        "all": [
+          0,
+          18
+        ],
+        "routine": [
+          0,
+          18
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
+      "2025": {
+        "all": [
+          4,
+          22
+        ],
+        "routine": [
+          4,
+          18
+        ],
+        "supplementary": [
+          0,
+          4
+        ]
+      }
+    },
+    "046024": {
+      "2020": {
+        "all": [
+          2,
+          49
+        ],
+        "routine": [
+          2,
+          45
+        ],
+        "supplementary": [
+          0,
+          4
+        ]
+      },
+      "2021": {
+        "all": [
+          2,
+          58
+        ],
+        "routine": [
+          2,
+          54
+        ],
+        "supplementary": [
+          0,
+          4
+        ]
+      },
+      "2022": {
+        "all": [
+          1,
+          56
+        ],
+        "routine": [
+          1,
+          54
+        ],
+        "supplementary": [
+          0,
+          2
+        ]
+      },
+      "2023": {
+        "all": [
+          7,
+          64
+        ],
+        "routine": [
+          5,
+          54
+        ],
+        "supplementary": [
+          2,
+          10
+        ]
+      },
+      "2024": {
+        "all": [
+          4,
+          60
+        ],
+        "routine": [
+          4,
+          54
+        ],
+        "supplementary": [
+          0,
+          6
+        ]
+      },
+      "2025": {
+        "all": [
+          17,
+          73
+        ],
+        "routine": [
+          12,
+          54
+        ],
+        "supplementary": [
+          5,
+          19
+        ]
+      }
+    },
+    "046033": {
+      "2020": {
+        "all": [
+          0,
+          30
+        ],
+        "routine": [
+          0,
+          30
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
+      "2021": {
+        "all": [
+          0,
+          36
+        ],
+        "routine": [
+          0,
+          36
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
+      "2022": {
+        "all": [
+          0,
+          36
+        ],
+        "routine": [
+          0,
+          36
+        ],
+        "supplementary": [
+          0,
+          0
+        ]
+      },
+      "2023": {
+        "all": [
+          4,
+          40
+        ],
+        "routine": [
+          3,
+          36
+        ],
+        "supplementary": [
+          1,
+          4
+        ]
+      },
+      "2024": {
+        "all": [
+          1,
+          37
+        ],
+        "routine": [
+          1,
+          36
+        ],
+        "supplementary": [
+          0,
+          1
+        ]
+      },
+      "2025": {
+        "all": [
+          6,
+          44
+        ],
+        "routine": [
+          6,
+          36
+        ],
+        "supplementary": [
+          0,
+          8
+        ]
+      }
+    }
+  },
+  "versilia": {
+    "2020": {
+      "all": [
+        3,
+        111
+      ],
+      "routine": [
+        3,
+        105
+      ],
+      "supplementary": [
+        0,
+        6
+      ]
+    },
+    "2021": {
+      "all": [
+        3,
+        132
+      ],
+      "routine": [
+        3,
+        126
+      ],
+      "supplementary": [
+        0,
+        6
+      ]
+    },
+    "2022": {
+      "all": [
+        1,
+        128
+      ],
+      "routine": [
+        1,
+        126
+      ],
+      "supplementary": [
+        0,
+        2
+      ]
+    },
+    "2023": {
+      "all": [
+        15,
+        144
+      ],
+      "routine": [
+        10,
+        126
+      ],
+      "supplementary": [
+        5,
+        18
+      ]
+    },
+    "2024": {
+      "all": [
+        5,
+        133
+      ],
+      "routine": [
+        5,
+        126
+      ],
+      "supplementary": [
+        0,
+        7
+      ]
+    },
+    "2025": {
+      "all": [
+        35,
+        167
+      ],
+      "routine": [
+        29,
+        126
+      ],
+      "supplementary": [
+        6,
+        41
+      ]
+    }
+  },
+  "tuscany": {
+    "2020": {
+      "all": [
+        66,
+        1482
+      ],
+      "routine": [
+        60,
+        1405
+      ],
+      "supplementary": [
+        6,
+        77
+      ]
+    },
+    "2021": {
+      "all": [
+        45,
+        1763
+      ],
+      "routine": [
+        44,
+        1685
+      ],
+      "supplementary": [
+        1,
+        78
+      ]
+    },
+    "2022": {
+      "all": [
+        55,
+        1738
+      ],
+      "routine": [
+        45,
+        1697
+      ],
+      "supplementary": [
+        10,
+        41
+      ]
+    },
+    "2023": {
+      "all": [
+        75,
+        1806
+      ],
+      "routine": [
+        63,
+        1694
+      ],
+      "supplementary": [
+        12,
+        112
+      ]
+    },
+    "2024": {
+      "all": [
+        39,
+        1733
+      ],
+      "routine": [
+        24,
+        1635
+      ],
+      "supplementary": [
+        15,
+        98
+      ]
+    },
+    "2025": {
+      "all": [
+        121,
+        1839
+      ],
+      "routine": [
+        101,
+        1626
+      ],
+      "supplementary": [
+        20,
+        213
+      ]
+    }
+  },
+  "stoppedAt": {
+    "year": 2019,
+    "reason": "tipo di campione 'R'"
+  },
+  "source": {
+    "page": "https://www.arpat.toscana.it/datiemappe/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti/",
+    "files": {
+      "2020": {
+        "fi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-fi.csv",
+          "sha256": "eb752c5003155efccd64fcaae3064b38b64bf168e65867da992d92bd0ac2b888",
+          "bytes": 3821
+        },
+        "gr": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-gr.csv",
+          "sha256": "6a95b43cc5401ed4db736949f1b187a444fb2b0abeff51087309a7f7d9815eb6",
+          "bytes": 69976
+        },
+        "li": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-li.csv",
+          "sha256": "9458684abacce1534673f46abfee455b26a0dd8f8738e4e80a692b8d17f701b5",
+          "bytes": 260608
+        },
+        "lu": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-lu.csv",
+          "sha256": "9457062b93d3defe7af993aca2d0ff7d7c95e8a36b46311612f51adb67461506",
+          "bytes": 45056
+        },
+        "ms": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-ms.csv",
+          "sha256": "f066737d131bc17bfa52bad11b0e861e6055571e19756501b63753749738574b",
+          "bytes": 23694
+        },
+        "pi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2020-pi.csv",
+          "sha256": "e298f6881281ea82733d90aac896cfdc20a43eda38775e96cb55038e91b7d973",
+          "bytes": 13287
+        }
+      },
+      "2021": {
+        "fi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-fi.csv",
+          "sha256": "9cb18afd8b322e811ef954c49fea46daf0f91eb3e81955a0500698cff561a277",
+          "bytes": 8371
+        },
+        "gr": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-gr.csv",
+          "sha256": "494ac7be3943bbd4d7e913cfecdcc439d8fb5885ca4d03cbf50bd0a1439d8d61",
+          "bytes": 82381
+        },
+        "li": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-li.csv",
+          "sha256": "65ee3e2f9ca1a1f0d6a4c188abcd32b69c8e75ec726303b84cc38b987b9fbe62",
+          "bytes": 149730
+        },
+        "lu": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-lu.csv",
+          "sha256": "b523ee46f2284ac82c91813e87ef26a1a957e691f19bb4569206d26f80fee5a9",
+          "bytes": 52224
+        },
+        "ms": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-ms.csv",
+          "sha256": "676abd5852bd27b43a01f8c324ce28606cf5884fc87c48efd5e27682e82a552e",
+          "bytes": 23798
+        },
+        "pi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2021-pi.csv",
+          "sha256": "b7cdc967724149a97fe8bf86f59685eb64668b3f37feaac309c309f2ecc5fec2",
+          "bytes": 38912
+        }
+      },
+      "2022": {
+        "fi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-fi.csv",
+          "sha256": "e0cf1465e9527d8cb1ecf841ac6d9a3c58690f049c46f79abde3cda5f0cc3e7f",
+          "bytes": 12722
+        },
+        "gr": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-gr.csv",
+          "sha256": "179119670d9a749bbabc7b6ed17c15478c095fc0d14d3f7bc714f697dff1785e",
+          "bytes": 182272
+        },
+        "li": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-li.csv",
+          "sha256": "837968acffbe22a286a69e4441cddf89ac4e169f5e55038d0b4ece4076124bfc",
+          "bytes": 191612
+        },
+        "lu": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-lu.csv",
+          "sha256": "282f9aa055af032eea51b7e710ef7830db639cba33cdd0477b2d30e3c3e3faf3",
+          "bytes": 27368
+        },
+        "ms": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-ms.csv",
+          "sha256": "bd6e51deeea10400f4a4d7b9bc5bdd04d52c3c4079f7aea55b79e8f101260d69",
+          "bytes": 30455
+        },
+        "pi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2022-pi.csv",
+          "sha256": "9723a48033df3f572634ab4bb49cfdb5952a423aef0225a1ca77d658a5260637",
+          "bytes": 38912
+        }
+      },
+      "2023": {
+        "fi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-fi.csv",
+          "sha256": "9ac9236945ebff09646c2fe44933839ec3249888c22e6759333189d3db9daed8",
+          "bytes": 23552
+        },
+        "gr": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-gr.csv",
+          "sha256": "8a147e16cd5bf586402dcdb6998174c0a2764d800a5a8844fc2d92780253c428",
+          "bytes": 105364
+        },
+        "li": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-li.csv",
+          "sha256": "8b5a878385c2c7ad50e0159ee32c2318fe540903c893cc9d4e5c09ad286f4800",
+          "bytes": 197123
+        },
+        "lu": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-lu.csv",
+          "sha256": "dfdfbab00dc4cb6fc0cb81f97278aaf8136cd3be88204cfba1dab44b01dbbff3",
+          "bytes": 57856
+        },
+        "ms": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-ms.csv",
+          "sha256": "7a579b8997c695776287bba96670db85af8342723633b0a4486c6f35a6b9eeac",
+          "bytes": 30837
+        },
+        "pi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/dati-balneazione-anni-precedenti/dati-balneazione-2023-pi.csv",
+          "sha256": "0f8b689be0ef99a40e76cf89847d1b919dfbd132f3231334361d26fc20747409",
+          "bytes": 18685
+        }
+      },
+      "2024": {
+        "fi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-fi.csv",
+          "sha256": "3c4004a8876a4be17c1f313cd9039d368655e69c900f51fe7982572facb9abbc",
+          "bytes": 5821
+        },
+        "gr": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-gr.csv",
+          "sha256": "866532310cf7ae631dd8df02d1c3c2029cc53b667af80ada2e1a48b1ba946b1b",
+          "bytes": 90695
+        },
+        "li": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-li.csv",
+          "sha256": "a75cd1dce96da918dcbcbbd03fa025473cc2e824a9057b6601c7cb0c92bbb053",
+          "bytes": 161828
+        },
+        "lu": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-lu.csv",
+          "sha256": "11a0c97ee00cea5ae23233a2c4a45adabbe99130c497ca0409cdf692243dfc7e",
+          "bytes": 23480
+        },
+        "ms": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-ms.csv",
+          "sha256": "e99f317bc0ab947370264cba2d82e2ef24590cbf8708233dfe75ca1d8165917e",
+          "bytes": 19493
+        },
+        "pi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2024-pi.csv",
+          "sha256": "d0465f12abd7485e79e2468a47a031b94f56e0cd4c073e393851dd9ebf2569fb",
+          "bytes": 15372
+        }
+      },
+      "2025": {
+        "fi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-fi.csv",
+          "sha256": "82cdbbc20b0fb649e30fbcd818688fcc9fbc98e726805539b3e23f98e82fdf67",
+          "bytes": 5808
+        },
+        "gr": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-gr.csv",
+          "sha256": "b1ba539564a874565e62f650592a715f9d5fe6f959c4182b1c51285ee6aad353",
+          "bytes": 89839
+        },
+        "li": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-li.csv",
+          "sha256": "069f32f20a24502552605412fa47d34f8d15eb55082c874860809dc1a2c63940",
+          "bytes": 173377
+        },
+        "lu": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-lu.csv",
+          "sha256": "90d25c2b47ceae7d2222c718948a46fac6d11985eb0df464a30cc6236be4f1bf",
+          "bytes": 29552
+        },
+        "ms": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-ms.csv",
+          "sha256": "25c91d4808bf767cbf53ae8f4ca49784cee552a4c1d46233bd327e8aad7d7bea",
+          "bytes": 20591
+        },
+        "pi": {
+          "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-pi.csv",
+          "sha256": "5efa21d7f3288ea1fdfe482ba07a0f01a180cda6963b62aa74e09d857843b800",
+          "bytes": 15583
+        }
+      }
+    }
+  },
+  "rule": "Righe MARE; deduplica Codice area + Data + Rout./Suppl.; non conforme se Enterococchi > 200 o E. coli > 500 MPN/100 ml.",
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "2025 identico ai conteggi pubblicati 4/4",
+      "stagioni consecutive con le stesse colonne"
+    ]
+  },
+  "createdAt": "2026-12-01T07:51:41Z",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py lotto6-environment",
+    "where": "runner GitHub Actions"
+  }
+}

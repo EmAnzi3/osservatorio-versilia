@@ -1,0 +1,2581 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-30T21:03:31Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)\\.(xlsx?|zip|csv)",
+ "result": {
+  "url": "https://www.istat.it/comunicato-stampa/geografie-funzionali-per-lanalisi-territoriale/",
+  "contentType": "text/html; charset=UTF-8",
+  "bytes": 124320,
+  "sha256": "15221cc41c35380242126f28418325f0fee66289978badbf7dc69eb0552f538b",
+  "forms": [
+   {
+    "action": "https://www.istat.it/comunicato-stampa/geografie-funzionali-per-lanalisi-territoriale/#wpcf7-f5-o1",
+    "method": "post",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "_wpcf7",
+      "type": "hidden",
+      "value": "5",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_version",
+      "type": "hidden",
+      "value": "6.1.7",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_locale",
+      "type": "hidden",
+      "value": "it_IT",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_unit_tag",
+      "type": "hidden",
+      "value": "wpcf7-f5-o1",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_container_post",
+      "type": "hidden",
+      "value": "0",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_posted_data_hash",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7dtx_version",
+      "type": "hidden",
+      "value": "5.0.7",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "pagina_votata",
+      "type": "hidden",
+      "value": "/comunicato-stampa/geografie-funzionali-per-lanalisi-territoriale/",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "data-feedback",
+      "type": "date",
+      "value": "2026-11-29",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "feedback_value",
+      "type": "checkbox",
+      "value": "O",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "feedback_value",
+      "type": "checkbox",
+      "value": "N",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "",
+      "type": "submit",
+      "value": "Invia",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.istat.it/comunicato-stampa/geografie-funzionali-per-lanalisi-territoriale/#wpcf7-f7032-o2",
+    "method": "post",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "_wpcf7",
+      "type": "hidden",
+      "value": "7032",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_version",
+      "type": "hidden",
+      "value": "6.1.7",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_locale",
+      "type": "hidden",
+      "value": "it_IT",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_unit_tag",
+      "type": "hidden",
+      "value": "wpcf7-f7032-o2",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_container_post",
+      "type": "hidden",
+      "value": "0",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_posted_data_hash",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7dtx_version",
+      "type": "hidden",
+      "value": "5.0.7",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "pagina_votata",
+      "type": "hidden",
+      "value": "/comunicato-stampa/geografie-funzionali-per-lanalisi-territoriale/",
+      "options": []
+     },
+     {
+      "tag": "select",
+      "name": "tipo_di_commento",
+      "type": "",
+      "value": "",
+      "options": [
+       [
+        "",
+        "Seleziona la tipologia della segnalazione"
+       ],
+       [
+        "O",
+        "Osservazioni e/o suggerimenti (O)"
+       ],
+       [
+        "A",
+        "Segnalazioni di anomalie (A)"
+       ]
+      ]
+     },
+     {
+      "tag": "textarea",
+      "name": "feedback_completo",
+      "type": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "cf7sr-turnstile",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "",
+      "type": "submit",
+      "value": "Invia la tua opinione",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.istat.it/iscriviti-a-istatnewsletter/",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "nmail",
+      "type": "email",
+      "value": "",
+      "options": []
+     }
+    ]
+   }
+  ],
+  "scripts": [
+   "https://www.istat.it/ruxitagentjs_ICA7NVfgqrux_10349261020121938.js",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide.min.js",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide-extension-auto-scroll.min.js",
+   "https://www.istat.it/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=530000",
+   "https://www.istat.it/wp-content/plugins/acf-gblocks/lib/bootstrap/bootstrap.bundle.min.js?ver=6.9.12",
+   "https://www.istat.it/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+   "https://www.istat.it/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+   "https://www.istat.it/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+   "https://www.istat.it/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+   "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/admin/js/jquery.validate.min.js?ver=1.19.5",
+   "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/admin/js/localization/messages_it.js?ver=1.19.5",
+   "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/public/js/mailup-public.js?ver=1.2.7",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide.min.js?ver=6.9.12",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide-extension-auto-scroll.min.js?ver=6.9.12",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/js/custom-select.js?ver=6.9.12",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/assets/mobileMenu/hc-offcanvas-nav.js?ver=6.9.12",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/js/functions.js?ver=6.9.12",
+   "https://www.istat.it/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3",
+   "https://www.istat.it/wp-includes/js/jquery/ui/menu.min.js?ver=1.13.3",
+   "https://www.istat.it/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381"
+  ],
+  "inlineScript": "\n\n\n\n/* <![CDATA[ */\nvar wpml_cookies = {\"wp-wpml_current_language\":{\"value\":\"it\",\"expires\":\"Mon, 30 Nov 2026 15:55:46 GMT\",\"maxAge\":86400,\"path\":\"/\"}};\n//# sourceURL=wpml-cookie-js-extra\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\nwp.i18n.setLocaleData( { 'text direction\\u0004ltr': [ 'ltr' ] } );\n//# sourceURL=wp-i18n-js-after\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\nvar mailup_params = {\"ajax_url\":\"https://www.istat.it/wp-admin/admin-ajax.php\",\"ajaxNonce\":\"d1f4ca0d98\"};\n//# sourceURL=mailup-js-extra\n/* ]]> */\n\n\n\n\n\n\n\n/* <![CDATA[ */\nvar egpAjax = {\"ajaxurl\":\"https://www.istat.it/wp-admin/admin-ajax.php\",\"suggestString\":\"Suggerimenti di ricerca\",\"enableAutocomplete\":\"\",\"popupDelay\":\"100000\",\"popupEnabled\":\"\",\"popupLater\":\"900000\",\"popupNo\":\"7776000000\",\"currentLang\":\"it\"};\n//# sourceURL=functions-js-extra\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\n( function( domain, translations ) {\n\tvar localeData = translations.locale_data[ domain ] || translations.locale_data.messages;\n\tlocaleData[\"\"].domain = domain;\n\twp.i18n.setLocaleData( localeData, domain );\n} )( \"default\", {\"translation-revision-date\":\"2024-05-31 12:01:00+0000\",\"generator\":\"GlotPress\\/4.0.1\",\"domain\":\"messages\",\"locale_data\":{\"messages\":{\"\":{\"domain\":\"messages\",\"plural-forms\":\"nplurals=2; plural=n != 1;\",\"lang\":\"it\"},\"Notifications\":[\"Notifiche\"]}},\"comment\":{\"reference\":\"wp-includes\\/js\\/dist\\/a11y.js\"}} );\n//# sourceURL=wp-a11y-js-translations\n/* ]]> */\n\n\n\n\n\n\n\r\n var _paq = window._paq || [];\r\n /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\r\n _paq.push([\"setDomains\", [\"*.www.istat.it\",\"*.www.istat.it\"]]);\r\n _paq.push(['trackPageView']);\r\n _paq.push(['enableLinkTracking']);\r\n (function() {\r\n  var u=\"https://analytics.istat.it/\";\r\n  _paq.push(['setTrackerUrl', u+'matomo.php']);\r\n  _paq.push(['setSiteId', '40']);\r\n  var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\r\n  g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\r\n })();\r\n\n{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.istat.it\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Comunicato stampa\",\"item\":\"https://www.istat.it/documenti/comunicato-stampa/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Geografie funzionali per l’analisi territoriale\",\"item\":\"https://www.istat.it/comunicato-stampa/geografie-funzionali-per-lanalisi-territoriale/\"}]}\n\r\n    function copyLink() {\r\n        navigator.clipboard\r\n        .writeText(\"https://www.istat.it/comunicato-stampa/geografie-funzionali-per-lanalisi-territoriale\")\r\n        .then(() => {\r\n            alert(\"L'URL è stato copiato\");\r\n        })\r\n        .catch(() => {\r\n            alert(\"L'URL non è stato copiato\");\r\n        });\r\n    }\r\n\n\n\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/wp-*.php\",\"/wp-admin/*\",\"/wp-content/uploads/*\",\"/wp-content/*\",\"/wp-content/plugins/*\",\"/wp-content/themes/EGPbs5-child/*\",\"/wp-content/themes/EGPbs5/*\",\"/*\\\\?(.+)\"]}},{\"not\":{\"selector_matches\":\"a[rel~=\\\"nofollow\\\"]\"}},{\"not\":{\"selector_matches\":\".no-prefetch, .no-prefetch a\"}}]},\"eagerness\":\"conservative\"}]}\n\n\n\n/* <![CDATA[ */\nvar wpcf7 = {\n    \"api\": {\n        \"root\": \"https:\\/\\/www.istat.it\\/wp-json\\/\",\n        \"namespace\": \"contact-form-7\\/v1\"\n    },\n    \"cached\": 1\n};\n//# sourceURL=contact-form-7-js-before\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\nvar inlineModalsData = {\"i18n\":{\"close\":\"Close\"}};\n//# sourceURL=inline-modals-fe-js-extra\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\njQuery(function(jQuery){jQuery.datepicker.setDefaults({\"closeText\":\"Chiudi\",\"currentText\":\"Oggi\",\"monthNames\":[\"Gennaio\",\"Febbraio\",\"Marzo\",\"Aprile\",\"Maggio\",\"Giugno\",\"Luglio\",\"Agosto\",\"Settembre\",\"Ottobre\",\"Novembre\",\"Dicembre\"],\"monthNamesShort\":[\"Gen\",\"Feb\",\"Mar\",\"Apr\",\"Mag\",\"Giu\",\"Lug\",\"Ago\",\"Set\",\"Ott\",\"Nov\",\"Dic\"],\"nextText\":\"Prossimo\",\"prevText\":\"Precedente\",\"dayNames\":[\"domenica\",\"luned\\u00ec\",\"marted\\u00ec\",\"mercoled\\u00ec\",\"gioved\\u00ec\",\"venerd\\u00ec\",\"sabato\"],\"dayNamesShort\":[\"Dom\",\"Lun\",\"Mar\",\"Mer\",\"Gio\",\"Ven\",\"Sab\"],\"dayNamesMin\":[\"D\",\"L\",\"M\",\"M\",\"G\",\"V\",\"S\"],\"dateFormat\":\"d MM yy\",\"firstDay\":1,\"isRTL\":false});});\n//# sourceURL=jquery-ui-datepicker-js-after\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\n        var turnstileIds = [];\n        \n        window.cf7srLoadTurnstile = function() {\n            var widgets = document.querySelectorAll('.cf7sr-g-turnstile');\n            for (var i = 0; i < widgets.length; ++i) {\n                var widget = widgets[i];\n                if (typeof turnstile !== 'undefined') {\n                    turnstileIds.push(\n                        turnstile.render('#' + widget.id, {\n                            'sitekey' : \"0x4AAAAAACHkorbnM803AFsd\"\n                        })\n                    );\n                }\n            }\n        };\n\n        window.cf7srResetTurnstile = function() {\n            for (var i = 0; i < turnstileIds.length; i++) {\n                if (typeof turnstile !== 'undefined') {\n                    turnstile.reset(turnstileIds[i]);\n                }\n            }\n        };\n\n        document.addEventListener('wpcf7invalid', cf7srResetTurnstile);\n        document.addEventListener('wpcf7mailsent', cf7srResetTurnstile);\n        document.addEventListener('invalid.wpcf7', cf7srResetTurnstile);\n        document.addEventListener('mailsent.wpcf7', cf7srResetTurnstile);\n    \n//# sourceURL=cf7sr-turnstile-api-js-before\n/* ]]> */\n\n\n\n{\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/emoji/17.0.2/svg/\",\"svgExt\":\".svg\",\"source\":{\"concatemoji\":\"https://www.istat.it/wp-includes/js/wp-emoji-release.min.js?ver=6.9.12\"}}\n\n\n/* <![CDATA[ */\n/*! This file is auto-generated */\nvar e=\"script#wp-emoji-settings\",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error(\"Element missing: \"+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,\"wpEmojiSet",
+  "links": [
+   {
+    "url": "https://www.istat.it/wp-content/uploads/2026/03/Focus_Geografie-funzionali-per-lanalisi-territoriale_rev13052026.pdf",
+    "text": "Testo integrale e nota metodologica"
+   },
+   {
+    "url": "https://www.istat.it/wp-content/uploads/2026/03/Tavole_FUA_degurba_ZoneCostiere.xlsx",
+    "text": "Tavole"
+   },
+   {
+    "url": "https://www.istat.it/wp-content/uploads/2026/03/Cartogrammi_FUA_degurba_ZoneCostiere.pdf",
+    "text": "Cartogrammi"
+   },
+   {
+    "url": "https://www.istat.it/wp-content/uploads/2026/03/Citta_2021_al_31122024.zip",
+    "text": "File geografici delle Città"
+   },
+   {
+    "url": "https://www.istat.it/wp-content/uploads/2026/03/FUA_2021_al_31122024.zip",
+    "text": "File geografici delle FUA"
+   }
+  ],
+  "text": "Geografie funzionali per l’analisi territoriale – Istat Vai al menù della testata Vai al menù principale Vai al contenuto principale Vai al menù laterale Vai al contenuto di pagina English Homepage Home Informazioni sulle rilevazioni Attività e servizi per tipo di utenti Per tutti Sportelli sul territorio European data support Biblioteca Archivio storico Giornalisti Appuntamenti Embargo Articoli e interviste Istat in breve Storia Rispondenti Informazioni sulle rilevazioni e questionari Elenco soggetti esterni trattamento dati Sanzioni amministrative Ricercatori Eventi segnalati dalle società scientifiche Laboratorio ADELE Promozione della ricerca Studenti e docenti Master EMOS Statistica e Cittadinanza Formazione per docenti Progetti per le scuole Pacchetti didattici Competizioni e premi Enti del Sistan English HomePage Imposta Lingua Language Settings Per favore conferma la tua preferenza. Please confirm your preference. SWITCH TO ENGLISH RIMANI SU ITALIANO Imposta Lingua Language Settings Per favore conferma la tua preferenza. Please confirm your preference. SWITCH TO ENGLISH RIMANI SU ITALIANO Statistiche per temi Popolazione Popolazione e Famiglie Condizioni economiche delle famiglie Vita quotidiana e opinioni dei cittadini Società e Istituzioni Cultura, comunicazione e viaggi Salute e Sanità Assistenza e previdenza Giustizia e sicurezza Pubbliche amministrazioni e istituzioni private Istruzione e Lavoro Istruzione e Formazione Lavoro e retribuzioni Economia Conti nazionali Imprese Industria e costruzioni Servizi Agricoltura Prezzi Commercio estero Ambiente e Territorio Ambiente ed energia Territorio e cartografia Censimenti Agricoltura Popolazione e abitazioni Imprese Istituzioni pubbliche Istituzioni non profit Censimenti storici Focus Violenza sulle donne Benessere e sostenibilità Dati alla mano Statistiche territoriali per le politiche di sviluppo Congiuntura Informazioni territoriali e cartografiche La povertà educativa Statistiche A-Z Dati Banche Dati Microdati Ad uso pubblico Standard Per la ricerca (MFR) Per il Sistan Laboratorio ADELE File integrati Normativa Tavole di dati Infografiche e grafici Infografiche Grafici interattivi Dashboard Rappresentazioni cartografiche Calcolatori Conta nomi Rivalutazioni Soglia di povertà Matrimoni in Italia Statistiche Smart da Big Data Open Data High value datasets Comunicati e Analisi Cerca comunicati e analisi Comunicati stampa Pubblicazioni Rivista di statistica ufficiale Istat working papers Audizioni e contributi al Parlamento Statistiche sperimentali Classificazioni non standard Nuovi indicatori Analisi e quadri interpretativi Sperimentazioni su big data Classificazioni e Strumenti Classificazioni Strumenti per la qualità Linee guida Sistema informativo per la qualità (SIQual) Schede standard di qualità Strumenti per la qualità nel Sistan Metodi e software del processo statistico Fase di progettazione Fase di raccolta Fase di elaborazione Fase di analisi Software di analisi online Ontologie Web Services SDMX Schema: il Catalogo nazionale della semantica dei dati L’Istituto Organizzazione Organigramma Normativa Comitato unico di garanzia Presidente Articoli e interviste Interventi e presentazioni Presidenti dal 1926 Uffici Territoriali Attività Intelligenza Artificiale e innovazione statistica Rilevazioni ed elaborazioni Ricerca Qualità Peer review 2021-2023 Istat 100 Eventi e incontri scientifici Relazioni internazionali L’Istat nella UE e nel mondo Cooperazione tecnica Sistema statistico nazionale Comunicato stampa Periodo di riferimento: 2021 Data pubblicazione: 17 Marzo 2026 Testo integrale e nota metodologica (.pdf, 2.05 MB) Tavole Cartogrammi (.pdf, 798 Kb) File geografici delle Città File geografici delle FUA Tema: Territorio e cartografia Tag: città comuni popolazione statistica focus territorio Tipo di documento: Comunicato stampa Id: 121163 Home / Comunicato stampa / Geografie funzionali per l’analisi... Condividi: Geografie funzionali per l’analisi territoriale Le analisi riportate nel testo sono basate sulla geografia comunale al 1° gennaio 2025 e sui più recenti dati di popolazione (31/12/2024). Le metodologie applicate, le modalità di diffusione e accesso ai dati e le definizioni sono descritte nella Nota Metodologica e nel Glossario. A completamento del processo avviato con la nuova geografia dei sistemi locali del lavoro (SLL) al 2021, l’Istat ha aggiornato altri ambiti funzionali territoriali, in modo coerente con le geografie e tipologie definite a livello europeo: Zone urbane funzionali (FUA), Zone costiere e Grado di urbanizzazione dei Comuni. La produzione e diffusione di queste classificazioni avviene in applicazione di un regolamento europeo. Le geografie funzionali diffuse e analizzate in questo report permettono di comprendere meglio le caratteristiche del luogo in cui si risiede e di ricondurvi dimensioni socio-economiche essenziali per le condizioni di vita, quali il lavoro, la salute, l’educazione, la qualità dell’ambiente ecc. Inoltre, consentono l’analisi puntuale di fenomeni che si devono descrivere in relazione alle specifiche dei luoghi, ad esempio, la blue economy nelle Zone costiere o il turismo nelle Città rispetto alle aree rurali. Infine, attraverso la definizione della geografia delle Città , non solo riconducibile ai limiti amministrativi ma anche alla concentrazione della popolazione sul territorio, e delle rispettive Zone di pendolarismo , è possibile analizzare temi cogenti per aree urbane nazionali, a partire dalle pressioni ambientali che queste aree generano e a come governarle. Grazie al quadro normativo comunitario armonizzato, tutte le statistiche e gli indicatori prodotti per queste geografie funzionali sono confrontabili tra paesi dell’Unione europea. Sintesi dei principali risultati Le Zone densamente popolate includono 298 Comuni; in esse vive oltre un terzo della popolazione (36,8%). Il maggior numero di abitanti (45,4%) risiede invece in Zone a densità intermedia di popolazione , per un totale 2.462 Comuni. Le Zone scarsamente popolate (o Zone rurali) includono la maggior parte dei Comuni (5.136 pari al 65%), ma con un contenuto peso demografico (17,8%). Le regioni dove larga parte degli abitanti vive in Zone densamente popolate sono Campania (60,9% della popolazione) e Lazio (55,3%), seguite, con oltre il 40%, da Liguria e Lombardia. All’opposto oltre la metà della popolazione vive in Comuni delle Zone rurali in Molise e Basilicata e poco meno della metà in Valle d’Aosta/ Vallée d’Aoste (48,7%). In termini di numerosità di Comuni è sempre la Campania a mostrare l’incidenza maggiore nella prima classe (16,6%), seguita da Lombardia (7,9%) e Puglia (5,1%). Le Città italiane (secondo la definizione europea) sono in aumento: da 87 nel 2011 a 89 nel 2021. È la Puglia la regione con il maggior numero di Città (13) seguita da Emilia-Romagna (11) e Lombardia e Sicilia (9). Nell’arco del decennio aumenta anche il numero delle Città estese : da 2 (Milano e Napoli) a 11. Le Zone urbane funzionali (FUA: Città e rispettive Zone di pendolarismo ) sono 83, stabili rispetto al 2011, ma con ingresso della nuova FUA di Vigevano (e uscita di quella di Massa). Complessivamente nelle FUA risiede il 58,7% della popolazione (territorialmente includono il 28,0% dei Comuni e il 25,1% della superficie nazionale). Alcune Città di grandi dimensioni (Roma, Palermo, Bari e Catania) riescono ad attrarre elevati flussi di pendolarismo per motivi di lavoro non solo dai Comuni limitrofi, ma anche da altre Città poste nelle vicinanze, delineando condizioni di policentrismo . Nelle regioni che si affacciano sul mare, i Comuni delle Zone costiere subiscono in misura inferiore il calo demografico che caratterizza la generalità delle unità amministrative del Paese (tranne che in Toscana e Veneto); rispetto al 2011, in Lazio, Emilia-Romagna e Abruzzo si misura una variazione positiva della popolazione delle Zone costiere . Oltre un terzo della popolazione risiede in Comuni a più elevato Grado di urbanizzazione A livello Ue, secondo definizioni armonizzate, le oltre 95mila Unità amministrative locali europee (per l’Italia i Comuni) sono distinte in tre classi secondo il Grado di urbanizzazione ( Degurba ): Zone densamente popolate , Zone a densità intermedia di popolazione e, a complemento territoriale, le Zone scarsamente popolate . L’Istat, in sinergia con Eurostat, ha identificato 298 Comuni (tra i 7.896 vigenti al 1° gennaio 2025) nella classe a più elevato grado di urbanizzazione (poco meno del 4% del totale); quasi un terzo (il 31,2%) nelle zone a densità intermedia, e la maggioranza (circa due terzi) nell’ultima classe. Rispetto al 2011 aumentano i Comuni nella prima classe (+0,5% Comuni e +1,6% della popolazione 2024) principalmente per la crescita demografica nelle maggiori conurbazioni (Milano e Napoli). Al tempo stesso, la classe intermedia si contrae, per il decremento di abitanti in alcune zone del Paese a media densità di popolazione, con crescita dei Comuni attribuiti alle Zone scarsamente popolate (+1,3% di Comuni e +0,9% della popolazione). In Campania e Lazio oltre la metà della popolazione risiede in Comuni ad elevato Grado di urbanizzazione; nelle Marche e in Veneto più del 60% in zone a media densità di popolazione L’insediamento antropico, espresso attraverso il Grado di urbanizzazione , presenta una significativa variabilità regionale sia in termini di popolazione residente sia di numerosità dei Comuni. Se a livello nazionale circa un terzo degli italiani risiede in Zone densamente popolate (i Comuni nella classe sono il 36,8%), in cinque regioni l’incidenza è superiore: Campania e Lombardia per la presenza delle estese conurbazioni di Napoli e Milano (rispettivamente con il 60,9% e il 44,2% della popolazione nella classe), il Lazio per la Capitale e il suo hinterland (sette i Comuni che da soli rappresentano il 55,4% della popolazione regionale), la Liguria, per la concentrazione (47,4%) di popolazione in tre dei capoluoghi (Genova, La Spezia e Savona) e l’Emilia-Romagna, largamente per il network di addensamenti urbani lungo la via Emilia. Nei Comuni della seconda classe a densità intermediarisiede il 45,4% della popolazione; nel Veneto e nelle Marche la quota raggiunge, rispettivamente, il 63,0% e 61,1%. La distribuzione della popolazione in ambiti classificati come Zone scarsamente popolate caratterizza, con incidenza tra il doppio e il triplo rispetto al valore medio nazionale (17,8%), i territori montani: le regioni alpine (Valle d’Aosta/ Vallée d’Aoste e province autonome di Trento e Bolzano/ Bozen ) e appenniniche (Abruzzo, Molise, Basilicata e Calabria). Tre nuove Città definite secondo i criteri europei Le Città , principali poli urbani definiti attraverso una metodologia armonizzata Ue tra le unità amministrative incluse nelle zone densamente popolate, sono oltre 700 nell’insieme dei 27 Paesi Ue e, tra queste, 89 sono individuate in Italia, dove si identificano anche 11 Città estese. Rispetto al 2011 sono state identificate tre nuove Città : Guidonia Montecelio, Tivoli e Vigevano, tutte correlate all’espansione delle principali conurbazioni italiane (le prime due collegate a Roma e la terza a Milano), mentre il Comune di Massa, in conseguenza delle variazioni nella densità di popolazione nell’ Agglomerato ad alta densità di riferimento non ha più i requisiti per essere classificato come Città. Secondo l’applicazione dei parametri armonizzati Ue, ulteriori 9 Città divengono ora Città estese : Catania (7 Comuni interessati), Pescara (3), Caserta (10), Cagliari (2), Cosenza (2), Acireale (3), Anzio (2), Bergamo (15) e Guidonia Montecelio (2). Queste Città estese si aggiungono a quelle molto ampie di Milano (96 Comuni) e Napoli (78) già consolidate nel 2011. Alcune Città e Città estese mostrano relazioni tra loro in termini di flussi di pendolarismo, delineando situazioni di policentrismo . Nel 2021 questa situazione si verifica tra Roma, Anzio, Guidonia Montecelio e Tivoli; Palermo e Bagheria; Bari e Bitonto; Catania e Acireale. L’Italia ha un elevato numero di FUA, ma più della metà con dimensione demografica contenuta Istat ed Eurostat hanno delineato le Zone di pendolarismo delle Città identificando così le 83 Zone urbane funzionali (FUA) italiane. Nel 2021 le FUA nei Paesi Ue ed EFTA sono 593. Le 83 FUA nazionali includono nel complesso 2.207 Comuni (28,0%) e poco meno del 60% della popolazione. Nelle Isole la quota di popolazione dell’universo scende al 51,9% mentre nel Nord-ovest è la più elevata (quasi il 64%). La maggioranza delle FUA (65,1%) ha una dimensione demografica inferiore ai 250mila abitanti. Il Sud ha una concentrazione più che doppia rispetto al totale nazionale di FUA nella classe più bassa di popolazione (meno di 100mila abitanti). Questo profilo è da ricondursi a un mercato del lavoro e anche ad una dotazione infrastrutturale meno sviluppati che si traducono in flussi di pendolarismo più contenuti e, in alcuni casi, nella presenza di FUA costituite dalla sola Città (7 solo in Puglia). Nel Nord-ovest una FUA su quattro ha più di 500mila abitanti (Torino quasi 1,8 milioni e Milano 5 milioni) e nel Nord-est e nelle Isole circa una su cinque. Nel Centro (16,6%) e soprattutto al Sud (8,0%) l’incidenza delle FUA oltre i 500mila abitanti è più bassa (ma, rispettivamente, Roma e Napoli superano il milione. Il testo integrale, in data 13 maggio 2026, alle ore 16:30, è stato sostituito a causa di un refuso a pag. 4. Ti è stata utile questa pagina? [honeypot nome id:nome timecheck_enabled:true] Sì No [honeypot email id:email timecheck_enabled:true][honeypot privacy id:privacy timecheck_enabled:true] Vuoi segnalare qualcosa su questa pagina? Che tipo di commento vuoi lasciare? * Seleziona la tipologia della segnalazione Osservazioni e/o suggerimenti (O) Segnalazioni di anomalie (A) Inserisci il tuo commento * * Tutti i campi sono obbligatori Si prega di non fornire dati di natura personale (ad esempio dati di contatto). Per ogni altra comunicazione e per richiedere dati, pubblicazioni, file di microdati, ricerche storiche e richieste personalizzate basta accedere a Contact centre Contatti Iscriviti a IstatNewsletter Privacy Dichiarazione di accessibilità Amministrazione Trasparente Whistleblowing Pubblicità legale Atti di notifica Note legali Sistan Eurostat Altri servizi Back to top Iscriviti alla nostra Newsletter Gli aggiornamenti di Istat ogni settimana Inserisci la tua email",
+  "followed": [
+   {
+    "url": "https://www.istat.it/wp-content/uploads/2026/03/Tavole_FUA_degurba_ZoneCostiere.xlsx",
+    "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 24270,
+    "sha256": "de9bacb7e2d8487a989f488a481a7aecb4320540e6acea148cce1d8031cbdb9e",
+    "workbook": {
+     "sheets": [
+      {
+       "name": "Tavola 1",
+       "rows": 55,
+       "head": [
+        [
+         "Tavola 1: Popolazione per grado di urbanizzazione del comune di residenza e corrispondente numero di comuni per regione "
+        ],
+        [],
+        [
+         "Regione",
+         "Popolazione",
+         null,
+         null,
+         null,
+         null,
+         "Comuni (al 1° gennaio 2025)"
+        ],
+        [
+         null,
+         "in Zone densamente popolate",
+         "in Zone a densità intermedia di popolazione",
+         "in Zone scarsamente popolate",
+         "Totale",
+         null,
+         "in Zone densamente popolate",
+         "in Zone a densità intermedia di popolazione",
+         "in  Zone scarsamente popolate"
+        ],
+        [
+         null,
+         "%",
+         "%",
+         "%",
+         "%",
+         null,
+         "N.",
+         "N.",
+         "N."
+        ],
+        [
+         "Piemonte",
+         26.374031366919198,
+         47.84908656618691,
+         25.77688206689389,
+         100,
+         null,
+         4,
+         224,
+         952
+        ],
+        [
+         "Valle d'Aosta/Vallée d'Aoste",
+         0,
+         51.28701074005158,
+         48.71298925994842,
+         100,
+         null,
+         0,
+         11,
+         63
+        ],
+        [
+         "Lombardia",
+         44.178425615995664,
+         45.26842854406424,
+         10.553145839940091,
+         99.99999999999999,
+         null,
+         118,
+         735,
+         649
+        ],
+        [
+         "Provincia Aut. Bolzano-Bozen",
+         19.74655304356849,
+         30.971929610008914,
+         49.281517346422596,
+         100,
+         null,
+         1,
+         15,
+         100
+        ],
+        [
+         "Provincia Aut. Trento",
+         21.706158189299508,
+         36.36769470866655,
+         41.926147102033944,
+         100,
+         null,
+         1,
+         29,
+         136
+        ],
+        [
+         "Trentino-Alto Adige/Südtirol",
+         20.732574025180163,
+         33.68693452348074,
+         45.5804914513391,
+         100,
+         null,
+         2,
+         44,
+         236
+        ],
+        [
+         "Veneto",
+         18.70951351939395,
+         63.049421115440666,
+         18.24106536516539,
+         100,
+         null,
+         5,
+         269,
+         286
+        ],
+        [
+         "Friuli-Venezia Giulia",
+         29.245426905916784,
+         43.395201812812374,
+         27.359371281270846,
+         100,
+         null,
+         3,
+         59,
+         153
+        ],
+        [
+         "Liguria",
+         47.3708119032436,
+         41.67009349445715,
+         10.959094602299253,
+         100,
+         null,
+         3,
+         76,
+         155
+        ],
+        [
+         "Emilia-Romagna",
+         38.46505534067922,
+         40.77169017108479,
+         20.763254488235987,
+         100,
+         null,
+         11,
+         112,
+         207
+        ],
+        [
+         "Toscana",
+         26.767551116598447,
+         53.9754043233537,
+         19.257044560047856,
+         100,
+         null,
+         6,
+         100,
+         167
+        ],
+        [
+         "Umbria",
+         31.517147343485934,
+         36.987902141347995,
+         31.49495051516607,
+         100,
+         null,
+         2,
+         15,
+         75
+        ],
+        [
+         "Marche",
+         13.157249526356848,
+         61.11796669469689,
+         25.724783778946264,
+         100,
+         null,
+         2,
+         59,
+         164
+        ],
+        [
+         "Lazio",
+         55.34611112142589,
+         33.84756965013177,
+         10.806319228442343,
+         100.00000000000001,
+         null,
+         7,
+         96,
+         275
+        ],
+        [
+         "Abruzzo",
+         21.10977860214732,
+         43.25476433239462,
+         35.63545706545806,
+         100,
+         null,
+         4,
+         36,
+         265
+        ],
+        [
+         "Molise",
+         16.520044195209408,
+         27.88363317976193,
+         55.59632262502866,
+         100,
+         null,
+         1,
+         6,
+         129
+        ],
+        [
+         "Campania",
+         60.887295052233505,
+         26.325067798665685,
+         12.787637149100817,
+         100,
+         null,
+         91,
+         145,
+         314
+        ],
+        [
+         "Puglia",
+         35.00669908533951,
+         59.9229121613867,
+         5.070388753273783,
+         100,
+         null,
+         13,
+         173,
+         71
+        ],
+        [
+         "Basilicata",
+         23.300201507913147,
+         26.463573859819927,
+         50.236224632266925,
+         100,
+         null,
+         2,
+         13,
+         116
+        ],
+        [
+         "Calabria",
+         19.192421862310223,
+         44.07308003832892,
+         36.734498099360856,
+         100,
+         null,
+         4,
+         74,
+         326
+        ],
+        [
+         "Sicilia",
+         36.57734172482292,
+         52.54729612586399,
+         10.87536214931309,
+         100,
+         null,
+         17,
+         162,
+         212
+        ],
+        [
+         "Sardegna",
+         21.469731134723222,
+         45.48243994262603,
+         33.04782892265075,
+         100,
+         null,
+         3,
+         53,
+         321
+        ],
+        [
+         "Italia",
+         36.82184677846555,
+         45.39210657860217,
+         17.786046642932284,
+         100,
+         null,
+         298,
+         2462,
+         5136
+        ],
+        [],
+        [
+         "Fonte: Istat, elaborazioni su dati Censimento permanente della popolazione e delle abitazioni 2024; Situas, geografia de"
+        ],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        [],
+        []
+       ],
+       "hits": [
+        [
+         16,
+         [
+          "Toscana",
+          26.767551116598447,
+          53.9754043233537,
+          19.257044560047856,
+          100,
+          null,
+          6,
+          100,
+          167
+         ]
+        ],
+        [
+         28,
+         [
+          "Italia",
+          36.82184677846555,
+          45.39210657860217,
+          17.786046642932284,
+          100,
+          null,
+          298,
+          2462,
+          5136
+         ]
+        ]
+       ]
+      },
+      {
+       "name": "Tavola 2",
+       "rows": 12,
+       "head": [
+        [
+         "Tavola 2. FUA 2021 e relativa popolazione residente per ripartizione geografica - Anno 2024. Valori assoluti e % "
+        ],
+        [],
+        [
+         "Ripartizione geografica",
+         "FUA 2021 "
+        ],
+        [
+         null,
+         "N.",
+         "% popolazione"
+        ],
+        [
+         "Nord-ovest",
+         16,
+         63.897803939715025
+        ],
+        [
+         "Nord-est",
+         21,
+         55.570070425146824
+        ],
+        [
+         "Centro",
+         12,
+         60.71986010323012
+        ],
+        [
+         "Sud ",
+         25,
+         56.812477459239055
+        ],
+        [
+         "Isole",
+         9,
+         51.91176185723864
+        ],
+        [
+         "Italia",
+         83,
+         58.72915273523795
+        ],
+        [],
+        [
+         "Fonte: Istat, elaborazioni su dati Censimento permanente della popolazione e delle abitazioni 2024 e Situas; geografia d"
+        ]
+       ],
+       "hits": [
+        [
+         10,
+         [
+          "Italia",
+          83,
+          58.72915273523795
+         ]
+        ]
+       ]
+      },
+      {
+       "name": "Tavola 3",
+       "rows": 11,
+       "head": [
+        [
+         "Tavola 3: FUA 2021 per classe di dimensione demografica e ripartizione geografica. Anno 2024 - Composizione %"
+        ],
+        [],
+        [
+         "Regione",
+         "< 100mila ab.",
+         "da 100.000 a 249.999 ab.",
+         "da 250.000 a 499.999 ab.",
+         "da 500.000 a 999.999 ab.",
+         "≥ 1mln \nab.",
+         "Totale"
+        ],
+        [
+         "Nord-ovest",
+         6.25,
+         62.5,
+         6.25,
+         12.5,
+         12.5,
+         100
+        ],
+        [
+         "Nord-est",
+         9.523809523809524,
+         42.857142857142854,
+         28.57142857142857,
+         19.047619047619047,
+         0,
+         100
+        ],
+        [
+         "Centro",
+         0,
+         66.66666666666666,
+         16.666666666666664,
+         8.333333333333332,
+         8.333333333333332,
+         99.99999999999997
+        ],
+        [
+         "Sud",
+         44,
+         32,
+         16,
+         4,
+         4,
+         100
+        ],
+        [
+         "Isole",
+         22.22222222222222,
+         33.33333333333333,
+         22.22222222222222,
+         22.22222222222222,
+         0,
+         100
+        ],
+        [
+         "Italia",
+         19.27710843373494,
+         45.78313253012048,
+         18.072289156626507,
+         12.048192771084338,
+         4.819277108433735,
+         100
+        ],
+        [],
+        [
+         "Fonte: Istat, elaborazioni su dati Censimento permanente della popolazione e delle abitazioni 2024 e Situas; geografia d"
+        ]
+       ],
+       "hits": [
+        [
+         9,
+         [
+          "Italia",
+          19.27710843373494,
+          45.78313253012048,
+          18.072289156626507,
+          12.048192771084338,
+          4.819277108433735,
+          100
+         ]
+        ]
+       ]
+      },
+      {
+       "name": "Tavola 4",
+       "rows": 12,
+       "head": [
+        [
+         "Tavola 4: FUA 2021 per classe di variazione della popolazione e ripartizione geografica - Anni 2024-2011. Composizione %"
+        ],
+        [],
+        [
+         "Ripartizione geografica",
+         "Classe di variazione della popolazione"
+        ],
+        [
+         null,
+         "Fino a -5%",
+         "da -5%  \na -2%",
+         "da -2% \na 0% ",
+         "da 0% \na 2%",
+         "da 2%  \na 5%",
+         "Oltre 5%",
+         "Totale"
+        ],
+        [
+         "Nord-ovest",
+         0,
+         18.75,
+         37.5,
+         18.75,
+         18.75,
+         6.25,
+         100
+        ],
+        [
+         "Nord-est",
+         0,
+         4.761904761904762,
+         14.285714285714285,
+         33.33333333333333,
+         23.809523809523807,
+         23.809523809523807,
+         100
+        ],
+        [
+         "Centro",
+         0,
+         25,
+         16.666666666666664,
+         8.333333333333332,
+         25,
+         25,
+         100
+        ],
+        [
+         "Sud",
+         24,
+         32,
+         28.000000000000004,
+         4,
+         12,
+         0,
+         100
+        ],
+        [
+         "Isole",
+         33.33333333333333,
+         33.33333333333333,
+         11.11111111111111,
+         0,
+         11.11111111111111,
+         11.11111111111111,
+         100
+        ],
+        [
+         "Italia",
+         10.843373493975903,
+         21.686746987951807,
+         22.89156626506024,
+         14.457831325301203,
+         18.072289156626507,
+         12.048192771084338,
+         100
+        ],
+        [],
+        [
+         "Fonte: Istat Censimento permanente della popolazione e delle abitazioni 2024, 15° Censimento generale della popolazione "
+        ]
+       ],
+       "hits": [
+        [
+         10,
+         [
+          "Italia",
+          10.843373493975903,
+          21.686746987951807,
+          22.89156626506024,
+          14.457831325301203,
+          18.072289156626507,
+          12.048192771084338,
+          100
+         ]
+        ]
+       ]
+      },
+      {
+       "name": "Tavola 5",
+       "rows": 13,
+       "head": [
+        [
+         "Tavola 5: Distribuzione della popolazione nelle FUA 2021 per classe di variazione di popolazione - Anni 2024-2011. Compo"
+        ],
+        [],
+        [],
+        [
+         "Ripartizione geografica",
+         "Distribuzione della popolazione per classe di variazione della popolazione"
+        ],
+        [
+         null,
+         "Fino a -5%",
+         "da -5%  \na -2%",
+         "da -2% \na 0% ",
+         "da 0% \na 2%",
+         "da 2%  \na 5%",
+         "Oltre 5%",
+         "Totale"
+        ],
+        [
+         "Nord-ovest",
+         0,
+         8.817512270937746,
+         25.29302140355036,
+         4.570856741531623,
+         11.474936151417996,
+         49.84367343256228,
+         100
+        ],
+        [
+         "Nord-est",
+         0,
+         3.5234458368154704,
+         15.744137491100918,
+         15.471823225727391,
+         45.67682636859262,
+         19.583767077763596,
+         100
+        ],
+        [
+         "Centro",
+         0,
+         6.890186338275162,
+         7.020899101980479,
+         14.497432397653204,
+         2.8779359279126298,
+         68.71354623417852,
+         100
+        ],
+        [
+         "Sud",
+         13.6334805277998,
+         16.65417876514169,
+         62.62765750770539,
+         2.9472147691532204,
+         4.1374684301998945,
+         0,
+         100
+        ],
+        [
+         "Isole",
+         13.752330450544184,
+         43.3020648465559,
+         14.94640531504724,
+         25.015072038439072,
+         0,
+         2.984127349413606,
+         100
+        ],
+        [
+         "Italia",
+         4.311781104921727,
+         12.453103631403026,
+         27.00309707319752,
+         10.222785172973284,
+         13.356613783450278,
+         32.652619234054164,
+         100
+        ],
+        [],
+        [
+         "Fonte: Istat Censimento permanente della popolazione e delle abitazioni 2024, 15° Censimento generale della popolazione "
+        ]
+       ],
+       "hits": [
+        [
+         11,
+         [
+          "Italia",
+          4.311781104921727,
+          12.453103631403026,
+          27.00309707319752,
+          10.222785172973284,
+          13.356613783450278,
+          32.652619234054164,
+          100
+         ]
+        ]
+       ]
+      },
+      {
+       "name": "Tavola 6",
+       "rows": 14,
+       "head": [
+        [
+         "Tavola 6: Comuni e popolazione in Zone costiere 2021 per ripartizione geografica - Anni 2024 e 2011. Valori %"
+        ],
+        [],
+        [],
+        [],
+        [
+         "Ripartizione geografica",
+         "Comuni \n2024",
+         "Popolazione 2024",
+         "Popolazione \n2011"
+        ],
+        [
+         null,
+         "%",
+         "%",
+         "%"
+        ],
+        [
+         "Nord-ovest",
+         4.682274247491638,
+         8.75499836322117,
+         9.159867196657121
+        ],
+        [
+         "Nord-est",
+         6.92141312184571,
+         15.236042137451244,
+         15.446762893080388
+        ],
+        [
+         "Centro",
+         12.190082644628099,
+         45.325514030706444,
+         44.188012559002345
+        ],
+        [
+         "Sud",
+         28.154795288839036,
+         52.86394893655436,
+         52.14027527662272
+        ],
+        [
+         "Isole",
+         40.625,
+         72.24871574108735,
+         70.68690112681425
+        ],
+        [
+         "Italia",
+         14.792299898682879,
+         34.141854981580316,
+         34.19077552980677
+        ],
+        [],
+        [
+         "Fonte: Istat Censimento permanente della popolazione e delle abitazioni 2024, 15° Censimento generale della popolazione "
+        ]
+       ],
+       "hits": [
+        [
+         12,
+         [
+          "Italia",
+          14.792299898682879,
+          34.141854981580316,
+          34.19077552980677
+         ]
+        ]
+       ]
+      },
+      {
+       "name": "Tavola 7",
+       "rows": 22,
+       "head": [
+        [
+         "Tavola 7: Popolazione nei Comuni delle Zone costiere e non costiere delle regioni che si affacciano sul mare.  Anni 2024"
+        ],
+        [],
+        [],
+        [
+         "Regione",
+         "Popolazione delle Zone costiere",
+         "Popolazione delle Zone non costiere"
+        ],
+        [
+         null,
+         "Var. %",
+         "Var. % "
+        ],
+        [
+         "Veneto",
+         -1.8816366250194057,
+         0.3070172740281744
+        ],
+        [
+         "Friuli-Venezia Giulia",
+         -1.5308627711504577,
+         -2.5226931598884996
+        ],
+        [
+         "Liguria",
+         -3.493097801060172,
+         -7.984106043969065
+        ],
+        [
+         "Emilia-Romagna",
+         3.1292813969106783,
+         2.630059306697109
+        ],
+        [
+         "Toscana",
+         -2.2826632304462477,
+         0.23563910752051218
+        ],
+        [
+         "Marche",
+         -0.42582955026610997,
+         -6.937988947375727
+        ],
+        [
+         "Lazio",
+         5.832528615068546,
+         0.22015747769424934
+        ],
+        [
+         "Abruzzo",
+         2.363673830833579,
+         -6.624940155284029
+        ],
+        [
+         "Molise",
+         -2.537107932030358,
+         -9.576787457104178
+        ],
+        [
+         "Campania",
+         -2.871416342651936,
+         -3.602702104028836
+        ],
+        [
+         "Puglia",
+         -3.6742843810701005,
+         -5.071888149987471
+        ],
+        [
+         "Basilicata",
+         -0.42132891283326424,
+         -9.438816879793373
+        ],
+        [
+         "Calabria",
+         -4.255864703972463,
+         -10.122641927610234
+        ],
+        [
+         "Sicilia",
+         -2.561167148908885,
+         -8.843264026134525
+        ],
+        [
+         "Sardegna",
+         -1.3917185545549797,
+         -11.13205070338448
+        ],
+        [],
+        [
+         "Fonte: Istat Censimento permanente della popolazione e delle abitazioni 2024, 15° Censimento generale della popolazione "
+        ]
+       ],
+       "hits": [
+        [
+         10,
+         [
+          "Toscana",
+          -2.2826632304462477,
+          0.23563910752051218
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "url": "https://www.istat.it/wp-content/uploads/2026/03/Citta_2021_al_31122024.zip",
+    "contentType": "application/zip",
+    "bytes": 4525354,
+    "sha256": "fdcdca169dfb860f651cba1f4a92c854d7537f9de1ab2acb4a2db03cbcffc0b9",
+    "members": [
+     {
+      "name": "Città_2021_al_31122024.cpg",
+      "bytes": 5
+     },
+     {
+      "name": "Città_2021_al_31122024.dbf",
+      "bytes": 912032
+     },
+     {
+      "name": "Città_2021_al_31122024.prj",
+      "bytes": 400
+     },
+     {
+      "name": "Città_2021_al_31122024.sbn",
+      "bytes": 3132
+     },
+     {
+      "name": "Città_2021_al_31122024.sbx",
+      "bytes": 324
+     },
+     {
+      "name": "Città_2021_al_31122024.shp",
+      "bytes": 12110484
+     },
+     {
+      "name": "Città_2021_al_31122024.shp.xml",
+      "bytes": 4416
+     },
+     {
+      "name": "Città_2021_al_31122024.shx",
+      "bytes": 2484
+     },
+     {
+      "name": "Metadati_Città_2021.xlsx",
+      "bytes": 9499
+     }
+    ],
+    "memberWorkbooks": {
+     "Metadati_Città_2021.xlsx": {
+      "sheets": [
+       {
+        "name": "Metadati_Città",
+        "rows": 14,
+        "head": [
+         [
+          "Codice",
+          "Descrizione"
+         ],
+         [
+          "C_CITY_21",
+          "Codice della Città (City o Greater City) 2021"
+         ],
+         [
+          "D_CITY_21",
+          "Città (City/Greater City) 2021 "
+         ],
+         [
+          "PRO_COM_T",
+          "Codice Istat del Comune a sei caratteri  in formato alfanumerico"
+         ],
+         [
+          "PRO_COM_N",
+          "Codice Istat del Comune in formato numerico"
+         ],
+         [
+          "COMUNE",
+          "Denominazione in lingua italiana e straniera e del Comune"
+         ],
+         [
+          "C_REG_COM",
+          "Codice Istat della Regione di appartenenza del Comune a due caratteri in formato alfanumerico"
+         ],
+         [
+          "D_REG_COM",
+          "Denominazione della Regione di appartenenza del Comune"
+         ],
+         [
+          "C_NUTS3_24",
+          "Codice europeo della NUTS3 versione 2024"
+         ],
+         [
+          "D_NUTS3_24",
+          "Denominazione della NUTS3 versione 2024"
+         ],
+         [
+          "COD_UTS",
+          "Codice Istat della Provincia o Unità territoriale sovracomunale (Uts). Le unità territoriali sovracomunali, definite a f"
+         ],
+         [
+          "DEN_UTS",
+          "Denominazione della provincia o unità territoriale sovracomunale (uts)"
+         ],
+         [
+          "C_FUA_2021",
+          "Codice della Zona urbana funzionale (Fua 2021) corrispondente"
+         ],
+         [
+          "D_FUA_2021",
+          "Denominazione della Zona urbana funzionale (Fua) 2021 corrispondente"
+         ]
+        ],
+        "hits": []
+       }
+      ]
+     }
+    },
+    "memberCsv": {}
+   },
+   {
+    "url": "https://www.istat.it/wp-content/uploads/2026/03/FUA_2021_al_31122024.zip",
+    "contentType": "application/zip",
+    "bytes": 20135548,
+    "sha256": "0cc83c9d3ab60d097c8e0ca5d57fa2ecb785a5c5f22db705aced2f9690efe60b",
+    "members": [
+     {
+      "name": "FUA_2021_al_31122024.cpg",
+      "bytes": 5
+     },
+     {
+      "name": "FUA_2021_al_31122024.dbf",
+      "bytes": 5851207
+     },
+     {
+      "name": "FUA_2021_al_31122024.prj",
+      "bytes": 400
+     },
+     {
+      "name": "FUA_2021_al_31122024.sbn",
+      "bytes": 22796
+     },
+     {
+      "name": "FUA_2021_al_31122024.sbx",
+      "bytes": 1156
+     },
+     {
+      "name": "FUA_2021_al_31122024.shp",
+      "bytes": 58135100
+     },
+     {
+      "name": "FUA_2021_al_31122024.shp.xml",
+      "bytes": 5900
+     },
+     {
+      "name": "FUA_2021_al_31122024.shx",
+      "bytes": 17756
+     },
+     {
+      "name": "FUA_2021_al_31122024.xlsx",
+      "bytes": 168011
+     }
+    ],
+    "memberWorkbooks": {
+     "FUA_2021_al_31122024.xlsx": {
+      "sheets": [
+       {
+        "name": "FUA_2021_al_31122024",
+        "rows": 2208,
+        "head": [
+         [
+          "C_FUA_2021",
+          "D_FUA_2021",
+          "PRO_COM_T",
+          "PRO_COM_N",
+          "COMUNE",
+          "C_REG_COM",
+          "D_REG_COM",
+          "C_NUTS3_24",
+          "D_NUTS3_24",
+          "COD_UTS",
+          "DEN_UTS",
+          "C_CITY_21",
+          "D_CITY_21"
+         ],
+         [
+          "IT060F",
+          "Gela",
+          "085003",
+          85003,
+          "Butera",
+          "19",
+          "Sicilia",
+          "ITG15",
+          "Caltanissetta",
+          "085",
+          "Caltanissetta",
+          "0",
+          "No City/Citt├á"
+         ],
+         [
+          "IT033F",
+          "Bolzano",
+          "021035",
+          21035,
+          "Gargazzone/Gargazon",
+          "04",
+          "Trentino-Alto Adige/S├╝dtirol",
+          "ITH10",
+          "Bolzano/Bozen",
+          "021",
+          "Bolzano/Bozen",
+          "0",
+          "No City/Citt├á"
+         ],
+         [
+          "IT033F",
+          "Bolzano",
+          "021029",
+          21029,
+          "Egna/Neumarkt",
+          "04",
+          "Trentino-Alto Adige/S├╝dtirol",
+          "ITH10",
+          "Bolzano/Bozen",
+          "021",
+          "Bolzano/Bozen",
+          "0",
+          "No City/Citt├á"
+         ],
+         [
+          "IT033F",
+          "Bolzano",
+          "021031",
+          21031,
+          "Fi├¿ allo Sciliar/V├Âls am Schlern",
+          "04",
+          "Trentino-Alto Adige/S├╝dtirol",
+          "ITH10",
+          "Bolzano/Bozen",
+          "021",
+          "Bolzano/Bozen",
+          "0",
+          "No City/Citt├á"
+         ],
+         [
+          "IT002F",
+          "Milano",
+          "018173",
+          18173,
+          "Vellezzo Bellini",
+          "03",
+          "Lombardia",
+          "ITC48",
+          "Pavia",
+          "018",
+          "Pavia",
+          "0",
+          "No City/Citt├á"
+         ]
+        ],
+        "hits": [
+         [
+          1369,
+          [
+           "IT081F",
+           "Grosseto",
+           "053006",
+           53006,
+           "Castiglione della Pescaia",
+           "09",
+           "Toscana",
+           "ITI1A",
+           "Grosseto",
+           "053",
+           "Grosseto",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1371,
+          [
+           "IT081F",
+           "Grosseto",
+           "053002",
+           53002,
+           "Campagnatico",
+           "09",
+           "Toscana",
+           "ITI1A",
+           "Grosseto",
+           "053",
+           "Grosseto",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1376,
+          [
+           "IT081F",
+           "Grosseto",
+           "053021",
+           53021,
+           "Roccastrada",
+           "09",
+           "Toscana",
+           "ITI1A",
+           "Grosseto",
+           "053",
+           "Grosseto",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1378,
+          [
+           "IT081F",
+           "Grosseto",
+           "053020",
+           53020,
+           "Roccalbegna",
+           "09",
+           "Toscana",
+           "ITI1A",
+           "Grosseto",
+           "053",
+           "Grosseto",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1380,
+          [
+           "IT081F",
+           "Grosseto",
+           "053023",
+           53023,
+           "Scansano",
+           "09",
+           "Toscana",
+           "ITI1A",
+           "Grosseto",
+           "053",
+           "Grosseto",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1381,
+          [
+           "IT081F",
+           "Grosseto",
+           "053013",
+           53013,
+           "Magliano in Toscana",
+           "09",
+           "Toscana",
+           "ITI1A",
+           "Grosseto",
+           "053",
+           "Grosseto",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1383,
+          [
+           "IT081F",
+           "Grosseto",
+           "053011",
+           53011,
+           "Grosseto",
+           "09",
+           "Toscana",
+           "ITI1A",
+           "Grosseto",
+           "053",
+           "Grosseto",
+           "IT081C",
+           "Grosseto"
+          ]
+         ],
+         [
+          1406,
+          [
+           "IT007F",
+           "Firenze",
+           "048036",
+           48036,
+           "Rignano sull'Arno",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1407,
+          [
+           "IT007F",
+           "Firenze",
+           "048035",
+           48035,
+           "Reggello",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1408,
+          [
+           "IT007F",
+           "Firenze",
+           "048038",
+           48038,
+           "San Casciano in Val di Pesa",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1409,
+          [
+           "IT007F",
+           "Firenze",
+           "048037",
+           48037,
+           "Rufina",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1410,
+          [
+           "IT007F",
+           "Firenze",
+           "048030",
+           48030,
+           "Montespertoli",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1411,
+          [
+           "IT007F",
+           "Firenze",
+           "048033",
+           48033,
+           "Pontassieve",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1412,
+          [
+           "IT007F",
+           "Firenze",
+           "048032",
+           48032,
+           "Pelago",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1415,
+          [
+           "IT007F",
+           "Firenze",
+           "048025",
+           48025,
+           "Londa",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1417,
+          [
+           "IT007F",
+           "Firenze",
+           "048028",
+           48028,
+           "Montelupo Fiorentino",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1418,
+          [
+           "IT007F",
+           "Firenze",
+           "048021",
+           48021,
+           "Greve in Chianti",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1419,
+          [
+           "IT007F",
+           "Firenze",
+           "048024",
+           48024,
+           "Lastra a Signa",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1421,
+          [
+           "IT007F",
+           "Firenze",
+           "048022",
+           48022,
+           "Impruneta",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1424,
+          [
+           "IT007F",
+           "Firenze",
+           "048053",
+           48053,
+           "Scarperia e San Piero",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1426,
+          [
+           "IT007F",
+           "Firenze",
+           "048049",
+           48049,
+           "Vicchio",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1427,
+          [
+           "IT007F",
+           "Firenze",
+           "048046",
+           48046,
+           "Vaglia",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1428,
+          [
+           "IT007F",
+           "Firenze",
+           "048052",
+           48052,
+           "Figline e Incisa Valdarno",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1429,
+          [
+           "IT007F",
+           "Firenze",
+           "048041",
+           48041,
+           "Scandicci",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1430,
+          [
+           "IT007F",
+           "Firenze",
+           "048039",
+           48039,
+           "San Godenzo",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1431,
+          [
+           "IT007F",
+           "Firenze",
+           "048044",
+           48044,
+           "Signa",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1432,
+          [
+           "IT007F",
+           "Firenze",
+           "048043",
+           48043,
+           "Sesto Fiorentino",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1434,
+          [
+           "IT040F",
+           "Pisa",
+           "050003",
+           50003,
+           "Calci",
+           "09",
+           "Toscana",
+           "ITI17",
+           "Pisa",
+           "050",
+           "Pisa",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1438,
+          [
+           "IT067F",
+           "Livorno",
+           "049008",
+           49008,
+           "Collesalvetti",
+           "09",
+           "Toscana",
+           "ITI16",
+           "Livorno",
+           "049",
+           "Livorno",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1441,
+          [
+           "IT067F",
+           "Livorno",
+           "049009",
+           49009,
+           "Livorno",
+           "09",
+           "Toscana",
+           "ITI16",
+           "Livorno",
+           "049",
+           "Livorno",
+           "IT067C",
+           "Livorno"
+          ]
+         ],
+         [
+          1444,
+          [
+           "IT067F",
+           "Livorno",
+           "050014",
+           50014,
+           "Fauglia",
+           "09",
+           "Toscana",
+           "ITI17",
+           "Pisa",
+           "050",
+           "Pisa",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1447,
+          [
+           "IT040F",
+           "Pisa",
+           "050004",
+           50004,
+           "Calcinaia",
+           "09",
+           "Toscana",
+           "ITI17",
+           "Pisa",
+           "050",
+           "Pisa",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1448,
+          [
+           "IT040F",
+           "Pisa",
+           "050008",
+           50008,
+           "Cascina",
+           "09",
+           "Toscana",
+           "ITI17",
+           "Pisa",
+           "050",
+           "Pisa",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1450,
+          [
+           "IT040F",
+           "Pisa",
+           "050037",
+           50037,
+           "Vecchiano",
+           "09",
+           "Toscana",
+           "ITI17",
+           "Pisa",
+           "050",
+           "Pisa",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1451,
+          [
+           "IT040F",
+           "Pisa",
+           "050038",
+           50038,
+           "Vicopisano",
+           "09",
+           "Toscana",
+           "ITI17",
+           "Pisa",
+           "050",
+           "Pisa",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1453,
+          [
+           "IT040F",
+           "Pisa",
+           "050031",
+           50031,
+           "San Giuliano Terme",
+           "09",
+           "Toscana",
+           "ITI17",
+           "Pisa",
+           "050",
+           "Pisa",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1454,
+          [
+           "IT040F",
+           "Pisa",
+           "050026",
+           50026,
+           "Pisa",
+           "09",
+           "Toscana",
+           "ITI17",
+           "Pisa",
+           "050",
+           "Pisa",
+           "IT040C",
+           "Pisa"
+          ]
+         ],
+         [
+          1455,
+          [
+           "IT080F",
+           "Arezzo",
+           "051012",
+           51012,
+           "Castiglion Fiorentino",
+           "09",
+           "Toscana",
+           "ITI18",
+           "Arezzo",
+           "051",
+           "Arezzo",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1457,
+          [
+           "IT080F",
+           "Arezzo",
+           "051011",
+           51011,
+           "Castiglion Fibocchi",
+           "09",
+           "Toscana",
+           "ITI18",
+           "Arezzo",
+           "051",
+           "Arezzo",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1461,
+          [
+           "IT080F",
+           "Arezzo",
+           "051006",
+           51006,
+           "Capolona",
+           "09",
+           "Toscana",
+           "ITI18",
+           "Arezzo",
+           "051",
+           "Arezzo",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1465,
+          [
+           "IT080F",
+           "Arezzo",
+           "051002",
+           51002,
+           "Arezzo",
+           "09",
+           "Toscana",
+           "ITI18",
+           "Arezzo",
+           "051",
+           "Arezzo",
+           "IT080C",
+           "Arezzo"
+          ]
+         ],
+         [
+          1468,
+          [
+           "IT080F",
+           "Arezzo",
+           "051025",
+           51025,
+           "Monte San Savino",
+           "09",
+           "Toscana",
+           "ITI18",
+           "Arezzo",
+           "051",
+           "Arezzo",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1469,
+          [
+           "IT080F",
+           "Arezzo",
+           "051022",
+           51022,
+           "Marciano della Chiana",
+           "09",
+           "Toscana",
+           "ITI18",
+           "Arezzo",
+           "051",
+           "Arezzo",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1473,
+          [
+           "IT080F",
+           "Arezzo",
+           "051016",
+           51016,
+           "Civitella in Val di Chiana",
+           "09",
+           "Toscana",
+           "ITI18",
+           "Arezzo",
+           "051",
+           "Arezzo",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1479,
+          [
+           "IT080F",
+           "Arezzo",
+           "051042",
+           51042,
+           "Laterina Pergine Valdarno",
+           "09",
+           "Toscana",
+           "ITI18",
+           "Arezzo",
+           "051",
+           "Arezzo",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1480,
+          [
+           "IT080F",
+           "Arezzo",
+           "051037",
+           51037,
+           "Subbiano",
+           "09",
+           "Toscana",
+           "ITI18",
+           "Arezzo",
+           "051",
+           "Arezzo",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1492,
+          [
+           "IT035F",
+           "La Spezia",
+           "045001",
+           45001,
+           "Aulla",
+           "09",
+           "Toscana",
+           "ITI11",
+           "Massa-Carrara",
+           "045",
+           "Massa-Carrara",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1502,
+          [
+           "IT035F",
+           "La Spezia",
+           "045013",
+           45013,
+           "Podenzana",
+           "09",
+           "Toscana",
+           "ITI11",
+           "Massa-Carrara",
+           "045",
+           "Massa-Carrara",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1507,
+          [
+           "IT065F",
+           "Prato",
+           "047002",
+           47002,
+           "Agliana",
+           "09",
+           "Toscana",
+           "ITI13",
+           "Pistoia",
+           "047",
+           "Pistoia",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1517,
+          [
+           "IT065F",
+           "Prato",
+           "047010",
+           47010,
+           "Montale",
+           "09",
+           "Toscana",
+           "ITI13",
+           "Pistoia",
+           "047",
+           "Pistoia",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1522,
+          [
+           "IT007F",
+           "Firenze",
+           "048017",
+           48017,
+           "Firenze",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "IT007C",
+           "Firenze"
+          ]
+         ],
+         [
+          1523,
+          [
+           "IT007F",
+           "Firenze",
+           "048015",
+           48015,
+           "Fiesole",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1525,
+          [
+           "IT007F",
+           "Firenze",
+           "048013",
+           48013,
+           "Dicomano",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1526,
+          [
+           "IT007F",
+           "Firenze",
+           "048006",
+           48006,
+           "Campi Bisenzio",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1527,
+          [
+           "IT007F",
+           "Firenze",
+           "048005",
+           48005,
+           "Calenzano",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1530,
+          [
+           "IT007F",
+           "Firenze",
+           "048001",
+           48001,
+           "Bagno a Ripoli",
+           "09",
+           "Toscana",
+           "ITI14",
+           "Firenze",
+           "248",
+           "Firenze",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1890,
+          [
+           "IT065F",
+           "Prato",
+           "100007",
+           100007,
+           "Vernio",
+           "09",
+           "Toscana",
+           "ITI15",
+           "Prato",
+           "100",
+           "Prato",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1892,
+          [
+           "IT065F",
+           "Prato",
+           "100006",
+           100006,
+           "Vaiano",
+           "09",
+           "Toscana",
+           "ITI15",
+           "Prato",
+           "100",
+           "Prato",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1893,
+          [
+           "IT065F",
+           "Prato",
+           "100003",
+           100003,
+           "Montemurlo",
+           "09",
+           "Toscana",
+           "ITI15",
+           "Prato",
+           "100",
+           "Prato",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1894,
+          [
+           "IT065F",
+           "Prato",
+           "100002",
+           100002,
+           "Carmignano",
+           "09",
+           "Toscana",
+           "ITI15",
+           "Prato",
+           "100",
+           "Prato",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1895,
+          [
+           "IT065F",
+           "Prato",
+           "100005",
+           100005,
+           "Prato",
+           "09",
+           "Toscana",
+           "ITI15",
+           "Prato",
+           "100",
+           "Prato",
+           "IT065C",
+           "Prato"
+          ]
+         ],
+         [
+          1896,
+          [
+           "IT065F",
+           "Prato",
+           "100004",
+           100004,
+           "Poggio a Caiano",
+           "09",
+           "Toscana",
+           "ITI15",
+           "Prato",
+           "100",
+           "Prato",
+           "0",
+           "No City/Citt├á"
+          ]
+         ],
+         [
+          1899,
+          [
+           "IT065F",
+           "Prato",
+           "100001",
+           100001,
+           "Cantagallo",
+           "09",
+           "Toscana",
+           "ITI15",
+           "Prato",
+           "100",
+           "Prato",
+           "0",
+           "No City/Citt├á"
+          ]
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    "memberCsv": {}
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-30T21:03:05Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)\\.(pdf|zip|xlsx?)|pab|piano",
+ "result": {
+  "url": "https://www.regione.toscana.it/-/manutenzione-del-reticolo-idrografico-piani-delle-attivit%C3%A0-dei-consorzi-di-bonifica",
+  "contentType": "text/html;charset=UTF-8",
+  "bytes": 156023,
+  "sha256": "b1675a6f3612b76209090d3bedd503aa3ad2814851c73c5bdf8c755be29db792",
+  "forms": [
+   {
+    "action": "https://www.regione.toscana.it/search",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "q",
+      "type": "text",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "scope",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.regione.toscana.it/search",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "q",
+      "type": "text",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "scope",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.regione.toscana.it/-/manutenzione-del-reticolo-idrografico-piani-delle-attivit%C3%A0-dei-consorzi-di-bonifica",
+    "method": "post",
+    "fields": []
+   }
+  ],
+  "scripts": [
+   "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1795078452828&/o/frontend-js-jquery-web/jquery/jquery.min.js&/o/frontend-js-jquery-web/jquery/init.js&/o/frontend-js-jquery-web/jquery/ajax.js&/o/frontend-js-jquery-web/jquery/bootstrap.bundle.min.js&/o/frontend-js-jquery-web/jquery/collapsible_search.js&/o/frontend-js-jquery-web/jquery/fm.js&/o/frontend-js-jquery-web/jquery/form.js&/o/frontend-js-jquery-web/jquery/popper.min.js&/o/frontend-js-jquery-web/jquery/side_navigation.js",
+   "https://www.regione.toscana.it/o/frontend-js-loader-modules-extender/loader.js?&mac=9WaMmhziBCkScHZwrrVcOR7VZF4=&browserId=other&languageId=it_IT&minifierType=js",
+   "https://www.regione.toscana.it/combo?browserId=other&minifierType=js&languageId=it_IT&t=1794645412673&/o/frontend-js-aui-web/aui/aui/aui-min.js&/o/frontend-js-aui-web/liferay/modules.js&/o/frontend-js-aui-web/liferay/aui_sandbox.js&/o/frontend-js-aui-web/aui/attribute-base/attribute-base-min.js&/o/frontend-js-aui-web/aui/attribute-complex/attribute-complex-min.js&/o/frontend-js-aui-web/aui/attribute-core/attribute-core-min.js&/o/frontend-js-aui-web/aui/attribute-observable/attribute-observable-min.js&/o/frontend-js-aui-web/aui/attribute-extras/attribute-extras-min.js&/o/frontend-js-aui-web/aui/event-custom-base/event-custom-base-min.js&/o/frontend-js-aui-web/aui/event-custom-complex/event-custom-complex-min.js&/o/frontend-js-aui-web/aui/oop/oop-min.js&/o/frontend-js-aui-web/aui/aui-base-lang/aui-base-lang-min.js&/o/frontend-js-aui-web/liferay/dependency.js&/o/frontend-js-aui-web/liferay/util.js&/o/frontend-js-web/liferay/dom_task_runner.js&/o/frontend-js-web/liferay/events.js&/o/frontend-js-web/liferay/lazy_load.js&/o/frontend-js-web/liferay/liferay.js&/o/frontend-js-web/liferay/global.bundle.js&/o/frontend-js-web/liferay/portlet.js&/o/frontend-js-web/liferay/workflow.js&/o/oauth2-provider-web/js/liferay.js",
+   "https://www.regione.toscana.it/combo?browserId=other&amp;minifierType=js&amp;themeId=regionetoscana_WAR_regionetoscanatheme&amp;languageId=it_IT&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fcookieconsent.js&amp;it_regione_toscana_common_cookie_consent_CookieConsentPortlet:%2Fo%2Fit.regione.toscana.common.cookie.consent.web%2Fjs%2Fjs.cookie.js&amp;t=1794645442000",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/slick.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/splide.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/libraries/tobii.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/rt-design/componentsJs.min.js?t=202505261231",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/magnific-popup/jquery.magnific-popup.min.js",
+   "https://www.regione.toscana.it/o/regione-toscana-theme/js/main.js?browserId=other&amp;minifierType=js&amp;languageId=it_IT&amp;t=1794645442000"
+  ],
+  "inlineScript": "{\"imports\":{\"react-dom\":\"/o/frontend-js-react-web/__liferay__/exports/react-dom.js\",\"@clayui/breadcrumb\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$breadcrumb.js\",\"@clayui/charts\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$charts.js\",\"@clayui/empty-state\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$empty-state.js\",\"react\":\"/o/frontend-js-react-web/__liferay__/exports/react.js\",\"@clayui/navigation-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$navigation-bar.js\",\"@clayui/icon\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$icon.js\",\"@clayui/table\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$table.js\",\"@clayui/slider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$slider.js\",\"@clayui/multi-select\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-select.js\",\"@clayui/nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$nav.js\",\"@clayui/provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$provider.js\",\"@clayui/panel\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$panel.js\",\"@clayui/list\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$list.js\",\"@clayui/date-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$date-picker.js\",\"@clayui/label\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$label.js\",\"@liferay/frontend-js-api/data-set\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api$data-set.js\",\"@clayui/core\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$core.js\",\"@clayui/pagination-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination-bar.js\",\"@clayui/layout\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$layout.js\",\"@clayui/multi-step-nav\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$multi-step-nav.js\",\"rt-mostra-volti-e-figure-advanced-element\":\"/o/rt-mostra-volti-e-figure-advanced-element/assets/index.js\",\"@liferay/frontend-js-api\":\"/o/frontend-js-dependencies-web/__liferay__/exports/@liferay$js-api.js\",\"@clayui/toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$toolbar.js\",\"@clayui/badge\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$badge.js\",\"@clayui/link\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$link.js\",\"@clayui/card\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$card.js\",\"@clayui/tooltip\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tooltip.js\",\"@clayui/button\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$button.js\",\"@clayui/tabs\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$tabs.js\",\"rt-festival-delle-regioni-advanced-element\":\"/o/rt-festival-delle-regioni-advanced-element/assets/index.js\",\"@clayui/sticker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$sticker.js\",\"@clayui/form\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$form.js\",\"@clayui/popover\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$popover.js\",\"@clayui/shared\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$shared.js\",\"@clayui/localized-input\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$localized-input.js\",\"@clayui/modal\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$modal.js\",\"@clayui/color-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$color-picker.js\",\"@clayui/pagination\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$pagination.js\",\"@clayui/autocomplete\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$autocomplete.js\",\"@clayui/management-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$management-toolbar.js\",\"@clayui/time-picker\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$time-picker.js\",\"@clayui/upper-toolbar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$upper-toolbar.js\",\"@clayui/loading-indicator\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$loading-indicator.js\",\"@clayui/drop-down\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$drop-down.js\",\"@clayui/data-provider\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$data-provider.js\",\"@clayui/css\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$css.js\",\"@clayui/alert\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$alert.js\",\"@clayui/progress-bar\":\"/o/frontend-taglib-clay/__liferay__/exports/@clayui$progress-bar.js\"},\"scopes\":{}}\nvar Liferay = window.Liferay || {};Liferay.Icons = Liferay.Icons || {};Liferay.Icons.controlPanelSpritemap = 'https://www.regione.toscana.it/o/admin-theme/images/clay/icons.svg'; Liferay.Icons.spritemap = 'https://www.regione.toscana.it/o/regione-toscana-theme/images/clay/icons.svg';\n\nwindow.Liferay = window.Liferay || {}; window.Liferay.CSP = {nonce: ''};\n\n\t// <![CDATA[\n\t\tvar Liferay = Liferay || {};\n\n\t\tLiferay.Browser = {\n\t\t\tacceptsGzip: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\n\t\t\t\n\n\t\t\tgetMajorVersion: function() {\n\t\t\t\treturn 1.0;\n\t\t\t},\n\n\t\t\tgetRevision: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\t\t\tgetVersion: function() {\n\t\t\t\treturn '1.0';\n\t\t\t},\n\n\t\t\t\n\n\t\t\tisAir: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisChrome: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisEdge: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisFirefox: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisGecko: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIe: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisIphone: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisLinux: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMac: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMobile: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisMozilla: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisOpera: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisRtf: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSafari: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisSun: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWebKit: function() {\n\t\t\t\treturn false;\n\t\t\t},\n\t\t\tisWindows: function() {\n\t\t\t\treturn false;\n\t\t\t}\n\t\t};\n\n\t\tLiferay.Data = Liferay.Data || {};\n\n\t\tLiferay.Data.ICONS_INLINE_SVG = true;\n\n\t\tLiferay.Data.NAV_SELECTOR = '#navigation';\n\n\t\tLiferay.Data.NAV_SELECTOR_MOBILE = '#navigationCollapse';\n\n\t\tLiferay.Data.isCustomizationView = functio",
+  "links": [],
+  "text": "Manutenzione del reticolo idrografico: Piani dei Consorzi di Bonifica - Regione Toscana Uffici URP PEC Mappa del sito Amministrazione trasparente Intranet Vai al profilo Facebook di Regione Toscana Vai al profilo Instagram di Regione Toscana Vai al profilo Youtube di Regione Toscana Cerca nel sito - apri la modale Cerca nel sito Chiudi Cerca servizi, informazioni, aiuti... Cerca nel sito Menu Esplora i temi Ambiente Agricoltura e alimentazione Attività internazionali Beni, servizi e lavori pubblici Cultura Diritti Economia Educazione e scuola Emergenza e sicurezza Europa Formazione Giovani Infrastrutture e mobilità Lavoro Salute Sociale Sport Territorio e paesaggio Turismo Università e ricerca La Regione Presidente Giunta Consiglio Archivi della Giunta Finanza e tributi Istituzioni Leggi, atti e normative Programmazione Toscana diffusa Politiche per la montagna Statuto, stemma e patrocini Avvisi pubblici BURT Banche dati Statistiche Approfondimenti Ufficio Relazioni con il Pubblico Bandi e opportunità Accesso veloce Concorsi e avvisi sul personale BURT Conti pubblici territoriali Servizio Sanitario Valutazione ambientale strategica Valutazione impatto ambientale Garante governo territorio Informazione territoriale Semplificazione Pubblicazioni Tributi regionali Modulistica Atti di notifica Banche dati Servizi online Profilo committente Osservatorio Contratti Pubblici Cerca servizi, informazioni, aiuti... Cerca nel sito Aggiornamento presente in: Emergenza e Sicurezza | Difesa del suolo Manutenzione del reticolo idrografico: Piani dei Consorzi di Bonifica Legge regionale 79/2012, articolo 26 Descrizione La normativa regionale prevede che la manutenzione ordinaria dei corsi d’acqua toscani, individuati all’interno del reticolo idraulico in gestione ai Consorzi di Bonifica, nonché delle opere con questo interferenti, sia effettuata dagli stessi Enti sulla base dei rispettivi Piani delle attività di bonifica, approvati annualmente dalla Giunta. Gli atti di approvazione per l’ annualità 2026 sono di seguito riportati: Consorzio di B onifica 1 Toscana Nord : Delibera di Giunta regionale 367 del 30 marzo 2026 Consorzio di B onifica 2 Alto Valdarno: Delibera di Giunta regionale 254 del 09 marzo 2026 Consorzio di B onifica 3 Medio Valdarno: Delibera di Giunta regionale 263 del 09 marzo 2026 Consorzio di B onifica 4 Basso Valdarno: Delibera di Giunta regionale 365 del 30 marzo 2026 Consorzio di B onifica 5 Toscana Costa: Delibera di Giunta regionale 366 del 30 marzo 2026 Consorzio di B onifica 6 Toscana Sud: Delibera di Giunta regionale 115 del 16 febbraio 2026 Lo stato di avanzamento dei lavori di manutenzione previsti nei Piani sopra riportati può essere consultato nel portale web di cui al seguente link: https://geoportale.lamma.rete.toscana.it/difesa_suolo/#/viewer/openlayers/646 Si specifica che la visualizzazione del portale è graduata in base alla scala: minore è la scala di rappresentazione, maggiore è il dettaglio visualizzato. Condividi Aggiornato al: 14.04.2026 Article ID: 153711858 Preferenze dei cookie Nascosta Siti collegati UFFICI URP PEC MAPPA DEL SITO INTRANET Accessibilità Atti di notifica Note legali Amministrazione Trasparente Segnala illeciti Pubblicità legale Privacy Redazione web Partita IVA 01386030488",
+  "followed": []
+ }
+}

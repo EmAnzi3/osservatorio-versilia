@@ -1,5 +1,15 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Chiusura definitiva di storici e confronti: lotto 6 (1/2), ambiente (1 dicembre 2026)
+
+- Aggiornatore del bot `lotto6-environment` (flag `lotto6Environment`): quattro lettori indipendenti, ognuno salva il proprio snapshot se completo; l'errore di uno non blocca gli altri. Usa il client di `probe_source_files` (ARPAT rifiuta con 403 il client generico).
+- Balneazione: `bathing_history.py`, serie 2020–2025 dei campioni non conformi (CSV ARPAT per stagione e provincia, stessa regola e deduplica del valore pubblicato; il 2025 riproduce 4/4 i conteggi pubblicati) e confronto Toscana 2025 6,58% (121 su 1.839). Le stagioni vecchie sono fogli Excel col nome .csv, a volte con un'intera riga CSV in una cella o con le virgolette dentro le celle, intestazione «data ggmmaa» e tipo «R/S» (2019): tutto gestito. L'ultima corsa ha ricevuto 403 da ARPAT, quindi la serie si ferma al 2020; un rilancio può estenderla. Chiedi verifica la serie contro lo snapshot fissato (`bathing#5/#6`); interrogazioni sul tempo ancora bloccate.
+- Boscosità: `forest_benchmark.py`, foglio NAZIONALE di «Foreste in Comune» (UNCEM): 7/7 indici comunali identici, Toscana 51,99% (273/273), Italia 33,27%. Esclusi e registrati 28 Comuni senza superfici e 022165 (bosco oltre la superficie comunale); limite 1%. A3: confronto e dettaglio nazionale ACQUIRED.
+- Litorale: `shoreline_benchmark.py`, ISPRA Tabella 2 (2006–2020): Toscana 18,49% in erosione, Italia 27,89%. Universo = stabile + erosione + avanzamento come per i Comuni (in Italia la «costa mobile» supera di circa 36 km la somma delle classi; registrata).
+- IdroGEO: `idrogeo_benchmark.py`, API `pir` per Toscana, Italia e i 7 Comuni (verificati contro lo snapshot di fragilità): alluvione P2 Toscana 25,55%, Italia 11,47%; frana P3+P4 Toscana 4,96%, Italia 2,18%.
+- IFC: accessibilità ai servizi senza serie (riferimento 2019 ripetuto); fragilità comunale e occupazione a bassa produttività senza confronto (classi di rango nazionali).
+- Restano per il lotto 6 (PR 2): classificazione balneazione (PDF ARPAT 2010–2024), agricoltura 2010, geografie funzionali, confronti solo Toscana della Regione, PAB, MIT (503), storici di litorale e costa protetta, clima (decisione di Ema su ERA5), PMO (proposta «non disponibile»).
+
 ## Chiusura definitiva di storici e confronti: lotto 5 (3/3), affluenza e spesa sociale (30 novembre 2026)
 
 - Affluenza (decisione di Ema: confronto con anteprima): `scripts/turnout_benchmark.py --zips <dir> --archive data/affluenza/...` somma elettori e votanti Eligendo di Toscana e Italia (senza Estero) per le 71 consultazioni sovracomunali dell'archivio; gli stessi file riproducono 7/7 Comuni in ogni consultazione, altrimenti lo snapshot non si scrive. Regionali solo Toscana, Comunali nessun confronto, Europee 2024 senza fuori sede (49,67% contro 49,69% ufficiale). Ancore indipendenti nei test di `test_affluenza_release.py`. A3: `voterTurnout` confronto e dettaglio territoriale ora ACQUIRED da `meta.benchmark`.

@@ -1,0 +1,865 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-30T21:03:39Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)\\.(xlsx?|zip|csv)|2010|confront",
+ "result": {
+  "url": "https://www.istat.it/statistiche-per-temi/censimenti/agricoltura/7-censimento-generale/risultati/",
+  "contentType": "text/html; charset=UTF-8",
+  "bytes": 152148,
+  "sha256": "a1bf384e031bb473160a4aea6362296342d217f3b00e2398c4e2f2fd8e2b9b55",
+  "forms": [
+   {
+    "action": "https://www.istat.it/statistiche-per-temi/censimenti/agricoltura/7-censimento-generale/risultati/#wpcf7-f5-o1",
+    "method": "post",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "_wpcf7",
+      "type": "hidden",
+      "value": "5",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_version",
+      "type": "hidden",
+      "value": "6.1.7",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_locale",
+      "type": "hidden",
+      "value": "it_IT",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_unit_tag",
+      "type": "hidden",
+      "value": "wpcf7-f5-o1",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_container_post",
+      "type": "hidden",
+      "value": "0",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_posted_data_hash",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7dtx_version",
+      "type": "hidden",
+      "value": "5.0.7",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "pagina_votata",
+      "type": "hidden",
+      "value": "/statistiche-per-temi/censimenti/agricoltura/7-censimento-generale/risultati/",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "data-feedback",
+      "type": "date",
+      "value": "2026-11-24",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "feedback_value",
+      "type": "checkbox",
+      "value": "O",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "feedback_value",
+      "type": "checkbox",
+      "value": "N",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "",
+      "type": "submit",
+      "value": "Invia",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.istat.it/statistiche-per-temi/censimenti/agricoltura/7-censimento-generale/risultati/#wpcf7-f7032-o2",
+    "method": "post",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "_wpcf7",
+      "type": "hidden",
+      "value": "7032",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_version",
+      "type": "hidden",
+      "value": "6.1.7",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_locale",
+      "type": "hidden",
+      "value": "it_IT",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_unit_tag",
+      "type": "hidden",
+      "value": "wpcf7-f7032-o2",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_container_post",
+      "type": "hidden",
+      "value": "0",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7_posted_data_hash",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "_wpcf7dtx_version",
+      "type": "hidden",
+      "value": "5.0.7",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "pagina_votata",
+      "type": "hidden",
+      "value": "/statistiche-per-temi/censimenti/agricoltura/7-censimento-generale/risultati/",
+      "options": []
+     },
+     {
+      "tag": "select",
+      "name": "tipo_di_commento",
+      "type": "",
+      "value": "",
+      "options": [
+       [
+        "",
+        "Seleziona la tipologia della segnalazione"
+       ],
+       [
+        "O",
+        "Osservazioni e/o suggerimenti (O)"
+       ],
+       [
+        "A",
+        "Segnalazioni di anomalie (A)"
+       ]
+      ]
+     },
+     {
+      "tag": "textarea",
+      "name": "feedback_completo",
+      "type": "",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "cf7sr-turnstile",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "",
+      "type": "submit",
+      "value": "Invia la tua opinione",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.istat.it/iscriviti-a-istatnewsletter/",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "",
+      "type": "hidden",
+      "value": "",
+      "options": []
+     },
+     {
+      "tag": "input",
+      "name": "nmail",
+      "type": "email",
+      "value": "",
+      "options": []
+     }
+    ]
+   }
+  ],
+  "scripts": [
+   "https://www.istat.it/ruxitagentjs_ICA7NVfgqrux_10349261020121938.js",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide.min.js",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide-extension-auto-scroll.min.js",
+   "https://www.istat.it/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=530000",
+   "https://www.istat.it/wp-content/plugins/acf-gblocks/lib/bootstrap/bootstrap.bundle.min.js?ver=6.9.11",
+   "https://www.istat.it/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+   "https://www.istat.it/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+   "https://www.istat.it/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+   "https://www.istat.it/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+   "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/admin/js/jquery.validate.min.js?ver=1.19.5",
+   "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/admin/js/localization/messages_it.js?ver=1.19.5",
+   "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/public/js/mailup-public.js?ver=1.2.7",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide.min.js?ver=6.9.11",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide-extension-auto-scroll.min.js?ver=6.9.11",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/js/custom-select.js?ver=6.9.11",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/assets/mobileMenu/hc-offcanvas-nav.js?ver=6.9.11",
+   "https://www.istat.it/wp-content/themes/EGPbs5-child/js/functions.js?ver=6.9.11",
+   "https://www.istat.it/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3",
+   "https://www.istat.it/wp-includes/js/jquery/ui/menu.min.js?ver=1.13.3",
+   "https://www.istat.it/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381"
+  ],
+  "inlineScript": "\n\n\n\n/* <![CDATA[ */\nvar wpml_cookies = {\"wp-wpml_current_language\":{\"value\":\"it\",\"expires\":\"Wed, 25 Nov 2026 14:21:33 GMT\",\"maxAge\":86400,\"path\":\"/\"}};\n//# sourceURL=wpml-cookie-js-extra\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\nwp.i18n.setLocaleData( { 'text direction\\u0004ltr': [ 'ltr' ] } );\n//# sourceURL=wp-i18n-js-after\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\nvar mailup_params = {\"ajax_url\":\"https://www.istat.it/wp-admin/admin-ajax.php\",\"ajaxNonce\":\"935fd324e0\"};\n//# sourceURL=mailup-js-extra\n/* ]]> */\n\n\n\n\n\n\n\n/* <![CDATA[ */\nvar egpAjax = {\"ajaxurl\":\"https://www.istat.it/wp-admin/admin-ajax.php\",\"suggestString\":\"Suggerimenti di ricerca\",\"enableAutocomplete\":\"\",\"popupDelay\":\"100000\",\"popupEnabled\":\"\",\"popupLater\":\"900000\",\"popupNo\":\"7776000000\",\"currentLang\":\"it\"};\n//# sourceURL=functions-js-extra\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\n( function( domain, translations ) {\n\tvar localeData = translations.locale_data[ domain ] || translations.locale_data.messages;\n\tlocaleData[\"\"].domain = domain;\n\twp.i18n.setLocaleData( localeData, domain );\n} )( \"default\", {\"translation-revision-date\":\"2024-05-31 12:01:00+0000\",\"generator\":\"GlotPress\\/4.0.1\",\"domain\":\"messages\",\"locale_data\":{\"messages\":{\"\":{\"domain\":\"messages\",\"plural-forms\":\"nplurals=2; plural=n != 1;\",\"lang\":\"it\"},\"Notifications\":[\"Notifiche\"]}},\"comment\":{\"reference\":\"wp-includes\\/js\\/dist\\/a11y.js\"}} );\n//# sourceURL=wp-a11y-js-translations\n/* ]]> */\n\n\n\n\n\n\n\r\n var _paq = window._paq || [];\r\n /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\r\n _paq.push([\"setDomains\", [\"*.www.istat.it\",\"*.www.istat.it\"]]);\r\n _paq.push(['trackPageView']);\r\n _paq.push(['enableLinkTracking']);\r\n (function() {\r\n  var u=\"https://analytics.istat.it/\";\r\n  _paq.push(['setTrackerUrl', u+'matomo.php']);\r\n  _paq.push(['setSiteId', '40']);\r\n  var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\r\n  g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\r\n })();\r\n\n{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.istat.it\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Statistiche per temi\",\"item\":\"https://www.istat.it/statistiche-per-temi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Censimenti\",\"item\":\"https://www.istat.it/statistiche-per-temi/censimenti/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Agricoltura\",\"item\":\"https://www.istat.it/statistiche-per-temi/censimenti/agricoltura/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"7 Censimento generale\",\"item\":\"https://www.istat.it/statistiche-per-temi/censimenti/agricoltura/7-censimento-generale/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Risultati\",\"item\":\"https://www.istat.it/statistiche-per-temi/censimenti/agricoltura/7-censimento-generale/risultati/\"}]}\n\r\n    function copyLink() {\r\n        navigator.clipboard\r\n        .writeText(\"https://www.istat.it/statistiche-per-temi/censimenti/agricoltura/7-censimento-generale/risultati\")\r\n        .then(() => {\r\n            alert(\"L'URL è stato copiato\");\r\n        })\r\n        .catch(() => {\r\n            alert(\"L'URL non è stato copiato\");\r\n        });\r\n    }\r\n\n\n\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/wp-*.php\",\"/wp-admin/*\",\"/wp-content/uploads/*\",\"/wp-content/*\",\"/wp-content/plugins/*\",\"/wp-content/themes/EGPbs5-child/*\",\"/wp-content/themes/EGPbs5/*\",\"/*\\\\?(.+)\"]}},{\"not\":{\"selector_matches\":\"a[rel~=\\\"nofollow\\\"]\"}},{\"not\":{\"selector_matches\":\".no-prefetch, .no-prefetch a\"}}]},\"eagerness\":\"conservative\"}]}\n\n\n\n/* <![CDATA[ */\nvar wpcf7 = {\n    \"api\": {\n        \"root\": \"https:\\/\\/www.istat.it\\/wp-json\\/\",\n        \"namespace\": \"contact-form-7\\/v1\"\n    },\n    \"cached\": 1\n};\n//# sourceURL=contact-form-7-js-before\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\nvar inlineModalsData = {\"i18n\":{\"close\":\"Close\"}};\n//# sourceURL=inline-modals-fe-js-extra\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\njQuery(function(jQuery){jQuery.datepicker.setDefaults({\"closeText\":\"Chiudi\",\"currentText\":\"Oggi\",\"monthNames\":[\"Gennaio\",\"Febbraio\",\"Marzo\",\"Aprile\",\"Maggio\",\"Giugno\",\"Luglio\",\"Agosto\",\"Settembre\",\"Ottobre\",\"Novembre\",\"Dicembre\"],\"monthNamesShort\":[\"Gen\",\"Feb\",\"Mar\",\"Apr\",\"Mag\",\"Giu\",\"Lug\",\"Ago\",\"Set\",\"Ott\",\"Nov\",\"Dic\"],\"nextText\":\"Prossimo\",\"prevText\":\"Precedente\",\"dayNames\":[\"domenica\",\"luned\\u00ec\",\"marted\\u00ec\",\"mercoled\\u00ec\",\"gioved\\u00ec\",\"venerd\\u00ec\",\"sabato\"],\"dayNamesShort\":[\"Dom\",\"Lun\",\"Mar\",\"Mer\",\"Gio\",\"Ven\",\"Sab\"],\"dayNamesMin\":[\"D\",\"L\",\"M\",\"M\",\"G\",\"V\",\"S\"],\"dateFormat\":\"d MM yy\",\"firstDay\":1,\"isRTL\":false});});\n//# sourceURL=jquery-ui-datepicker-js-after\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\n        var turnstileIds = [];\n        \n        window.cf7srLoadTurnstile = function() {\n            var widgets = document.querySelectorAll('.cf7sr-g-turnstile');\n            for (var i = 0; i < widgets.length; ++i) {\n                var widget = widgets[i];\n                if (typeof turnstile !== 'undefined') {\n                    turnstileIds.push(\n                        turnstile.render('#' + widget.id, {\n                            'sitekey' : \"0x4AAAAAACHkorbnM803AFsd\"\n                        })\n                    );\n                }\n            }\n        };\n\n        window.cf7srResetTurnstile = function() {\n            for (var i = 0; i < turnstileIds.length; i++) {\n                if (typeof turnstile !== 'undefined') {\n                    turnstile.reset(turnstileIds[i]);\n                }\n            }\n        };\n\n        document.addEventListener('wpcf7invalid', cf7srResetTurnstile);\n        document.addEventListener('wpcf7mailsent', cf7srResetTurnstile);\n        document.addEventListener('invalid.wpcf7', cf7srResetTurnstile);\n        document.addEventListener('mailsent.wpcf7', cf7srResetTurnstile);\n    \n//# sourceURL=cf7sr-turnstile-api-js-before\n/* ]]> */\n\n\n\n{\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.org/images/core/em",
+  "links": [
+   {
+    "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/",
+    "text": "Agricoltura 2010"
+   },
+   {
+    "url": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/",
+    "text": "2010-2015"
+   },
+   {
+    "url": "http://dati-censimentoagricoltura.istat.it/Index.aspx?lang=it",
+    "text": "Censimento agricoltura 2010"
+   }
+  ],
+  "text": "Risultati – Istat Vai al menù della testata Vai al menù principale Vai al contenuto principale Vai al menù laterale Vai al contenuto di pagina English Homepage Home Informazioni sulle rilevazioni Attività e servizi per tipo di utenti Per tutti Sportelli sul territorio European data support Biblioteca Archivio storico Giornalisti Appuntamenti Embargo Articoli e interviste Istat in breve Storia Rispondenti Informazioni sulle rilevazioni e questionari Elenco soggetti esterni trattamento dati Sanzioni amministrative Ricercatori Eventi segnalati dalle società scientifiche Laboratorio ADELE Promozione della ricerca Studenti e docenti Master EMOS Statistica e Cittadinanza Formazione per docenti Progetti per le scuole Pacchetti didattici Competizioni e premi Enti del Sistan English HomePage Imposta Lingua Language Settings Per favore conferma la tua preferenza. Please confirm your preference. SWITCH TO ENGLISH RIMANI SU ITALIANO Imposta Lingua Language Settings Per favore conferma la tua preferenza. Please confirm your preference. SWITCH TO ENGLISH RIMANI SU ITALIANO Statistiche per temi Popolazione Popolazione e Famiglie Condizioni economiche delle famiglie Vita quotidiana e opinioni dei cittadini Società e Istituzioni Cultura, comunicazione e viaggi Salute e Sanità Assistenza e previdenza Giustizia e sicurezza Pubbliche amministrazioni e istituzioni private Istruzione e Lavoro Istruzione e Formazione Lavoro e retribuzioni Economia Conti nazionali Imprese Industria e costruzioni Servizi Agricoltura Prezzi Commercio estero Ambiente e Territorio Ambiente ed energia Territorio e cartografia Censimenti Agricoltura Popolazione e abitazioni Imprese Istituzioni pubbliche Istituzioni non profit Censimenti storici Focus Violenza sulle donne Benessere e sostenibilità Dati alla mano Statistiche territoriali per le politiche di sviluppo Congiuntura Informazioni territoriali e cartografiche La povertà educativa Statistiche A-Z Dati Banche Dati Microdati Ad uso pubblico Standard Per la ricerca (MFR) Per il Sistan Laboratorio ADELE File integrati Normativa Tavole di dati Infografiche e grafici Infografiche Grafici interattivi Dashboard Rappresentazioni cartografiche Calcolatori Conta nomi Rivalutazioni Soglia di povertà Matrimoni in Italia Statistiche Smart da Big Data Open Data High value datasets Comunicati e Analisi Cerca comunicati e analisi Comunicati stampa Pubblicazioni Rivista di statistica ufficiale Istat working papers Audizioni e contributi al Parlamento Statistiche sperimentali Classificazioni non standard Nuovi indicatori Analisi e quadri interpretativi Sperimentazioni su big data Classificazioni e Strumenti Classificazioni Strumenti per la qualità Linee guida Sistema informativo per la qualità (SIQual) Schede standard di qualità Strumenti per la qualità nel Sistan Metodi e software del processo statistico Fase di progettazione Fase di raccolta Fase di elaborazione Fase di analisi Software di analisi online Ontologie Web Services SDMX Schema: il Catalogo nazionale della semantica dei dati L’Istituto Organizzazione Organigramma Normativa Comitato unico di garanzia Presidente Articoli e interviste Interventi e presentazioni Presidenti dal 1926 Uffici Territoriali Attività Intelligenza Artificiale e innovazione statistica Rilevazioni ed elaborazioni Ricerca Qualità Peer review 2021-2023 Istat 100 Eventi e incontri scientifici Relazioni internazionali L’Istat nella UE e nel mondo Cooperazione tecnica Sistema statistico nazionale list Censimenti In questa sezione Statistiche per temi Popolazione Popolazione e Famiglie Condizioni economiche delle famiglie Vita quotidiana e opinioni dei cittadini Società e Istituzioni Cultura, comunicazione e viaggi Salute e Sanità Assistenza e previdenza Giustizia e sicurezza Pubbliche amministrazioni e istituzioni private Istruzione e Lavoro Istruzione e Formazione Lavoro e retribuzioni Economia Conti nazionali Imprese Industria e costruzioni Servizi Agricoltura Prezzi Commercio estero Ambiente e Territorio Ambiente ed energia Territorio e cartografia Censimenti Agricoltura 7 Censimento generale Risultati Imprese Risultati Documentazione Normativa e privacy Domande frequenti Istituzioni non profit Risultati Documentazione Normativa e privacy Domande frequenti Campagna di comunicazione Istituzioni pubbliche Risultati Documentazione Normativa e privacy Domande frequenti Popolazione e abitazioni Risultati Documentazione Normativa e privacy Centri comunali di rilevazione Come partecipare Domande frequenti Campagna di comunicazione Censimenti storici Popolazione e abitazioni Popolazione 2011 Popolazione 2001 Sperimentali 2017 Industria e servizi Imprese 2011 Imprese 2001 Istituzioni pubbliche Istituzioni non profit Agricoltura Agricoltura 2010 Agricoltura 2000 Focus Invecchiamento della popolazione Popolazione e famiglie Vita quotidiana e opinioni dei cittadini Condizioni economiche delle famiglie e disuguaglianza Lavoro e retribuzioni Salute e sanità L’invecchiamento nelle letture dell’Istat Dati territoriali Altre diffusioni Violenza sulle donne Il contesto Normativa internazionale Normativa Italiana Politiche Definizioni e indicatori Il fenomeno Omicidi di donne Violenza dentro e fuori la famiglia Il numero delle vittime e le forme di violenza Violenza e accesso delle donne alle strutture ospedaliere Accessi delle donne in Pronto Soccorso Ricoveri ospedalieri di donne Violenza sul luogo di lavoro Stereotipi e utilizzo dei social Stereotipi Utilizzo dei social La fuoriuscita Numero di pubblica utilità 1522 Centri antiviolenza e Case rifugio Programmi per gli autori di reato Reti territoriali per la governance Il percorso giudiziario Denunce Forze di Polizia Misure di protezione Procedimenti definiti in Procura Procedimenti presso GIP e GUP Procedimenti sezioni dibattimentali Condanne Detenuti Minori nell’area penale La prevenzione Campagne di sensibilizzazione Attività istituzionali Esperienze internazionali Speciale Covid-19 Benessere e sostenibilità La misurazione del benessere (BES) Il rapporto Istat sul Bes Gli indicatori del Bes Il BES nei documenti di economia e finanza Il Bes dei territori I grafici interattivi Obiettivi di sviluppo sostenibile Il rapporto SDGs Gli indicatori Istat Quali sono i 17 goal Grafici interattivi SDGs Link utili Dati alla mano Dalla viva voce Cosa significa Le news I podcast Luoghi comuni Top video Esplora Calcoliamo Gioca e impara Giochi Fiabe Come si fa ABC dei giovanissimi Statistiche territoriali per le politiche di sviluppo Sistemi informativi e banche dati Nuova produzione statistica territoriale Specializzazione intelligente Attività trasversali Progetti precedenti 2001-2008 2010-2015 Informazioni territoriali e cartografiche Unità amministrative Statistiche sul territorio Sistemi locali del lavoro e distretti industriali Indicatori di qualità SLL Principale documentazione SSL Dimensione ambito territoriale Risultati dei censimenti per sistema locale del lavoro Cities & functional urban areas Rappresentazioni cartografiche interattive Mappa dei rischi dei Comuni italiani Indicatori Approfondimenti sui rischi Atlanti statistici territoriali Congiuntura Temi della congiuntura Conti nazionali Costruzioni Clima di fiducia Servizi Industria Lavoro Commercio estero Prezzi Nota sull’andamento dell’economia e previsioni Analisi internazionali Competitività La povertà educativa La Commissione scientifica L’approccio di misurazione Gli indicatori Statistiche A-Z Home / Statistiche per temi / Censimenti / Agricoltura / 7 Censimento generale / Risultati Condividi: Risultati del 7° Censimento Generale dell'Agricoltura In questa sezione Banca dati Istatdata | dettaglio fino al livello comunale del numero di aziende agricole, superficie, coltivazioni, allevamenti, forza lavoro, caratteristiche tipologiche – pubblicata 29 gennaio 2024 L’Agricoltura nelle regioni italiane – 21 Story Map in cui si rappresentano i principali dati del Censimento generale dell’Agricoltura 2020 – pubblicata 20 novembre 2024 Dashboard navigabile – pubblicata il 16 ottobre 2023 Tavole statistiche relative al profilo dei capo azienda con un’età non superiore ai 40 anni e un approfondimento sul titolo di possesso dei terreni – pubblicate il 23 settembre 2022 Tavole statistiche con dettaglio prevalentemente regionale e per Provincia autonoma . I confronti con il censimento 2010, qualora non già presenti nelle tavole, sono a cura dell’utente, che può scaricare agevolmente i dati da Censimento agricoltura 2010 al tema “Censimento agricoltura (dati riferiti al centro aziendale)” – pubblicate il 9 agosto 2022 Infografiche sul Censimento – pubblicate il 06 luglio 2022 Statistica Report 7° Censimento generale dell’agricoltura – primi risultati – pubblicata il 28 giugno 2022 Contenuti Correlati Agricoltura Imprese Istituzioni non profit Istituzioni pubbliche Popolazione e abitazioni Censimenti storici Ti è stata utile questa pagina? [honeypot nome id:nome timecheck_enabled:true] Sì No [honeypot email id:email timecheck_enabled:true][honeypot privacy id:privacy timecheck_enabled:true] Vuoi segnalare qualcosa su questa pagina? Che tipo di commento vuoi lasciare? * Seleziona la tipologia della segnalazione Osservazioni e/o suggerimenti (O) Segnalazioni di anomalie (A) Inserisci il tuo commento * * Tutti i campi sono obbligatori Si prega di non fornire dati di natura personale (ad esempio dati di contatto). Per ogni altra comunicazione e per richiedere dati, pubblicazioni, file di microdati, ricerche storiche e richieste personalizzate basta accedere a Contact centre Contatti Iscriviti a IstatNewsletter Privacy Dichiarazione di accessibilità Amministrazione Trasparente Whistleblowing Pubblicità legale Atti di notifica Note legali Sistan Eurostat Altri servizi Back to top Iscriviti alla nostra Newsletter Gli aggiornamenti di Istat ogni settimana Inserisci la tua email",
+  "followed": [
+   {
+    "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 154546,
+    "sha256": "b791a1893079f09abb36fc70ed7d02f3a09d1ae22d630b766169ee09820191a2",
+    "forms": [
+     {
+      "action": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/#wpcf7-f5-o1",
+      "method": "post",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "_wpcf7",
+        "type": "hidden",
+        "value": "5",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_version",
+        "type": "hidden",
+        "value": "6.1.7",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_locale",
+        "type": "hidden",
+        "value": "it_IT",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_unit_tag",
+        "type": "hidden",
+        "value": "wpcf7-f5-o1",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_container_post",
+        "type": "hidden",
+        "value": "0",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_posted_data_hash",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7dtx_version",
+        "type": "hidden",
+        "value": "5.0.7",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "pagina_votata",
+        "type": "hidden",
+        "value": "/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "data-feedback",
+        "type": "date",
+        "value": "2026-11-30",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "feedback_value",
+        "type": "checkbox",
+        "value": "O",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "feedback_value",
+        "type": "checkbox",
+        "value": "N",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "",
+        "type": "submit",
+        "value": "Invia",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/#wpcf7-f7032-o2",
+      "method": "post",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "_wpcf7",
+        "type": "hidden",
+        "value": "7032",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_version",
+        "type": "hidden",
+        "value": "6.1.7",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_locale",
+        "type": "hidden",
+        "value": "it_IT",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_unit_tag",
+        "type": "hidden",
+        "value": "wpcf7-f7032-o2",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_container_post",
+        "type": "hidden",
+        "value": "0",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_posted_data_hash",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7dtx_version",
+        "type": "hidden",
+        "value": "5.0.7",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "pagina_votata",
+        "type": "hidden",
+        "value": "/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/",
+        "options": []
+       },
+       {
+        "tag": "select",
+        "name": "tipo_di_commento",
+        "type": "",
+        "value": "",
+        "options": [
+         [
+          "",
+          "Seleziona la tipologia della segnalazione"
+         ],
+         [
+          "O",
+          "Osservazioni e/o suggerimenti (O)"
+         ],
+         [
+          "A",
+          "Segnalazioni di anomalie (A)"
+         ]
+        ]
+       },
+       {
+        "tag": "textarea",
+        "name": "feedback_completo",
+        "type": "",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "cf7sr-turnstile",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "",
+        "type": "submit",
+        "value": "Invia la tua opinione",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.istat.it/iscriviti-a-istatnewsletter/",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "nmail",
+        "type": "email",
+        "value": "",
+        "options": []
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://www.istat.it/ruxitagentjs_ICA7NVfgqrux_10349261020121938.js",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide.min.js",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide-extension-auto-scroll.min.js",
+     "https://www.istat.it/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=530000",
+     "https://www.istat.it/wp-content/plugins/acf-gblocks/lib/bootstrap/bootstrap.bundle.min.js?ver=6.9.12",
+     "https://www.istat.it/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+     "https://www.istat.it/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+     "https://www.istat.it/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+     "https://www.istat.it/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+     "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/admin/js/jquery.validate.min.js?ver=1.19.5",
+     "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/admin/js/localization/messages_it.js?ver=1.19.5",
+     "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/public/js/mailup-public.js?ver=1.2.7",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide.min.js?ver=6.9.12",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide-extension-auto-scroll.min.js?ver=6.9.12",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/js/custom-select.js?ver=6.9.12",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/assets/mobileMenu/hc-offcanvas-nav.js?ver=6.9.12",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/js/functions.js?ver=6.9.12",
+     "https://www.istat.it/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3",
+     "https://www.istat.it/wp-includes/js/jquery/ui/menu.min.js?ver=1.13.3",
+     "https://www.istat.it/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381"
+    ],
+    "inlineScript": "\n\n\n\n/* <![CDATA[ */\nvar wpml_cookies = {\"wp-wpml_current_language\":{\"value\":\"it\",\"expires\":\"Tue, 01 Dec 2026 03:57:13 GMT\",\"maxAge\":86400,\"path\":\"/\"}};\n//# sourceURL=wpml-cookie-js-extra\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\nwp.i18n.setLocaleData( { 'text direction\\u0004ltr': [ 'ltr' ] } );\n//# sourceURL=wp-i18n-js-after\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\nvar mailup_params = {\"ajax_url\":\"https://www.istat.it/wp-admin/admin-ajax.php\",\"ajaxNonce\":\"4de287d828\"};\n//# sourceURL=mailup-js-extra\n/* ]]> */\n\n\n\n\n\n\n\n/* <![CDATA[ */\nvar egpAjax = {\"ajaxurl\":\"https://www.istat.it/wp-admin/admin-ajax.php\",\"suggestString\":\"Suggerimenti di ricerca\",\"enableAutocomplete\":\"\",\"popupDelay\":\"100000\",\"popupEnabled\":\"\",\"popupLater\":\"900000\",\"popupNo\":\"7776000000\",\"currentLang\":\"it\"};\n//# sourceURL=functions-js-extra\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\n( function( domain, translations ) {\n\tvar localeData = translations.locale_data[ domain ] || translations.locale_data.messages;\n\tlocaleData[\"\"].domain = domain;\n\twp.i18n.setLocaleData( localeData, domain );\n} )( \"default\", {\"translation-revision-date\":\"2024-05-31 12:01:00+0000\",\"generator\":\"GlotPress\\/4.0.1\",\"domain\":\"messages\",\"locale_data\":{\"messages\":{\"\":{\"domain\":\"messages\",\"plural-forms\":\"nplurals=2; plural=n != 1;\",\"lang\":\"it\"},\"Notifications\":[\"Notifiche\"]}},\"comment\":{\"reference\":\"wp-includes\\/js\\/dist\\/a11y.js\"}} );\n//# sourceURL=wp-a11y-js-translations\n/* ]]> */\n\n\n\n\n\n\n\r\n var _paq = window._paq || [];\r\n /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\r\n _paq.push([\"setDomains\", [\"*.www.istat.it\",\"*.www.istat.it\"]]);\r\n _paq.push(['trackPageView']);\r\n _paq.push(['enableLinkTracking']);\r\n (function() {\r\n  var u=\"https://analytics.istat.it/\";\r\n  _paq.push(['setTrackerUrl', u+'matomo.php']);\r\n  _paq.push(['setSiteId', '40']);\r\n  var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\r\n  g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\r\n })();\r\n\n{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.istat.it\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Statistiche per temi\",\"item\":\"https://www.istat.it/statistiche-per-temi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Censimenti\",\"item\":\"https://www.istat.it/statistiche-per-temi/censimenti/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Censimenti storici\",\"item\":\"https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Agricoltura\",\"item\":\"https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"Agricoltura 2010\",\"item\":\"https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/\"}]}\n\r\n    function copyLink() {\r\n        navigator.clipboard\r\n        .writeText(\"https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010\")\r\n        .then(() => {\r\n            alert(\"L'URL è stato copiato\");\r\n        })\r\n        .catch(() => {\r\n            alert(\"L'URL non è stato copiato\");\r\n        });\r\n    }\r\n\n\n\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/wp-*.php\",\"/wp-admin/*\",\"/wp-content/uploads/*\",\"/wp-content/*\",\"/wp-content/plugins/*\",\"/wp-content/themes/EGPbs5-child/*\",\"/wp-content/themes/EGPbs5/*\",\"/*\\\\?(.+)\"]}},{\"not\":{\"selector_matches\":\"a[rel~=\\\"nofollow\\\"]\"}},{\"not\":{\"selector_matches\":\".no-prefetch, .no-prefetch a\"}}]},\"eagerness\":\"conservative\"}]}\n\n\n\n/* <![CDATA[ */\nvar wpcf7 = {\n    \"api\": {\n        \"root\": \"https:\\/\\/www.istat.it\\/wp-json\\/\",\n        \"namespace\": \"contact-form-7\\/v1\"\n    },\n    \"cached\": 1\n};\n//# sourceURL=contact-form-7-js-before\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\nvar inlineModalsData = {\"i18n\":{\"close\":\"Close\"}};\n//# sourceURL=inline-modals-fe-js-extra\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\njQuery(function(jQuery){jQuery.datepicker.setDefaults({\"closeText\":\"Chiudi\",\"currentText\":\"Oggi\",\"monthNames\":[\"Gennaio\",\"Febbraio\",\"Marzo\",\"Aprile\",\"Maggio\",\"Giugno\",\"Luglio\",\"Agosto\",\"Settembre\",\"Ottobre\",\"Novembre\",\"Dicembre\"],\"monthNamesShort\":[\"Gen\",\"Feb\",\"Mar\",\"Apr\",\"Mag\",\"Giu\",\"Lug\",\"Ago\",\"Set\",\"Ott\",\"Nov\",\"Dic\"],\"nextText\":\"Prossimo\",\"prevText\":\"Precedente\",\"dayNames\":[\"domenica\",\"luned\\u00ec\",\"marted\\u00ec\",\"mercoled\\u00ec\",\"gioved\\u00ec\",\"venerd\\u00ec\",\"sabato\"],\"dayNamesShort\":[\"Dom\",\"Lun\",\"Mar\",\"Mer\",\"Gio\",\"Ven\",\"Sab\"],\"dayNamesMin\":[\"D\",\"L\",\"M\",\"M\",\"G\",\"V\",\"S\"],\"dateFormat\":\"d MM yy\",\"firstDay\":1,\"isRTL\":false});});\n//# sourceURL=jquery-ui-datepicker-js-after\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\n        var turnstileIds = [];\n        \n        window.cf7srLoadTurnstile = function() {\n            var widgets = document.querySelectorAll('.cf7sr-g-turnstile');\n            for (var i = 0; i < widgets.length; ++i) {\n                var widget = widgets[i];\n                if (typeof turnstile !== 'undefined') {\n                    turnstileIds.push(\n                        turnstile.render('#' + widget.id, {\n                            'sitekey' : \"0x4AAAAAACHkorbnM803AFsd\"\n                        })\n                    );\n                }\n            }\n        };\n\n        window.cf7srResetTurnstile = function() {\n            for (var i = 0; i < turnstileIds.length; i++) {\n                if (typeof turnstile !== 'undefined') {\n                    turnstile.reset(turnstileIds[i]);\n                }\n            }\n        };\n\n        document.addEventListener('wpcf7invalid', cf7srResetTurnstile);\n        document.addEventListener('wpcf7mailsent', cf7srResetTurnstile);\n        document.addEventListener('invalid.wpcf7', cf7srResetTurnstile);\n        document.addEventListener('mailsent.wpcf7', cf7srResetTurnstile);\n    \n//# sourceURL=cf7sr-turnstile-api-js-before\n/* ]]> */\n\n\n\n{\"baseUrl\":\"https://s.w.org/images/core/emoji/17.0.2/72x72/\",\"ext\":\".png\",\"svgUrl\":\"https://s.w.or",
+    "links": [
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/#top-menu",
+      "text": "Vai al menù della testata"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/#main-menu",
+      "text": "Vai al menù principale"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/#main-content",
+      "text": "Vai al contenuto principale"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/#side-navigation",
+      "text": "Vai al menù laterale"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/#page-content",
+      "text": "Vai al contenuto di pagina"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/",
+      "text": "RIMANI SU ITALIANO"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/",
+      "text": "2010-2015"
+     },
+     {
+      "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010",
+      "text": ""
+     },
+     {
+      "url": "https://twitter.com/intent/tweet?text=Home2&url=https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010",
+      "text": ""
+     },
+     {
+      "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010",
+      "text": ""
+     },
+     {
+      "url": "https://www.istat.it/wp-content/uploads/2024/02/1425-12_Vol_VI_Cens_Agricoltura_INT_CD_1_Trimboxes_ipp.pdf",
+      "text": "volume on line"
+     },
+     {
+      "url": "https://www.istat.it/wp-content/uploads/2024/02/Tavole-censAgric.zip",
+      "text": "tavole statistiche"
+     },
+     {
+      "url": "https://esploradati.istat.it/databrowser/#/it/censimentoagricoltura/categories/IT1,Z1420AGR_CENS2010,1.0",
+      "text": "IstatData"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/#feedback_completo",
+      "text": "Vuoi segnalare qualcosa su questa pagina?"
+     }
+    ],
+    "text": "Agricoltura 2010 – Istat Vai al menù della testata Vai al menù principale Vai al contenuto principale Vai al menù laterale Vai al contenuto di pagina English Homepage Home Informazioni sulle rilevazioni Attività e servizi per tipo di utenti Per tutti Sportelli sul territorio European data support Biblioteca Archivio storico Giornalisti Appuntamenti Embargo Articoli e interviste Istat in breve Storia Rispondenti Informazioni sulle rilevazioni e questionari Elenco soggetti esterni trattamento dati Sanzioni amministrative Ricercatori Eventi segnalati dalle società scientifiche Laboratorio ADELE Promozione della ricerca Studenti e docenti Master EMOS Statistica e Cittadinanza Formazione per docenti Progetti per le scuole Pacchetti didattici Competizioni e premi Enti del Sistan English HomePage Imposta Lingua Language Settings Per favore conferma la tua preferenza. Please confirm your preference. SWITCH TO ENGLISH RIMANI SU ITALIANO Imposta Lingua Language Settings Per favore conferma la tua preferenza. Please confirm your preference. SWITCH TO ENGLISH RIMANI SU ITALIANO Statistiche per temi Popolazione Popolazione e Famiglie Condizioni economiche delle famiglie Vita quotidiana e opinioni dei cittadini Società e Istituzioni Cultura, comunicazione e viaggi Salute e Sanità Assistenza e previdenza Giustizia e sicurezza Pubbliche amministrazioni e istituzioni private Istruzione e Lavoro Istruzione e Formazione Lavoro e retribuzioni Economia Conti nazionali Imprese Industria e costruzioni Servizi Agricoltura Prezzi Commercio estero Ambiente e Territorio Ambiente ed energia Territorio e cartografia Censimenti Agricoltura Popolazione e abitazioni Imprese Istituzioni pubbliche Istituzioni non profit Censimenti storici Focus Violenza sulle donne Benessere e sostenibilità Dati alla mano Statistiche territoriali per le politiche di sviluppo Congiuntura Informazioni territoriali e cartografiche La povertà educativa Statistiche A-Z Dati Banche Dati Microdati Ad uso pubblico Standard Per la ricerca (MFR) Per il Sistan Laboratorio ADELE File integrati Normativa Tavole di dati Infografiche e grafici Infografiche Grafici interattivi Dashboard Rappresentazioni cartografiche Calcolatori Conta nomi Rivalutazioni Soglia di povertà Matrimoni in Italia Statistiche Smart da Big Data Open Data High value datasets Comunicati e Analisi Cerca comunicati e analisi Comunicati stampa Pubblicazioni Rivista di statistica ufficiale Istat working papers Audizioni e contributi al Parlamento Statistiche sperimentali Classificazioni non standard Nuovi indicatori Analisi e quadri interpretativi Sperimentazioni su big data Classificazioni e Strumenti Classificazioni Strumenti per la qualità Linee guida Sistema informativo per la qualità (SIQual) Schede standard di qualità Strumenti per la qualità nel Sistan Metodi e software del processo statistico Fase di progettazione Fase di raccolta Fase di elaborazione Fase di analisi Software di analisi online Ontologie Web Services SDMX Schema: il Catalogo nazionale della semantica dei dati L’Istituto Organizzazione Organigramma Normativa Comitato unico di garanzia Presidente Articoli e interviste Interventi e presentazioni Presidenti dal 1926 Uffici Territoriali Attività Intelligenza Artificiale e innovazione statistica Rilevazioni ed elaborazioni Ricerca Qualità Peer review 2021-2023 Istat 100 Eventi e incontri scientifici Relazioni internazionali L’Istat nella UE e nel mondo Cooperazione tecnica Sistema statistico nazionale list Censimenti In questa sezione Statistiche per temi Popolazione Popolazione e Famiglie Condizioni economiche delle famiglie Vita quotidiana e opinioni dei cittadini Società e Istituzioni Cultura, comunicazione e viaggi Salute e Sanità Assistenza e previdenza Giustizia e sicurezza Pubbliche amministrazioni e istituzioni private Istruzione e Lavoro Istruzione e Formazione Lavoro e retribuzioni Economia Conti nazionali Imprese Industria e costruzioni Servizi Agricoltura Prezzi Commercio estero Ambiente e Territorio Ambiente ed energia Territorio e cartografia Censimenti Agricoltura 7 Censimento generale Risultati Imprese Risultati Documentazione Normativa e privacy Domande frequenti Istituzioni non profit Risultati Documentazione Normativa e privacy Domande frequenti Campagna di comunicazione Istituzioni pubbliche Risultati Documentazione Normativa e privacy Domande frequenti Popolazione e abitazioni Risultati Documentazione Normativa e privacy Centri comunali di rilevazione Come partecipare Domande frequenti Campagna di comunicazione Censimenti storici Popolazione e abitazioni Popolazione 2011 Popolazione 2001 Sperimentali 2017 Industria e servizi Imprese 2011 Imprese 2001 Istituzioni pubbliche Istituzioni non profit Agricoltura Agricoltura 2010 Agricoltura 2000 Focus Invecchiamento della popolazione Popolazione e famiglie Vita quotidiana e opinioni dei cittadini Condizioni economiche delle famiglie e disuguaglianza Lavoro e retribuzioni Salute e sanità L’invecchiamento nelle letture dell’Istat Dati territoriali Altre diffusioni Violenza sulle donne Il contesto Normativa internazionale Normativa Italiana Politiche Definizioni e indicatori Il fenomeno Omicidi di donne Violenza dentro e fuori la famiglia Il numero delle vittime e le forme di violenza Violenza e accesso delle donne alle strutture ospedaliere Accessi delle donne in Pronto Soccorso Ricoveri ospedalieri di donne Violenza sul luogo di lavoro Stereotipi e utilizzo dei social Stereotipi Utilizzo dei social La fuoriuscita Numero di pubblica utilità 1522 Centri antiviolenza e Case rifugio Programmi per gli autori di reato Reti territoriali per la governance Il percorso giudiziario Denunce Forze di Polizia Misure di protezione Procedimenti definiti in Procura Procedimenti presso GIP e GUP Procedimenti sezioni dibattimentali Condanne Detenuti Minori nell’area penale La prevenzione Campagne di sensibilizzazione Attività istituzionali Esperienze internazionali Speciale Covid-19 Benessere e sostenibilità La misurazione del benessere (BES) Il rapporto Istat sul Bes Gli indicatori del Bes Il BES nei documenti di economia e finanza Il Bes dei territori I grafici interattivi Obiettivi di sviluppo sostenibile Il rapporto SDGs Gli indicatori Istat Quali sono i 17 goal Grafici interattivi SDGs Link utili Dati alla mano Dalla viva voce Cosa significa Le news I podcast Luoghi comuni Top video Esplora Calcoliamo Gioca e impara Giochi Fiabe Come si fa ABC dei giovanissimi Statistiche territoriali per le politiche di sviluppo Sistemi informativi e banche dati Nuova produzione statistica territoriale Specializzazione intelligente Attività trasversali Progetti precedenti 2001-2008 2010-2015 Informazioni territoriali e cartografiche Unità amministrative Statistiche sul territorio Sistemi locali del lavoro e distretti industriali Indicatori di qualità SLL Principale documentazione SSL Dimensione ambito territoriale Risultati dei censimenti per sistema locale del lavoro Cities & functional urban areas Rappresentazioni cartografiche interattive Mappa dei rischi dei Comuni italiani Indicatori Approfondimenti sui rischi Atlanti statistici territoriali Congiuntura Temi della congiuntura Conti nazionali Costruzioni Clima di fiducia Servizi Industria Lavoro Commercio estero Prezzi Nota sull’andamento dell’economia e previsioni Analisi internazionali Competitività La povertà educativa La Commissione scientifica L’approccio di misurazione Gli indicatori Statistiche A-Z Home / Statistiche per temi / Censimenti / Censimenti storici / Agricoltura / Agricoltura 2010 Condividi: 6° Censimento agricoltura 2010 Il 6° Censimento dell’agricoltura , partito il 24 ottobre 2010, ha visto in attività una rete censuaria costituita, oltre che dall’Istat, da più di 20 mila operatori presso gli Enti territoriali. L’impegno di tutti ha permesso di mettere in luce la struttura dell’agricoltura italiana, fondamentale per indirizzare le politiche di sviluppo. In questa sezione In questa edizione del Censimento, per la prima volta, le aziende agricole hanno avuto la possibilità di compilare on line il questionario e sono state oltre 61 mila quelle che hanno partecipato via web. Inoltre, il 6° Censimento dell’agricoltura è stato il primo a sperimentare la presenza sui social network: il profilo Facebook dedicato ha contato oltre 7.200 contatti. Sono inoltre disponibili tutti i documenti del 6° Censimento dell’agricoltura pubblicati su questo sito. Tra gli altri, gli Atti del 6° Censimento generale dell’agricoltura – pubblicati il 19 febbraio 2014 – raccontano i diversi aspetti dell’operazione censuaria: dall’iter normativo percorso alle principali soluzioni organizzative, tecniche e metodologiche messe a punto. Le tappe della diffusione dei dati censuari luglio 2011: dati provvisori luglio 2012: principali risultati definitivi diffusi attraverso un’ampia sintesi dei dati e un comunicato stampa luglio 2012: data warehouse con tutti i dati definitivi luglio 2012: primi file di microdati per gli enti Sistan e per i ricercatori (Laboratorio ADELE) su Anagrafica, Azienda, Lavoro, Vite, Ubicazione degli allevamenti e dei terreni per comune agosto 2012: volume on line e cartaceo con i principali risultati strutturali con dettaglio territoriale, 84 tavole statistiche e confronti storici luglio 2013: Caratteristiche delle aziende agricole luglio 2013: volume tematico su capitale umano e stratificazione sociale in formato elettronico e a stampa febbraio 2014: Atti del Censimento marzo 2014: volume tematico sull’attività agricola italiana analizzata nelle sue diverse dimensioni anche attraverso la rappresentazione cartografica dei fenomeni, in formato elettronico novembre 2014: volume tematico sull’utilizzo della risorsa idrica a fini irrigui nell’agricoltura , descrive il ricorso all’irrigazione nell’attività agricola italiana, in relazione alle caratteristiche dell’azienda, agli aspetti gestionali e a diverse dimensioni territoriali, in formato elettronico. Accesso ai dati IstatData Ti è stata utile questa pagina? [honeypot nome id:nome timecheck_enabled:true] Sì No [honeypot email id:email timecheck_enabled:true][honeypot privacy id:privacy timecheck_enabled:true] Vuoi segnalare qualcosa su questa pagina? Che tipo di commento vuoi lasciare? * Seleziona la tipologia della segnalazione Osservazioni e/o suggerimenti (O) Segnalazioni di anomalie (A) Inserisci il tuo commento * * Tutti i campi sono obbligatori Si prega di non fornire dati di natura personale (ad esempio dati di contatto). Per ogni altra comunicazione e per richiedere dati, pubblicazioni, file di microdati, ricerche storiche e richieste personalizzate basta accedere a Contact centre Contatti Iscriviti a IstatNewsletter Privacy Dichiarazione di accessibilità Amministrazione Trasparente Whistleblowing Pubblicità legale Atti di notifica Note legali Sistan Eurostat Altri servizi Back to top Iscriviti alla nostra Newsletter Gli aggiornamenti di Istat ogni settimana Inserisci la tua email"
+   },
+   {
+    "url": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 119440,
+    "sha256": "bf51f47ace1ad89efca6909b160d6946757530729fc8fcd853fa2b437813c02a",
+    "forms": [
+     {
+      "action": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/#wpcf7-f5-o1",
+      "method": "post",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "_wpcf7",
+        "type": "hidden",
+        "value": "5",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_version",
+        "type": "hidden",
+        "value": "6.1.7",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_locale",
+        "type": "hidden",
+        "value": "it_IT",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_unit_tag",
+        "type": "hidden",
+        "value": "wpcf7-f5-o1",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_container_post",
+        "type": "hidden",
+        "value": "0",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_posted_data_hash",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7dtx_version",
+        "type": "hidden",
+        "value": "5.0.7",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "pagina_votata",
+        "type": "hidden",
+        "value": "/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "data-feedback",
+        "type": "date",
+        "value": "2026-11-30",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "feedback_value",
+        "type": "checkbox",
+        "value": "O",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "feedback_value",
+        "type": "checkbox",
+        "value": "N",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "",
+        "type": "submit",
+        "value": "Invia",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/#wpcf7-f7032-o2",
+      "method": "post",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "_wpcf7",
+        "type": "hidden",
+        "value": "7032",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_version",
+        "type": "hidden",
+        "value": "6.1.7",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_locale",
+        "type": "hidden",
+        "value": "it_IT",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_unit_tag",
+        "type": "hidden",
+        "value": "wpcf7-f7032-o2",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_container_post",
+        "type": "hidden",
+        "value": "0",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7_posted_data_hash",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "_wpcf7dtx_version",
+        "type": "hidden",
+        "value": "5.0.7",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "pagina_votata",
+        "type": "hidden",
+        "value": "/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/",
+        "options": []
+       },
+       {
+        "tag": "select",
+        "name": "tipo_di_commento",
+        "type": "",
+        "value": "",
+        "options": [
+         [
+          "",
+          "Seleziona la tipologia della segnalazione"
+         ],
+         [
+          "O",
+          "Osservazioni e/o suggerimenti (O)"
+         ],
+         [
+          "A",
+          "Segnalazioni di anomalie (A)"
+         ]
+        ]
+       },
+       {
+        "tag": "textarea",
+        "name": "feedback_completo",
+        "type": "",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "cf7sr-turnstile",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "",
+        "type": "submit",
+        "value": "Invia la tua opinione",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.istat.it/iscriviti-a-istatnewsletter/",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "",
+        "type": "hidden",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "nmail",
+        "type": "email",
+        "value": "",
+        "options": []
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://www.istat.it/ruxitagentjs_ICA7NVfgqrux_10349261020121938.js",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide.min.js",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide-extension-auto-scroll.min.js",
+     "https://www.istat.it/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=530000",
+     "https://www.istat.it/wp-content/plugins/acf-gblocks/lib/bootstrap/bootstrap.bundle.min.js?ver=6.9.12",
+     "https://www.istat.it/wp-includes/js/dist/hooks.min.js?ver=dd5603f07f9220ed27f1",
+     "https://www.istat.it/wp-includes/js/dist/i18n.min.js?ver=c26c3dc7bed366793375",
+     "https://www.istat.it/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+     "https://www.istat.it/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+     "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/admin/js/jquery.validate.min.js?ver=1.19.5",
+     "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/admin/js/localization/messages_it.js?ver=1.19.5",
+     "https://www.istat.it/wp-content/plugins/mailup-email-and-newsletter-subscription-form/public/js/mailup-public.js?ver=1.2.7",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide.min.js?ver=6.9.12",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/splide/splide-extension-auto-scroll.min.js?ver=6.9.12",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/js/custom-select.js?ver=6.9.12",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/assets/mobileMenu/hc-offcanvas-nav.js?ver=6.9.12",
+     "https://www.istat.it/wp-content/themes/EGPbs5-child/js/functions.js?ver=6.9.12",
+     "https://www.istat.it/wp-includes/js/jquery/ui/core.min.js?ver=1.13.3",
+     "https://www.istat.it/wp-includes/js/jquery/ui/menu.min.js?ver=1.13.3",
+     "https://www.istat.it/wp-includes/js/dist/dom-ready.min.js?ver=f77871ff7694fffea381"
+    ],
+    "inlineScript": "\n\n\n\n/* <![CDATA[ */\nvar wpml_cookies = {\"wp-wpml_current_language\":{\"value\":\"it\",\"expires\":\"Tue, 01 Dec 2026 21:03:43 GMT\",\"maxAge\":86400,\"path\":\"/\"}};\n//# sourceURL=wpml-cookie-js-extra\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\nwp.i18n.setLocaleData( { 'text direction\\u0004ltr': [ 'ltr' ] } );\n//# sourceURL=wp-i18n-js-after\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\nvar mailup_params = {\"ajax_url\":\"https://www.istat.it/wp-admin/admin-ajax.php\",\"ajaxNonce\":\"01887cbd71\"};\n//# sourceURL=mailup-js-extra\n/* ]]> */\n\n\n\n\n\n\n\n/* <![CDATA[ */\nvar egpAjax = {\"ajaxurl\":\"https://www.istat.it/wp-admin/admin-ajax.php\",\"suggestString\":\"Suggerimenti di ricerca\",\"enableAutocomplete\":\"\",\"popupDelay\":\"100000\",\"popupEnabled\":\"\",\"popupLater\":\"900000\",\"popupNo\":\"7776000000\",\"currentLang\":\"it\"};\n//# sourceURL=functions-js-extra\n/* ]]> */\n\n\n\n\n\n\n/* <![CDATA[ */\n( function( domain, translations ) {\n\tvar localeData = translations.locale_data[ domain ] || translations.locale_data.messages;\n\tlocaleData[\"\"].domain = domain;\n\twp.i18n.setLocaleData( localeData, domain );\n} )( \"default\", {\"translation-revision-date\":\"2024-05-31 12:01:00+0000\",\"generator\":\"GlotPress\\/4.0.1\",\"domain\":\"messages\",\"locale_data\":{\"messages\":{\"\":{\"domain\":\"messages\",\"plural-forms\":\"nplurals=2; plural=n != 1;\",\"lang\":\"it\"},\"Notifications\":[\"Notifiche\"]}},\"comment\":{\"reference\":\"wp-includes\\/js\\/dist\\/a11y.js\"}} );\n//# sourceURL=wp-a11y-js-translations\n/* ]]> */\n\n\n\n\n\n\n\r\n var _paq = window._paq || [];\r\n /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\r\n _paq.push([\"setDomains\", [\"*.www.istat.it\",\"*.www.istat.it\"]]);\r\n _paq.push(['trackPageView']);\r\n _paq.push(['enableLinkTracking']);\r\n (function() {\r\n  var u=\"https://analytics.istat.it/\";\r\n  _paq.push(['setTrackerUrl', u+'matomo.php']);\r\n  _paq.push(['setSiteId', '40']);\r\n  var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\r\n  g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\r\n })();\r\n\n{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.istat.it\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Statistiche per temi\",\"item\":\"https://www.istat.it/statistiche-per-temi/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Focus\",\"item\":\"https://www.istat.it/statistiche-per-temi/focus/\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Statistiche territoriali per le politiche di sviluppo\",\"item\":\"https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/\"},{\"@type\":\"ListItem\",\"position\":5,\"name\":\"Progetti precedenti\",\"item\":\"https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/\"},{\"@type\":\"ListItem\",\"position\":6,\"name\":\"2010-2015\",\"item\":\"https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/\"}]}\n\r\n    function copyLink() {\r\n        navigator.clipboard\r\n        .writeText(\"https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015\")\r\n        .then(() => {\r\n            alert(\"L'URL è stato copiato\");\r\n        })\r\n        .catch(() => {\r\n            alert(\"L'URL non è stato copiato\");\r\n        });\r\n    }\r\n\n\n\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/wp-*.php\",\"/wp-admin/*\",\"/wp-content/uploads/*\",\"/wp-content/*\",\"/wp-content/plugins/*\",\"/wp-content/themes/EGPbs5-child/*\",\"/wp-content/themes/EGPbs5/*\",\"/*\\\\?(.+)\"]}},{\"not\":{\"selector_matches\":\"a[rel~=\\\"nofollow\\\"]\"}},{\"not\":{\"selector_matches\":\".no-prefetch, .no-prefetch a\"}}]},\"eagerness\":\"conservative\"}]}\n\n\n\n/* <![CDATA[ */\nvar wpcf7 = {\n    \"api\": {\n        \"root\": \"https:\\/\\/www.istat.it\\/wp-json\\/\",\n        \"namespace\": \"contact-form-7\\/v1\"\n    },\n    \"cached\": 1\n};\n//# sourceURL=contact-form-7-js-before\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\nvar inlineModalsData = {\"i18n\":{\"close\":\"Close\"}};\n//# sourceURL=inline-modals-fe-js-extra\n/* ]]> */\n\n\n\n\n/* <![CDATA[ */\njQuery(function(jQuery){jQuery.datepicker.setDefaults({\"closeText\":\"Chiudi\",\"currentText\":\"Oggi\",\"monthNames\":[\"Gennaio\",\"Febbraio\",\"Marzo\",\"Aprile\",\"Maggio\",\"Giugno\",\"Luglio\",\"Agosto\",\"Settembre\",\"Ottobre\",\"Novembre\",\"Dicembre\"],\"monthNamesShort\":[\"Gen\",\"Feb\",\"Mar\",\"Apr\",\"Mag\",\"Giu\",\"Lug\",\"Ago\",\"Set\",\"Ott\",\"Nov\",\"Dic\"],\"nextText\":\"Prossimo\",\"prevText\":\"Precedente\",\"dayNames\":[\"domenica\",\"luned\\u00ec\",\"marted\\u00ec\",\"mercoled\\u00ec\",\"gioved\\u00ec\",\"venerd\\u00ec\",\"sabato\"],\"dayNamesShort\":[\"Dom\",\"Lun\",\"Mar\",\"Mer\",\"Gio\",\"Ven\",\"Sab\"],\"dayNamesMin\":[\"D\",\"L\",\"M\",\"M\",\"G\",\"V\",\"S\"],\"dateFormat\":\"d MM yy\",\"firstDay\":1,\"isRTL\":false});});\n//# sourceURL=jquery-ui-datepicker-js-after\n/* ]]> */\n\n\n\n\n\n/* <![CDATA[ */\n        var turnstileIds = [];\n        \n        window.cf7srLoadTurnstile = function() {\n            var widgets = document.querySelectorAll('.cf7sr-g-turnstile');\n            for (var i = 0; i < widgets.length; ++i) {\n                var widget = widgets[i];\n                if (typeof turnstile !== 'undefined') {\n                    turnstileIds.push(\n                        turnstile.render('#' + widget.id, {\n                            'sitekey' : \"0x4AAAAAACHkorbnM803AFsd\"\n                        })\n                    );\n                }\n            }\n        };\n\n        window.cf7srResetTurnstile = function() {\n            for (var i = 0; i < turnstileIds.length; i++) {\n                if (typeof turnstile !== 'undefined') {\n                    turnstile.reset(turnstileIds[i]);\n                }\n            }\n        };\n\n        document.addEventListener('wpcf7invalid', cf7srResetTurnstile);\n        document.addEventListener('wpcf7mailsent', cf7srResetTurnstile);\n        document.addEventListener('invalid.wpcf7', cf7srResetTurnstile);\n        document.addEventListener('mailsent.wpcf7', cf7srResetTurnstile);\n   ",
+    "links": [
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/#top-menu",
+      "text": "Vai al menù della testata"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/#main-menu",
+      "text": "Vai al menù principale"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/#main-content",
+      "text": "Vai al contenuto principale"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/#side-navigation",
+      "text": "Vai al menù laterale"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/#page-content",
+      "text": "Vai al contenuto di pagina"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/",
+      "text": "RIMANI SU ITALIANO"
+     },
+     {
+      "url": "https://www.facebook.com/sharer/sharer.php?u=https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015",
+      "text": ""
+     },
+     {
+      "url": "https://twitter.com/intent/tweet?text=Home2&url=https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015",
+      "text": ""
+     },
+     {
+      "url": "https://www.linkedin.com/sharing/share-offsite/?url=https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015",
+      "text": ""
+     },
+     {
+      "url": "https://www.istat.it/wp-content/uploads/2024/02/ebook-politiche-di-sviluppo.pdf",
+      "text": "Statistiche per le politiche di sviluppo a supporto dei decisori pubblici"
+     },
+     {
+      "url": "https://www.istat.it/statistiche-per-temi/focus/statistiche-territoriali-per-le-politiche-di-sviluppo/progetti-precedenti/2010-2015/#feedback_completo",
+      "text": "Vuoi segnalare qualcosa su questa pagina?"
+     }
+    ],
+    "text": "2010-2015 – Istat Vai al menù della testata Vai al menù principale Vai al contenuto principale Vai al menù laterale Vai al contenuto di pagina English Homepage Home Informazioni sulle rilevazioni Attività e servizi per tipo di utenti Per tutti Sportelli sul territorio European data support Biblioteca Archivio storico Giornalisti Appuntamenti Embargo Articoli e interviste Istat in breve Storia Rispondenti Informazioni sulle rilevazioni e questionari Elenco soggetti esterni trattamento dati Sanzioni amministrative Ricercatori Eventi segnalati dalle società scientifiche Laboratorio ADELE Promozione della ricerca Studenti e docenti Master EMOS Statistica e Cittadinanza Formazione per docenti Progetti per le scuole Pacchetti didattici Competizioni e premi Enti del Sistan English HomePage Imposta Lingua Language Settings Per favore conferma la tua preferenza. Please confirm your preference. SWITCH TO ENGLISH RIMANI SU ITALIANO Imposta Lingua Language Settings Per favore conferma la tua preferenza. Please confirm your preference. SWITCH TO ENGLISH RIMANI SU ITALIANO Statistiche per temi Popolazione Popolazione e Famiglie Condizioni economiche delle famiglie Vita quotidiana e opinioni dei cittadini Società e Istituzioni Cultura, comunicazione e viaggi Salute e Sanità Assistenza e previdenza Giustizia e sicurezza Pubbliche amministrazioni e istituzioni private Istruzione e Lavoro Istruzione e Formazione Lavoro e retribuzioni Economia Conti nazionali Imprese Industria e costruzioni Servizi Agricoltura Prezzi Commercio estero Ambiente e Territorio Ambiente ed energia Territorio e cartografia Censimenti Agricoltura Popolazione e abitazioni Imprese Istituzioni pubbliche Istituzioni non profit Censimenti storici Focus Violenza sulle donne Benessere e sostenibilità Dati alla mano Statistiche territoriali per le politiche di sviluppo Congiuntura Informazioni territoriali e cartografiche La povertà educativa Statistiche A-Z Dati Banche Dati Microdati Ad uso pubblico Standard Per la ricerca (MFR) Per il Sistan Laboratorio ADELE File integrati Normativa Tavole di dati Infografiche e grafici Infografiche Grafici interattivi Dashboard Rappresentazioni cartografiche Calcolatori Conta nomi Rivalutazioni Soglia di povertà Matrimoni in Italia Statistiche Smart da Big Data Open Data High value datasets Comunicati e Analisi Cerca comunicati e analisi Comunicati stampa Pubblicazioni Rivista di statistica ufficiale Istat working papers Audizioni e contributi al Parlamento Statistiche sperimentali Classificazioni non standard Nuovi indicatori Analisi e quadri interpretativi Sperimentazioni su big data Classificazioni e Strumenti Classificazioni Strumenti per la qualità Linee guida Sistema informativo per la qualità (SIQual) Schede standard di qualità Strumenti per la qualità nel Sistan Metodi e software del processo statistico Fase di progettazione Fase di raccolta Fase di elaborazione Fase di analisi Software di analisi online Ontologie Web Services SDMX Schema: il Catalogo nazionale della semantica dei dati L’Istituto Organizzazione Organigramma Normativa Comitato unico di garanzia Presidente Articoli e interviste Interventi e presentazioni Presidenti dal 1926 Uffici Territoriali Attività Intelligenza Artificiale e innovazione statistica Rilevazioni ed elaborazioni Ricerca Qualità Peer review 2021-2023 Istat 100 Eventi e incontri scientifici Relazioni internazionali L’Istat nella UE e nel mondo Cooperazione tecnica Sistema statistico nazionale focus-on Statistiche territoriali per le politiche di sviluppo In questa sezione Statistiche territoriali per le politiche di sviluppo Sistemi informativi e banche dati Nuova produzione statistica territoriale Specializzazione intelligente Attività trasversali Progetti precedenti 2001-2008 2010-2015 Home / Statistiche per temi / Focus / Statistiche territoriali per le... / Progetti precedenti / 2010-2015 Condividi: Progetto 2010-2015 Il Progetto “Informazione statistica territoriale e settoriale per le politiche strutturali 2010-2015” ha l’obiettivo principale di soddisfare i bisogni informativi espressi ai fini della valutazione del Quadro Strategico Nazionale QSN 2007-2013 e, più in generale, realizzare un sistema di statistiche per la misurazione dei risultati degli interventi pubblici per lo sviluppo locale. In questa sezione Il progetto risponde all’obiettivo operativo 1.6 del Programma Operativo Nazionale Governance e Assistenza tecnica: Azioni per il miglioramento dell’informazione statistica. L’Istat, oltre alla realizzazione delle attività, partecipa finanziariamente al progetto con una quota pari al 26% del costo complessivo; il restante 74% proviene, invece, da risorse comunitarie. Il programma di lavoro è concordato con l’Unità di Valutazione (UVAL) del Dipartimento per le Politiche di Sviluppo e Coesione (DPS) del Ministero dello Sviluppo Economico. Le principali attività previste dal progetto si articolano su quattro azioni: Conti economici territoriali: Aggiornamento periodico delle principali variabili macro-economiche della contabilità territoriale regionale, secondo una tempistica anticipata rispetto alla normativa europea. In particolare Pil, unità di lavoro dipendenti e indipendenti e redditi da lavoro dipendente per regione al tempo T+12. E’ anche prevista la stima di un indicatore di attività economica per Sistema Locale del Lavoro. Banca dati di Indicatori territoriali per le politiche di sviluppo : Aggiornamento e ampliamento della Banca dati di indicatori regionali per la valutazione delle politiche di sviluppo già realizzata nel corso della precedente Convenzione. Nuovi indicatori territoriali saranno prodotti per i settori Pubblica Amministrazione, Trasporti, Ambiente, Servizi alle imprese e Progresso e benessere. Sarà, infine, garantita, la massima disaggregazione territoriale dei dati e la realizzazione di strumenti per una più efficace consultazione pubblica delle informazioni. In questa azione rientra anche l’ Atlante statistico dei comuni . Atlante statistico territoriale delle infrastrutture : Revisione, aggiornamento e consultazione interattiva degli indicatori presenti nella Banca dati infrastrutture già realizzata nel periodo di programmazione 2000-2006. Modelli e scenari per la politica di coesione post 2013: Simulazioni sull’evoluzione di variabili socio-economiche su dati regionali per UE, paesi candidati e potenzialmente candidati. I principali risultati del Progetto sono stati raccolti nel volume Statistiche per le politiche di sviluppo a supporto dei decisori pubblici Per informazioni Luigi De Iaco infoterr@istat.it Ti è stata utile questa pagina? [honeypot nome id:nome timecheck_enabled:true] Sì No [honeypot email id:email timecheck_enabled:true][honeypot privacy id:privacy timecheck_enabled:true] Vuoi segnalare qualcosa su questa pagina? Che tipo di commento vuoi lasciare? * Seleziona la tipologia della segnalazione Osservazioni e/o suggerimenti (O) Segnalazioni di anomalie (A) Inserisci il tuo commento * * Tutti i campi sono obbligatori Si prega di non fornire dati di natura personale (ad esempio dati di contatto). Per ogni altra comunicazione e per richiedere dati, pubblicazioni, file di microdati, ricerche storiche e richieste personalizzate basta accedere a Contact centre Contatti Iscriviti a IstatNewsletter Privacy Dichiarazione di accessibilità Amministrazione Trasparente Whistleblowing Pubblicità legale Atti di notifica Note legali Sistan Eurostat Altri servizi Back to top Iscriviti alla nostra Newsletter Gli aggiornamenti di Istat ogni settimana Inserisci la tua email"
+   },
+   {
+    "url": "http://dati-censimentoagricoltura.istat.it/Index.aspx?lang=it",
+    "error": "InvalidURL: URL can't contain control characters. 'esploradati.istat.it ' (found at least ' ')"
+   }
+  ]
+ }
+}

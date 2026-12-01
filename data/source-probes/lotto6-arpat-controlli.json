@@ -1,0 +1,469 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-30T23:41:53Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)\\.(csv|xlsx?|pdf)|classific",
+ "result": {
+  "url": "https://www.arpat.toscana.it/datiemappe/aree-di-balneazione-controlli-e-superamenti/",
+  "contentType": "text/html; charset=UTF-8",
+  "bytes": 265673,
+  "sha256": "4e161392ebc1d639861c4edd0eea096aa11f742de0e3f193babf794a36106fdf",
+  "forms": [
+   {
+    "action": "https://www.arpat.toscana.it/ricerca/",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "text",
+      "type": "text",
+      "value": "",
+      "options": []
+     }
+    ]
+   },
+   {
+    "action": "https://www.arpat.toscana.it/ricerca/",
+    "method": "get",
+    "fields": [
+     {
+      "tag": "input",
+      "name": "text",
+      "type": "text",
+      "value": "",
+      "options": []
+     }
+    ]
+   }
+  ],
+  "scripts": [
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/menu.min.js?ver=1.14.2",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d",
+   "https://www.arpat.toscana.it/wp/wp-includes/js/jquery/ui/autocomplete.min.js?ver=1.14.2",
+   "https://www.arpat.toscana.it/app/plugins/wp-elastic-facets/public/js/n7-elastic-utils.js?ver=1.3.0",
+   "https://www.arpat.toscana.it/app/plugins/wp-elastic-facets/public/js/n7-elastic-facets-public.js?ver=1.3.0",
+   "https://www.arpat.toscana.it/app/themes/arpat25/public/build/assets/app-BygyTbZw.js",
+   "https://www.arpat.toscana.it/app/themes/arpat25/resources/web-components/arpat-map.umd.cjs?ver=1793350670",
+   "https://www.arpat.toscana.it/app/plugins/3d-flipbook-dflip-lite/assets/js/dflip.min.js?ver=2.4.37",
+   "https://www.arpat.toscana.it/app/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1791867378"
+  ],
+  "inlineScript": "\n      var _paq = window._paq = window._paq || [];\n      /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n      _paq.push(['trackPageView']);\n      _paq.push(['enableLinkTracking']);\n      (function() {\n        var u=\"https://ingestion.webanalytics.italia.it/\";\n        _paq.push(['setTrackerUrl', u+'matomo.php']);\n        _paq.push(['setSiteId', '1239']);\n        var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n        g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);\n      })();\n    \n{\"@context\":\"https:\\/\\/schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/aree-di-balneazione-controlli-e-superamenti\\/\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/aree-di-balneazione-controlli-e-superamenti\\/\",\"name\":\"Aree di balneazione - Controlli e superamenti dei limiti - anni 2014-2024 - ARPAT\",\"isPartOf\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#website\"},\"primaryImageOfPage\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/aree-di-balneazione-controlli-e-superamenti\\/#primaryimage\"},\"image\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/aree-di-balneazione-controlli-e-superamenti\\/#primaryimage\"},\"thumbnailUrl\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/datiemappe\\/dati\\/controlli-aree-balneazione-2014-2024.webp\",\"datePublished\":\"2025-09-01T06:55:00+00:00\",\"dateModified\":\"2026-02-13T14:23:11+00:00\",\"breadcrumb\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/aree-di-balneazione-controlli-e-superamenti\\/#breadcrumb\"},\"inLanguage\":\"it-IT\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/aree-di-balneazione-controlli-e-superamenti\\/\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"it-IT\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/aree-di-balneazione-controlli-e-superamenti\\/#primaryimage\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/datiemappe\\/dati\\/controlli-aree-balneazione-2014-2024.webp\",\"contentUrl\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/datiemappe\\/dati\\/controlli-aree-balneazione-2014-2024.webp\",\"width\":1000,\"height\":197,\"caption\":\"Aree di balneazione - Controlli e superamenti dei limiti - anni 2014-2024\"},{\"@type\":\"BreadcrumbList\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/datiemappe\\/aree-di-balneazione-controlli-e-superamenti\\/#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https:\\/\\/www.arpat.toscana.it\\/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Dati e Mappe\",\"item\":\"https:\\/\\/www.arpat.toscana.it\\/dati-e-mappe\\/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Aree di balneazione &#8211; Controlli e superamenti dei limiti &#8211; anni 2014-2024\"}]},{\"@type\":\"WebSite\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#website\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/\",\"name\":\"ARPAT\",\"description\":\"\",\"publisher\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https:\\/\\/www.arpat.toscana.it\\/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"it-IT\"},{\"@type\":\"Organization\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#organization\",\"name\":\"Arpat\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/\",\"logo\":{\"@type\":\"ImageObject\",\"inLanguage\":\"it-IT\",\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#\\/schema\\/logo\\/image\\/\",\"url\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/urp\\/logo\\/logo-verticale-colori.webp\",\"contentUrl\":\"https:\\/\\/www.arpat.toscana.it\\/app\\/uploads\\/urp\\/logo\\/logo-verticale-colori.webp\",\"width\":200,\"height\":190,\"caption\":\"Arpat\"},\"image\":{\"@id\":\"https:\\/\\/www.arpat.toscana.it\\/#\\/schema\\/logo\\/image\\/\"}}]}\nwindow.ARPAT_CAT_COMUNICATO_STAMPA_ID = 416;\n\n\n\njQuery.uiBackCompat = true;\n//# sourceURL=jquery-ui-core-js-before\n\n\n\n\njQuery(function(jQuery){jQuery.datepicker.setDefaults({\"closeText\":\"Chiudi\",\"currentText\":\"Oggi\",\"monthNames\":[\"Gennaio\",\"Febbraio\",\"Marzo\",\"Aprile\",\"Maggio\",\"Giugno\",\"Luglio\",\"Agosto\",\"Settembre\",\"Ottobre\",\"Novembre\",\"Dicembre\"],\"monthNamesShort\":[\"Gen\",\"Feb\",\"Mar\",\"Apr\",\"Mag\",\"Giu\",\"Lug\",\"Ago\",\"Set\",\"Ott\",\"Nov\",\"Dic\"],\"nextText\":\"Successivo\",\"prevText\":\"Precedente\",\"dayNames\":[\"domenica\",\"luned\\u00ec\",\"marted\\u00ec\",\"mercoled\\u00ec\",\"gioved\\u00ec\",\"venerd\\u00ec\",\"sabato\"],\"dayNamesShort\":[\"Dom\",\"Lun\",\"Mar\",\"Mer\",\"Gio\",\"Ven\",\"Sab\"],\"dayNamesMin\":[\"D\",\"L\",\"M\",\"M\",\"G\",\"V\",\"S\"],\"dateFormat\":\"d MM yy\",\"firstDay\":1,\"isRTL\":false});});\n//# sourceURL=jquery-ui-datepicker-js-after\n\n\n\n\n\n\nwp.i18n.setLocaleData( { 'text direction\\u0004ltr': [ 'ltr' ] } );\n//# sourceURL=wp-i18n-js-after\n\n\n( function( domain, translations ) {\n\tvar localeData = translations.locale_data[ domain ] || translations.locale_data.messages;\n\tlocaleData[\"\"].domain = domain;\n\twp.i18n.setLocaleData( localeData, domain );\n} )( \"default\", {\"translation-revision-date\":\"2026-10-28 21:04:43+0000\",\"generator\":\"GlotPress\\/4.1.0\",\"domain\":\"messages\",\"locale_data\":{\"messages\":{\"\":{\"domain\":\"messages\",\"plural-forms\":\"nplurals=2; plural=n != 1;\",\"lang\":\"it\"},\"Notifications\":[\"Notifiche\"]}},\"comment\":{\"reference\":\"wp-includes\\/js\\/dist\\/a11y.js\"}} );\n//# sourceURL=wp-a11y-js-translations\n\n\n\n\n\nvar options = {\"ajaxurl\":\"https://www.arpat.toscana.it/wp/wp-admin/admin-ajax.php\",\"facet_mode\":\"true\",\"is_search_page\":\"\"};\n//# sourceURL=n7-elastic-facets-js-extra\n\n\n\n\n{\"prefetch\":[{\"source\":\"document\",\"where\":{\"and\":[{\"href_matches\":\"/*\"},{\"not\":{\"href_matches\":[\"/wp/wp-*.php\",\"/wp/wp-admin/*\",\"/app/uploads/*\",\"/app/*\",\"/app/plugins/*\",\"/app/themes/arpat25/*\",\"/*\\\\?(.+)\"]}},{\"not\":{\"selector_matches\":\"a[rel~=\\\"nofollow\\\"]\"}},{\"not\":{\"selector_matches\":\".no-prefetch, .no-prefetch a\"}}]},\"eagerness\":\"conservative\"}]}\n\n\r\n            window.dFlipLocation = 'https://www.arpat.toscana.it/app/plugins/3d-flipbook-dflip-lite/assets/';\r\n            window.dFlipWPGlobal = {\"text\":{\"toggleSound\":\"Turn on\\/off Sound\",\"toggleThu",
+  "links": [
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-controlli-e-superamenti/controlli-aree-balneazione-2014-2024.pdf",
+    "text": "Scarica file"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-controlli-e-superamenti/controlli-aree-balneazione-2018-2024.csv",
+    "text": "Scarica file"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/06/informativa-privacy-sito-web.pdf",
+    "text": "Cookies"
+   }
+  ],
+  "text": "Aree di balneazione - Controlli e superamenti dei limiti - anni 2014-2024 - ARPAT Vai al contenuto News ed Eventi Lavora con noi FAQ Contatti Vai al profilo X di ARPAT Vai al profilo LinkedIn di ARPAT Vai al profilo Facebook di ARPAT Vai al profilo Flickr di ARPAT Vai al profilo YouTube di ARPAT Vai al profilo Issuu di ARPAT Vai al profilo Feed RSS di ARPAT Clear Invia ricerca Cerca Close search Menu Close menu Agenzia Chi siamo Organizzazione Sistema di gestione Qualità Soddisfazione dell’utente Comitato unico di garanzia - CUG Ufficio relazioni con il pubblico - URP Biblioteca e archivio Attività Monitoraggio e controllo ambientale Supporto Enti e Istituzioni Elaborazione e diffusione della conoscenza Progetti europei Temi ambientali Acque Acque sotterranee Acque superficiali Acque marino costiere Balneazione Aria Qualità dell'aria Emissioni Pollini e spore fungine Biodiversità Coralligeno Cetacei Tartarughe marine Pesci cartilaginei Spiaggiamenti Suolo Bonifica siti contaminati Cave Terre e rocce da scavo: produzione e riutilizzo Fattori di stress Amianto Campi elettromagnetici Rumore Rifiuti Fitofarmaci Aziende a rischio di incidente rilevante AIA - Autorizzazione integrata ambientale Geotermia Grandi opere Acque Aria Biodiversità Suolo Fattori di stress Acque Acque sotterranee Acque superficiali Acque marino costiere Balneazione Aria Qualità dell'aria Emissioni Pollini e spore fungine Biodiversità Coralligeno Cetacei Tartarughe marine Pesci cartilaginei Spiaggiamenti Suolo Bonifica siti contaminati Cave Terre e rocce da scavo: produzione e riutilizzo Fattori di stress Amianto Campi elettromagnetici Rumore Rifiuti Fitofarmaci Aziende a rischio di incidente rilevante AIA - Autorizzazione integrata ambientale Geotermia Grandi opere Dati ambientali Banche Dati Dati e mappe interattive Bollettini Pubblicazioni Cerca nel sito Chiudi ricerca Clear Invia ricerca Balneazione Menu Menu Subheader Chiudi menu Subheader Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Menu Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Stato della balneazione Mappa Divieti temporanei in corso Superamenti nell'anno Divieti permanenti Archivio dati Home Dati e Mappe Acque Balneazione Aree di balneazione – Controlli e superamenti dei limiti – anni 2014-2024 Aree di balneazione – Controlli e superamenti dei limiti – anni 2014-2024 I casi di non conformità delle acque di balneazione e il numero di aree interessate Condividi Condividi Condividi su Facebook Condividi su X Condividi su LinkedIn Condividi su Whatsapp L’indicatore rappresenta i casi di inquinamento nelle acque di balneazione emersi durante le stagioni dal 2014 al 2024 in base ai controlli che hanno rilevato un superamento di almeno uno dei limiti normativi. Nella stagione balneare 2024 i casi di non conformità (superamento dei limiti normativi per almeno uno dei due indicatori) sono stati 39, inferiori a quelli del 2023 (49). Ogni stagione balneare (da aprile a settembre), ARPAT controlla almeno mensilmente tutte le acque di balneazione della Toscana, effettuando misure, prelievi e analisi microbiologiche per determinare l’idoneità alla balneazione. Per approfondire questo tema è possibile consultare le pagine sulle acque di balneazione ed i rapporti annuali sul controllo delle acque di balneazione . Nell’ Annuario dei dati ambientali della Toscana sono presenti i dati di sintesi relativi all’ultimo anno disponibile. Nei file PDF e CSV sono inclusi anche dati relativi ad anni precedenti. Allegati controlli-aree-balneazione-2014-2024 (PDF) 926,28 kb Scarica file controlli-aree-balneazione-2018-2024 (CSV) 5,54 kb Scarica file Contatti Via del Ponte alle Mosse, 211 - 50144 Firenze Telefono: 055 32061 Numero verde: 800-800400 PEC: arpat.protocollo@postacert.toscana.it Come usare la PEC? Amministrazione Amministrazione trasparente Albo on line Bandi di gara Lavora con noi Cosa puoi fare Accesso agli atti Segnalazioni ambientali Reclami e suggerimenti Ufficio stampa Ufficio Stampa Press kit Integrato con Codice fiscale e Partita IVA: 04686190481 Codice per fatturazione elettronica: UFNBJI Scarica la app Consulta rapidamente i dati ambientali. Newsletter Rimani aggiornato sui temi ambientali, concorsi e comunicati stampa. Iscriviti Sistema di Gestione Informativa Privacy Cookies Note legali Accessibilità Vai al profilo X di ARPAT Vai al profilo LinkedIn di ARPAT Vai al profilo Facebook di ARPAT Vai al profilo Flickr di ARPAT Vai al profilo YouTube di ARPAT Vai al profilo Issuu di ARPAT Vai al profilo Feed RSS di ARPAT Gestisci il consenso Per offrire la migliore esperienza possibile, utilizziamo tecnologie come i cookie per memorizzare e/o accedere alle informazioni dei dispositivi. Acconsentendo all'uso di queste tecnologie, ci autorizzi a trattare dati quali il comportamento di navigazione o gli ID univoci su questo sito. Il mancato consenso o la revoca del consenso potrebbero influire negativamente su alcune caratteristiche e funzioni. Funzionali Funzionali Sempre attivo La memorizzazione tecnica o l'accesso sono strettamente necessari per il legittimo scopo di consentire l'utilizzo di un servizio specifico esplicitamente richiesto dall'abbonato o dall'utente, o al solo scopo di effettuare la trasmissione di una comunicazione su una rete di comunicazione elettronica. Preferences Preferences The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user. Statistiche Statistiche La memorizzazione tecnica o l'accesso utilizzati esclusivamente a fini statistici. The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you. Marketing Marketing La memorizzazione tecnica o l'accesso sono necessari per creare profili utente al fine di inviare pubblicità o tracciare l'utente su un sito web o su diversi siti web per scopi di marketing simili. Gestisci opzioni Gestisci servizi Gestisci {vendor_count} fornitori Per saperne di più su questi scopi Accetta Rifiuta Visualizza preferenze Salva preferenze Visualizza preferenze {title} {title} {title} Consenso",
+  "followed": [
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-controlli-e-superamenti/controlli-aree-balneazione-2014-2024.pdf",
+    "contentType": "application/pdf",
+    "bytes": 948515,
+    "sha256": "a9cbf6de22ac64e795c469e83d5936c5fe50c9131b94638558f092f82b8d4a13",
+    "forms": [],
+    "scripts": [],
+    "inlineScript": "",
+    "links": [],
+    "text": "%PDF-1.7 %���� 1002 0 obj > endobj 1018 0 obj >/Filter/FlateDecode/ID[ ]/Index[1002 25]/Info 1001 0 R/Length 81/Prev 947345/Root 1003 0 R/Size 1027/Type/XRef/W[1 2 1]>>stream h�bbd\u0010``b`n\u0007\u0012�\u000f@\u0004\u000f�`�\u0001\u0011V b\u0019�PZ ��\u0001$\u0014�A�5 \u0003\u00101 D�\u0001\u0011r �. �������\u0012�b``�M���� �\u0000�X % endstream endobj startxref 0 %%EOF 1026 0 obj >stream h�b```f``������Y� ̀\u0000� , l@��������(�(.�9�A�\u0003(W��{��� ˟��:S�oL��\u0010\u001a\u001a(��\u0000(�� MB�OsEUeb�ǣ\u0019LJ JJ��\u0002 B��������\u0003D�1���Q���b2P�\u000f�5�N�c�c��yP�h�rEd�rG;v\u000e� �\u001bX �#|㦳�\u0010i�7��Ȃ���- �\u000f\u0002 m[d_~�fԜu�%��K��fm >S`�f�a�;\u0007b\u0000���*\u000f\u0011d�\u0000 \u0007�1�iY@�\u0019'\u0001�9\u0003��)\b�� �@[\u0006>�PCf\u0001) \u0006>�\u0015@6�x\u00015�*G\u0006���PU�\u0000\u0002 \u0000n?W� endstream endobj 1003 0 obj >/Metadata 318 0 R/OpenAction[24 0 R/XYZ null null 0]/Outlines 635 0 R/OutputIntents[1000 0 R]/Pages 997 0 R/StructTreeRoot 648 0 R/Type/Catalog>> endobj 1004 0 obj > endobj 1005 0 obj >stream hޜRmk�0\u0010�+��Q�$��6�@ ϴPFi� \u0016�AqTG���VK��w'��2� f8�|��s�{�\u0019O #�Epp�\u000e 2A'\" �E�zȇz-\u0015F�\u000f�o�C�\u0010\u00049���f>\u0007(V�3\"��歹�k�@K���A| \u001a!E4�\u001b� �\u0018* \u0014)Sti\u000e7��{$\u0014��vL�\"�iјz 2�˲�m=� '3��\u0010Lb�܄l�\u001a�=X2���W�li�����mmo��ڕi�Y�5;z�M�E[7�0����\u001b���?\u000f6��$�;��\u000f#gf�\u0018�DY�~�˽��b\u0014\u0012G�3�\u0010�����c����o�=�\u000e\u0004��+i� �����5#1Pi΂ \u0001�\"II\u0014�GSJ\u0007�0��c�OC �GL\u0002 S�9,�� ���2�q�/\u0015�\u0014�\"\\]P��4a�\"�\b'\".�m���;�vY:��t�t�$��:� >stream H��U���0 ��+|ރ� �I��\u0010\u0012\u0012��\u0003g�X\u0004b�v���>\u000eL�L��t\u0016�Ѩ\u0013O����\u00102 N�[H�\u0001�� G�}\u000f(�,��A6ה��\u0002� ذ�' ��H{9q >stream H���1r\u0003! ��ާ�\u0004\u001a$$@WH��-2q�*�\u000f�\u0011��W[$)��\u001bvb���~�J\u0019�����rzK�>.�\u0014\u001a�$X�RO�U�\b4k�L�\u0017V��\u0010:k%�\u0015\u001bHQg�Ķ!\u0002���� �\u0011z%og�_+� ӓ��T��\\W�$w\u0019��I+�l\u0019J��\u0011B' ]��YBY\u0014Ji^�\u0012J*�z��\u0002��U��.�8y?)�9�n=ek�ߓ4��m\u0017̠J\u0007��0�K��\u0016�l�\u0007���d%GW -g�ܽ]%�k��Z �^��UB��mv���e�]%�k��Z�S��-��̥�7��� ����l�\u0004(O��K�t��G`�PV�qP!�}\u00033P �Gw\" tRG���sh��\u0012۹�Mg�� mS+���mk儝Csv�����\u000f4Klӏ\u0000\u0003\u0000�\u0006�I endstream endobj 1008 0 obj >stream x��z{xTյ�^�yf����L \u0003�3\u0019�\"�� Y���_��6�$�6��&�K\u0003������?�~!! ��`8�:\u0000�繋��\u0006\u0003!2��|�?�:�A �\u000f}� ����F��\u001b� ��$�ELN���i�\u0019�i�3���� 4/i^\"[5ۉ�la�K a\u0001��̈́L|D{\u0017��ʉ��j�goH�lr�|8e�(y� >��\u0013����S�\u0002��\b�d: �� ܓ頇�O��\u000f��� �� 7~\u001bvn%���M���/�l9\u000f(A�\u00074�6����DFQ�\u0001� �^�� �^#��o�>���]���X�ωYy\u0015�{��d���E\u0012��\u0013�c´ۅ��&�Ich�ye\u001b��\u0018�\u001bZ�5H���^�mk]�����p�U��\\V����zI�b�r�+\u0016̟7wN��Y��¼ܜ�\u0019�,�3�*Z�I� F�^��\b �������ry� �E���l�,a\"��%Q \u0013)�R��.�Pᑑ[�,d]g�����ִEy ��5##;�bA4�] Ϳ�4\\y Z议�\u0016P��͓��_�\u0012��l�[\u001a9Op9�?�\u0014�S1�l�yB�(�$ �m.�8j��##�n�v�s�761��-Y�#�L��P ��4�����'w9���x��� X�U�^�\\ MiZ�\u0016�k� b����p��4�_5L�,h ���EͰkL&�\u0013 nj��%���0�=\u0005�(�IG��Gl�td8>2���F�ַ��D��e~w Z|�/:�\u000e�k\u0003u��\u0012M���r�$��|���J��2�\u0014�䠑�k*\u0003� e\u0019��Nҧ���\u000e� GL��Q �S��T7���\u0000 ]W\u0010 �\u0015mQ�\u001a\u0001٧z���,\u000fr�:�a��̙Q�;\u0014���&�Kժ�mic,*[Ժ$J:�T�����+�f��:�\u0002��nj{��N�>T&9 )%e�[M��K0�rjF���Qg�Ï��[js���\u0017=�u�\u0005�4��B�� ,8�,VV�շ��V��S\u0015� PqBv�eb�m��\u0018 ��>[/�q\u000eދ�\u0016DH�\b��*� �e�Y�� K\u0003��Bj\u0003\u0007�S�\u001a�|�&P����%B54���ťii\u0017�,�s����ST�ᰤN� zjԺ�\u0010�) �c|.�c(j�4\u001a�R�;���{����F�F�ì�\u001a��\\�ՊKzS��f\". �w�1��\u0005��ƍ.e��n�e����҈�]�2B��U�\u00045_\u0016%4��y���\u0002��ݘ{% ni��G\u000e�2��= �\u0010�2������Qc>�긎ΕL�~EUQ!���Cn��tH��-�ڞ�#Wڹ��a\u000e�%�U�C3p�� �\u0010�a9��Hڑh�JjƎ��;�� \u0019f�\u0002C�~�\u0018\u0010���q@�Ƹ\u0018�\u0012�(�M$\u0013\u000eG�؈ �\u0016\u0010���\u0019�=�\b5�l��z� ��D�q\b(�a� d� 1�a��c\u001a�l�8u몶GL\u0004��\u001b'��\u000f�KZ\u000f:\u001b��\u001a�O\u0003�zo�H��n6bG��/D��\b��^��hMQ�;P\u0015MpWQ|%�W��Z��a�� �}\u0018}�\u0018\u0005\u001a\u0001��\\�%��_;F, SOy1��X�-B�a5R�u#Ot�)'j9 ��\u0006��\u0017\u0010Uy�sLL����R�t��\u0014��J\u0011]�1!pa�r��f���4�\u0017R�\u000fX�DVL|�\u0019�|���f��n��Q���3�M) ^��$\u0010� G�\u0005��\u0011�8�I�9N�% ^mʬ h'�\u0005\")M�t�m�XY�)��S��t�l)E�\u0015�\u0012\u0011-�U\"�j�����Y�y\u0007$�\u0000�(ϜV TvC7��\u0007̫T�p ��W/��*�|/�\u0000�a\u0015��� G�n���3�+\u0006G\u001a'>\u0012n\u0013�& X5ϒ3D��hI��`n�\u001a,�����C�Й \u001b7�j$��`�1��te1e$\u0002e9nI��K%�6�\u000f�2��\u0006 x0@���\u001b�� [7\u0001�e*�T^�BЂ\u0006 �S�_� Pn}�\u00171���Z�/4��\u001ad\u000fI��tz}ZF��j�\u001b�V�ɬ'��\u0019�'\u0003�f@4\u0003bp(\u0003Π�6�gp�T�T2\u0013N�I\u0015u�\u0016j(�[YN�+\u0013l�����n\u0013��G��*�kx0�Fa��� �:`���ǟ��V\u0006 S��y}�՗ƛ�~�\u0013�p�j桥�����L�D}� �S\u00135ZM�ר��f\"6x�=f�R�X\u001aWE,-e��gi�r�Ewy��R[��M-V2\u0017k�{����?h� ;VQ�Zؓ��f\u0015����4�' ȊۇS�>v�H���턘�R\u0013�\u001b��D��Ll����48�\u0006\u0007Ӡ# �s\u0005�ځZ��Ғd��bK�p��p\u0015\u0003w�9�s0�����+����\u0005CX��u \u000f��\u0007��\u0002\u001b�@R^T~�����w�C#��x#]\u000f�ea Ɣ��p�H�|rr�tC�!˝LL\u0019 ^�ɢub��ډ-�\u0006�gJ� ��)��&�b(wk�Y�hIF����b YS���f)-��/\u0017\u0012��\u0013��͛/����� ]��=4�q��u�-y���߀�gvg�ð���ɹ\u000f���Sʞg �u\u0007�:��Z!Kӵfsb*I$�,+j*Z-I$��K ^-&g�+��M�4\u0005 �BƊƛS�Z�J�YUM�i���\u0015���3h�3z�\u0007Bǅ#ǔ�}\u001b\u00077\u000f ��\\�9�u�Z�ub���הu���[ʧc\u000f?��Gb9�\u0019�Ǐ ��T˹�V\u0007�k�B�Q� ��\u00053舮�Klr\u0002 O�# �-���A������xf*\u0007\u0017ݚ.[3�+��Q�r\u0005/p�����5��|4.�b\\��*y��f������6\u0011S�\u0011c��i�\u0012y��L�����/�i ��wM�mo��ؗ\b\u0019����B6�]&(8�Ӥ�.�\u000ee$�O �`��Cݜ���Ƞ\\�Ӻ���DB2�Z!�+1�O�l���\u0003: �3 N\u0007g\u0014 �T ol�Zu3t�N��\u001bgBt&̚ �L�̄���J=���$�;�֙٦\u0001�@}=7\u0013S� � �� �\u0012�6�Z%�S3y��L�}����l�7����侕gN �p�?Mk����Vo{~�R�����wd_%W�e m���k�>���fT-.���MΘ�|3�\u0015����:g\u001aY(;3�)Q�2-%�\b��u�b2Y,��ע#\u0019a/�J- �\u001b�������|\u0011��DV6%�Y�\u0004�˶t�?�}�\u0013�:��w�ο�ι�����4��nyo�wՏ�|��~s����;6�\u0006\u0017�O��i�>@�\u0012����V��D4d�4�%�5�����O��:��ڥ,9�9����f��\\\u0004���yeچW\u000f|�\u0017彜\u0015��+�s[�\u001aW�rG��� �q��T�����\u001bk;^��k�~�z8� cMi� �@�&j�� �Ǫ'�J\u0004Q�x�\u001aQ�$�\u0016�h�I��)-�R�ċ\u0005zF�pO��6(�3\u0017���P97��k�\u0005O)�t\\F��\u0004�\u0005N�O�|� �\"x��7��y\u001b\u00143�G) Ϸ� :b�t�D\"\u0010\u0013�ǃ�\u0017�\u001a����\u0016Qg�:��z�ɤ�%o�wD���\u0017�E�%\"���-�]\u0004N�����\b���\b���o\"�&�M\" ��-� \u0011j\u0018� \u0011l\"\b\"��\u0017��8�#\"��\"|�q� �Dh\u0014�J�\u0012�\u0011��\bf ω�\b���G�o��E�\u0016a\u000e��0�sL����\"��\"� 6�\u0015��Q� \u0011�\"h�\b��\u0016g�O\u0011 \u0015�>�O� WPˈ�E\u0000¤�ܨ\b��ܘY\u001a�B�L�sL��LJ�\u0011TǔC~=ۯ���3�18�Y�~ٳ�g m���A �������L�{-�%�1����\u0003�� p\u0019@�Ջ��\u0015�����Uy\u0013\u000f�5 \u0019o�\u001a��;v\u0015@�r'��\b��g�Q���������:�瓍,�g$�`B�8�`\u0013R�Fs�׈��\u0011\u001a�)\u001a3؞I��TV\u0002U��\u0013>Fx M\u0003T��X�c9̒U�\u0014�\u000e\u0018�o*ٷ�{\u001a����x��������x�w-�\u0019�׵>M��F�t ���WCoJ\u0007F�ޔ>�a��_�7с{n\u0019?\u0018�+\bC\u0018+ d�� `�\u001b Ƅ\u0004L?B� tz��\b��I�\u0017_ԗ�jTŒ�30>\\��IP�\u0001�W)��Ђ �\u0005��M�C��\u0015�\u0006�K_ �#ʪ�X|���h΃j�/� �\u000eo�4(;��������\u00003 \u0018��\u0001�a��G p�\u0001v\u0019 d\u0000�\u0001V\u0018��8M�\u0005F�\"�q�1�Ml��I��8�F e�\u0011\u0003��3'\u0018\u0000y?dw�� ��q9\u0018~�9��s�E�o\u001a h�z�Y��П��� � ����\u0015���3����4BLZ>{��\u0011�&�l\u0006�`�2 \u0011���D {��U�߹!���|� �U�S �anK�5%���ը�jIB\u00021�Д\u0010�b\u0001�F� gT\u0019z�j���U�\u0001)����ްL9�������Q�'�W�S�V^�? ˠ\u0015���bi;��9�_ d���\u0004�F�y�V\u000f\u0004\"�����\u0019�JԤM�y��)��|a�\u000e��\u0001��\u0011������ֻ\u0017\u001aO��](�A�Mx�*\u001byZ*\u0010ػ�\u0010v3��Ǡ]x�����T�чe\u0018��7�i���:\u00133Rf\u0010�b7$j�� ��S�W\\�f`�1� ��첤\u0006 �!۬踔��[�L���U>����[Ο~�����{��ִ?>�f��\u000f��}������'���'�Bz4�Я�}4| U�?\u0002��ۏ��Z��\u0015� \u000fg���,D�\u000eF�%��`�Zܔ�7�]�\u0017�_�GsL��d�Vn�$�E\u0017DK�?qŕ��Uu�X��\u0007�� ��?\b���[.�\u001a:�\u0015��`��ղ���\u0006W���Ó\u0018� s���~Bt���ɒ����o�YZB�i^ +��I#� �\u0003$�����dTmD\b� lt���\u0010\bif�0�ö\u0014[\u00136'�)E~7�lӡ č\"���z�΃�\u0012[\u001b��({\u0017~\u0017�/�Cn ρ\u0015V���+N�?#���:~ �;a��#�=�L̀�N� t3u\u0007t��3\u0010����\u001b�\u0011����$,HX��0���������x�\u001aB���\u0015X���L\u0018���7&m\u0002Č=P�\u0004\u0012Pa�d�^\u0015\u0016��ܨ�\u001aܣ?Pa-I!����\\G\u000e���X�1�@��F��� -*�@�qOM���b� \u0015N$�V��H\u0006\u0005j�E\u0003� �[U\u0018H�\u0000*�\u0011��Ta�� �*,� u�؊�X.�f�+�,�b��3iE_a�nf��:k�i�ǟ��c\u0011\u0015D�!��.��p�_,�c� �|! �s�t�g����]�,��҃�џb\u0016}S�J��S�U�=��|T�\u0010���]18�K?�\\��\u0003�{mhʮ�{�\u00053�r�%Bj�Ԫ��.�@���\u0019s6˘��\"\u0016��؏0}�̖�l �q�\u0001gX ���3���ɗ ������S �j��B��ߚ�\u0016�\u0016�� ���-�������#�)�O��\u0003?�$'��B����Ns��� g�='����'���\u0013���#��H�^��GO\u0018\u0013k�c`�����9N����k�g�֎�K�y|���Ap �\u000e\u001b��0���a�p���a ��9|���Ú1���:$}��1n�c� �P���XBR��ᎇ�C|�����ol �x2�o@��弜�Z�A��ʃ� \u0014�\u0007A>�d�%\u000f� \u001a~�?��ه��=P�|�1��\u00048 �� �Q��`�)� \u0015RH\u0005��&��X�ܷ7�y7��� �;k�����\u000f��ז;ͷ;o�nۓ��ޭ9N�s48�mttT��[r� ��| ȷ$�k�7;o��m����0�[���6��C�\"����C�\b\u0001 �s!�]�\u0010�\u0013\u0002o\b�&��[Ch��@�s��ę\u0001i��i��R�U�~�!ogG��\u0003�kW�9���:W��ֹ�v�3�$�U��\u0015J�� \u000ff��o���6^��\u0002rK^a�ܒ������k��ټ��oj��lĖސ��y\u001bz\u001b�1H��j���jӝu�.�R\\�?j�\b0���j/���`n���[9��%\u0013�1\u0010 v\u0018�c����4W�;��̂��17���Q�)�YW��3f>H���� 40\u0006{\u000e�h)(� �M4�Gu����3��B�rӪ�vg���Z�v\b��o��M���GKZڢ�ӽ�Q?\u00022\u0005�\u0011�L?d'U�p$ \u0019*P \bG��O\u0018�p�\u000e\u0001EM�0t8 �DH�%\\\u0010&\u0005�\u0003�o\u0012f�HC��,�\u0017����4�(�\u0011JĘ���(� b\u000f�\u0010���I�}��\u0007� P endstream endobj 1009 0 obj >stream x�]��n�0 �� 쯨&��=2�+r`�\u0018�g��?\"�\\P�֮`�p�~�A�s~\u0014h�h\u0006���������,z�\u0001�/�Z endstream endobj 1010 0 obj >stream x��z{\\SW��^眜 \u0018�p7!̺�p}�����#�k Dy��qE]�_O�\b�9\b��i\b�k����\"�Յ2�5 �9v�\u0012��q y�u��ϒ��U}s���\u0012�\b�� J��j7�����]��gԺ ��\u001b�b�b��%�c�\u00061�G���n2 \u0013r|�W@�f�\u0006\u0005Q1 ���\u0006N�����\u001b� ����i;.0�h\u0012&�Q�$��]X-�.k��\u0000\u0001 ]�\u0019\u000f�����\u0000\u0001�_�Xa�� ��F�\u0005 �3� wX4���{WR�0X^I���D�4�T�ȳĜB�WBa{uA\\\u0005I����\u0018��vw�\u0015� и�t:� \u0016_A��G\u0016�U��vI�[\u0016HP�\u0019\"�B�{��Nk���n���\u0001S�&t{��+%s�DI�{Fm���r\u0012��zr��\u000ei-\u0013)���SGeai���ue ^XW>��\u0001{�us+\u000f2�L����\u0018���c\u0002v�\u0014�HX ) \u0004i I��\u0003\u0015� �\u0012�F� E�qM'\u0010�S���t2q�!��p���0H��\u0014o 7�8U �Fq�� �ɼ\u001a�W�U{uL\u0002c�\u0000 u\u00101�c�\u0006rH\u0007 `��Ys(�\u0013�:�^{�� 9�q �U\\^�b~�! �i�\u0013\u0017�*=\u0018.�\u0006t6 +�B�\u0014(w�\u001aګ}R�\u0011+�\u0006A\u0004�dt�{2*��D�;0UԺ�J�| � ��\u0012^�! V��m��R\u0011�\bXP�\u0014R޴�\u001bNK��aQi7|1 �;��H.��,Q\u0012�7��\u0015,ϪU �CT���F\u0013L�`�\u0018=cF'���$��x� \\�1�=�Xua�\"�b2��� 0�3\u0011�k��!F2�+�\u0015 ^KxbJ�sU>�^�T&V����$$\u0001�.\\J��3�&2���ٿ��\u0010�9���6�r9�a\u0004\u0018]\u0002�u�bwl�KL�i�b����\u001a��_�8��b���\u0001c��D� ���1��$���\u0006>) o f���\u00188=����� π y�c��X-����M� w��\u0016��>\u0015�\u0019�\u001b�>lRx\u0019;���3}C��I�ˇ{ޡ����\u00147\u0014��\u0010+)�f\u0019�.�m��R����K}�u� 6۠�\u0006a\u001bT۠�\u0006�mp҆{�?$?���3\u0007�\u0002\u0006Ɲ�\u0018 �\\\u0013;�jb�zr�qC/|{�,|q��\u0017�����\u001b y|\u0003�\u001a� \u0018���K(^���Hx{0!��L�~��\u0019�R ����\u0003�\u0003墅�T-���\u0001OK��h����\b\u0003h$ߓ/EM� ��-�\u001b � \u001bּ�Fސ�*�^��� �ί��{}��*���O �\u001bִ̙o�a��e��)Æ`���������1�k�*��5 � ��s#\u0005�x��H�!!1%�ag56� s��&�6;` �Z\u0007\u00148`�\u0003\u0004\u0007� p���k\u000e�C\u0019�\u000e�v�\\�`p\u0000���)��\u0003�Pr)�?��p����f�ܸи� tJ\\ �GYo\u000f�\u0015\u0017��\u0013��>A%}�.:��>Ym\u000e`�t}�\u0003���!���b����\u0002v�2�쑎��\u0003N�TƱ�y%�!\u0007C\u0013\u0013�\u0003�� �b\u0007��\u0014�� �Iw�\u001bϭ�ؓ�iO��5s*���\u0014 ��P\u0005\u0004�>b�������\u0007\b�Ey.�\"/�ctYvB}�\u0015��\u0014���M���/.ڶIr�(W�r�d�׬�\u0014 �V\u0013]\u0002Qk�Q���l��#r,�Pl.�S�X�\u0006\u0013��\\���\u0001� -�\u0004w&v$� ��*$2\u0015�v\u001bʯ��T2�+8H�^e\u0019j�\u0013�)� �&�6�3)1���o\u000fr�# ӄA���MV�U���cN�b\u0006J�������f�[\u0011y$����+ |Q�发u��ɕ�� ��u�D��^j��ƛ�� 3��\u0011_�\u0012�J�(W+\u0019%;\u0004c �^n\u0001����x��� R�\u0013\u001a��x�K{p'�,.V |nh�o^?+ �p�=O>0�|1�u����>{�'x�d/����\u0007��ݓ=��q[l��s�{g�\u0002�\" \u00135I�\u001a9\u0005Q)T\u001a-Q ��C\u000f�޵�y9�+�\u0000�@ �\u0006Kb��m�1`���� { ;`\u0007�9� A �$��z3�\u001ay�6�\u0010-Ϻ�\u0019S�)�>��U�\u0013#>�n���(t��pY5\u000f�b�\u000f�\u0015] ���I�� .�4��\u0003��!g?��\u0012�g!�|ޡ�{� ����ѭ�ݳ�?�w ?\u0019��b�\u0003Ͱ.��s���w ��}����W=q�\u0000�c5���{H&��\\ov� c C�7���u.� u�;�L\"�׳\u0016�=�(��JV� J\u0003\u0002�n� }��� G�$����i\u001a�����b?��� 2���ܱ��x%����?���k;W߻uk����b>�=\u0012�c�\u000e�\b\u0002h�7\u0001��Ozb{\u000e�{���퇦�K���y;��\u001b\u0013\u0019�M1*L �\u0002\u0005$� g�\">��\bZ�\u0007�>`��x.\u0017�~m��_ �O `�� \\��}= ��\u0017�+��\u0019�\u0010{t�\u0001�౗!�\u0001�ȥ�\u000f���EI=�n2��\u0013\\\u000e��\u001bm\"�\u0003 ���4�`p�� JvT���ӟ\u001b?�\\`J��ˆxW!o� ��K��x���| �r���z �3��_o���}����-va���w�\\�޹q�v\u0018��fX���z��͜����|�߬8��Y�1 gn_�bekϥ�k7� �d�\u0014���g�g�b� J>�$�l�E:�\u0016 Z+�X���� U>{\u0012���Vz��fe7�%J�k\u0013�Z\u0000A�b�H���W�y�y���[��]\u0007^t��@6�[�z\bì�a��#����9�]���gn�-`*±߽�I�k/�\u0007�\u0007�?��ۛc����\u0010{{nqlw,��n\u0011J��;6���k˽EIF^9�\u0010�N�1���\u0004�R�K\u0018\u0002fn\b \u0016zk�OoP��Lm=a�.;��f;��!l�j;��a� �^y�\u0019�R[�U>�_�\u0018W��\u0011���h��\u0004��-�\u001b� ����[8�\u0002 �\u0011^�� ܊� �# ��Bs����� � G �R�:\u0019f��o�a\u000ey�a\u0005I [e�'�� \u0019V�;H� ��\u00192eXM\u0012!_�5\u0010�Y2�%\u000e�H��^�f�$� $���-���y� pj =�Ζa �l� 3$���0K�r#d�#��B\u0019V�\u0014�N\u0019扃{D��� �!�*��xR��ġ8.�\u001a�O��dXK�W�N�u�V��2�@���tK$c�� ���h��@�P����PxEK��!*dԌ\u0010rG�\u0019-L\u000f��\u001b\u0003´PK8��\u0006C�قfڕ|�� �Q�f 3�k�g\u0006\u0017\u0007��B��92'P���o�\u0012� 4�\u0006Z�Q�\u0015 W o �D$87{Lv�e�\u0015����\u0017�-��@���6!T7X\u0007�%P �D\u0003-� 6 \u0015���B�?\u001ah� ��Zan���uu��\u0000E�\u0004Z�~d\u000eE\u001bP�%�-�Hm�FZ-�ݯ�\u0000S�G\u0003�\u0002�,4\u001a�����#�\u0016j6�%�\u0014�\u0012�7\u0004k\u001a����P\u001b�\u0004뛑�x�0x��T?9� E. d��u-�HC��^����H�%X'�\u0010� ����@�%X�ol\\�Nk ������h����q_v\\ 4K ZS\b6�[B˨z�\"5-�@3���/\u000e6\u0006�(����Ac�ł5\u0011j ��\u0010�7�*lm �\u0003���3/3�ZqCFB��\u0002\u0011�� \b�F$G��\u0016\u001bq\u0012.�\u0018 �&m�.Ԃ��F\u001bF з.� ũ!�_[�{FC�jZ�$\u0017���}��kZBH 7��(�)��\u0010��'��,_� c�0;��)B�\u0004�!K��1�c�%Ќ�p4� 6f�Z�sf\u0017�$\u0005$H���{\u0007 �Z\"��Ǳ �\u001a\u0012\"a���P�\u0006� R�OF�w.\u0019�Eq4Bӑ+��F�/�1\u0010B�0��S�!�L�����_���� Y�b:? �\u0019(�\u0006e��y��:P��%ޏ�\u0011:���� ~䘂�\u001a�4�,i�@F���\u0012~�z �D���\u0018|�9�e\u0006�\"P\u001bG)Eұ��}\u001b�BxX�� \u0004� P�E�\u0012��Z*U�]� 唫�Δl\u0010��5S���Xq6�X��k�\u000f�8k�l)\u0016�C\b7��\\��n�\u001a��y}{���W���QQN�[FלE��8BiSq ��\u0015��\u0014�^\u0013�$[,GM�u\u001b(�������j�g.�h\u0013~q A���Ҍ?!�k)�ɒ�]G?#t�f\\C@8�c�j*iWw�\u0016\u0002����?��&�F)o �\u001b�g��iMh�����\\ZN3�����J���l�x��ɱ)Pl\u0018�\u0010ս�z��G$�\u0003T+ ��L_�3\u001a�:q=\u001ahL��G\u0003���T�>+�ʻ�4 S�(RH�A��l�yX\u0017f^Sb�Z\u0003#R�D#�72@v3ն��B����\u001a��;n���~���(�[��J\u001b�3�����ʫ��F��\u0013�s >stream x�]�Mn�0\u0010F����t\u0011ac\u0002���R\u0012$\u0016�Qi\u000f@`H��� Yp�zf�V�\u0002�l�7 r �y$��\u0005����XS�̜\"���$�\u000e���\u0002��5�T��Y��Fg��:Ff����RO����_��?F �� ճJ=�?��z�A��8�\u0004��ϨE{sΏ�.\u0016�\u0017';\u0018��{v����\u001b\u0002X�I endstream endobj 1012 0 obj >stream H��Tъ�0\u0010|�W� �]iWZA\b\\� �p��|Bi�h z/�� 9v���ء4\"��xfvG�&�^cqQ�'f��Kc$$��$��}�>w� y*��WG�c��ef/�3�\u0014ـ5��� ;F�/V�WsQ�7J#�`6EV��|Jo�cd\u0015��5� 9F֐���6GN�U$�W�9r��\"�� x �\u001b���w�O����prt8 O�@\u0016(���,a� �l\u00129b��;\u0007��^�w�K��Kp�Sj9��W�{dW\u0000���mOL�\"!�;ad2*X=`\u0018 �u�H�W\u000fx�\u0010 ����#�\u0019��0���? .����\u0000� �a\\���\u0019�(�G\u0011�\u0004�C��%X�S�\u0005�psg\u0018Wr\u0016�a{K��9�*\u0015��Pg^\u0010�-\u0001��)�\u0006\u0005�R=���Xg��,hI˩`��-Z�c]C[�� ���52\u0018���Z�\u001bL,+�w9�[NIa Dת�⒵�PU\u000f�E��Z����RP��]Rw\u0019�Լ�ةh��n�i�Ф��/\u0012���J >stream H����J�0\u0010\u0006�}�\"O��d2�@)x� pq@�� ��0\u0016D��\u0003\"]t�1�?,�r�Vw�t~ o�r�(1Pn>5 Y� /~�F_C&���L��xw���~[��4��m}� \u0015�?�\u0006K��� 3\u0017��*B�\be�В�l�àm�\u0010hg\u0007� 볲����2\u0001gg\u0007���b�c�����\u000e�,�N ��?��Ӄ�Z����\u0001�'N��� {�h�b�G[?���!&�\u0007� ���Im�!\"�\u000e\u000e�f�\u0006Y�5\u0013;6c���}�b�\u0006��b�vhp�?��\u0014`\u0000䜼\u0013 endstream endobj 1014 0 obj >stream H���MJ�@\u0010��9E������`\u0018��$�BP�\u0011D���aM\u0014\u0011��\"���{_�l���_����x����!���2_������2]��J�h\u001a�\u001aY �S8�1T�,a{>J����NK��z��#�$��\u0015Д{��B5\u001b�-��'���1�*��+T������\u0013GΜ\u00108��b����ܹt\u0016�������Q��\u0018� \u0002j\u000f�ȏ\u0018\u0001W�\bi]���I R�#UD\"\u000e�{`�z�����!�t��Q+������\u0018 4R *��_B�[��/�p]�,�˔\u001ai)���\u000f���|��L�o��nR�3��\"Wh�\u0001���� S���\u0010��S�{l D8`��\b\u0006��66 \u0001��&��4`���\u0019�����=B��,jc��#t��I��� 鿽�E� a�yd��_��O�����E�\u000f��K(z�r(|\b0\u0000ò�\u0010 endstream endobj 1015 0 obj >stream H���݊�0 ���\u0014~\u0002�dY?�a ��B/\u0016Z�#�\u0016z���\u0017Uҝ]vk�d0�vH> KzI�����y\u0019H\u0018D4\u0015*��i��\u000eO� \u0014)-���Ti ���4�|B�\\A�\u00062�V�G��z��\u00022f\u0010�} \u0006��Q�Hu(��ȉF�=���� 4{ 9\u0013���\u0002 �r�ǉ.}��D\u001aA��G^�i�Is\u000f[[ظm0��f�z [@c\u0001�r[g͘{�\u001a�c!#�L����h^�86�Ζ%L��\u0013Y�X \u0014�k�\u001a?�\u001a\u0015)\u00022\u0016��5��c��\u0018����x���\u0018� o��X�����\u000f�)��ӟ��i\u001bo�\bPHaA ��r2p�/�Vm�ޣ7� ��g:}Љ�OZ\"N��i�\b�B\u000eu��;B���d�,�uE��\\7i�\u0015y\u000e&{��Iv\u0004i\u0016=G�X?�\u0005r�a�\u0016�ue*w����-�J��P��9v\u0019�l\u0011\"\u0012�ۿ�fmݷ͛�C���b=�S�:�� ��Q��^��*��\u0010m��5�?:@�+�\u0000 >stream H����j�0 �ở�O�H�-�P\u0002I��\u000e� �\bc�ݶ�?� �1f���^?$G�嶹��t�n���\u0017�����w����խ��T�S�� 2f�?��\u001a|\u0001A��� ����.�{r��\\�q�\u0003�T���q��1f\b��1�t9i\\��#�+^54���\u00110�����x� #�v�\\Ab�QV��=N$\u0000\u0011��J=.�\b!\u001b+�Ӆ���*U(Y�� \u0005Ӂ �'Fƀ�*l\u0017��$����v1 ���]��tv1�t� ��]��\u001a�T��;'���P�t\b�dF?6����|V4Ȑ9��fi�0.��J�� ��M�c\u0018�LB; �3��.g|>; �kW�TU�nG��� �)�\u0000�s�� endstream endobj 1017 0 obj >stream H����J\u00031\u0014\u0005�}�\"Op{� ��t�ࢠ0� ���/ #\u0015��`+����=�9YV����������8{�r8L��] >/MediaBox[0 0 841.8897637795 595.3039370078]/Parent 998 0 R/Resources 323 0 R/Rotate 0/Type/Page>> endobj 2 0 obj >stream H���Kn�0 ��>��Y\u0010���NP �����-P4\u0005�M�_� ɞ�x�IƘ�h�|�3\u0011��^~\u0015,\bX[iBЌ�v��Z^�,� ��%�WGm���8hU�H��˷E ̋�A�b�Z\b�*E���aAhe�ßȠ�m\u0014�빂2G�Go�燌�\u000e�}Fp�(� c6\u0011�s\u0005 ��c? �ru���å6�z.�x�\u0018�|�X�+-Xt��X� Ͻ}��(���k2�[I�\u0016�~ ��~8>�몿�7�Ȇ�\u0015]`�ط��EءS��%� ��\u001b��y� c\u0007�m�ayE\u0017�'��oXn�y��[u�\u0000\u0003\u0000�\u0019�� endstream endobj 3 0 obj >stream H���1n#1 ��ާ� \bQ\u0014I� ��b�)R����\"�\u0001lN����|\u0010 \b�\u0017F�A��[�\u0015w\u0006a �J�)0jpV.�\u001801�{� �\u0005x��V\u0005Pɔ�����@:\u0006f%g:\u0001�{ȑ�XGT��\u001bԮ�풳�֦�b� cv/'c��\u0007z >stream H��Tˎ�0 ��+�\u0003Q�\u0010�\u0000\u0002\u0003���aoE}+z+Z�h\u000f���_���N�\u0015�\u0004�\u0001� s8�H�F I\u0005\u00041HI�\u0013>M �߀��/ �\u0000��)q\u000eJ\u0019�p@)��\u0015\u0019�J ���\u000e܁�)hm�d �O��OȘ�9\b�=�#cZ�������i\\\u0003%��:2�Ql���:2�5�b�{ZGn�a�~��?ߧ�e2;\u0013(� 5��\u0015�=\u0013�@�a����4�\u0011\u0019\u0005� ��-M�A ��b��\u0007�x��G�xV��Wz\u0007镎}�|�d9��m)^�p&jńkNd�s��,/��b��]>~�P0�b�g\u0014 �!\u0019��_u���`D��4�?�}{��ۓ`�X��Ӯ?���9�$��6\u0007�c \\ ����P\u001b�awu��u�+wA��/�\u000eK�i���\u0000\u0003\u0000�!�B endstream endobj 5 0 obj >stream H����N�0 ��}��@�� '��H �\u00037��\u00107\u0004\u00127x�\u0003i�vE���\"y��|v�/��ԝ���RP��Gw\u001a;��\u0001��4���M�]P������2\u0000f ��> `kt�w\u0003� ��)���Pc�1��,�=?-E�֧�:�僶@�%�)�V��V�j\u0011�f�/��N5�C��'S 3���9�\u0018��T��g~��3\u00070��!��\u000fp�����`�\u0007�2#p��!mn\u0000`�fj\u0015����H� �,�\\a��=\u0007s�4$/�G\u001bd�5��@,(q�3ر��t�u�ό��.EqK�3V�=N\u0006��.Wu�ݧP��/���!�����x\u0005}��7�{\\��˭��fV}Y��¤�V}�7X\\�\"/�7b��\u0016d�����Y\u0010[� `�X\u0000�p\u001bg�)�X\u0014�K�\\�8p�/lIa\u0016# Ԫ�>`2HP���W�\u0003ԏ\u0000\u0003\u0000��� endstream endobj 6 0 obj >stream H����n� ��y ^��\u0001c@�\"�ks�mRn�n�&����a��\u0014�5t�\u0014�����|�! ���e�8�̨)_ʹ�#�ym���i8-���0�?��2��`�(�\b!�Z���l\u0014_�\u0015��I�\u00111`t ؿ�s\u001a!�@ ��\u000e\u0003Ĩ\u001b`_� � \u0006|��,-;\u0003\u0014C�\u000fjG��>\u0019�4[�)� ʪ��� ���������6A� � �M|\u0011p� o��n��mw�)/\u0002�J�z��\u001amʷ_���J�t�)�I˕�� Oy|lʋ��\u0002��۔��'��)��Ö�Saԏ\u0000\u0003\u0000���� endstream endobj 7 0 obj >stream H��UMO�0 ��W�\u000f,؎�%U�66\u000eܐvC�\u0010��� p�\u0004ZD\u0003 �Jn�z���v #��� \u001a\u0002�\u0005�?��6�l�� ��$ �^k��`ó A5Ͳ]Tm�~$�m\u0015�7\u0001\u0006\u0000�V�� endstream endobj 8 0 obj >stream H����J�@ ��}�y��I�\u000ee���0;q' ���\u0017NӞz��V��P���s��r�]��{U���sw*�s�]2�\u0004� DU �� *�#XU��\u0007��\u0003P��\u0000�O�{;������ �g�3N'r :��#9�SȢ��\u0012�\u0014��CiV� h������˲\\��xe >stream H����j�0 �� r��\u0004\u001b�My}�p? (# \u0007̈r��sy���=v \u0006��|�N�s1X\u0007d�s6�)/��� y��}g͋9Z\u0000�z���#U]T�2���o�\"� ��cE\u0017|����z}����d\u0019��3�\u0019��\u0019����4\u000f\u000eA� �\u0012\u0000���Hs�0) \u0011$�'�%=\u0002�kE�_�Q�\b�J\u0006a�w/�M U��\u0000y�� >stream h�262V0P062Q06S���w��+Q053\u0002 \u0006�\u0007\u0014�'\u0007��D�\u0007��釤V����E��\u0014��� �4\u0005�f`� LZ�IK\u0010\u0019 \u0010`\u0000�8\u0016\\ endstream endobj 11 0 obj > endobj 12 0 obj >stream x��Z�n�F\u0010��W�l@��\u0017@\u0010 i4\u0001|s\" � ��\u0001�8@|��zeSbU��$�`j�������\u001aq&��\u000fM|�K?y-��b2�0������O �?\u000f�s��^*#ፑF\u0007.����~0�Y7\u0019n�T��;��\u0004gV P0}�p��O�?�/�e��\u000e�\\\"D�\u0011�s�Z��\u001a�c΄��1 �,m\u0002\bD�n� �j���\u0011��Pqς�\u0000#��n�� �RfN�a ��,T%��!�_� � \u0005Kl �\u0018�u\u0007��\u0001\u000eh��qEB�\"�#�"
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-controlli-e-superamenti/controlli-aree-balneazione-2018-2024.csv",
+    "contentType": "application/octet-stream",
+    "bytes": 5669,
+    "sha256": "79fbbc55472fd9cc7a69d631c0826378fa8cb1661fd4b29e622ec9eefe903b90",
+    "csv": {
+     "separator": ",",
+     "rows": 104,
+     "head": [
+      [
+       "Controlli aree di balneazione 2018-2024",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Controlli aree di balneazione costiere 2024",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Provincia",
+       "Aree totali",
+       "Aree fuori norma",
+       "Aree a norma",
+       "km totali",
+       "km fuori norma",
+       "km a norma",
+       "Controlli totali",
+       "Controlli fuori norma",
+       "Controlli a norma"
+      ],
+      [
+       "Massa Carrara",
+       "17",
+       "2",
+       "15",
+       "15,67",
+       "3,08",
+       "9,54",
+       "106",
+       "2",
+       "104"
+      ],
+      [
+       "Lucca",
+       "21",
+       "3",
+       "18",
+       "20,62",
+       "6,13",
+       "20,62",
+       "133",
+       "5",
+       "128"
+      ]
+     ],
+     "hits": [
+      [
+       6,
+       [
+        "Lucca",
+        "21",
+        "3",
+        "18",
+        "20,62",
+        "6,13",
+        "20,62",
+        "133",
+        "5",
+        "128"
+       ]
+      ],
+      [
+       10,
+       [
+        "Toscana",
+        "269",
+        "30",
+        "239",
+        "596,72",
+        "41,46",
+        "516,87",
+        "1.727",
+        "39",
+        "1.688"
+       ]
+      ],
+      [
+       18,
+       [
+        "Toscana",
+        "8",
+        "0",
+        "7",
+        "24,09",
+        "0,00",
+        "24,09",
+        "48",
+        "0",
+        "48"
+       ]
+      ],
+      [
+       23,
+       [
+        "Lucca",
+        "21",
+        "8",
+        "13",
+        "20,61",
+        "6,13",
+        "14,48",
+        "144",
+        "15",
+        "129"
+       ]
+      ],
+      [
+       27,
+       [
+        "Toscana",
+        "269",
+        "36",
+        "233",
+        "597",
+        "41",
+        "555",
+        "1733",
+        "49",
+        "1684"
+       ]
+      ],
+      [
+       35,
+       [
+        "Toscana",
+        "7",
+        "0",
+        "7",
+        "4,88",
+        "0",
+        "4,88",
+        "42",
+        "0",
+        "42"
+       ]
+      ],
+      [
+       40,
+       [
+        "Lucca",
+        "21",
+        "1",
+        "20",
+        "20,62",
+        "0,2",
+        "20,42",
+        "128",
+        "1",
+        "127"
+       ]
+      ],
+      [
+       44,
+       [
+        "Toscana",
+        "270",
+        "22",
+        "248",
+        "597,18",
+        "23,33",
+        "573,85",
+        "1690",
+        "31",
+        "1634"
+       ]
+      ],
+      [
+       52,
+       [
+        "Toscana",
+        "7",
+        "0",
+        "7",
+        "3,42",
+        "0",
+        "3,42",
+        "46",
+        "0",
+        "46"
+       ]
+      ],
+      [
+       57,
+       [
+        "Lucca",
+        "21",
+        "3",
+        "18",
+        "20,61",
+        "1,44",
+        "19,18",
+        "132",
+        "3",
+        "129"
+       ]
+      ],
+      [
+       61,
+       [
+        "Toscana",
+        "267",
+        "17",
+        "250",
+        "597,04",
+        "16,06",
+        "580,98",
+        "1657",
+        "19",
+        "1638"
+       ]
+      ],
+      [
+       69,
+       [
+        "Toscana",
+        "7",
+        "0",
+        "7",
+        "3,43",
+        "0",
+        "3,43",
+        "42",
+        "0",
+        "42"
+       ]
+      ],
+      [
+       74,
+       [
+        "Lucca",
+        "21",
+        "3",
+        "18",
+        "20,62",
+        "0,7",
+        "19,92",
+        "111",
+        "3",
+        "108"
+       ]
+      ],
+      [
+       78,
+       [
+        "Toscana",
+        "268",
+        "29",
+        "239",
+        "597,05",
+        "29,11",
+        "567,94",
+        "1418",
+        "37",
+        "1381"
+       ]
+      ],
+      [
+       86,
+       [
+        "Toscana",
+        "7",
+        "0",
+        "7",
+        "3,43",
+        "0",
+        "3,43",
+        "35",
+        "0",
+        "35"
+       ]
+      ],
+      [
+       91,
+       [
+        "Lucca",
+        "21",
+        "8",
+        "13",
+        "20,61",
+        "5,07",
+        "15,54",
+        "145",
+        "9",
+        "136"
+       ]
+      ],
+      [
+       95,
+       [
+        "TOSCANA",
+        "267",
+        "37",
+        "233",
+        "598,35",
+        "38,86",
+        "559,49",
+        "1709",
+        "47",
+        "1662"
+       ]
+      ],
+      [
+       100,
+       [
+        "Lucca",
+        "21",
+        "6",
+        "15",
+        "20,6",
+        "3,9",
+        "16,7",
+        "140",
+        "9",
+        "131"
+       ]
+      ],
+      [
+       104,
+       [
+        "TOSCANA",
+        "263",
+        "29",
+        "234",
+        "597",
+        "32,1",
+        "564,9",
+        "1699",
+        "51",
+        "1648"
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "url": "https://www.arpat.toscana.it/app/uploads/2026/06/informativa-privacy-sito-web.pdf",
+    "contentType": "application/pdf",
+    "bytes": 242046,
+    "sha256": "7182502647042aa270e362283c2c2db96c2924555c758689e94e4852ca771b96",
+    "forms": [],
+    "scripts": [],
+    "inlineScript": "",
+    "links": [],
+    "text": "%PDF-1.6 %���� 112 0 obj > endobj 134 0 obj >/Filter/FlateDecode/ID[ ]/Index[112 53 171 1]/Info 111 0 R/Length 111/Prev 241597/Root 113 0 R/Size 172/Type/XRef/W[1 3 1]>>stream h�bbd`\u0010``b``�\u0002� A �I\u0014D��\u0001� �I!0��$� &e�z��l>\u0010�\u001b\u000ff�\u0003��\u0016\u0000I�)�`�'�H�d\u0010� \u0012�x\u000ebk\u0001\u00153��'��\u0004t��J\u0006�!@\u0002��� ����\u0001 �\u0000�,\u0013m endstream endobj startxref 0 %%EOF 164 0 obj >stream h�b```f``Je`e`�ac\u0010b@\u0000!\u0006\u0016�( \u0003GG\u0003C\u0003\u0003��j��\u0017�6�I3�6�(\bM`�\u0006��~{w�\u0001�bk��n�W� n�Օz{��ۜ\u0005�\u0003{/��m�\u0011���˫�\u000e�h]I.yu?\u0011�\u000e�k���\u0000sE\u0007�yyGG\u0003�:��h` \u0007Q ��\u0015p1\u0006\u0010��h\u000ef�I�.\u0002\u0002\u0019\u0006f\u000fa -\u0002f�@\u0012�\u0000�f�.�z� �ǁ�j�݌\u0018���e�9k7�\"�!\u0003����V�yJo9\"\u0019\u0018\u0004�\u0002� �� �\u0003 \u0015\u0006�9߁4#0��H��ym\u0010D�Q\u0004 �\u0000�`� endstream endobj 113 0 obj > endobj 114 0 obj >/MediaBox[0 0 595.32 841.92]/Parent 110 0 R/Resources >/Font >/ProcSet[/PDF/Text/ImageC/ImageI]/XObject >>>/Rotate 0/StructParents 0/Tabs/S/Type/Page>> endobj 115 0 obj >stream h��W�n�F\u0010��}�Q�{�./A`D��X@�\u0016�S\u0017%��H�LT\u0016U�v�~}�,I��.Q� \u0005\u0002b������s�C�\u001a&�t=&�D�3�j�\u0001s��:d:��\u0016�STK�\u0010�bAH}�I����$IC\u001b4�\u0000 ,�$�bT�$�Q#��рF�`JH�\u001a���bF1E^H��\u0013�\u001a���4�a�\bI�c�K Þ�\u0003\u001a���� �\u001b���\u0004�R`ʓL+�!=Ŵ\u000e���2 ���~�\u0007�#~�� q\u00047��c>����|�M��\u0014��\u0007\u0017�l� `�!\u0004�NO�E6/1o���i��\u0015\u000f>�\u0013T\"$�&�I\u0011�NO!�C�� ����i��޸L�9����r��ϟ?;q��K�̊q Nge��!_���eY+��EԖ�\u0014\u000eN�ǘ6�s\u0000ԥiC�目�.����l��YdE\u0019���\u0010_�V�R�hǕ@bh�Pמ}�/�.��Lgi\u0019�E�>��]���tB�#t\u0004Xf\\�g�c�͕ bre'(`\\���Q��q\u0003�\u000fj�~� �o\u0015,]Ю���](��$->��B8�y\u0016R\u0003���>��'?*��~D|8�$_� $��8�z�g��l�\u0019m�v\u00118��0#X�-�$9\u0002��p��˴|:� Ӵ(��$�� ��b1K�1M^�΋1uBax�qz�N�;�F����e�N�J�\u0000\u0016+�\u0013%\u0005���ӂ��F�~?�\u0012�x��s��B���N^��D�C�\u0006D\u001a�5�Ox�lpq~�K/O���\u001b;~[��B�a�� ���Y�\u0004��6ֺ. ��S0ǯ���\u000f�Z�\u0018�AN���r�g��2�e$\"߈��(\u0019���d(�Ae$ ��.�T �)��Z~�H ܓ��#7�|�\u0001*�2�\u0002\u0012D���� �b\u0000cV �\u0014�k\u001aJ�L\u0010�ZWCX� ��i pۅe\u001bZ>�0��5���vi�\u001b5{W�Z�*8 �L��T�I���씪�_�غ���~�\u000fTDn\u0010\u0016�q�Хt/�l8�~*pw����f\u0006\u0004 ��do����7��[|>\u0001����I\u0004�4�.I\u0010 � �!%\u0019��\u001bQ�Qsd�_\u0015�'1@����#d���/�:�\\Z&c��d �)�\u0012$;��ʉ��a�?�a�(�zZ\u0014��\u0017rl�nM4V\u0001�ó�\u0010 �3H�h���\u0015��0�U�y\u0001�����\u000e���h��vY v�\u0001�d�m:�͋tٿH� ����\u0013�E�\u0015 � i\u000eX�O�\u0006>�\u0006>.��� \u001b�Pl���%A~�4�}-j�cjG�}��� \u001bM��ZTތ��h�j�\u001a�u�n�юʭ5��t��嘟��` gH�\u000e\u0002Z��\u0003���=I��\u0001��\u001a����]�\u0004�zQ\u0000��\u0011� �]eWPj�\u0006�%i��&i\u0010���$ �N\u0017�\u0003�$�5�\\iU�7�C\u0010�v�)�!F�\u001a���:?]�Х�\u0006ȞG2Ov��J B2OU$�O�\u0001\u0000E\u0005q. endstream endobj 116 0 obj >stream H��TMK�@\u0010�ﯘc���f���Rh�\"�Pq��x�mZ+�Բ��{7S�����2y���}�v6i\u0015��b ��M�!\u0014�r\u0002����p�^�އ�e �yYL�\u0015���F�l�(¼Z@�78=\u0001��\u0004\b0Π��� ��U�nZ�`��\u0016��X*�c\u0014�X,\u0012\u001a:ڡ�`2�J�@���-6�k)\\5\u0018�E\u000e�\u0010��γ� �� ���\b\u0019��� p��\b�*� M �d��\\G/�x�\b R\u0006( n�X\u0019Z5�׫�����h)�\u0011��46�2��چ����)4I:(�Hv��&��lˣ)���\\uoo܊�;\u001b_� !U*�_�Ա�&|�S2�\u0010���)�\u0010`\u0000��,� endstream endobj 117 0 obj >stream H��SMo\u00131\u0010��W��Si����\u0013\u0014���\u0001�R\u000f�C\u0014�h\u0011MJ�\u0010�� {6)\u000e\u0014�&�������͛� X��,.sV� \u000f�(KFCT\u0014���YH��U\\g�A|\u0017 \u0014���\u001a蝦d`s+n�(�Iۦ�Gy�.�$�\u001a�����.�\\`�P��13p���\u001a5#���s�9\u0007��߽��X(m��;��1R�'�V*�_�*&��H��\u000e � z_�\\`W>�{�lU�� uQ�&,J�\u0019��]\u0000��x��\u001a:1}��գ/\u0017�\u0006C�ion�8����\u0010�ĳ;Id� ��ֺekmгQ���Ud�q`d��\"� �p0�\u0003�|6�z��s�Wl��7�?���_�oy�� �׋���\u0012j��Mxe��N�r\u0006�\u0012��ɻvJ�t�xm(�O\u000f���f\u001a��r���o�¾�2q� 8*AQ�\u0017\u000e\u0017�ҟ��mC�@*��ɘG�tl \u0003,���Z߱�[L\u0007��\u0005l��x@��4�z\u0004���\u0003�\u001a��s��s�o�9\u0003�[�K�\u0001\u0000�W:\u001a endstream endobj 118 0 obj >stream H��TKO�0\u0010��W��F\u001b׎��9�P/+��EF \b�� U\u0011�\u0012�[���x&Q �Pr�cf�������foL���eҤPZ-] M�����]�N�a3�\u00158��,M�T\u000e�R��\u0005�f�|1\u0017�\u0002�>\u0007��OÌ�v��\u0014�\u0001��q�K+�\u0003N�fG��(��D�\u0003�\u0005��H찒��^h=\\�ѲE ��ۚ@I!q���lx� n��k\u0014\u0011Yn�[{r��Z\u001agd\u0011��A��o\u0016и\\\u001a �$S@�\u0007� �X�eib����2.�UV\u0016���X {N}k۾'�\u0000@װr4 �yX̯+�3�cb�l�d�O��\u0018(72S\u0016l&�>�˛���/E��{ +����8GLf��\u0003ڭc�lCm`u��KT���p#�\u0019�\u001b�i����J@�\u0017\u0015�4 s\\gy�S�� �:�_=\u0013�d \u0004�\u001a� ��2V!���- ����j�=�a��u�lF���hH�$\"���{�\u0017\u0003��� ���k\u0019g�qq\u001b\u000f\u0007с D��*�\u0018r�\u0005��� ��ӿ�\u0019��| =�-���#�d���� ��' �\u0000\u0003\u0000!}=� endstream endobj 119 0 obj >stream x��S�n�0\u0010��\u0015>��\bl�H�\b)\u000f\"�Ї��\u0003\blR�� C\u000e�}���)\u0011�\u0004 ;;� Xw�YmT�0�C�ٖ\u001a�/T��.O:#��C� !X^dM��vL+�5�۶n�Q�ҙ͘�i�u�[6���^ �]� u`��������~�H�a�\u0013�,��\u0011zM���H̵m�Mn�EӎMυ��VĄ� �deNu�f�Su g�+f���b�T~W�v��'Ֆ- ��g���3�\"��4o ��g�. Dנ-�\u000eq\u000e� [p��x`o�\u000f[�)h!,0�� \u0016\u0015\u0011�7\u0007ۿ\u0011�\u000f�HПڹ\u0005��\u0011�Ļ\b�� �'\u0004�@ �Bb� �\u0016�\u000f���?Iw � �GP\u0001$ }\u0018�\u0012 �hzc �ۇ�M >stream H��TKK�@\u0010�ﯘ�Y��>�m\u0002��ŋ\b �H�#D�Ԧ�B���>�V�z ���o �7k Ƀ!�dC8pЩfJB\u0012 �J����\u001aJ26����\u0018\u000e)�\u0005� �1Ě%1�\u0019�����p\u0012��\u0006*fj\b2azX#�FO\u0015 1�%D9U,M\u0015D\u0019��DCTZ�8�\u001bD\u0010\u0010��1J�Q\"m�x6Dk�q�v�ܢ\u0001�¦.l}�\u0000h�Fo ~A�D+ �vh�Т�^e@o� >stream H���Mk�0\u0010���\u0015s�\u0002V�- ���69\u0014 i\u0011䐖�I��%�N�� ��;�XKI���Az�գ��'|%��|'��\u0003\u0007� S\u0012 -��Д��\b�d\u0011�q\b �5�51�2+A\u0016�X\b�$[���C\u0018\u000ew�Ph�6A��:�7�j������\u0012�K \u0013\u00124�\u001a8�-{}DN[�g���+��=$�r&�\u0006ᘑ\u00106�2;��f�\u001b�J�K�}\u0001Y\u00034\u0017\u0012U��PD�G�C�V��M�L�\u0010U�JAV��\\1.R-\u0001�4�x�=�K\u000eY��|�ݨU{��p\u001b�]�����\\R���P\u0005QL��!��EQ e�p�\u0006 �C6o�]��9u�\u000fϩCJ�b�:&�S\u0019>QS��~�v�7&I����j{:�� �M \u0019�\u0013��\u0019~��P\u0003 F$\u001b]��.����Ь6�SW�8�΅}��� �0 �w>�+�����'y��Or{���_�\u0001\u0000�B S endstream endobj 122 0 obj >stream H���]k�0\u0014���+Υ4��\u000f˲�\u0014�&l\u0019�֥�BC/��� �p>?(�a������e���&+�� �Ԑ��z:��F\u0017_��B� ��{��4v�*\u0004�Ҏ�#�F�b�x4�#��fD��u\u0004�8s1f�\u0005���N*v&�v�Ac�sX�p�֎g�bA� (0������iB��l)~��:5��_\u0014\u0013�?�R\b���(z���f�\u001b����|a���]_��o� �\u001b�-�\u0000��); endstream endobj 123 0 obj >stream H��TMk�0\u0010��W�� �X�kA\bt�\u0014�t���=� �F\u000e.���Qs��Ȏ\u0017\u0007J�nr�Foޛy�hyu ٯ�\u0003\u0007� * �\u0016�$�!�v\u0006]����.+�Z�Cg�n2�9�\u0005Xg�i�o���W&,r�!o���\u0003+*�K�?3����}� Jp\u0015�1�\u0014� 8��)q�0\u0003O��\u0001�`�\u001a��D��\u000e��\u0000�I��\u0013�\u0000����]����=)Q�1����?O�\u0004\u0011s.x\u0005�F��k�'��� �����,x�'N������5��MV~�� ����|wG��bU�r}��\u0002\u0005\u0017\u0017˴`\u0003����>���DX&h��\u0000�\u0006�:�\u0016�P�4p�:�4g/Pד��ZV@�԰�($X-�T�׫�a\u0005���w>�d*�,�. z�,�\u0006\u0010{ �߅.�G��TS%��������ЌE�8*�&e��N�\u0010�Ckf\u001a�.ܶ�K�q�;1*.p�f��W�\u0001\u0000>�.\u0000 endstream endobj 124 0 obj >stream x���z�*\u0014�\u0005$Q�@\u0004 \u0001$�����B͡m�d���5�=m$��\\g���/���k���s��L8c���f�l�s�/���'����k\u0019��} 9����NZ��7��\u001a��V�I �M�$��7�P�>�\u0006��sm{���A�Ny�t� �W\u00182��׃���\u0017 \u0006W'=�{��7q\u0018⌱��\u0018\u0006�vS�H'V�I\u000f�Rv�u6I:}���\u0006]e��u2�\\��0��� �n\b�@�k4�eZ�'�N��P/�g4V�\u0005��8��$���nts�6\u0017��I� O�\u001a*� ��\u0015Wh�5�Bg:q ���)m,�l ǻ�����~��j\u000e:v�r���&TGps ˳�� ��\u0004��D��\u001a��҄����z6�1Z:��(��AJ��X��^k =\u0000 ��`�,����.�&\" �4��e��= ��\u0018�|�\u0014_\u0017~Y�o������1\u0006?8YB\u0004�\u0016�:|4�lE�xRbN�\u0018� �3��)ׅ�bN9Ā$f��:f'd$��̙8GH�s,Z;�\"[bI�a)EB\u000f�d���(\u0000\u0010(� >��Z k�PP��\u0017��%��-7\u0016�s:nfI״w\u0012�\u0006/�O��%�\u001aĤ��6\u0003m�\u000e���Y�~�0 � �#I�xBE��T����>�zE�E� /�V׌ !@�g45~�4h�� �5_�7 2WN�e]�C���,\u0018}�$f��!����o�uk���k�f����\u000fk��U# �Tғ,�1_�'u��\b]ԏ\u000e�kV�P�2� �/h�\\?7�������!l�\u0001\"�y�Q�b�1\\//\u0001�e���\u0015r6��\u000eE�Z.}n\\�|p]�\u001a��>@өG�󃧕M \u0003#���L�|�U\u0011� �j�\u0002c*,� �z���)$�/���MV��tA�$��n�8>��F�p����o���y���p|og�\u0011��7�/�?������i���_E��n�[�c�������_Gs�� ��=t]w\u0017�:�\u0013z Gh��L0}O�/�\u000fV� �w;%�Ռ��/�;)��*pŃ�1&-��*��}��z�LI>j�� �,}\u0011=qn�����\u0004oc��>� t{�)�(%�${��~�W��|I�J��O����� +�� ���KO�ƨ��p8�\u0003��n\u000f�h�4~T�����;��\u0013Z����i� �b��e��n��\u001a�ߌN�bu`:���=�{� U��c��k���Gi�{Z��\u0012�mP�7 i�`L�m�#��4��a\u001a >Z�t,� Ìs��� z�1�3�l�i� ��\u0000�Ժ X�kD#~H�ߚq�\u0014��\u0018�Yq���\u0001�1�\u0010YS 2�4�5� �u����A��� I�,X¥���IZ��0� ��_O ѽ\"�� O \u000f \u000e\"e`�\u0014��[�\u0004�t�(��B'�L�T��/!� \u0017 H�R\u0016Y\u0014S� -�\u001a�/J���1�F� �u\u000f\u0016,ȡJ)�\u0011C�Jb�\"K��U2N\u0018#\u0012\u0005 v\u0017r�h�\b\u001a]� ���X�d��)4� t� �|\u001b���h \u0017�y)��\u0003� 9\u0014 0aL\u0012B)c`F���asNa?�i�Ӡs��ʸsx!�x�]�V��gS]D���#˛��߫2��D9$3Dd@\u0000\u0005�� \u0014���,�\bE�R|ۢFP.�n���\u0002֎��\u0011 �0��P:T g\u000f� ��m�\u0019�#�t�\u0016���No7�?�����q\u0007 2?�Q�\u0012\"�>\"��O�p�\u0011û��tOH,7��Pva�ñ�,̨xJ��\u0000�#w�\u0004��n\u00178◩�v�p�~\u0011�\u0013���H��(!*�0,�^S�\u0000?� �Uy�Ȑ:!�Dw2��[􈾢����m7\u0007&��S y \u0015P,�\bI*��V\"\u001b1i\u0015�fQ�5z��\u0001a����iW�\u000e�a \u0014\"��@��nOQ * \u0012����;\u0002B5�/R��z����>�\u0002i}A�\u0003Mn ��!\u001b\u0016�۟��s�\u0004C��2\u0012��f�q�����B�-�\\\u0016��\u0004$ \u0014�\by7�Fb(�bX\u001a��]દ��x�R��\\4�[4�}_���\\�:�#ZF��^&1�Y�9T]�%��ف,�?P�\u0012�x?r�o\u0015\u0002/��e������CUv�\u001b.BP���\b�%��,��n%�A�jY�{{��m\u000e��3:�$�{\u001b����Xӳ��0�i\\&:�q�D*Au7�p�P�.g r7}q�\u0003�q׎��}\u000f�O#!�\u0004� 5L$>.B\u0001\b��\u0011Ѫ��\u0007��r8��Oj��|�hq'��Y h�\u0003��\u0019dE7U��T�\u000f���\u0011#�ZL��^g �:|FÎ\u0011�b�֑в���%\\�\"2�n�\"��%�˶ \\�:��]��^��'�@ ��\u0000t�W],�'��!H��2B/S�$\u0004B��X��(���}�ދ��/h��̈́~���1� �H�X��\u0006��N,�5���՜A�\u0006l�\u0011����~a���\u001b�X����G�\"�Z(��5vA�PߘI�̩�\u0014j/Y� ��\u0011��i0��+� ��}���\u0017j�}�)z\u0019�q��� Q� ��\u0000 / \u001a�u�܎\u000f�N7��_�x_�s� ���~C�}~�}M���\u001b���w�)��������n~^�g��ׄFl�\u001a�����\u0001\u000f-\u0015\u0018 endstream endobj 125 0 obj >stream H��R�N�0\u0010��+�\u0018��I ;\u000f�ꡏC\u0011=\u0000F Z\u000e�u�@I �@��x�\u0016�\u0017��bٳ�}���+�Ж �c�j��\u0007_���{T�ג \u0013�_K�\u0003����D�[�AB\bA�� 2\u0011��C���\u0015Td�LpC\u0002�b�\u0002Ԛ�! �\u0004�� d�0\u0011�Z\u0011���z�$e*X���Ts��~w��}�^�k�p�%G��u�F}nĨ���P�R\u001a4���, \b+Ԫ\u0004��_�Vw�n.�D���C�`��d6\u0002�-�/*�����ژ��?U4���c�0\u0018 ǆuZ�\u0010\"ng�!V���܍�����H}�3�\\mi����kcO#��CA}�1�1\u0001=�\u000fC\u0011��\"=�O�Ib��� �f\b#\" ���m�K\u0006w\u001a��n[-V b����z��.��{�n&ֿ\u0005\u0005NS��]\u0007x&�\u000e\u0012�N�[xAϵm/�0���\u0003\u0015��-��f��\u0010�S�٩���\b�\u0002 \u00007h� endstream endobj 126 0 obj >stream x��| x�յ���s\u0012���\u0000!@N8$ \u0001\u0002A��C&H@d $\u0001%! 3�B���F\u0011�\u0007�*-\u0017E�\u0004T�r\u0012�\u0006�\u0016j+�U�Vh�T�J ��u�U ��������c\b����y�� x���^{��^{8!��Z�K���'ed��_>�H�����e�wV��!\u001a}�H���֥��\u000f�{?QE�ȼi��� \u0007�h�N4���Yh���f���#�h^��đ9�e\u0015�'m��>\u0005\u0006�A@\\��ȯt��˜�K��^�Rs�_\"\u001a�n���[ ����2\"�\u0003 ˖-n\u001bl1 �޷�ri���(#����Me +\u000f���NJ���w��EK�Z=h=��s�ŷT.�Z��'DE�y\u0006q[=�_=r�h쌘��x�� �m�w���La����^� K� �F���\u0001� � Gٱ����o��p���z�CZ �*����� \u001a��DF[ԫ\"V�V)\u000f�A^�\u0011� H���{���y ������OSo�0-�&8�g�u�>��K}��C�\u0004��g�R\u001b Ų, Z�� ��\u0012Lɒ:(���G�Q_B @��#��1���j*Qwя\u0019ZG �{�\u0016��\u0005�HЃ�\u0017� �w���\u0014�� �\u000e(\u0003&� i\u000fp^����\u0011t �x�i�1ź���\u001bGi\u0016� �m����9�\u0016¿ �\u000e�D�r\u001a�Yo� \b\u0014��\b�\u0004Z\u0004�V��#_ ��D�����(g�loW��4@_b�\u0015m)F�\u0005�J�1 4\u000f\u0018�4�Y@�r�V)G�m�\u0007�娿�Á IG��\u0015� �|]�_\u000ew{�a��\u0000)@7u\u000f R[��\u0019h�T���Q��m\u000e� �K�.���H���\u0002�� � hT\u0004on,w!_�GU��$`��*-�ǒ��z�8C\u001a\u0003����\u000e0L��q�+�s��� a?p��\u0012��(mѾ�����\\�vT���\u0002�R��)�2S�.�W\u000eʿ\u001b؄2?\u0012�PA�Qo�~�\u0019!C+�5��s���o�\u001b�:\u0011u��\u0019����Q\u0018�*`\u0001��3��yܕ)����\u0003���@x[\u0001��e��p~��*�p[\u0003�mH�\u0016�z\u001aT\u0007\u0012�\u0007\u0007B�$\u0010w\u0004�$\u0002&�\u0011� �\u0001�\u0001���\u0018�\u001b�&ԫ y�̰l ��l\u0018Gч�MȬ݆Mb �ϡ\b�\u0005�� �te�w�R�)�X��k`� ��F���\u000fc|\u0012��1\u0017\u0010^h��\u000eik1�'�?+UT�� O\u0002����P�z��3�|��\u0011r�H�ܲ�PG^ݔu���dP\u0013���\u0007\u0012�\u0002�@��@&\u0013ym`�,�\u0007�h`���ya� �\u00170�,\u001a�\u0014a�� �Hp=� ���d l��%�\u001a@��:�p�G?\u000f@}\u0003�a�A\u0006d��a�E�=�Rk�+�;!��o$a>���hd�OS θ��\u0007��Տ�HЮ��A'�\u001684rκ�;��%�J�\u001b}/W��O��y\u00198 ��]�B�U \u00160O�\u000e\u0019\u0001;�\u0004�i���\u0002t�� `'��d�?\" �w}w�\u0005ܭ\u00106\u001b�1�s��} �OذT=��H�2\u0011a�ȼ^Y�$;������\u001a�k�?� �\u0007�\u0003X���\u0005�נ\u001b��\u0013�\u0017�\u0005;�� �o\u0005���,� �\"� \u0000M\u0000� �\u0003qȿ����E��;����j)l�r��g^�?v�!��:��\u0004u�5��o�F�\u0019���\u000f�3�\u0007�/\u0014���� ǡ\u0018��H��\u0005ؔ�َf[��ga?J*�oE�D� ʶ3ۯl;�� �U�\u0019\u0018��B�� ��\u0011�[��i\u0013\u0010 $I: i�S�Zǡ{b ��`o��\u0001?d��ذ^��\u0015���\u0010��7����\u0011�\u001bgMst�E:��5�����k�?��fJ�p�r�\u000e\u0006J�3�k�\u000fESk�?��_f��\\��U���;�\u001aN� O�:�pۥ\u0017�\u0001M���s��mw�`��.q�n\\\u0014�=ǞiO��pͻ �[�l�� ��8 ��S\u00060\u0004�\u0003j���X� \u0012u�V���>W/��я\u0003.\u001b�Iڟn\u0006��?\u0006�\u0018���f+��\u0000=���Ѡ���\u0013\u001a��� ��\"M�8[^J���o�O�ٗ�[q�WO1��� e9��d�\u000e�\u0004>\u001b����Ī��s��X\u0007�b=��\u0003�N\u0011wB�u>���~�5� y���9K��)^���\u0014+�1\"ϑ߇m o ��/�9�}�لm�5>\bT��\u0015ַ�>�^��s�\u001akx�w��O� ڝ��9g�;AOҍ�J@���\u0017�.�˅��B�m\u0002�Tq�g���\u0019T|�=\\����x��\u0019-0�cx��\u0003�}?��/Cz�\u0012��\u0001��Q����00U�3�o� � s\u00052��\u0013wx�J ��S�[`ߛ���\u0011�k\u0016���#\u0007��\u0001�\u0007z!\u0005\u0005Ĺ��Mmm \u0000�E���c��w���\u001a�,�4\u001b�\u0004���Ĺu7}2��\u0007n���h����\u0002�\u0017C���|6כ��ɫ �g�2��Y��\u0004 ��(��G]�E�_\u000eC�u��\u0015`\\ch�� u�\u0007R�֊*\u0018J�u\\9 K��~��?�>\b?����nt����i:'�2l\u0005@��2*\u0019�.%E�\u0013\u0016KwGۍ�A�S�.�\u0019\u0001���\u0003Ω?C�YT�֡�-�\u0005�h��. �L�n��Q�Ṯ��v\u0003y�f��p��n���n �i�\u001b\bϺ\u0004 �Kw9>.\u0017��\u0006��� |\\�\\�\u001b\b�_��1n |�\u000f��r��� �w�\u0002 ��@�87 �O��� ��t\u000f��z�1�XPH_�o� \u001b�%����\u0013���z\u0018�^�ʒ�γx\u000f\\ �)�}�5�\u0001��@;�g�N=�:�\u00070Ů���?g�- ��g��4�K.\u001b�ov}�nֽ\u0007A��#�}�d�!���u ��;�m\u0014�B �4`\"�'�Nj@�/mX�\u0001�\u0005��G%_��$����,�ՠ\u0017�{�\u0011�R\"�խ=�l��Ac��}��Z�X����I���\u0015�P�4[�\u000ey���n` nT���� �M\u0004�\u0004���\u0017N���H��\u0019���D9�3��GAߢ\u000eq/��Yo�͡�G�\u0001�R� ���2���/�X�i�\b~ �Cس�2�HA~��\u001b�\u0007��o�e� t�w! 2��;S���*ٜA��{h���5\u0017R�� v��� T���]���F ��a׽N��g�:u���=�\u001a�;��\u0015!��t`��\u0019��\u000eӱ�n��\u001b0n@�T\b~Ɖ;��H� ��ϱv�S7O\u0014l� Z\u0015Վ��ߢ &��tq/?K�} ��̦�F5�9{w�\u0003��d�v(��9�\u0001�ݶ�s��\u0018'��y@�:e�}[\u0015��\u0012n�Ʊ��6� �x�]���h�;آ�( c� `Oaͳ�Ŭb9�����tL�\u001be\u0018�U`̭f\b/�y\u0011o���g�4|\u0016��l� ; ��\u0017��鈳�wm�}�/�N�o�V^D\u001b��Y~�Wy��s��T]��Mׁ�q����� }\by}����n����w�T؆LwH�8�\u001a�zn�~�r��,W�c�y����^ z��i�w9M��w2 Բ���՞��3��\u000e���\u0003�L���\u0017�\"�\u0018\u0013Ҥ ��{����9W@� �=��Ƙ���\u0004������Y�\u0018�ο,̟\" �Mv���\u0001��am�8+���)�K�S�\u0007ݰ�\u0012���� �1� x{�� �!��+\u0000}@ ���8AM^ �\bX\u0019 ��\u0012� X\u0016��w� �~A���v� ���/��W��_ �W���{$�\u001b=���=�|c|\u0004��!���x \u0013�� �\u001bxYb \u0003s�=�U�*!O��b8�Er�\u0016{S����7� ���Ξ\u0007���\u0006\u0015_� ��iVc�Ϛd吝mX' �oe,� \u0017{�����E W��\"�I\u0013Ր��\u0013ʋ�Ey�r� �\u0011#����4T/�V\u0018�\u0016@��q��}�k\u0000z��\u0004�˪�]�sO.��4�5�Q/�\u0002�S���4���6\u001a#��9 �� �%��\u0012�'\u0016o�OXǝ�o\u0007f\u0011%D�H�0���7 ��\u0006��S�X��[z\u0005�-�m�)�O�sMع� Z�y�\u0007���g��c�A1�t��j7}\u0007uDI����GoY y�\b9] ��9{9g�A4D�D۵ٰ���$��? ����\u0010oH��\u000e�\u0019\u0014a�\"�h{�\u0010kȋ���\u0003'�s� ��\u000eq���C���@�\u0001�\u0014��\bEy�R�yжW�*����\u0019��a��픃]��F��\u001a\"�\u0011�>GR�\\�\u0017z~��ߘ���>\u0018\u000f9ɣa���{��\u0013��]�=�\u0014�6�B-\u0011�����L\u000e��D� �w�~\u0007\u0015\u001a/� \u0004]\u0004x��e��\u0005mP>� �\u0012�\u0013�hϋw�\u001b�OA�\"~��o#l!�C,��� ���,��YD^}\u0001В�M쩠g������W��!����\u0003��K�yZ$y�P>��\u0006O��>\u0003�����#\u0012̇��H|(�q��ྈ\u0004���%�F���\u0002�\u0004OÁj#�qE�y ��|�>t�}�\u0006������/\u0001��H�v/h\u0018�0�\u0007 �َ�\u001b?��&�|f\"��Kψ7(Ӭ۔G��j2%+oY��\u000e�e>E����� � �\u0014�B`6��>\u0007E�1U���=a��4�S�_h��^�\u0013�et?��(/X�� ��j;�?B�z�bE ~��/\u0017y��{̝�ޛ) }Y-����ў����b� P7Pg�J \u0018���=A�\b�n�f ȷ�:x\u001b~Cw�{ (7�:�L��v𢳉,�[G��u��\u0014�o$���a}��x��D���O �{V�����p�\u00006N ś� } ��_�\bs\u001a��>cq�{ޛ�� �=T\u0002: t���C�} \u0003�|>�M�\u0014�!�F�k۶Qí ���w�\u0016S��;h2\u0015x�A7����30��Ѝq|\u0017 q'h���z�\u000e���8ȏib��\u000e%� {h\u0000�D��r�c�\u000e/\u000eiZ�[���\u0011�� :�v��\u001b��\"� df'u�F�v~Ḅ�������;�\u00154T� :�.�t����s�Z{��3t }�� �q��\u0018ʚ\u00079��{j �7�y �0 �B\u0019t�q� ��4_\u001bF��ߚ��^��Y� ��ߥ��y�2�i���]�v�~jm��Q�Y5d�{>#����9h����\u0018\"�0�\u0012�5� �ςV�J?x��|6��6\u0013�o\\�� � �.\u0007BO�\u0016����3�&�\"�b�ۗF\u0018����qz��xM�)�-�ѵ�z�� a����t#�\u0014��� ��\u0016�s�5X\u0013�\u0000 ���N�9\u0010�C�\u0012�#�e_Xߚh�~��� 3�v&��}Z�3\u0002�,�1g蕐ŷ���B7i��\u0014���N��0�\u000f�]� Sa{�ϱ�_;)�P�D��[Ze�h\u0015�\u0003��2 y�#��߯^�Y������`\u0017^d/5�&�� ���`�B�X��w@��ƀ�/�\u0003bm\\����J��T�4}A��׼���;�W�Rj����f *�!/���>���\u001b0=��\u0007Z?�#\u000e�'����\u0016y���+���|[�;\u0011� ���\u0012��\u0018d�:�E����cR��W�8� aW�K�6|�$������ʹ��Z jY��p�_���?\u0010����\u0014U�/J\"?|��\u001b슆 K1����['�i�.�}R���8��%5�k��=�{R�>}3�]���\u0003\u0007 2t�(\";'7o����1ci���'L�4�p�Ԣ�i�ohT� w��j���m\u0015\"AT�_���s\u0017'�_!� 8�������Ɵ&d&0m��%�ܼx�M \u0017̟7w��Y�3o(�:�p���F\u0006F 6t��A\u0003��M�̾}2z��ޣ{��i�]��S|ɝ:vHj�خm����q�bcZ�h�,:��1 ]S\u0015���+���JCz���^���!�,\"�4�CP^�4!_�H�k�2���\\)\u0003v�@8�\u0012�\u001bJC{����}�Ws��:�dB\u0011�ks�ž�g�}�p? �-�NIA\u0006_n�99��R�� ��:'�[���j�Eg��+�{����fp6�+�ֿ�Fi;\\\u0011\u000e�m��\u001a��-�T��?'7���a\u000eBZjnYEh���ܜ����^=CJv�f��Y��t���E5!3;�\u0011���rkh��������X�Y�޼�_Q6�(��\u0015s ��QoN��� �k������$-��n����`�/�eBQdl \u0017\u0017� �US�J�y�z :q�$ jSW\u0014\u0017��\u0015���-�V�����rH� pR�G�\u0006�W�@ �\u000fD2|�\u0015� U`D憢�K���9���X�/� A\u0002��}�8�L�����\u0010;YN¢�x� JO\u000f���\"��Ƙ����߿W�[�T�q�\u000f\u0004�G�ѷeŃ3��)) w����� ѕv��I�1\u0013J�|��Rٷc&7���\u0003�q�\u0015��.ҒT�R�4\u0011 �� N̞��!=\u0015�M!�\u0015u /�R�(��Pl�h��8:%�*3�Y_p.A\u001a�I6C��\u001b��4�7b�yP\u0003�z�:frI0\u0018�(\u000e�fW�/ $�&\u0017���CT�����u�၌�P\u0000]�� v��6J�$����t��\u0007E\u0017 ��}y��`Y�U5���\u0007\u000f�/�/\u0004\u0017�:�Sg \\�\u0014�[S���� ����1�`E i��&�T�\bǵ٫�Cק\u0017�C3��)��J��f05O�\\� �JY5~eՄ���jRIсX�x�&\u0017ժ��]�U\\�\u0005qE\u0007|X*D�ʡ � {h����U�\"}ҁ\u0000Q���E���)$¼N�B�u� \u0016kW�&* `�.��혀�ZG��\u000e��Sw�����嘃���ȑ��\u0006��E��k\u0003�\u0003C\u0002��\u0011*z��j\u0011r\u0010i�(�o�2BI�A�\u0013Ep�RU3$�t@�4Q��BJ\u000e� ��sN\u0016Q\u0010�\u001b^�Ђ�}� �o���\u000fkZ0\u00119��bb9��^�\\ ��\u0004 ���I�\u0011�>�\u0018R��\u0019�e)ܺ�\u0014�m)\b�|��HTC�:\u0014\u0007�>��Wʧ\u0014�� ��쀒�CU3��I \u0013 ���*�j_\u0007�!���pj�\u0005��#�T\u0017*�dm�>�L�o�_�_3��v�X��J�Ӄ%�ǔPG�X�\u0001o�\u000eŢ\u0004p�Ap��ũ 6�,�K>VrP���\u001au\\�����\u0002n\u0005R0����`��*�9��' �e\u0013)\u0011�x!\u0011�\u0007c�8>E���\u001b �n�\u0013��1`�����\u0004�\"�lJh^RhAqz8I\u0019�9��=�'�`�y\u0014�\u0014�ΨPUy\u0019X�z�_�G@\u0001\u0002|E3� �:ȖSy\u0019�q/˚B7�7*\u0012:A��BAܜP�x_i��\u0014:D���N� P�,�O�2�\u001b������\u0007) NB^�aK y��f�U�Y��X���g upG��B�\u0014 �!C`15\u000f�Q|Z�L�g�����e�l��bî�69��� .-)ןR�$j��Kt &�L�*\u000f��xCi:z�U0.�\u001b\u0014Ą�!���j��R�5_�/�'��, >tB>��Q��0*�\u0013\"���\u0016Z�^s�'�!D�_�n'��R�\u0011\u0011\u001a�$��pܜ R�\u000eD$7^�X\"�\u0005 \u0014w����� @��87f�d�l���9k�3`v6�\u0014; \u0000�&UY5>R\u0013N\u000fō�8- ۫f�ʹ��O�L )YK�z�P� �f��:�۾�vɯ?�u�Ӏ�u�M�|@�u� � �����\u00122cF��|P�\u0019�ۇ�E�^�\u0010�� �\u0013�c�}\u0017P\u0005�\u0005\u000e\u0001�\u0003�f�c}�\"`3p�c��Z�Z_r�ȮZ\"�&� 1Z[� �\u0000 |�E�m�z`\u0006�S`3`�t �\b� 8\u0004|!b\u0002Z�ڇ������\u0005�7oA�����7\bﾩ�6�n�Ms��d��d}���{gٴkO�ƥfV1�n�yxd\u001b� \u001a�\u0006�/Ʒ���b\u0014��i��@!@�L\u0019\u0012���uI��|H�I�TM� J�\u000ekJm�V�#�UK� ��d���gv��پ��27�,Pߣ��!@S�ÿ��������� \u0001l\u0006\u000e\u0001�\u0001�\u0003�z\u001a��ſw�w(F� e\u0000#�\u0019�f�\u0010�9�Q���X��8D9%� l�\u001bp?\u0001%¿i��K�\"'{X�ޔ[\u001a�޳�|P����QX���\u0014\u0014\u0001\u0016�(��Q��(t`�{)�IP�@�\u0011J\u0004�\u0004��@�\u0016~��=\u000fJ)�IPV@�\u0011����\u0011 A�c$�� cD��\b E G�J�+��i��[ �7�-nl������\u0014!����Xu�\u00106���t�W\u0013җ�Ƀd 3ݤ>Voi�7�n�D����̎ G \u0001$\u000f\u0017#?΂� ��� �[��>�M^�:��]\u0005�Y\u001a�ݽ�����������{w�\u0000x�}��7_H��ޏ����ޏ�\u001b���t�r� �P��8�Aw?��� u% z\u0010.o82\u0015���k�4:#� ���\u0019�0xVT>fPC�@yH��j( �7ȕ��߇����@�C�2f|\bGX�\u001a\u0017�b9�0��y���nk ��FN�]��R�@k�!�s� �\u0007�}�����\u001a��� �X��K���\u001b�9 �\u0000\\��\bۊ9��\u0017�\u000e9�bU���t �y�(�N\u0007\u000e��.\u000f�*��|�'�\u0003������K3 �e� ��z����z�'`���6s�}�� 'ɇj9Nm��+��,����8�:t�� w�1��� ��\u0006\u0014����\u0014��(n��Q�����P6t�l�#Q| � �1���N\u0003N����>(\u0010�M\u0003��Nd�X�3�N�2�a�]��,\"��Z ���O�c�,VCLZ�1}H�Ԍ!�}\u0003&�����!��ġc�M �8@\u001b04cʐ��}��\u001bkC�X}*��J�Y 6���y\\� \u000fgc\u0015����Xõ�|,�E�r�> \u001aT=xb�n\"F\u0003��d��\u00079�\u0005\u0003� \u000fHs.w�B�\u001b\u0019\u0003� JƠ\u0006\u0013\u0014��GY�2�\bT�=2����#��\u0001i�V�;�H�fk� \u0014X��v1r\u000e�=$��\u0016>дh1cx� ���>�lh�6eH�\"��\u001brG�7�B�O��u2�RC�x��84\u00149\u0012m� ��Y#���������1��\\�űz0ӂ:r� k �\b�V�\u0006O�\u0018\u0002\u0016aLlS�\u0015\u0002+�+j�a��8�k�}��\u000e\u0004P�;bs��E�cP�\u0017�bu�Mx�6Β�\u000fcV��c�x�������̴/�Ce\u0010;���\u0007�=�·:��i6���\"�^W�5\u001a�xei�7�ku\u0000��(\u0019J��\"J\u0016��7�\u0011�ۙs�\u000eώ�c�YM~\u0000�\u0019�\u0015�v��x6ڋ�@o� ��k� jF,�\u001a��BKѣh x� в\u0001��K��Gqr�\u0019�]�+w�6� ���V�����h\u0005ZCO�[k� ��d*�|�\u0000 \u0011Y�&�S���\b�@@ "
+   }
+  ]
+ }
+}

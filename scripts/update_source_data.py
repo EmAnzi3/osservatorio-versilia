@@ -1472,6 +1472,60 @@ def update_social_spending_history(dry_run: bool, fetch=None) -> Changes:
     return changes
 
 
+def update_lotto6_environment(dry_run: bool, fetch=None) -> Changes:
+    """Lotto 6, ambiente: campioni di balneazione ARPAT (serie e Toscana), boscosità (Toscana/Italia), dinamica del litorale e
+    IdroGEO (Toscana/Italia). Ogni lettore controlla i valori pubblicati prima di scrivere il proprio snapshot; un lettore
+    che si ferma non impedisce agli altri di scrivere, ma l'aggiornamento finisce con errore."""
+    import bathing_history as bh
+    import forest_benchmark as fb
+    import idrogeo_benchmark as ib
+    import shoreline_benchmark as sb
+
+    if fetch is None:
+        import probe_source_files as psf  # stesso client delle sonde: ARPAT rifiuta (403) quello generico
+
+        def fetch(url: str) -> bytes:
+            return psf.fetch(url)[0]
+    metrics = load(SITE)["metrics"]
+    evidence = {"script": "scripts/update_source_data.py lotto6-environment", "where": _where()}
+    changes, failures = Changes(), []
+
+    def bathing():
+        m = metrics[bh.METRIC]
+        series, bench = bh.split(bh.build_snapshot(fetch, bh.published_counts(m), int(m["meta"]["year"])))
+        changes.note(f"balneazione {series['years'][0]}–{series['years'][-1]}, Toscana {bench['year']}", None, round(bench["tuscany"]["all"], 2))
+        return [(bh.SNAPSHOT, series), (bh.BENCHMARK.format(year=bench["year"]), bench)]
+
+    def forest():
+        snap = fb.build_snapshot(fetch, fb.published(load(ROOT / fb.SOURCE)))
+        changes.note("boscosità Toscana/Italia", None, [round(snap["tuscany"]["value"], 2), round(snap["italy"]["value"], 2)])
+        return [(fb.BENCHMARK, snap)]
+
+    def shoreline():
+        snap = sb.build_snapshot(fetch)
+        changes.note("litorale in erosione Toscana/Italia", None, [round(snap["tuscany"]["shares"][0], 2), round(snap["italy"]["shares"][0], 2)])
+        return [(sb.BENCHMARK, snap)]
+
+    def idrogeo():
+        snap = ib.build_snapshot(fetch, load(ROOT / ib.HAZARD))
+        changes.note("IdroGEO Toscana P2 / P3+P4", None, [round(snap["indicators"]["floodExposure"]["tuscany"]["parts"]["P2"]["residentsPct"], 2),
+                                                         round(snap["indicators"]["landslideExposure"]["tuscany"]["parts"]["P3+P4"]["residentsPct"], 2)])
+        return [(ib.BENCHMARK, snap)]
+
+    for name, reader in (("balneazione", bathing), ("boscosità", forest), ("litorale", shoreline), ("IdroGEO", idrogeo)):
+        try:
+            out = reader()
+        except Exception as error:  # noqa: BLE001 — ogni lettore è indipendente: si registra e si prosegue
+            failures.append(f"{name}: {type(error).__name__}: {error}")
+            continue
+        if not dry_run:
+            for rel, snap in out:
+                snap["acquisitionEvidence"] = evidence
+                save(ROOT / rel, snap)
+    if failures:
+        raise UpdateError("Lotto 6 ambiente: " + "; ".join(failures))
+    return changes
+
 def update_school_sites_history(dry_run: bool, fetch=None) -> Changes:
     """Sedi scolastiche statali dall'a.s. 2015/16 all'anno pubblicato e confronto Toscana/Italia (richiede la serie POSAS)."""
     import school_sites_history as sh
@@ -2349,6 +2403,7 @@ def main() -> int:
     sub.add_parser("toscana-rsa-history", help="serie delle RSA accreditate (elenchi della Regione Toscana)").add_argument("--dry-run", action="store_true")
     sub.add_parser("istat-posas-history", help="serie delle fasce d'età e residenti Toscana/Italia (Istat POSAS 2019–2026)").add_argument("--dry-run", action="store_true")
     sub.add_parser("istat-social-spending-history", help="spesa sociale per area di utenza: serie e confronto Toscana/Italia (Istat 10a)").add_argument("--dry-run", action="store_true")
+    sub.add_parser("lotto6-environment", help="lotto 6 ambiente: balneazione, boscosità, litorale, IdroGEO (serie e confronti)").add_argument("--dry-run", action="store_true")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
     sub.add_parser("salute-hospitals", help="stabilimenti ospedalieri e posti letto 2010–2023 con confronto (Ministero della Salute)").add_argument("--dry-run", action="store_true")
     ih_p.add_argument("--dry-run", action="store_true")
@@ -2420,6 +2475,8 @@ def main() -> int:
             update_posas_history(args.dry_run).report("Serie POSAS:")
         elif args.updater == "istat-social-spending-history":
             update_social_spending_history(args.dry_run).report("Spesa sociale per area:")
+        elif args.updater == "lotto6-environment":
+            update_lotto6_environment(args.dry_run).report("Lotto 6 ambiente:")
         elif args.updater == "mim-school-sites-history":
             update_school_sites_history(args.dry_run).report("Sedi scolastiche:")
         elif args.updater == "salute-hospitals":

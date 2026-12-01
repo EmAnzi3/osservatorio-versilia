@@ -160,6 +160,7 @@ jobs:
           commands += [["pun-ev-points"]] if request.get("punEvPoints") else []
           commands += [["istat-posas-history"]] if request.get("istatPosasHistory") else []
           commands += [["istat-social-spending-history"]] if request.get("istatSocialSpendingHistory") else []
+          commands += [["lotto6-environment"]] if request.get("lotto6Environment") else []
           commands += [["mim-school-sites-history"]] if request.get("mimSchoolSitesHistory") else []
           commands += [["tpl-gtfs", "--date", str(r["date"]), "--label", str(r["label"])] for r in request.get("tplGtfs", [])]
           commands += [["omi-history"]] if request.get("omiHistory") else []

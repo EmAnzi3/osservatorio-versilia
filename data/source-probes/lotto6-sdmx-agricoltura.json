@@ -1,0 +1,901 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-11-30T20:58:08Z",
+ "note": "Sonda SDMX: flussi Istat che corrispondono alla ricerca; non è un dato pubblicato.",
+ "pattern": "(?i)agricol|aziend|SAU|coltiv",
+ "results": {
+  "https://esploradati.istat.it/SDMXWS/rest": [
+   {
+    "id": "101_1015",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Coltivazioni"
+   },
+   {
+    "id": "101_1015_DF_DCSP_COLTIVAZIONI_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Superfici e produzione - dati in complesso"
+   },
+   {
+    "id": "101_1015_DF_DCSP_COLTIVAZIONI_10",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Intenzioni di semina"
+   },
+   {
+    "id": "101_1015_DF_DCSP_COLTIVAZIONI_2",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Superfici e produzione - dati in complesso - prov"
+   },
+   {
+    "id": "101_12",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Prezzi dei prodotti agricoli"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi dei prodotti acquistati dagli agricoltori, mensile (base 2015)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_10",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori, mensile (base 2020)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_11",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi dei prodotti acquistati dagli agricoltori, media annua (base 2020)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_12",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori, media annua (base 2020)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_2",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori, mensile (base 2015)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_3",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi dei prodotti acquistati dagli agricoltori, media annua (base 2015)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_4",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori, media annua (base 2015)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_5",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi dei prodotti acquistati dagli agricoltori, mensile (base 2010)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_6",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori, mensile (base 2010)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_7",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi dei prodotti acquistati dagli agricoltori, media annua (base 2010)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_8",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi alla produzione dei prodotti venduti dagli agricoltori, media annua (base 2010)"
+   },
+   {
+    "id": "101_12_DF_DCSP_PREZZIAGR_9",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Indice dei prezzi dei prodotti acquistati dagli agricoltori, mensile (base 2020)"
+   },
+   {
+    "id": "101_148",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Risultati economici delle aziende agricole"
+   },
+   {
+    "id": "101_148_DF_DCSP_RICAREA_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Risultati economici delle aziende agricole - Principali dati"
+   },
+   {
+    "id": "101_148_DF_DCSP_RICAREA_2",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Valori economici medi per azienda per classe di ULA"
+   },
+   {
+    "id": "101_148_DF_DCSP_RICAREA_3",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Valori economici medi per azienda per classe di fatturato"
+   },
+   {
+    "id": "101_148_DF_DCSP_RICAREA_4",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Valori economici medi per azienda per forma giuridica"
+   },
+   {
+    "id": "101_965_DF_DCSP_AGRITURISMO_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende autorizzate - prov"
+   },
+   {
+    "id": "102_974",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Struttura delle aziende agricole"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici per titolo di possesso"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_10",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con energia rinnovabile"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_11",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e mezzi meccanici"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_12",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per forma giuridica"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_13",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per titolo di studio del conduttore"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_2",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici per classe di superficie"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_3",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici per forma di conduzione"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_4",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende a superficie irrigabile ed irrigata"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_5",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici per coltivazione biologiche"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_6",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_7",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici per coltivazione"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_8",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e consistenze degli allevamenti"
+   },
+   {
+    "id": "102_974_DF_DCSP_SPA_9",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con attività connesse"
+   },
+   {
+    "id": "104_466_DF_DCSP_FERTILIZZANTI_2",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Fertilizzanti distribuiti per uso in agricoltura biologica - reg."
+   },
+   {
+    "id": "124_722",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Conto economico delle Asl, aziende ospedaliere, aziende ospedaliere universitarie, policlinici e IRCCS (migliaia di euro)"
+   },
+   {
+    "id": "124_722_DF_DCAR_CONTECON_ASLAO_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Conto economico delle Asl, aziende ospedaliere, aziende ospedaliere universitarie, Policlinici e IRCCS (migliaia di euro)"
+   },
+   {
+    "id": "27_469_DF_DCIS_SEPARAZFIG1_3",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Modalità di esaurimento e rito di celebrazione del matrimonio"
+   },
+   {
+    "id": "27_731_DF_DCIS_SEPARAZFIG_3",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Modalità di esaurimento e rito di celebrazione del matrimonio"
+   },
+   {
+    "id": "27_814_DF_DCIS_DIVFIG_2",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Rito di esaurimento"
+   },
+   {
+    "id": "27_814_DF_DCIS_DIVFIG_5",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Anno di matrimonio e modalità di esaurimento"
+   },
+   {
+    "id": "27_814_DF_DCIS_DIVFIG_6",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Modalità di esaurimento"
+   },
+   {
+    "id": "27_945_DF_DCIS_DIVFIG1_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Rito di esaurimento e rito di celebrazione del matrimonio"
+   },
+   {
+    "id": "6_471_DF_DCSP_LACIS_32",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Strategie aziendali e classe di addetti"
+   },
+   {
+    "id": "6_471_DF_DCSP_LACIS_33",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Strategie aziendali e settori economici (Ateco 2 cifre)"
+   },
+   {
+    "id": "6_471_TS_DF_DCSP_LACIS_32",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Strategie aziendali e classe di addetti"
+   },
+   {
+    "id": "6_471_TS_DF_DCSP_LACIS_33",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Strategie aziendali e settori economici (Ateco 2 cifre)"
+   },
+   {
+    "id": "742_1145_DF_CPI_CLOUDINV_5",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Software per la gestione aziendale - Macrosettori economici - prov. (2018 - 2022)"
+   },
+   {
+    "id": "742_1145_DF_CPI_CLOUDINV_6",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Software per la gestione aziendale - Sezioni Ateco, classe di addetti - reg. (2018 - 2022)"
+   },
+   {
+    "id": "742_1145_DF_CPI_CLOUDINV_7",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Software per la gestione aziendale - Divisione di Ateco (2 digit), classe di addetti (2018 - 2022)"
+   },
+   {
+    "id": "742_1145_DF_CPI_CLOUDINV_8",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Software per la gestione aziendale - Classe di Ateco (4 digit) (2018 - 2022)"
+   },
+   {
+    "id": "750_1117",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Conti della branca agricoltura, silvicoltura e pesca - versione 2014"
+   },
+   {
+    "id": "750_1118",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Conti della branca agricoltura, silvicoltura e pesca - versione 2011"
+   },
+   {
+    "id": "83_277",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Imprese agricole e addetti"
+   },
+   {
+    "id": "93_48",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Conti della branca agricoltura, silvicoltura e pesca"
+   },
+   {
+    "id": "DCAT_CENSAGRIC2020_AGE_INF",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per tipo di informatizzazione ed età del capo azienda"
+   },
+   {
+    "id": "DCAT_CENSAGRIC2020_GAIN",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con attività connesse"
+   },
+   {
+    "id": "DF_BULK_CAG2000_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Censimento agricoltura 2000"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_ALLEVAMENTIUBI",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Consistenza degli allevamenti per ubicazione delle unità agricole"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_ATTIVCON",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Attività remunerative connesse alle aziende"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_ATTIVCONBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Attività remunerative connesse alle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_CAPOAZ",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Capo azienda"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_CAPOAZBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Capo azienda delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_COMMERCIALIZ",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Commercializzazione delle aziende"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_COMMERCIALIZBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Commercializzazione delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_CONTOTERZ",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Contoterzismo delle aziende"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_CONTOTERZBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Contoterzismo delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_CONTRICAUT",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Altre informazioni economiche delle aziende agricole"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_CONTRICAUTBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Altre informazioni economiche delle aziende agricole biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_GAEZALLBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Stabulazione del bestiame delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_GAEZEXP",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Letame e liquame portati fuori dall'azienda"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_GAEZEXPBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Letame e liquame portati fuori dall'azienda biologica"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_GAEZIMPBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Impianti di stoccaggio e trattamento degli effluenti zootecnici delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_GAEZPASBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Pascolo del bestiame delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_GCSCONBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Metodi di produzione dei seminativi delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_GCSGESBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Metodi di produzione delle legnose agrarie delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_GCSZOOBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Applicazione degli effluenti zootecnici delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_IMPENRIN",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Impianti di produzione di energia rinnovabile delle aziende"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_IMPENRINBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Impianti di produzione di energia rinnovabile delle aziende agricole biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_IRRIGAB",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superficie irrigabile"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_IRRIGAB_BIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende biologiche e superficie irrigabile"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_IRRIGATFG",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende, superficie irrigata e volumi irrigui"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_IRRIGATFG_BIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende biologiche, superficie irrigata e volumi irrigui"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_MANODOPALTR1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Altra manodopera aziendale"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_MANODOPALTRBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Altra manodopera delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_MANODOPFAMBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Manodopera familiare delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_NOTAUSBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Altre caratteristiche delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_NOTAUSDOP",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Altre caratteristiche delle aziende DOP e/o IGP"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_NOTGEN",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Caratteristiche delle aziende"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_NOTGENBIO",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Caratteristiche delle aziende biologiche"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_NOTGENDOP",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Caratteristiche delle aziende DOP e/o IGP"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_UTILTERR",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Utilizzazione del terreno delle aziende"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_UTILTERRDOP",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Utilizzazione del terreno per coltivazioni DOP e/o IGP"
+   },
+   {
+    "id": "DF_BULK_CAG2010_DICA_UTILTERRUBI",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Utilizzazione del terreno per ubicazione delle unità agricole"
+   },
+   {
+    "id": "DF_BULK_FARMSTRUCT",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Struttura delle aziende agricole serie interrotte 2003-2007"
+   },
+   {
+    "id": "DF_BULK_PERMANENTC",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Coltivazioni legnose agrarie serie interrotte 2002-2017"
+   },
+   {
+    "id": "DF_CENSAGRIC2020_AGE_TRA",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con corsi di formazione per età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superficie utilizzata e aziende biologiche, per età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_ASS",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per tipo di associazionismo ed età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_EDU",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per titolo di studio ed età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_GAIN",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con attività connesse per età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_GAIN_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con attività connesse"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_INV",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per tipo di investimento ed età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_INV_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con investimenti"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_MANDUR",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per durata della conduzione ed età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_MANTOV",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per soggetto da cui è stata rilevata la conduzione, per età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_MAR",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per tipo di commercializzazione ed età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_OWN",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superifici per titolo di possesso ed età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AGE_SELF",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per autoconsumo della produzione finale ed età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_AU_CATTLE_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Unità agricole e numero di capi per tipo di allevamento e zona altimetrica"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_CATTLE_ALL",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e capi per tipo di allevamento"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_CATTLE_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e capi per tipo di allevamento"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_CROPS_ALL",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con superficie agricola utilizzata per tipo di coltivazione"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_CROPS_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con superficie agricola utilizzata per tipo di coltivazione"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_INV_ALL",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con investimenti"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_IRRCROPS_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici irrigate per tipo di coltivazione"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_IRRSIS",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici irrigate per sistema di irrigazione"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_IRRSIS_SPA2023",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici irrigate per sistema di irrigazione"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_IRRSOU",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici irrigate per fonte di approvvigionamento"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_IRRSOU_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici irrigate per fonte di approvvigionamento"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_LABCAT_ALL",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e giornate di lavoro per sesso e categoria di manodopera"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_LABCAT_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e giornate di lavoro per sesso e categoria di manodopera"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_LEGOWN_ALL",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici per forma giuridica e titolo di possesso"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_LEGOWN_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici per forma giuridica e titolo di possesso"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_ORG_CATTLE_ALL",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e capi per tipo di allevamento biologico"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_ORG_CROPS",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con superfice biologica per tipo di coltivazione"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_QUAL_ALL",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Numero e giornate di lavoro del capo azienda per titolo di studio, categoria di manodopera del capo azienda, sesso, età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_QUAL_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Numero e giornate di lavoro del capo azienda per titolo di studio, categoria di manodopera del capo azienda, sesso, età del capo azienda"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SAUAZONE_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per classi di superfici (SAU)"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SAU_AZONE_ALL",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per classi di superfici (SAU) e zona altimetrica"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SAU_SELF",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per quota di autoconsumo"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SAU_SELF_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per quota di autoconsumo e classe di superficie"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SAU_SUBC",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per tipo di contoterzismo e classe di superfice"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SAU_SUBC_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende con contoterzismo e classe di superfice"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SAU_TURN",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per fonte di ricavo e classe di superfice"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SAU_TURN_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende per fonte di ricavo e classe di superficie"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SURF_ALL",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende agricole e superfici"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SURF_IRRCROPS",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici irrigate per tipo di coltivazione"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SURF_IRR_CONS",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici irrigabili, irrigate, consulenza irrigua"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SURF_SPA2023_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende agricole e superfici"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_SURF_SPA2023_2",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Aziende e superfici irrigabili, irrigate, consulenza irrigua"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_TRAI_ALL",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Capi azienda con corsi di formazione, per sesso ed età"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_TRAI_SPA2023",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Capi azienda con corsi di formazione, per sesso ed età"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_UA_CROPS_1",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Unità agricole e superfici per zona altimentrica"
+   },
+   {
+    "id": "DF_DCAT_CENSAGRIC2020_UA_CROPS_2",
+    "agency": "IT1",
+    "version": "1.0",
+    "name": "Unità agricole con superficie agricola utilizzata per tipo di coltivazione e zona altimetrica"
+   }
+  ],
+  "https://sdmx.istat.it/SDMXWS/rest": {
+   "error": "tentativo 1: HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound | tentativo 2: HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound | tentativo 3: HTTPError: HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
+  }
+ }
+}
