@@ -83,15 +83,35 @@ def exceeds(op: str, value: int | None, limit: int) -> bool:
     return value > limit or (op.strip() == ">" and value >= limit)
 
 
-def samples(raw: bytes) -> list[dict[str, Any]]:
-    """Campioni marini unici di un file provinciale (deduplica su area, data e tipo)."""
+def cell(value: Any) -> str:
+    """Valore di cella come testo: i numeri interi dei fogli Excel senza «.0»."""
+    if isinstance(value, float) and value.is_integer():
+        return str(int(value))
+    return "" if value is None else str(value)
+
+
+def table(raw: bytes) -> list[list[str]]:
+    """Righe del file provinciale: CSV «;», oppure foglio Excel (le stagioni più vecchie sono .xls/.xlsx col nome .csv)."""
+    if raw[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
+        import xlrd
+        sh = xlrd.open_workbook(file_contents=raw).sheet_by_index(0)
+        return [[cell(v) for v in sh.row_values(i)] for i in range(sh.nrows)]
+    if raw[:4] == b"PK\x03\x04":
+        from openpyxl import load_workbook
+        ws = load_workbook(io.BytesIO(raw), read_only=True, data_only=True).worksheets[0]
+        return [[cell(v) for v in r] for r in ws.iter_rows(values_only=True)]
     for encoding in ("utf-8", "cp1252", "latin-1"):
         try:
             text = raw.decode(encoding)
             break
         except UnicodeDecodeError:
             continue
-    rows = list(csv.reader(text.splitlines(), delimiter=";"))
+    return list(csv.reader(text.splitlines(), delimiter=";"))
+
+
+def samples(raw: bytes) -> list[dict[str, Any]]:
+    """Campioni marini unici di un file provinciale (deduplica su area, data e tipo)."""
+    rows = table(raw)
     if not rows:
         raise BathingError("file vuoto")
     col = columns(rows[0])

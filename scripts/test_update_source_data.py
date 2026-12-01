@@ -2193,6 +2193,15 @@ def lotto6_environment_cases() -> None:
     except bh.BathingError:
         pass
 
+    # ARPAT, stagioni vecchie: foglio Excel col nome .csv letto come il CSV (interi senza «.0»).
+    wb_b = Workbook(); ws_b = wb_b.active
+    ws_b.append(["Provincia", "Comune", "Mare/Lago", "Codice area", "Data", "Rout./Suppl.", "Operatore enterococchi",
+                 "Enterococchi", "Operatore E. coli", "Escherichia coli"])
+    ws_b.append(["LU", "VIAREGGIO", "MARE", "IT009046033001", 45000.0, "Routine", "", 210.0, "", 10.0])
+    ws_b.append(["LU", "VIAREGGIO", "MARE", "IT009046033001", 45010.0, "Routine", "<", 10.0, "", 1354.0])
+    ws_b.append(["LU", "VIAREGGIO", "MARE", "IT009046033001", 45020.0, "Routine", "", 20.0, "", 30.0])
+    b_b = _io.BytesIO(); wb_b.save(b_b)
+    assert [x["bad"] for x in bh.samples(b_b.getvalue())] == [True, True, False]
     # Foreste in Comune: somme degli ettari, Comune ripetuto rifiutato.
     def forest_wb(extra=()):
         wb = Workbook(); ws = wb.active; ws.title = "NAZIONALE"
