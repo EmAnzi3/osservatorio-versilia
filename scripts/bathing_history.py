@@ -64,7 +64,7 @@ def count(value: Any) -> int | None:
 
 
 def columns(head: list[str]) -> dict[str, int]:
-    pats = {"prov": r"^prov", "town": r"^comune$", "water": r"mare.?lago", "area": r"^codice area", "date": r"^data$",
+    pats = {"prov": r"^prov", "town": r"^comune$", "water": r"mare.?lago", "area": r"^codice area", "date": r"^data( ggmmaa)?$",
             "kind": r"^rout", "ent_op": r"^operatore enteroc", "ent": r"^enteroc", "coli_op": r"^operatore e\.? ?coli",
             "coli": r"^escherichia coli"}
     low = [norm(h).lower() for h in head]
