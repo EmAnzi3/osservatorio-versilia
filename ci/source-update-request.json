@@ -6,47 +6,7 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [
-    {
-      "name": "lotto6b-lamma-report-2025",
-      "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf"
-    },
-    {
-      "name": "lotto6b-lamma-news-2025",
-      "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto",
-      "follow": "(?i)\\.pdf|rapporto|report"
-    },
-    {
-      "name": "lotto6b-snpa-rapporto-2025",
-      "url": "https://www.snpambiente.it/wp-content/uploads/2026/07/Rapporto-SNPA-clima-2025.pdf",
-      "match": "(?i)[^\\n]{0,160}toscana[^\\n]{0,160}"
-    },
-    {
-      "name": "lotto6b-arpat-classi-2010-2024",
-      "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-classificazioni/balneazione-qualita-aree-2010-2024.pdf",
-      "match": "(?i)[^\\n]*(camaiore|forte dei marmi|massarosa|pietrasanta|viareggio|totale)[^\\n]*"
-    },
-    {
-      "name": "lotto6b-agri2010-utilterr",
-      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERR-data.zip",
-      "match": "046005|046013|046018|046024|046028|046030|046033|IT1|ITI1|ITI12"
-    },
-    {
-      "name": "lotto6b-agri2010-dwl",
-      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/",
-      "follow": "(?i)\\.zip"
-    },
-    {
-      "name": "lotto6b-agri2010-rt-tavole",
-      "url": "http://www.regione.toscana.it/documents/10180/479267/Censimento agricoltura 2010 tavole dati/0234a63a-2749-4537-8cef-e3e88f4d11ef",
-      "match": "(?i)camaiore|massarosa|viareggio|lucca"
-    },
-    {
-      "name": "lotto6b-mit-dataset",
-      "url": "https://dati.mit.gov.it/catalog/dataset/concessioni-demaniali-marittime-a-agosto-2026",
-      "follow": "(?i)\\.(csv|xlsx?|zip)|download|resource"
-    }
-  ],
+  "sourceProbe": [],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -80,10 +40,11 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto6b-2",
+  "pass": "lotto6b-3",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
   "istatSocialSpendingHistory": false,
-  "lotto6Environment": false
+  "lotto6Environment": false,
+  "lotto6bEnvironment": true
 }

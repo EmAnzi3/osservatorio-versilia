@@ -263,6 +263,24 @@ def _external_climate_history(metric_id: str, metric: dict[str, Any], dist: Path
     return f"external climate series {path}#{key} rendered by the public climate runtime"
 
 
+def _context_benchmark(metric_id: str, metric: dict[str, Any], runtime: str) -> str | None:
+    """Riferimento di contesto (`meta.contextBenchmark`, clima): Versilia, Toscana e Italia con valore finito, fonte e
+    collegamento per Toscana e Italia; il runtime pubblico conosce la metrica e disegna il blocco «Riferimento di contesto»."""
+    meta = metric.get("meta") if isinstance(metric.get("meta"), dict) else {}
+    context = meta.get("contextBenchmark")
+    if not isinstance(context, dict) or not str(context.get("year") or "").strip() or not str(context.get("note") or "").strip():
+        return None
+    for area in ("versilia", "tuscany", "italy"):
+        item = context.get(area)
+        if not isinstance(item, dict) or not _finite(item.get("value")) or not str(item.get("source") or "").strip():
+            return None
+        if area != "versilia" and not str(item.get("url") or "").startswith("https://"):
+            return None
+    if metric_id not in runtime or "contextBenchmark" not in runtime or "Riferimento di contesto" not in runtime:
+        return None
+    return "context benchmark (different method) rendered by the public climate runtime"
+
+
 def _history_status(
     metric_id: str,
     metric: dict[str, Any],
@@ -356,6 +374,9 @@ def _benchmark_status(
             "PUBLIC_RENDERED",
             "meta.benchmark exposes Tuscany and optional Italy with year/source/link",
         )
+    context = _context_benchmark(metric_id, metric, runtime)
+    if context:
+        return ("SPECIAL_ROUTE_RENDERED", context)
 
     aggregate = metric.get("aggregate")
     national = metric.get("nationalBenchmark")

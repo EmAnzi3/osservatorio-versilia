@@ -17,7 +17,7 @@
   "expectedRefusals": 91,
   "unexpectedFailures": 0,
   "baselineQuestions": 20,
-  "evidenceSha256": "5c698fa5283d57b40c258eec81c13f2574764018efab4cf19ce9b9b4b2198b99",
+  "evidenceSha256": "b9bfd247b8b89e45fdd0caaed3c51f1f5593fdd6bf7d2a745adf2086285b47d7",
   "evidenceHashFormat": "UTF-8, sorted JSON keys, indent 2, trailing LF; declared catalog locations addressed by matching SHA256; distinct source paths and all pointers preserved",
   "baselineQuestionsSha256": "a90db8e808a49542860fe74cc3db2c92a6372d6e3354b61f8644decfebcc92ca",
   "questionPlans": 51,

@@ -83,9 +83,29 @@ def check_external_climate_history(data: dict, runtime: str) -> None:
     print("A3 publication: storico clima esterno pubblico, 4 casi negativi PASS.")
 
 
+def check_context_benchmark(data: dict, runtime: str) -> None:
+    """Riferimento di contesto del clima: pubblico solo con tre valori, fonti e collegamenti, e blocco nel runtime."""
+    key = "climateTemperatureTrend50y"
+    context = {"year": "2025", "note": "Metodo diverso.", "versilia": {"value": 1.27, "source": "Serie del sito"},
+               "tuscany": {"value": 1.11, "source": "LaMMA", "url": "https://www.lamma.toscana.it/x.pdf"},
+               "italy": {"value": 1.03, "source": "ISPRA", "url": "https://indicatoriambientali.isprambiente.it/it/clima"}}
+    metric = data["metrics"][key]
+    candidate = {**metric, "meta": {**metric["meta"], "contextBenchmark": context}}
+    assert publication._benchmark_status(key, candidate, "", DIST, runtime)[0] == "SPECIAL_ROUTE_RENDERED", key
+    for label, change, rt in (("Italia senza valore", {"italy": {**context["italy"], "value": None}}, runtime),
+                              ("Toscana senza collegamento", {"tuscany": {**context["tuscany"], "url": ""}}, runtime),
+                              ("senza nota", {"note": ""}, runtime),
+                              ("runtime senza blocco", {}, runtime.replace("Riferimento di contesto", "x"))):
+        broken = {**metric, "meta": {**metric["meta"], "contextBenchmark": {**context, **change}}}
+        assert publication._context_benchmark(key, broken, rt) is None, label
+    assert publication._context_benchmark(key, metric if "contextBenchmark" not in metric["meta"] else {"meta": {}}, runtime) is None
+    print("A3 publication: riferimento di contesto del clima pubblico, 5 casi negativi PASS.")
+
+
 def main() -> None:
     check_normalized_only_benchmark()
     check_external_climate_history(publication.load(DATA), publication._runtime_corpus(DIST))
+    check_context_benchmark(publication.load(DATA), publication._runtime_corpus(DIST))
     data = publication.load(DATA)
     check_demographic_component_guards(data, publication._runtime_corpus(DIST))
     registry = publication.load(REGISTRY)
