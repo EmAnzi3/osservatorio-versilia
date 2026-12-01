@@ -69,8 +69,23 @@ def check_normalized_only_benchmark() -> None:
     print("A3 publication: confronto solo normalizzato accettato, 4 casi negativi PASS.")
 
 
+def check_external_climate_history(data: dict, runtime: str) -> None:
+    """Storico clima: pubblico solo se file dichiarato, metrica e seriesKey arrivano tutti al runtime."""
+    key, metric = next((k, m) for k, m in data["metrics"].items() if (m.get("dataStorage") or {}).get("type") == "external-climate")
+    assert publication._history_status(key, metric, "", DIST, runtime)[0] == "SPECIAL_ROUTE_RENDERED", key
+    storage = metric["dataStorage"]
+    for label, change, rt in (("file assente", {"path": "data/inesistente.json"}, runtime),
+                              ("seriesKey ignota", {"seriesKey": "zzz"}, runtime),
+                              ("tipo diverso", {"type": "chunked"}, runtime),
+                              ("runtime senza metrica", {}, runtime.replace(key, "x"))):
+        candidate = {**metric, "dataStorage": {**storage, **change}}
+        assert publication._external_climate_history(key, candidate, DIST, rt) is None, label
+    print("A3 publication: storico clima esterno pubblico, 4 casi negativi PASS.")
+
+
 def main() -> None:
     check_normalized_only_benchmark()
+    check_external_climate_history(publication.load(DATA), publication._runtime_corpus(DIST))
     data = publication.load(DATA)
     check_demographic_component_guards(data, publication._runtime_corpus(DIST))
     registry = publication.load(REGISTRY)

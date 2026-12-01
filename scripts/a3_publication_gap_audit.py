@@ -248,6 +248,21 @@ def _demographic_component_history(metric: dict[str, Any], runtime: str) -> str 
     return next((key for key, years in (candidates or {}).items() if len(years) >= 2), None)
 
 
+def _external_climate_history(metric_id: str, metric: dict[str, Any], dist: Path, runtime: str) -> str | None:
+    """Serie climatiche esterne: il file dichiarato da `dataStorage.path` è pubblicato in dist e il runtime pubblico lo
+    carica, conosce la metrica e la sua `seriesKey` (lo storico annuale è disegnato da climate-ux)."""
+    storage = metric.get("dataStorage") if isinstance(metric.get("dataStorage"), dict) else {}
+    path, key = storage.get("path"), storage.get("seriesKey")
+    if storage.get("type") != "external-climate" or not isinstance(path, str) or not isinstance(key, str) or not key:
+        return None
+    published = dist / path
+    if not published.is_file() or published.name not in runtime or metric_id not in runtime:
+        return None
+    if f"seriesKey:'{key}'" not in runtime and f'seriesKey: \'{key}\'' not in runtime and f'"seriesKey":"{key}"' not in runtime:
+        return None
+    return f"external climate series {path}#{key} rendered by the public climate runtime"
+
+
 def _history_status(
     metric_id: str,
     metric: dict[str, Any],
@@ -291,6 +306,10 @@ def _history_status(
                 "specialist public runtime consumes historical field(s): "
                 + ", ".join(sorted(runtime_fields)),
             )
+
+    climate = _external_climate_history(metric_id, metric, dist, runtime)
+    if climate is not None:
+        return ("SPECIAL_ROUTE_RENDERED", climate)
 
     route = _route_index(dist, metric)
     if route is not None and route.is_file():

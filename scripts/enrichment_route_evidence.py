@@ -177,6 +177,23 @@ def _find_series(payload: Any) -> str | None:
     return None
 
 
+def _find_declared_series(payload: Any, storage: dict[str, Any]) -> str | None:
+    """Serie dichiarata dal contratto di archiviazione (`seriesKey`): in ogni oggetto che ha `years`, il vettore
+    `seriesKey` deve esistere, essere allineato agli anni e numerico; basta un oggetto non conforme per non concludere."""
+    key = storage.get("seriesKey")
+    if not isinstance(key, str) or not key:
+        return None
+    holders = [(path, value) for path, value in _walk(payload) if isinstance(value, dict) and isinstance(value.get("years"), list)]
+    if not holders:
+        return None
+    for _, value in holders:
+        years, values = value["years"], value.get(key)
+        if (len(years) < 2 or not isinstance(values, list) or len(values) != len(years)
+                or not all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in values)):
+            return None
+    return f"{_path(holders[0][0][:-1]) or 'root'}.*.{key}"
+
+
 def _find_ratio_pair(payload: Any) -> str | None:
     numerator_tokens = {
         "numerator", "numeratore", "voters", "votanti", "votes", "presenze", "count", "events",
@@ -351,7 +368,7 @@ def structured_route_evidence(metric: dict[str, Any], dimension: str, repo_root:
         return f"{prefix}{compact}"
 
     if dimension == "serie_storica":
-        hit = _find_series(payload)
+        hit = _find_series(payload) or _find_declared_series(payload, storage)
     elif dimension == "sesso":
         hit = _find_key(payload, {"sex", "sesso", "male", "female", "maschi", "femmine", "men", "women", "maleturnout", "femaleturnout", "male_turnout", "female_turnout"})
     elif dimension == "eta":
