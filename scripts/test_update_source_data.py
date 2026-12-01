@@ -2204,6 +2204,15 @@ def lotto6_environment_cases() -> None:
         b = _io.BytesIO(); wb.save(b); return b.getvalue()
     rows_f = fb.parse(forest_wb())
     assert [r["code"] for r in rows_f] == ["046005", "001001"] and rows_f[0]["forest"] == 50.0
+    # Righe senza superfici: escluse e registrate fino all'1%, oltre il file è rifiutato.
+    filler = [[2000 + i, 2000 + i, f"C{i}", "X", "Piemonte", 10.0, 1.0, 10.0] for i in range(100)]
+    rows_m = fb.parse(forest_wb(filler + [[3001, 3001, "Vuoto", "X", "Piemonte", None, None, None]]))
+    assert len(rows_m) == 102 and fb.parse.missing == ["003001"]
+    try:
+        fb.parse(forest_wb([[3001, 3001, "Vuoto", "X", "Piemonte", None, None, None]]))
+        raise AssertionError("troppi Comuni senza superfici accettati")
+    except fb.ForestError:
+        pass
     try:
         fb.parse(forest_wb([[46005, 46005, "Camaiore", "Lucca", "Toscana", 100.0, 50.0, 50.0]]))
         raise AssertionError("Comune ripetuto accettato")

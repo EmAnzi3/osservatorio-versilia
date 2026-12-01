@@ -35,7 +35,7 @@ def parse(raw: bytes) -> list[dict[str, Any]]:
     if tuple(head[:5]) != HEAD:
         raise ForestError(f"intestazione inattesa {head[:5]}")
     col = {name: head.index(name) for name in ("PRO_COM", "REGIONE", "AREA_COM.(HA)", "SUP.FOR.COM.(HA)", "IND.BOS.(%)")}
-    out, seen = [], set()
+    out, seen, missing = [], set(), []
     for r in rows:
         if r is None or r[col["PRO_COM"]] in (None, ""):
             continue
@@ -43,10 +43,18 @@ def parse(raw: bytes) -> list[dict[str, Any]]:
         if code in seen:
             raise ForestError(f"Comune {code} ripetuto")
         seen.add(code)
+        values = [r[col[k]] for k in ("AREA_COM.(HA)", "SUP.FOR.COM.(HA)", "IND.BOS.(%)")]
+        if any(v in (None, "") for v in values):
+            missing.append(code)
+            continue
         area, forest, index = (float(r[col[k]]) for k in ("AREA_COM.(HA)", "SUP.FOR.COM.(HA)", "IND.BOS.(%)"))
         if area <= 0 or forest < 0 or forest > area * 1.0001:
             raise ForestError(f"{code}: superfici incoerenti")
         out.append({"code": code, "region": str(r[col["REGIONE"]]).strip(), "area": area, "forest": forest, "index": index})
+    # Righe senza superfici: escluse dal calcolo e registrate; oltre l'1% il file non è usabile.
+    if len(missing) > len(seen) // 100:
+        raise ForestError(f"{len(missing)} Comuni senza superfici su {len(seen)}")
+    parse.missing = missing
     return out
 
 
@@ -68,7 +76,7 @@ def build_snapshot(fetch: Callable[[str], bytes], published: dict[str, float]) -
                       "value": sum(r["forest"] for r in rs) / sum(r["area"] for r in rs) * 100}
     return {
         "schemaVersion": 1, "metric": METRIC, "townIndex": {c: by[c]["index"] for c in TOWNS},
-        "tuscany": agg(tus), "italy": agg(rows),
+        "tuscany": agg(tus), "italy": {**agg(rows), "excludedWithoutData": parse.missing},
         "source": {"page": PAGE, "url": links[0], "sha256": hashlib.sha256(raw).hexdigest(), "sheet": "NAZIONALE"},
         "rule": "Σ superficie forestale / Σ superficie comunale × 100 sui Comuni del territorio (foglio NAZIONALE).",
         "qualityGate": {"status": "PASS", "checks": ["7/7 indici comunali identici al pubblicato", "Toscana 273/273 Comuni"]},
