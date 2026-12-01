@@ -91,7 +91,7 @@ def samples(raw: bytes) -> list[dict[str, Any]]:
             break
         except UnicodeDecodeError:
             continue
-    rows = list(csv.reader(io.StringIO(text), delimiter=";"))
+    rows = list(csv.reader(text.splitlines(), delimiter=";"))
     if not rows:
         raise BathingError("file vuoto")
     col = columns(rows[0])
@@ -160,7 +160,7 @@ def build_snapshot(fetch: Callable[[str], bytes], published: dict[str, Any], yea
             break
         try:
             seasons[y] = season(fetch, found[y])
-        except BathingError as error:
+        except (BathingError, csv.Error, ValueError) as error:
             if y == year:
                 raise
             stopped = {"year": y, "reason": str(error)}

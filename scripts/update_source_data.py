@@ -1485,8 +1485,6 @@ def update_lotto6_environment(dry_run: bool, fetch=None) -> Changes:
     metrics = load(SITE)["metrics"]
     evidence = {"script": "scripts/update_source_data.py lotto6-environment", "where": _where()}
     changes, failures = Changes(), []
-    errors = (bh.BathingError, fb.ForestError, sb.ShorelineError, ib.IdrogeoError, KeyError, ValueError, StopIteration,
-              UnicodeDecodeError, zipfile.BadZipFile, probes.ProbeError)
 
     def bathing():
         m = metrics[bh.METRIC]
@@ -1514,8 +1512,8 @@ def update_lotto6_environment(dry_run: bool, fetch=None) -> Changes:
     for name, reader in (("balneazione", bathing), ("boscosità", forest), ("litorale", shoreline), ("IdroGEO", idrogeo)):
         try:
             out = reader()
-        except errors as error:
-            failures.append(f"{name}: {error}")
+        except Exception as error:  # noqa: BLE001 — ogni lettore è indipendente: si registra e si prosegue
+            failures.append(f"{name}: {type(error).__name__}: {error}")
             continue
         if not dry_run:
             for rel, snap in out:
