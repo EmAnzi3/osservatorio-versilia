@@ -189,7 +189,7 @@
   },
   "stoppedAt": {
     "year": 2023,
-    "reason": "colonna prov non trovata in modo univoco: ['ÐÏ\\x11à¡±\\x1aá\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00', '\\x00\\x03\\x00þÿ\\t\\x00\\x06\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x01\\x00\\x00\\x00+\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x10\\x00\\x00)\\x00\\x00\\x00\\x01\\x00\\x00\\x00þÿÿÿ\\x00\\x00\\x00\\x00\\x00\\x00\\x00\\x00ÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿÿýÿÿÿÿÿÿÿ\\x03\\x00\\x00\\x00\\x04\\x00\\x00\\x00\\x05\\x00\\x00\\x00\\x06\\x00\\x00\\x00\\x07\\x00\\x00\\x00\\x08\\x00\\x00\\x00\\t\\x00\\x00\\x00']"
+    "reason": "colonna town non trovata in modo univoco: ['Prov.,\"Comune\",\"Mare-Lago\",\"Tipo area\",\"Codice area\",\"Denominazione area\",\"Data\",\"Rout. Suppl.\",\"Temp (°C) aria\",\"Temp. (°C) acqua\",\"Direz. vento\",\"Intensità vento\",\"Stato del mare\",\"Direz. onde\",\"Altezza onde\",\"Intensità corrente\",\"Direz. corrente\",\"Pioggia\",\"Copertura nuvolosa\",\"Operatore enteroc.\",\"Enteroc. intest. (MPN/100ml)\",\"Operatore E. coli\",\"Escherichia coli (MPN/100ml)\",\"Indice ordinamento\"']"
   },
   "source": {
     "page": "https://www.arpat.toscana.it/datiemappe/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti/",
@@ -268,7 +268,7 @@
       "stagioni consecutive con le stesse colonne"
     ]
   },
-  "createdAt": "2026-12-01T03:35:21Z",
+  "createdAt": "2026-12-01T04:52:45Z",
   "acquisitionEvidence": {
     "script": "scripts/update_source_data.py lotto6-environment",
     "where": "runner GitHub Actions"
