@@ -2209,6 +2209,13 @@ def lotto6_environment_cases() -> None:
     ws_c.append(['LU,"VIAREGGIO","MARE","A","08/06/2023","Routine","","10","","10"'])
     b_c = _io.BytesIO(); wb_c.save(b_c)
     assert [x["bad"] for x in bh.samples(b_c.getvalue())] == [True, False]
+    # ARPAT 2022: virgolette rimaste dentro le celle.
+    wb_q = Workbook(); ws_q = wb_q.active
+    ws_q.append(['"Prov."', '"Comune"', '"Mare-Lago"', '"Codice area"', '"Data"', '"Rout. Suppl."', '"Operatore enterococchi"',
+                 '"Enterococchi"', '"Operatore E. coli"', '"Escherichia coli"'])
+    ws_q.append(['"LU"', '"VIAREGGIO"', '"MARE"', '"A"', '"01/06/2022"', '"Routine"', '""', '"10"', '""', '"600"'])
+    b_q = _io.BytesIO(); wb_q.save(b_q)
+    assert bh.samples(b_q.getvalue()) == [{"town": "VIAREGGIO", "prov": "LU", "kind": "routine", "bad": True}]
     # Foreste in Comune: somme degli ettari, Comune ripetuto rifiutato.
     def forest_wb(extra=()):
         wb = Workbook(); ws = wb.active; ws.title = "NAZIONALE"

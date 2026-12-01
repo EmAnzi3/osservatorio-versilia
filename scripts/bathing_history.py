@@ -119,7 +119,8 @@ def unfold(rows: list[list[str]]) -> list[list[str]]:
 
 def samples(raw: bytes) -> list[dict[str, Any]]:
     """Campioni marini unici di un file provinciale (deduplica su area, data e tipo)."""
-    rows = unfold(table(raw))
+    # Alcune stagioni conservano le virgolette CSV dentro le celle («"Prov."»): si tolgono prima di leggere.
+    rows = [[re.sub(r'^\s*"(.*)"\s*$', r"\1", c) for c in r] for r in unfold(table(raw))]
     if not rows:
         raise BathingError("file vuoto")
     col = columns(rows[0])
