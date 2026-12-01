@@ -52,6 +52,15 @@ def regressions(path):
   rejected(e,request('compare',key,periods=['2027']),'bathing_period_not_frozen')
   rejected(e,request('anomaly',key),'bathing_anomaly_not_reviewed')
   rejected(e,dict(operation='correlation',selectors=[{'metric':key},{'metric':'population'}],axis='municipalities',method='spearman',purpose='descriptive',allowPartial=True),'bathing_universes_not_jointly_comparable')
+  # serie dei campioni: verificata contro lo snapshot fissato; valori, anni o assenza alterati non sono calcolati
+  if key==b.KEYS[1] and any(r.get('series') for r in e._catalog['metrics'][key]['rows']):
+   for change in [lambda r:r['series']['values'].__setitem__(0,1.0),lambda r:r['series']['years'].__setitem__(0,2000),
+                  lambda r:next(iter(r['componentSeries'].values()))['values'].__setitem__(-1,0.0),lambda r:r.update(series=None)]:
+    g=QueryEngine(path,layer='effective');change(next(r for r in g._catalog['metrics'][key]['rows'] if r['code']=='046033'))
+    rejected(g,dict(request('compare',key),allowPartial=True),'bathing_history_changed')
+  if key==b.KEYS[0]:
+   g=QueryEngine(path,layer='effective');next(r for r in g._catalog['metrics'][key]['rows'] if r['code']=='046005')['series']={'years':[2025],'values':[1.0]}
+   rejected(g,dict(request('compare',key),allowPartial=True),'bathing_applicability_or_history_changed')
   r=e.query(dict(request('rank',key),allowPartial=True));assert r['status']=='computed',r
   g=QueryEngine(path,layer='effective');next(r for r in g._catalog['metrics'][key]['rows'] if r['code']=='046018')['value']=0
   rejected(g,dict(request('compare',key),allowPartial=True),'bathing_not_applicable_changed')

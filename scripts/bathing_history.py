@@ -132,9 +132,9 @@ def samples(raw: bytes) -> list[dict[str, Any]]:
         if norm(r[col["water"]]).upper() != "MARE":
             continue
         kind = norm(r[col["kind"]]).lower()
-        if kind.startswith("rout"):
+        if kind.startswith("rout") or kind == "r":
             kind = "routine"
-        elif kind.startswith("suppl"):
+        elif kind.startswith("suppl") or kind == "s":
             kind = "supplementary"
         else:
             raise BathingError(f"tipo di campione {r[col['kind']]!r}")
