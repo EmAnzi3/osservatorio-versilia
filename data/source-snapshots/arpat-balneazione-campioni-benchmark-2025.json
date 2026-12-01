@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "metric": "bathingNonCompliantSamples",
+  "year": 2025,
+  "tuscany": {
+    "all": 6.579662860250137,
+    "routine": 6.211562115621156,
+    "supplementary": 9.389671361502346
+  },
+  "tuscanyCounts": {
+    "all": [
+      121,
+      1839
+    ],
+    "routine": [
+      101,
+      1626
+    ],
+    "supplementary": [
+      20,
+      213
+    ]
+  },
+  "source": {
+    "page": "https://www.arpat.toscana.it/datiemappe/balneazione-in-toscana-dati-relativi-alle-stagioni-precedenti/",
+    "files": {
+      "fi": {
+        "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-fi.csv",
+        "sha256": "82cdbbc20b0fb649e30fbcd818688fcc9fbc98e726805539b3e23f98e82fdf67",
+        "bytes": 5808
+      },
+      "gr": {
+        "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-gr.csv",
+        "sha256": "b1ba539564a874565e62f650592a715f9d5fe6f959c4182b1c51285ee6aad353",
+        "bytes": 89839
+      },
+      "li": {
+        "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-li.csv",
+        "sha256": "069f32f20a24502552605412fa47d34f8d15eb55082c874860809dc1a2c63940",
+        "bytes": 173377
+      },
+      "lu": {
+        "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-lu.csv",
+        "sha256": "90d25c2b47ceae7d2222c718948a46fac6d11985eb0df464a30cc6236be4f1bf",
+        "bytes": 29552
+      },
+      "ms": {
+        "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-ms.csv",
+        "sha256": "25c91d4808bf767cbf53ae8f4ca49784cee552a4c1d46233bd327e8aad7d7bea",
+        "bytes": 20591
+      },
+      "pi": {
+        "url": "https://www.arpat.toscana.it/app/uploads/2026/05/dati-balneazione-2025-pi.csv",
+        "sha256": "5efa21d7f3288ea1fdfe482ba07a0f01a180cda6963b62aa74e09d857843b800",
+        "bytes": 15583
+      }
+    }
+  },
+  "rule": "Righe MARE; deduplica Codice area + Data + Rout./Suppl.; non conforme se Enterococchi > 200 o E. coli > 500 MPN/100 ml.",
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "2025 identico ai conteggi pubblicati 4/4",
+      "stagioni consecutive con le stesse colonne"
+    ]
+  },
+  "createdAt": "2026-12-01T03:35:21Z",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py lotto6-environment",
+    "where": "runner GitHub Actions"
+  }
+}

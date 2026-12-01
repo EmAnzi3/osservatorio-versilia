@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "metric": "shorelineDynamics",
+  "year": "2006–2020",
+  "tuscany": {
+    "analysedKm": 230.219397093,
+    "mobileKm": 230.21939709400002,
+    "erosionKm": 42.573428073,
+    "stableKm": 103.776609754,
+    "advanceKm": 83.869359266,
+    "shares": [
+      18.49254607152061,
+      45.07726588827706,
+      36.43018804020233
+    ]
+  },
+  "italy": {
+    "analysedKm": 3382.562865944,
+    "mobileKm": 3418.9887154279995,
+    "erosionKm": 943.4181586859999,
+    "stableKm": 1469.4690602110002,
+    "advanceKm": 969.675647047,
+    "shares": [
+      27.890631928365128,
+      43.44247597009267,
+      28.666892101542203
+    ]
+  },
+  "source": {
+    "page": "https://indicatoriambientali.isprambiente.it/it/coste/dinamica-litoranea",
+    "url": "https://indicatoriambientali.isprambiente.it/sites/default/files/indicatori_ambientali/dinamica-litoranea/Tabella2%20dati%20per%20regione%20della%20costa_7.xlsx",
+    "sha256": "c73aa0f1128ec4b4102f221a7977bbdfd5cb075f834659a36fccd8783ee8f9ff",
+    "sheet": "Tabella 2"
+  },
+  "rule": "Quota = km della classe / (stabile + erosione + avanzamento) × 100, come per le righe comunali.",
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "erosione + avanzamento = costa modificata entro 0,1 km per Toscana e Italia"
+    ]
+  },
+  "createdAt": "2026-12-01T03:35:25Z",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py lotto6-environment",
+    "where": "runner GitHub Actions"
+  }
+}
