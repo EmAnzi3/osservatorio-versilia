@@ -1,0 +1,10 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-01T20:16:45Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "http://www.regione.toscana.it/documents/10180/479267/Censimento agricoltura 2010 tavole dati/0234a63a-2749-4537-8cef-e3e88f4d11ef",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ }
+}

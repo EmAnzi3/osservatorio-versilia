@@ -1,0 +1,1941 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-01T19:16:55Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)\\.pdf|rapporto|report",
+ "result": {
+  "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto",
+  "contentType": "text/html; charset=utf-8",
+  "bytes": 206626,
+  "sha256": "bdad1577c79af6ee4daa1781eecd0f6ab8864e81be2ee0329d88a823e566db5c",
+  "forms": [],
+  "scripts": [
+   "https://cdn.iubenda.com/cs/gpp/stub.js",
+   "https://cdn.iubenda.com/cs/iubenda_cs.js",
+   "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+   "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+   "https://www.lamma.toscana.it/sites/default/files/js/js_-wivLwxDFsmOzHT34Ka4DkUzvcPaNZdYLmX-e4gHUtQ.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtyEEKgDAMBdELWXok-YaooYkpicXrK-jS1WOGx0zuTfjBugoO4so_c1KYoa4B48ujfb2pL9CSFNLPfOeQ-lnSSaC5I_gGv-sppg"
+  ],
+  "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/14701\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"it\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"jquery\":{\"ui\":{\"datepicker\":{\"isRTL\":null,\"firstDay\":null,\"langCode\":\"drupal-locale\"}}},\"eu_cookie_compliance\":{\"cookie_policy_version\":\"1.0.0\",\"popup_enabled\":true,\"popup_agreed_enabled\":false,\"popup_hide_agreed\":false,\"popup_clicking_confirmation\":false,\"popup_scrolling_confirmation\":false,\"popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"use_mobile_message\":false,\"mobile_popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"mobile_breakpoint\":768,\"popup_html_agreed\":false,\"popup_use_bare_css\":false,\"popup_height\":\"auto\",\"popup_width\":\"100%\",\"popup_delay\":1000,\"popup_link\":\"\\/privacy-policy\",\"popup_link_new_window\":true,\"popup_position\":false,\"fixed_top_position\":true,\"popup_language\":\"it\",\"store_consent\":false,\"better_support_for_screen_readers\":false,\"cookie_name\":\"\",\"reload_page\":false,\"domain\":\"\",\"domain_all_sites\":false,\"popup_eu_only\":false,\"popup_eu_only_js\":false,\"cookie_lifetime\":365,\"cookie_session\":0,\"set_cookie_session_zero_on_disagree\":null,\"disagree_do_not_show_popup\":false,\"method\":\"opt_in\",\"automatic_cookies_removal\":false,\"allowed_cookies\":\"\",\"withdraw_markup\":\"\\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-tab\\u0022\\u003EPrivacy settings\\u003C\\/button\\u003E\\n\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-withdraw-banner\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n    \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n    \\u003C\\/div\\u003E\\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n      \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-button \\u0022\\u003EWithdraw consent\\u003C\\/button\\u003E\\n    \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"withdraw_enabled\":false,\"reload_options\":null,\"reload_routes_list\":null,\"withdraw_button_on_info_popup\":false,\"cookie_categories\":[],\"cookie_categories_details\":[],\"enable_save_preferences_button\":true,\"cookie_value_disagreed\":\"0\",\"coo",
+  "links": [
+   {
+    "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto#main-content",
+    "text": "Salta al contenuto principale"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto",
+    "text": ""
+   },
+   {
+    "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+    "text": "Report meteorologici"
+   },
+   {
+    "url": "https://www.toscana-notizie.it/-/clima-in-toscana-il-2025-tra-gli-anni-pi%c3%b9-caldi-dal-1955.-il-lamma-presenta-il-rapporto-annuale",
+    "text": "Qui il comunicato con le dichiarazioni di Giani, per Toscana Notizia"
+   },
+   {
+    "url": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990",
+    "text": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990"
+   },
+   {
+    "url": "https://www.piananotizie.it/clima-il-lamma-presenta-il-rapporto-il-2025-fra-gli-anni-piu-caldi-mai-registrati-in-toscana-dal-1955/",
+    "text": "https://www.piananotizie.it/clima-il-lamma-presenta-il-rapporto-il-2025-fra-gli-anni-piu-caldi-mai-registrati-in-toscana-dal-1955/"
+   },
+   {
+    "url": "https://www.greenreport.it/#mxYouTubeR9fddd353b3bc318e19168487b224d3b**2**",
+    "text": "https://www.greenreport.it/#mxYouTubeR9fddd353b3bc318e19168487b224d3b2"
+   },
+   {
+    "url": "https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb05xlk.shtml",
+    "text": "https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf",
+    "text": "Scarica il report 2025"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/CALENDARIO_LAMMA_2026.pdf",
+    "text": "Scarica il calendario del LaMMA 2026"
+   }
+  ],
+  "text": "Il clima in Toscana nel 2025: presentato il rapporto e il calendario 2026 | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | Il clima in Toscana nel 2025: presentato il rapporto e il calendario 2026 Consorzio Il clima in Toscana nel 2025: presentato il rapporto e il calendario 2026 Consorzio Toscana Sintesi Toscana 6-15 Condividi Facebook Instagramr Google --> Linkedin Consorzio --> Si è tenuta oggi la conferenza stampa di presentazione del report suI Dati Climatici in Toscana del 2025, in Piazza Duomo presso la sede della Regione Toscana. Presente oltre al direttore del LaMMA, Gozzini, Anche il presidente Eugenio Giani. Qui il comunicato con le dichiarazioni di Giani, per Toscana Notizia Cosa dice il Rapporto clima Toscana 2025 Il 2025 si conferma come un anno cruciale per il monitoraggio climatico in Toscana, posizionandosi come il quarto anno più caldo mai registrato dal 1955 . Secondo i dati elaborati dal LaMMA, l'anomalia della temperatura media regionale è stata di +1,11 °C rispetto al periodo 1991-2020,. Questo scarto diventa ancora più impressionante se confrontato con il clima di cinquant'anni fa: rispetto alla media 1961-1990, l'aumento è di ben + 2,05 °C . L'obiettivo del monitoraggio regionale resta quello di supportare le politiche pubbliche e la pianificazione del territorio (agricoltura, gestione idrica, urbanistica) di fronte a un riscaldamento che negli ultimi 4 anni sembra aver subito un'ulteriore accelerazione. «Investire in questo tipo di conoscenza significa dotare la Toscana di strumenti utili per pianificare il futuro: dall’agricoltura alla gestione dell’acqua, dalla salute alla progettazione delle città», conclude Bernardo Gozzini , direttore del LaMMA, durante la presentazione del rapporto annuale sul clima del 2025. Temperature: un trend di riscaldamento accelerato Il dato toscano è coerente con il quadro nazionale e globale. In Italia, il 2025 è stato il quarto anno più caldo dal 1800, mentre a livello mondiale si è classificato come il terzo anno più caldo di sempre , superato solo dal 2024 e dal 2023,. Questo conferma un trend di riscaldamento che ha subito un’ulteriore accelerazione negli ultimi quattro anni. In Toscana, l'andamento termico ha mostrato picchi significativi: Gennaio 2025 è stato il più caldo dal 1955, caratterizzato dalla totale assenza di ondate di freddo. Giugno è risultato il secondo più caldo della serie storica, con un'anomalia di +3,3 °C e tre ondate di calore. Ad agosto , la stazione di Firenze Peretola ha registrato una sequenza eccezionale di 6 giorni consecutivi con temperature massime sopra i 39 °C (tra il 9 e il 14 agosto), un evento che in passato si era verificato solo nell'estate del 2017. Il picco di freddo dell'anno è stato invece registrato il 29 dicembre , con minime tra -2 e -7 °C in pianura. Incremento della T globale Anomalia di T globale Trend di T dal 1955 Piogge: surplus record e distribuzione irregolare Nonostante i periodi di caldo estremo, il 2025 è stato un anno molto piovoso, chiudendo con un surplus medio regionale del +20% . Tuttavia, le precipitazioni non sono state distribuite uniformemente: Il Nord della regione ha vissuto un'annata eccezionale con un +41% di pioggia, mentre al Centro e al Sud gli aumenti sono stati più contenuti (rispettivamente +11% e +10%). Marzo è stato il mese più piovoso dell’anno, con quasi il doppio della pioggia normale (+96%). Al contrario, giugno è stato il mese più secco dal 1955, con un deficit di pioggia dell'85%. surplus di pioggia nel 2025 mm di pioggia caduti mese per mese Eventi estremi e record locali Il rapporto evidenzia diversi eventi di portata storica: Riviera Apuana : A Massa sono caduti 2116 mm di pioggia , superando del 75% il valore atteso (+905 mm). Si tratta di un nuovo record assoluto, che polverizza il precedente primato del 2010 di quasi 300 mm. Isola d'Elba: È stato il secondo anno più piovoso dal 1955 a Portoferraio (1217 mm). L'isola è stata colpita da almeno 6-7 nubifragi che hanno causato allagamenti e danni. Fulminazioni: Il 20 agosto è stato un giorno record per l'attività elettrica, con circa 120.000 fulmini caduti tra la terraferma toscana e i mari circostanti. Mareggiate: Il 28 gennaio la boa della Gorgona ha registrato onde alte 5,90 metri Guardare al futuro: il Calendario LaMMA 2026 Insieme al report, Bernardo Gozzini ha presentato anche il nuovo calendario 2026 \"Dodici mesi di clima in Toscana\" , che quest'anno offre uno sguardo proiettato verso il 2050 . «Sono cambiamenti che riguardano la vita quotidiana di tutti», ha spiegato Gozzini, sottolineando come entro metà secolo potremmo assistere a un raddoppio delle giornate sopra i 35 gradi e a fioriture precoci (fino a due settimane) che espongono l'agricoltura a maggiori rischi di gelate tardive. «Quando si parla di clima futuro sembra qualcosa di lontano», conclude Gozzini. «In realtà molti cambiamenti sono già in corso. Il calendario vuole essere un invito a guardare con più consapevolezza a quello che ci attende nei prossimi decenni e ad agire in modo concreto finché siamo in tempo». esempio di proiezione clima nel 2050 esempio di pagina del calendario Uscite stampa: La Nazione https://www.lanazione.it/cronaca/piu-caldo-e-piu-piovoso-come-e-stato-il-clima-in-toscana-nel-2025-il-quarto-piu-afoso-degli-ultimi-71-anni-niylr8or MeteoWeb https://www.meteoweb.eu/2026/03/clima-il-2025-tra-gli-anni-piu-caldi-dal-1955-in-toscana/1001909641/ MeteoWeb https://www.meteoweb.eu/2026/03/clima-in-toscana-il-2025-tra-gli-anni-piu-caldi-dal-1955/1001909557/ GreenReport https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990 GoNews https://www.gonews.it/2026/03/16/lamma-toscana-anni-caldi-2025/ L'Osservatore https://www.losservatore.com/2026/03/16/clima-in-toscana-il-2025-tra-gli-anni-piu-caldi-dal-1955/ Il Cuoio in Diretta https://www.ilcuoioindiretta.it/dalla-regione/2026/03/16/clima-in-toscana-il-2025-tra-gli-anni-piu-caldi-dal-1955/209938/ Piana Notizie https://www.piananotizie.it/clima-il-lamma-presenta-il-rapporto-il-2025-fra-gli-anni-piu-caldi-mai-registrati-in-toscana-dal-1955/ Controradio https://www.controradio.it/podcast/toscana-il-2025-e-stato-il-quarto-anno-piu-caldo-dal-1955/ Nova Radio https://www.novaradio.info/2026/03/16/clima-il-2025-e-tra-gli-anni-piu-caldi-dal-1955-in-toscana-lamma-entro-il-2050-possibile-raddoppio-delle-giornate-sopra-i-35-gradi-ascolta/ Nove da Firenze https://www.nove.firenze.it/come-il-clima-sta-cambiando-in-toscana-studio-del-lamma.htm Video Greenreport https://www.greenreport.it/#mxYouTubeR9fddd353b3bc318e19168487b224d3b2 Il corriere Fiorentino https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb05xlk.shtml Condividi Facebook Instagramr Google --> Linkedin Vedi: Scarica il report 2025 PDF Scarica il calendario del LaMMA 2026 PDF Contatti Consorzio LaMMA c/o CNR-IBE Area della Ricerca di Firenze Via Madonna del Piano n.10 Edificio D - Piano Primo 50019 Sesto Fiorentino (FI) - Italy Tel +39 055 522 6.100 E-mail info@lamma.toscana.it PEC ammlamma@postacert.toscana.it Seguici su Facebook Youtube Instagram Linkedin APP e Widget LaMMA meteo su App Store Lamma Meteo su Google Play Store Widget LaMMA Bollettino meteo via email Ricevi via mail tutti i giorni i nostri bollettini meteorologici per la Toscana: il servizio è gratuito Iscriviti Amministrazione trasparente Come raggiungerci Privacy policy Disclaimer Area riservata",
+  "followed": [
+   {
+    "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto#main-content",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 206626,
+    "sha256": "bdad1577c79af6ee4daa1781eecd0f6ab8864e81be2ee0329d88a823e566db5c",
+    "forms": [],
+    "scripts": [
+     "https://cdn.iubenda.com/cs/gpp/stub.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+     "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+     "https://www.lamma.toscana.it/sites/default/files/js/js_-wivLwxDFsmOzHT34Ka4DkUzvcPaNZdYLmX-e4gHUtQ.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtyEEKgDAMBdELWXok-YaooYkpicXrK-jS1WOGx0zuTfjBugoO4so_c1KYoa4B48ujfb2pL9CSFNLPfOeQ-lnSSaC5I_gGv-sppg"
+    ],
+    "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/14701\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"it\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"jquery\":{\"ui\":{\"datepicker\":{\"isRTL\":null,\"firstDay\":null,\"langCode\":\"drupal-locale\"}}},\"eu_cookie_compliance\":{\"cookie_policy_version\":\"1.0.0\",\"popup_enabled\":true,\"popup_agreed_enabled\":false,\"popup_hide_agreed\":false,\"popup_clicking_confirmation\":false,\"popup_scrolling_confirmation\":false,\"popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"use_mobile_message\":false,\"mobile_popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"mobile_breakpoint\":768,\"popup_html_agreed\":false,\"popup_use_bare_css\":false,\"popup_height\":\"auto\",\"popup_width\":\"100%\",\"popup_delay\":1000,\"popup_link\":\"\\/privacy-policy\",\"popup_link_new_window\":true,\"popup_position\":false,\"fixed_top_position\":true,\"popup_language\":\"it\",\"store_consent\":false,\"better_support_for_screen_readers\":false,\"cookie_name\":\"\",\"reload_page\":false,\"domain\":\"\",\"domain_all_sites\":false,\"popup_eu_only\":false,\"popup_eu_only_js\":false,\"cookie_lifetime\":365,\"cookie_session\":0,\"set_cookie_session_zero_on_disagree\":null,\"disagree_do_not_show_popup\":false,\"method\":\"opt_in\",\"automatic_cookies_removal\":false,\"allowed_cookies\":\"\",\"withdraw_markup\":\"\\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-tab\\u0022\\u003EPrivacy settings\\u003C\\/button\\u003E\\n\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-withdraw-banner\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n    \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n    \\u003C\\/div\\u003E\\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n      \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-button \\u0022\\u003EWithdraw consent\\u003C\\/button\\u003E\\n    \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"withdraw_enabled\":false,\"reload_options\":null,\"reload_routes_list\":null,\"withdraw_button_on_info_popup\":false,\"cookie_categories\":[],\"cookie_categories_details\":[],\"enable_save_preferences_button\":true,\"cookie_value_disagreed\":\"0\",\"coo",
+    "links": [
+     {
+      "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto#main-content",
+      "text": "Salta al contenuto principale"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "text": "Report meteorologici"
+     },
+     {
+      "url": "https://www.toscana-notizie.it/-/clima-in-toscana-il-2025-tra-gli-anni-pi%c3%b9-caldi-dal-1955.-il-lamma-presenta-il-rapporto-annuale",
+      "text": "Qui il comunicato con le dichiarazioni di Giani, per Toscana Notizia"
+     },
+     {
+      "url": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990",
+      "text": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990"
+     },
+     {
+      "url": "https://www.piananotizie.it/clima-il-lamma-presenta-il-rapporto-il-2025-fra-gli-anni-piu-caldi-mai-registrati-in-toscana-dal-1955/",
+      "text": "https://www.piananotizie.it/clima-il-lamma-presenta-il-rapporto-il-2025-fra-gli-anni-piu-caldi-mai-registrati-in-toscana-dal-1955/"
+     },
+     {
+      "url": "https://www.greenreport.it/#mxYouTubeR9fddd353b3bc318e19168487b224d3b**2**",
+      "text": "https://www.greenreport.it/#mxYouTubeR9fddd353b3bc318e19168487b224d3b2"
+     },
+     {
+      "url": "https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb05xlk.shtml",
+      "text": "https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf",
+      "text": "Scarica il report 2025"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/CALENDARIO_LAMMA_2026.pdf",
+      "text": "Scarica il calendario del LaMMA 2026"
+     }
+    ],
+    "text": "Il clima in Toscana nel 2025: presentato il rapporto e il calendario 2026 | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | Il clima in Toscana nel 2025: presentato il rapporto e il calendario 2026 Consorzio Il clima in Toscana nel 2025: presentato il rapporto e il calendario 2026 Consorzio Toscana Sintesi Toscana 6-15 Condividi Facebook Instagramr Google --> Linkedin Consorzio --> Si è tenuta oggi la conferenza stampa di presentazione del report suI Dati Climatici in Toscana del 2025, in Piazza Duomo presso la sede della Regione Toscana. Presente oltre al direttore del LaMMA, Gozzini, Anche il presidente Eugenio Giani. Qui il comunicato con le dichiarazioni di Giani, per Toscana Notizia Cosa dice il Rapporto clima Toscana 2025 Il 2025 si conferma come un anno cruciale per il monitoraggio climatico in Toscana, posizionandosi come il quarto anno più caldo mai registrato dal 1955 . Secondo i dati elaborati dal LaMMA, l'anomalia della temperatura media regionale è stata di +1,11 °C rispetto al periodo 1991-2020,. Questo scarto diventa ancora più impressionante se confrontato con il clima di cinquant'anni fa: rispetto alla media 1961-1990, l'aumento è di ben + 2,05 °C . L'obiettivo del monitoraggio regionale resta quello di supportare le politiche pubbliche e la pianificazione del territorio (agricoltura, gestione idrica, urbanistica) di fronte a un riscaldamento che negli ultimi 4 anni sembra aver subito un'ulteriore accelerazione. «Investire in questo tipo di conoscenza significa dotare la Toscana di strumenti utili per pianificare il futuro: dall’agricoltura alla gestione dell’acqua, dalla salute alla progettazione delle città», conclude Bernardo Gozzini , direttore del LaMMA, durante la presentazione del rapporto annuale sul clima del 2025. Temperature: un trend di riscaldamento accelerato Il dato toscano è coerente con il quadro nazionale e globale. In Italia, il 2025 è stato il quarto anno più caldo dal 1800, mentre a livello mondiale si è classificato come il terzo anno più caldo di sempre , superato solo dal 2024 e dal 2023,. Questo conferma un trend di riscaldamento che ha subito un’ulteriore accelerazione negli ultimi quattro anni. In Toscana, l'andamento termico ha mostrato picchi significativi: Gennaio 2025 è stato il più caldo dal 1955, caratterizzato dalla totale assenza di ondate di freddo. Giugno è risultato il secondo più caldo della serie storica, con un'anomalia di +3,3 °C e tre ondate di calore. Ad agosto , la stazione di Firenze Peretola ha registrato una sequenza eccezionale di 6 giorni consecutivi con temperature massime sopra i 39 °C (tra il 9 e il 14 agosto), un evento che in passato si era verificato solo nell'estate del 2017. Il picco di freddo dell'anno è stato invece registrato il 29 dicembre , con minime tra -2 e -7 °C in pianura. Incremento della T globale Anomalia di T globale Trend di T dal 1955 Piogge: surplus record e distribuzione irregolare Nonostante i periodi di caldo estremo, il 2025 è stato un anno molto piovoso, chiudendo con un surplus medio regionale del +20% . Tuttavia, le precipitazioni non sono state distribuite uniformemente: Il Nord della regione ha vissuto un'annata eccezionale con un +41% di pioggia, mentre al Centro e al Sud gli aumenti sono stati più contenuti (rispettivamente +11% e +10%). Marzo è stato il mese più piovoso dell’anno, con quasi il doppio della pioggia normale (+96%). Al contrario, giugno è stato il mese più secco dal 1955, con un deficit di pioggia dell'85%. surplus di pioggia nel 2025 mm di pioggia caduti mese per mese Eventi estremi e record locali Il rapporto evidenzia diversi eventi di portata storica: Riviera Apuana : A Massa sono caduti 2116 mm di pioggia , superando del 75% il valore atteso (+905 mm). Si tratta di un nuovo record assoluto, che polverizza il precedente primato del 2010 di quasi 300 mm. Isola d'Elba: È stato il secondo anno più piovoso dal 1955 a Portoferraio (1217 mm). L'isola è stata colpita da almeno 6-7 nubifragi che hanno causato allagamenti e danni. Fulminazioni: Il 20 agosto è stato un giorno record per l'attività elettrica, con circa 120.000 fulmini caduti tra la terraferma toscana e i mari circostanti. Mareggiate: Il 28 gennaio la boa della Gorgona ha registrato onde alte 5,90 metri Guardare al futuro: il Calendario LaMMA 2026 Insieme al report, Bernardo Gozzini ha presentato anche il nuovo calendario 2026 \"Dodici mesi di clima in Toscana\" , che quest'anno offre uno sguardo proiettato verso il 2050 . «Sono cambiamenti che riguardano la vita quotidiana di tutti», ha spiegato Gozzini, sottolineando come entro metà secolo potremmo assistere a un raddoppio delle giornate sopra i 35 gradi e a fioriture precoci (fino a due settimane) che espongono l'agricoltura a maggiori rischi di gelate tardive. «Quando si parla di clima futuro sembra qualcosa di lontano», conclude Gozzini. «In realtà molti cambiamenti sono già in corso. Il calendario vuole essere un invito a guardare con più consapevolezza a quello che ci attende nei prossimi decenni e ad agire in modo concreto finché siamo in tempo». esempio di proiezione clima nel 2050 esempio di pagina del calendario Uscite stampa: La Nazione https://www.lanazione.it/cronaca/piu-caldo-e-piu-piovoso-come-e-stato-il-clima-in-toscana-nel-2025-il-quarto-piu-afoso-degli-ultimi-71-anni-niylr8or MeteoWeb https://www.meteoweb.eu/2026/03/clima-il-2025-tra-gli-anni-piu-caldi-dal-1955-in-toscana/1001909641/ MeteoWeb https://www.meteoweb.eu/2026/03/clima-in-toscana-il-2025-tra-gli-anni-piu-caldi-dal-1955/1001909557/ GreenReport https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990 GoNews https://www.gonews.it/2026/03/16/lamma-toscana-anni-caldi-2025/ L'Osservatore https://www.losservatore.com/2026/03/16/clima-in-toscana-il-2025-tra-gli-anni-piu-caldi-dal-1955/ Il Cuoio in Diretta https://www.ilcuoioindiretta.it/dalla-regione/2026/03/16/clima-in-toscana-il-2025-tra-gli-anni-piu-caldi-dal-1955/209938/ Piana Notizie https://www.piananotizie.it/clima-il-lamma-presenta-il-rapporto-il-2025-fra-gli-anni-piu-caldi-mai-registrati-in-toscana-dal-1955/ Controradio https://www.controradio.it/podcast/toscana-il-2025-e-stato-il-quarto-anno-piu-caldo-dal-1955/ Nova Radio https://www.novaradio.info/2026/03/16/clima-il-2025-e-tra-gli-anni-piu-caldi-dal-1955-in-toscana-lamma-entro-il-2050-possibile-raddoppio-delle-giornate-sopra-i-35-gradi-ascolta/ Nove da Firenze https://www.nove.firenze.it/come-il-clima-sta-cambiando-in-toscana-studio-del-lamma.htm Video Greenreport https://www.greenreport.it/#mxYouTubeR9fddd353b3bc318e19168487b224d3b2 Il corriere Fiorentino https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb05xlk.shtml Condividi Facebook Instagramr Google --> Linkedin Vedi: Scarica il report 2025 PDF Scarica il calendario del LaMMA 2026 PDF Contatti Consorzio LaMMA c/o CNR-IBE Area della Ricerca di Firenze Via Madonna del Piano n.10 Edificio D - Piano Primo 50019 Sesto Fiorentino (FI) - Italy Tel +39 055 522 6.100 E-mail info@lamma.toscana.it PEC ammlamma@postacert.toscana.it Seguici su Facebook Youtube Instagram Linkedin APP e Widget LaMMA meteo su App Store Lamma Meteo su Google Play Store Widget LaMMA Bollettino meteo via email Ricevi via mail tutti i giorni i nostri bollettini meteorologici per la Toscana: il servizio è gratuito Iscriviti Amministrazione trasparente Come raggiungerci Privacy policy Disclaimer Area riservata"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 206626,
+    "sha256": "bdad1577c79af6ee4daa1781eecd0f6ab8864e81be2ee0329d88a823e566db5c",
+    "forms": [],
+    "scripts": [
+     "https://cdn.iubenda.com/cs/gpp/stub.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+     "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+     "https://www.lamma.toscana.it/sites/default/files/js/js_-wivLwxDFsmOzHT34Ka4DkUzvcPaNZdYLmX-e4gHUtQ.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtyEEKgDAMBdELWXok-YaooYkpicXrK-jS1WOGx0zuTfjBugoO4so_c1KYoa4B48ujfb2pL9CSFNLPfOeQ-lnSSaC5I_gGv-sppg"
+    ],
+    "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n{\"path\":{\"baseUrl\":\"\\/\",\"pathPrefix\":\"\",\"currentPath\":\"node\\/14701\",\"currentPathIsAdmin\":false,\"isFront\":false,\"currentLanguage\":\"it\"},\"pluralDelimiter\":\"\\u0003\",\"suppressDeprecationErrors\":true,\"jquery\":{\"ui\":{\"datepicker\":{\"isRTL\":null,\"firstDay\":null,\"langCode\":\"drupal-locale\"}}},\"eu_cookie_compliance\":{\"cookie_policy_version\":\"1.0.0\",\"popup_enabled\":true,\"popup_agreed_enabled\":false,\"popup_hide_agreed\":false,\"popup_clicking_confirmation\":false,\"popup_scrolling_confirmation\":false,\"popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"use_mobile_message\":false,\"mobile_popup_html_info\":\"\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022  class=\\u0022eu-cookie-compliance-banner eu-cookie-compliance-banner-info eu-cookie-compliance-banner--opt-in\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n        \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\n          \\u003C\\/div\\u003E\\n\\n    \\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n            \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022agree-button eu-cookie-compliance-secondary-button\\u0022\\u003EAccetta\\u003C\\/button\\u003E\\n              \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022decline-button eu-cookie-compliance-default-button\\u0022\\u003ERifiuta\\u003C\\/button\\u003E\\n          \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"mobile_breakpoint\":768,\"popup_html_agreed\":false,\"popup_use_bare_css\":false,\"popup_height\":\"auto\",\"popup_width\":\"100%\",\"popup_delay\":1000,\"popup_link\":\"\\/privacy-policy\",\"popup_link_new_window\":true,\"popup_position\":false,\"fixed_top_position\":true,\"popup_language\":\"it\",\"store_consent\":false,\"better_support_for_screen_readers\":false,\"cookie_name\":\"\",\"reload_page\":false,\"domain\":\"\",\"domain_all_sites\":false,\"popup_eu_only\":false,\"popup_eu_only_js\":false,\"cookie_lifetime\":365,\"cookie_session\":0,\"set_cookie_session_zero_on_disagree\":null,\"disagree_do_not_show_popup\":false,\"method\":\"opt_in\",\"automatic_cookies_removal\":false,\"allowed_cookies\":\"\",\"withdraw_markup\":\"\\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-tab\\u0022\\u003EPrivacy settings\\u003C\\/button\\u003E\\n\\u003Cdiv aria-labelledby=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-withdraw-banner\\u0022\\u003E\\n  \\u003Cdiv class=\\u0022popup-content info eu-cookie-compliance-content\\u0022\\u003E\\n    \\u003Cdiv id=\\u0022popup-text\\u0022 class=\\u0022eu-cookie-compliance-message\\u0022 role=\\u0022document\\u0022\\u003E\\n      \\u003Cp\\u003ENoi e terze parti selezionate utilizziamo cookie per finalit\\u00e0 tecniche e, con il tuo consenso, anche per le finalit\\u00e0 di esperienza e misurazione. Il rifiuto del consenso pu\\u00f2 rendere non disponibili le relative funzioni.Puoi liberamente prestare, rifiutare o revocare il tuo consenso, in qualsiasi momento. Usa il pulsante \\u201cAccetta\\u201d per acconsentire o il pulsante \\u201cRifiuta\\u201d per continuare senza accettare.\\u003Cbr \\/\\u003EPer maggiori dettagli e istruzioni, consulta la \\u003Ca href=\\u0022privacy-policy\\u0022\\u003Epagina sulla privacy.\\u003C\\/a\\u003E\\u003C\\/p\\u003E\\n    \\u003C\\/div\\u003E\\n    \\u003Cdiv id=\\u0022popup-buttons\\u0022 class=\\u0022eu-cookie-compliance-buttons\\u0022\\u003E\\n      \\u003Cbutton type=\\u0022button\\u0022 class=\\u0022eu-cookie-withdraw-button \\u0022\\u003EWithdraw consent\\u003C\\/button\\u003E\\n    \\u003C\\/div\\u003E\\n  \\u003C\\/div\\u003E\\n\\u003C\\/div\\u003E\",\"withdraw_enabled\":false,\"reload_options\":null,\"reload_routes_list\":null,\"withdraw_button_on_info_popup\":false,\"cookie_categories\":[],\"cookie_categories_details\":[],\"enable_save_preferences_button\":true,\"cookie_value_disagreed\":\"0\",\"coo",
+    "links": [
+     {
+      "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto#main-content",
+      "text": "Salta al contenuto principale"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "text": "Report meteorologici"
+     },
+     {
+      "url": "https://www.toscana-notizie.it/-/clima-in-toscana-il-2025-tra-gli-anni-pi%c3%b9-caldi-dal-1955.-il-lamma-presenta-il-rapporto-annuale",
+      "text": "Qui il comunicato con le dichiarazioni di Giani, per Toscana Notizia"
+     },
+     {
+      "url": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990",
+      "text": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990"
+     },
+     {
+      "url": "https://www.piananotizie.it/clima-il-lamma-presenta-il-rapporto-il-2025-fra-gli-anni-piu-caldi-mai-registrati-in-toscana-dal-1955/",
+      "text": "https://www.piananotizie.it/clima-il-lamma-presenta-il-rapporto-il-2025-fra-gli-anni-piu-caldi-mai-registrati-in-toscana-dal-1955/"
+     },
+     {
+      "url": "https://www.greenreport.it/#mxYouTubeR9fddd353b3bc318e19168487b224d3b**2**",
+      "text": "https://www.greenreport.it/#mxYouTubeR9fddd353b3bc318e19168487b224d3b2"
+     },
+     {
+      "url": "https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb05xlk.shtml",
+      "text": "https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf",
+      "text": "Scarica il report 2025"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/CALENDARIO_LAMMA_2026.pdf",
+      "text": "Scarica il calendario del LaMMA 2026"
+     }
+    ],
+    "text": "Il clima in Toscana nel 2025: presentato il rapporto e il calendario 2026 | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | Il clima in Toscana nel 2025: presentato il rapporto e il calendario 2026 Consorzio Il clima in Toscana nel 2025: presentato il rapporto e il calendario 2026 Consorzio Toscana Sintesi Toscana 6-15 Condividi Facebook Instagramr Google --> Linkedin Consorzio --> Si è tenuta oggi la conferenza stampa di presentazione del report suI Dati Climatici in Toscana del 2025, in Piazza Duomo presso la sede della Regione Toscana. Presente oltre al direttore del LaMMA, Gozzini, Anche il presidente Eugenio Giani. Qui il comunicato con le dichiarazioni di Giani, per Toscana Notizia Cosa dice il Rapporto clima Toscana 2025 Il 2025 si conferma come un anno cruciale per il monitoraggio climatico in Toscana, posizionandosi come il quarto anno più caldo mai registrato dal 1955 . Secondo i dati elaborati dal LaMMA, l'anomalia della temperatura media regionale è stata di +1,11 °C rispetto al periodo 1991-2020,. Questo scarto diventa ancora più impressionante se confrontato con il clima di cinquant'anni fa: rispetto alla media 1961-1990, l'aumento è di ben + 2,05 °C . L'obiettivo del monitoraggio regionale resta quello di supportare le politiche pubbliche e la pianificazione del territorio (agricoltura, gestione idrica, urbanistica) di fronte a un riscaldamento che negli ultimi 4 anni sembra aver subito un'ulteriore accelerazione. «Investire in questo tipo di conoscenza significa dotare la Toscana di strumenti utili per pianificare il futuro: dall’agricoltura alla gestione dell’acqua, dalla salute alla progettazione delle città», conclude Bernardo Gozzini , direttore del LaMMA, durante la presentazione del rapporto annuale sul clima del 2025. Temperature: un trend di riscaldamento accelerato Il dato toscano è coerente con il quadro nazionale e globale. In Italia, il 2025 è stato il quarto anno più caldo dal 1800, mentre a livello mondiale si è classificato come il terzo anno più caldo di sempre , superato solo dal 2024 e dal 2023,. Questo conferma un trend di riscaldamento che ha subito un’ulteriore accelerazione negli ultimi quattro anni. In Toscana, l'andamento termico ha mostrato picchi significativi: Gennaio 2025 è stato il più caldo dal 1955, caratterizzato dalla totale assenza di ondate di freddo. Giugno è risultato il secondo più caldo della serie storica, con un'anomalia di +3,3 °C e tre ondate di calore. Ad agosto , la stazione di Firenze Peretola ha registrato una sequenza eccezionale di 6 giorni consecutivi con temperature massime sopra i 39 °C (tra il 9 e il 14 agosto), un evento che in passato si era verificato solo nell'estate del 2017. Il picco di freddo dell'anno è stato invece registrato il 29 dicembre , con minime tra -2 e -7 °C in pianura. Incremento della T globale Anomalia di T globale Trend di T dal 1955 Piogge: surplus record e distribuzione irregolare Nonostante i periodi di caldo estremo, il 2025 è stato un anno molto piovoso, chiudendo con un surplus medio regionale del +20% . Tuttavia, le precipitazioni non sono state distribuite uniformemente: Il Nord della regione ha vissuto un'annata eccezionale con un +41% di pioggia, mentre al Centro e al Sud gli aumenti sono stati più contenuti (rispettivamente +11% e +10%). Marzo è stato il mese più piovoso dell’anno, con quasi il doppio della pioggia normale (+96%). Al contrario, giugno è stato il mese più secco dal 1955, con un deficit di pioggia dell'85%. surplus di pioggia nel 2025 mm di pioggia caduti mese per mese Eventi estremi e record locali Il rapporto evidenzia diversi eventi di portata storica: Riviera Apuana : A Massa sono caduti 2116 mm di pioggia , superando del 75% il valore atteso (+905 mm). Si tratta di un nuovo record assoluto, che polverizza il precedente primato del 2010 di quasi 300 mm. Isola d'Elba: È stato il secondo anno più piovoso dal 1955 a Portoferraio (1217 mm). L'isola è stata colpita da almeno 6-7 nubifragi che hanno causato allagamenti e danni. Fulminazioni: Il 20 agosto è stato un giorno record per l'attività elettrica, con circa 120.000 fulmini caduti tra la terraferma toscana e i mari circostanti. Mareggiate: Il 28 gennaio la boa della Gorgona ha registrato onde alte 5,90 metri Guardare al futuro: il Calendario LaMMA 2026 Insieme al report, Bernardo Gozzini ha presentato anche il nuovo calendario 2026 \"Dodici mesi di clima in Toscana\" , che quest'anno offre uno sguardo proiettato verso il 2050 . «Sono cambiamenti che riguardano la vita quotidiana di tutti», ha spiegato Gozzini, sottolineando come entro metà secolo potremmo assistere a un raddoppio delle giornate sopra i 35 gradi e a fioriture precoci (fino a due settimane) che espongono l'agricoltura a maggiori rischi di gelate tardive. «Quando si parla di clima futuro sembra qualcosa di lontano», conclude Gozzini. «In realtà molti cambiamenti sono già in corso. Il calendario vuole essere un invito a guardare con più consapevolezza a quello che ci attende nei prossimi decenni e ad agire in modo concreto finché siamo in tempo». esempio di proiezione clima nel 2050 esempio di pagina del calendario Uscite stampa: La Nazione https://www.lanazione.it/cronaca/piu-caldo-e-piu-piovoso-come-e-stato-il-clima-in-toscana-nel-2025-il-quarto-piu-afoso-degli-ultimi-71-anni-niylr8or MeteoWeb https://www.meteoweb.eu/2026/03/clima-il-2025-tra-gli-anni-piu-caldi-dal-1955-in-toscana/1001909641/ MeteoWeb https://www.meteoweb.eu/2026/03/clima-in-toscana-il-2025-tra-gli-anni-piu-caldi-dal-1955/1001909557/ GreenReport https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990 GoNews https://www.gonews.it/2026/03/16/lamma-toscana-anni-caldi-2025/ L'Osservatore https://www.losservatore.com/2026/03/16/clima-in-toscana-il-2025-tra-gli-anni-piu-caldi-dal-1955/ Il Cuoio in Diretta https://www.ilcuoioindiretta.it/dalla-regione/2026/03/16/clima-in-toscana-il-2025-tra-gli-anni-piu-caldi-dal-1955/209938/ Piana Notizie https://www.piananotizie.it/clima-il-lamma-presenta-il-rapporto-il-2025-fra-gli-anni-piu-caldi-mai-registrati-in-toscana-dal-1955/ Controradio https://www.controradio.it/podcast/toscana-il-2025-e-stato-il-quarto-anno-piu-caldo-dal-1955/ Nova Radio https://www.novaradio.info/2026/03/16/clima-il-2025-e-tra-gli-anni-piu-caldi-dal-1955-in-toscana-lamma-entro-il-2050-possibile-raddoppio-delle-giornate-sopra-i-35-gradi-ascolta/ Nove da Firenze https://www.nove.firenze.it/come-il-clima-sta-cambiando-in-toscana-studio-del-lamma.htm Video Greenreport https://www.greenreport.it/#mxYouTubeR9fddd353b3bc318e19168487b224d3b2 Il corriere Fiorentino https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb05xlk.shtml Condividi Facebook Instagramr Google --> Linkedin Vedi: Scarica il report 2025 PDF Scarica il calendario del LaMMA 2026 PDF Contatti Consorzio LaMMA c/o CNR-IBE Area della Ricerca di Firenze Via Madonna del Piano n.10 Edificio D - Piano Primo 50019 Sesto Fiorentino (FI) - Italy Tel +39 055 522 6.100 E-mail info@lamma.toscana.it PEC ammlamma@postacert.toscana.it Seguici su Facebook Youtube Instagram Linkedin APP e Widget LaMMA meteo su App Store Lamma Meteo su Google Play Store Widget LaMMA Bollettino meteo via email Ricevi via mail tutti i giorni i nostri bollettini meteorologici per la Toscana: il servizio è gratuito Iscriviti Amministrazione trasparente Come raggiungerci Privacy policy Disclaimer Area riservata"
+   },
+   {
+    "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 293205,
+    "sha256": "625b815cf7a2f8655b9d9900143320b4eb96c272e66e182562e4f5c127989905",
+    "forms": [
+     {
+      "action": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "select",
+        "name": "",
+        "type": "",
+        "value": "",
+        "options": [
+         [
+          "2005",
+          "2005"
+         ],
+         [
+          "2006",
+          "2006"
+         ],
+         [
+          "2007",
+          "2007"
+         ],
+         [
+          "2008",
+          "2008"
+         ],
+         [
+          "2009",
+          "2009"
+         ],
+         [
+          "2010",
+          "2010"
+         ],
+         [
+          "2011",
+          "2011"
+         ],
+         [
+          "2012",
+          "2012"
+         ],
+         [
+          "2013",
+          "2013"
+         ],
+         [
+          "2014",
+          "2014"
+         ],
+         [
+          "2015",
+          "2015"
+         ],
+         [
+          "2016",
+          "2016"
+         ],
+         [
+          "2017",
+          "2017"
+         ],
+         [
+          "2018",
+          "2018"
+         ],
+         [
+          "2019",
+          "2019"
+         ],
+         [
+          "2020",
+          "2020"
+         ],
+         [
+          "2021",
+          "2021"
+         ],
+         [
+          "2022",
+          "2022"
+         ],
+         [
+          "2023",
+          "2023"
+         ],
+         [
+          "2024",
+          "2024"
+         ],
+         [
+          "2025",
+          "2025"
+         ],
+         [
+          "2026",
+          "2026"
+         ]
+        ]
+       },
+       {
+        "tag": "select",
+        "name": "mese",
+        "type": "",
+        "value": "",
+        "options": [
+         [
+          "gennaio",
+          "Gennaio"
+         ],
+         [
+          "febbraio",
+          "Febbraio"
+         ],
+         [
+          "marzo",
+          "Marzo"
+         ],
+         [
+          "aprile",
+          "Aprile"
+         ],
+         [
+          "maggio",
+          "Maggio"
+         ],
+         [
+          "giugno",
+          "Giugno"
+         ],
+         [
+          "luglio",
+          "Luglio"
+         ],
+         [
+          "agosto",
+          "Agosto"
+         ],
+         [
+          "settembre",
+          "Settembre"
+         ],
+         [
+          "ottobre",
+          "Ottobre"
+         ],
+         [
+          "novembre",
+          "Novembre"
+         ],
+         [
+          "dicembre",
+          "Dicembre"
+         ]
+        ]
+       },
+       {
+        "tag": "input",
+        "name": "test0",
+        "type": "button",
+        "value": "Scarica Report",
+        "options": []
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://cdn.iubenda.com/cs/gpp/stub.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.lamma.toscana.it/themes/custom/lamma/js/tracciamenti.js",
+     "https://www.lamma.toscana.it/clima/js/report.js",
+     "https://www.lamma.toscana.it/core/assets/vendor/jquery/jquery.min.js?v=4.0.0",
+     "https://www.lamma.toscana.it/sites/default/files/js/js_-wivLwxDFsmOzHT34Ka4DkUzvcPaNZdYLmX-e4gHUtQ.js?scope=footer&amp;delta=1&amp;language=it&amp;theme=lamma&amp;include=eJxtyEEKgDAMBdELWXok-YaooYkpicXrK-jS1WOGx0zuTfjBugoO4so_c1KYoa4B48ujfb2pL9CSFNLPfOeQ-lnSSaC5I_gGv-sppg"
+    ],
+    "inlineScript": "\n        var _iub = _iub || [];\n        _iub.csConfiguration = {\n          \"askConsentAtCookiePolicyUpdate\":true,\n          \"countryDetection\":true,\n          \"enableUspr\":true,\n          \"floatingPreferencesButtonDisplay\":\"bottom-right\",\n          \"localConsentDomain\":\"lamma.toscana.it\",\n          \"perPurposeConsent\":true,\n          \"siteId\":2936317,\n          \"whitelabel\":false,\n          \"cookiePolicyId\":17665230,\n          \"lang\":\"it\", \n          \"banner\":{ \n            \"acceptButtonDisplay\":true,\n            \"closeButtonRejects\":true,\n            \"customizeButtonDisplay\":true,\n            \"explicitWithdrawal\":true,\n            \"listPurposes\":true,\n            \"position\":\"float-top-center\",\n            \"rejectButtonDisplay\":true\n           }};\n    \n\n\n\n\n(function () {\n  // Elenco dei report stagionali. L'ordine in cui sono scritti qui NON conta:\n  // ogni report ha una stagione e un anno, e l'elenco viene ordinato in base a\n  // quando la stagione si conclude nella realta' (cronologia meteorologica),\n  // NON in base a quando e' stato pubblicato su Zenodo o come news sul sito.\n  // Convenzione: \"inverno\" YYYY = dicembre YYYY-1 - febbraio YYYY (etichettato con l'anno di fine).\n  // Per aggiungere un nuovo report basta inserire un oggetto in qualsiasi punto dell'array:\n  // l'ordinamento automatico lo colloca al posto giusto. I primi NUM_RECENTI dopo\n  // l'ordinamento diventano thumbnail, gli altri finiscono nel menu a tendina.\n  var reportStagionali = [\n    // TODO: sostituire img/zenodo/news con i link definitivi quando disponibili.\n    { stagione: \"primavera\", anno: 2026, titolo: \"Report PRIMAVERA 2026\", img: \"/sites/default/files/images/notizia/2026-09/PRIMAVERA_cover.png\",            zenodo: \"https://zenodo.org/records/23042124\",              news: null },\n    { stagione: \"inverno\",   anno: 2026, titolo: \"Report INVERNO 2026\",   img: \"/sites/default/files/images/notizia/2026-04/INVERNO_cover.png\",              zenodo: \"https://zenodo.org/records/19682701\",              news: \"/news/inverno-2025-2026-il-sesto-piu-caldo-toscana\" },\n    { stagione: \"autunno\",   anno: 2025, titolo: \"Report AUTUNNO 2025\",   img: \"/sites/default/files/images/notizia/2026-03/AUTUNNO_cover.png\",              zenodo: \"https://zenodo.org/records/18873626\",              news: null },\n    { stagione: \"estate\",    anno: 2025, titolo: \"Report ESTATE 2025\",    img: \"/sites/default/files/images/notizia/2025-10/ESTATE_cover.png\",               zenodo: \"https://zenodo.org/records/17514284\",              news: \"/news/estate-2025-la-quarta-piu-calda-tra-ondate-di-calore-e-piogge-irregolari\" },\n    { stagione: \"primavera\", anno: 2025, titolo: \"Report PRIMAVERA 2025\", img: \"/sites/default/files/images/notizia/2025-08/PRIMAVERA_cover.png\",            zenodo: \"https://zenodo.org/records/16926100\",              news: \"/news/primavera-2025-ci-e-sembrata-fresca-ma-e-stata-la-3deg-piu-calda\" },\n    { stagione: \"inverno\",   anno: 2025, titolo: \"Report INVERNO 2025\",   img: \"/sites/default/files/images/notizia/2025-05/INVERNO_cover.png\",              zenodo: \"https://zenodo.org/records/15342548\",              news: \"/news/inverno-2024-25-tra-i-piu-caldi-toscana-ma-con-piu-piogge-del-normale-0\" },\n    { stagione: \"autunno\",   anno: 2024, titolo: \"Report AUTUNNO 2024\",   img: \"/sites/default/files/images/notizia/2025-01/AUTUNNO%20cover.png\",            zenodo: \"https://zenodo.org/records/14643514\",              news: \"/news/report-autunno-2024-i-dati-e-le-tendenze-della-stagione\" },\n    { stagione: \"estate\",    anno: 2024, titolo: \"Report ESTATE 2024\",    img: \"/sites/default/files/images/notizia/2024-10/cover%20report%20estate.png\",    zenodo: \"https://zenodo.org/records/13897836\",              news: \"/news/estate-2024-i-dati-meteo-climatici-nel-report-online\" },\n    { stagione: \"primavera\", anno: 2024, titolo: \"Report PRIMAVERA 2024\", img: \"/sites/default/files/images/notizia/2024-07/PRIMAVERA%202024_0.png\",         zenodo: \"https://zenodo.org/records/12571516\",              news: \"/news/online-il-report-primavera-2024-la-piu-calda\" },\n    { stagione: \"inverno\",   anno: 2024, titolo: \"Report INVERNO 2024\",   img: \"/sites/default/files/doc/meteo/report/inverno_2024_COVER.jpg\",               zenodo: \"https://zenodo.org/records/10908606\",              news: \"/news/un-altro-inverno-con-valori-record-scarica-il-report\" },\n    { stagione: \"autunno\",   anno: 2023, titolo: \"Report AUTUNNO 2023\",   img: \"/sites/default/files/images/notizia/2024-01/AUTUNNO_1.png\",                  zenodo: \"https://zenodo.org/records/10436170\",              news: \"/news/autunno-2023-il-piu-caldo-di-sempre\" },\n    { stagione: \"estate\",    anno: 2023, titolo: \"Report ESTATE 2023\",    img: \"/sites/default/files/images/notizia/2023-10/Cover_Estate2023_REPORT_0.png\",  zenodo: \"https://zenodo.org/records/8367639\",               news: \"/news/unaltra-stagione-piu-calda-della-media-il-report-sullestate-2023\" },\n    { stagione: \"primavera\", anno: 2023, titolo: \"Report PRIMAVERA 2023\", img: \"/sites/default/files/images/meteo/primavera_2023.png\",                       zenodo: \"https://doi.org/10.5281/zenodo.8113147\",           news: null },\n    { stagione: \"inverno\",   anno: 2023, titolo: \"Report INVERNO 2023\",   img: \"/sites/default/files/images/notizia/2023-05/coverINVERNO_2023_0_0.png\",      zenodo: \"https://zenodo.org/record/7867821#.ZFEqEi8QMh8\",   news: \"/news/inverno-2023-il-secondo-piu-caldo-della-serie-storica\" },\n    { stagione: \"autunno\",   anno: 2022, titolo: \"Report AUTUNNO 2022\",   img: \"/sites/default/files/images/notizia/2023-05/coverAutunno_2022_0.png\",        zenodo: \"https://zenodo.org/record/7737577#.ZFjLAy8QMh8\",   news: \"/news/lautunno-2022-toscana-molto-caldo-ovunque-e-poca-pioggia-sulle-aree-settentrionali\" }\n  ];\n\n  // Peso della stagione basato sul mese in cui si conclude (inverno=febbraio, ..., autunno=novembre),\n  // cosi' l'ordinamento riflette la reale sequenza meteorologica e non l'ordine di scrittura sopra.\n  var PESO_STAGIONE = { inv",
+    "links": [
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana#main-content",
+      "text": "Salta al contenuto principale"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana#giornaliero",
+      "text": "Giornaliero"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana#mensile",
+      "text": "Mensile"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana#stagionale",
+      "text": "Stagionale"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima-e-energia/climatologia/report-mensili-toscana#eventi",
+      "text": "Eventi speciali"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/giornaliero/report_giornaliero.pdf",
+      "text": "Giorno precedente"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto",
+      "text": "Vedi anche news"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/INFOGRAFICA_ANNO_2023-big.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/news/record%20anno%202019%20ok.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/images/News/Report/record%202018.png",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/meteo/report/record_clima2017.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/meteo/report/record_clima2016_ok.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/meteo/report/record_clima2015_ok.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/sites/all/files/doc/meteo/recordclima2014.pdf",
+      "text": ""
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_21082026.pdf",
+      "text": "Temporali 20-21 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_09092026.pdf",
+      "text": "Temporali 9-10 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_13112026.pdf",
+      "text": "Piogge 10-22 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_28012025.pdf",
+      "text": "Temporali 28 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14022025.pdf",
+      "text": "Piogge e temporali 14-15 febbraio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20082025.pdf",
+      "text": "Temporali 20 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_09092025.pdf",
+      "text": "Temporali 9-10 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_17102024.pdf",
+      "text": "Piogge e temporali 17 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_23092024.pdf",
+      "text": "Piogge e temporali 23 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_17092024.pdf",
+      "text": "Piogge 17-19 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04112023.pdf",
+      "text": "Piogge e temporali 4-5 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_02112023.pdf",
+      "text": "Piogge e temporali 2 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_29102023.pdf",
+      "text": "Piogge e temporali 29-30 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_26102023.pdf",
+      "text": "Piogge 26-27 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_25102023.pdf",
+      "text": "Piogge e temporali 25 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_24102023.pdf",
+      "text": "Piogge 24 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_18102023.pdf",
+      "text": "Temporali 18-19 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_18082022.pdf",
+      "text": "Temporali 18 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_15082022.pdf",
+      "text": "Temporali 15 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20210126.pdf",
+      "text": "Pioggia, mare e vento 25-26 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20210106.pdf",
+      "text": "Pioggia e neve 1-6 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_05122020.pdf",
+      "text": "Pioggia 4-6 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_25092020.pdf",
+      "text": "Tromba d'aria 25 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20122019.pdf",
+      "text": "Pioggia 20 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_15112019.pdf",
+      "text": "Pioggia 15-17 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_27072019.pdf",
+      "text": "Temporale 27-28 luglio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_29102018.pdf",
+      "text": "Vento, mareggiate e temporali 27-30 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_08052018.pdf",
+      "text": "Temporale 8 maggio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_01032018.pdf",
+      "text": "Neve, gelo, pioggia, 25 feb-2 marzo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_11122017.pdf",
+      "text": "Pioggia 11 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_09092017.pdf",
+      "text": "Temporale 9 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_01092017.pdf",
+      "text": "Temporale 1 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_05112016.pdf",
+      "text": "Temporale 5-6 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_09062016.pdf",
+      "text": "Temporale 9 giugno"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_07022016.pdf",
+      "text": "Pioggia 7-9 febbraio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_24082015.pdf",
+      "text": "Temporale 24 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_01082015.pdf",
+      "text": "Temporale 1 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04032015.pdf",
+      "text": "Vento 4-5 marzo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10112014.pdf",
+      "text": "Temporale 10-11 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04112014.pdf",
+      "text": "Temporale 4-5 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_19092014.pdf",
+      "text": "Temporale 19-20 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14102014.pdf",
+      "text": "Temporale 14 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10022014.pdf",
+      "text": "Pioggia 10-11 febbraio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_30012014.pdf",
+      "text": "Pioggia 30-31 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_17012014.pdf",
+      "text": "Pioggia 17-19 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_02012014.pdf",
+      "text": "Pioggia 2-5 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10112013.pdf",
+      "text": "Pioggia 10-11 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10112013_2_.pdf",
+      "text": "Vento 10-11 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_23102013.pdf",
+      "text": "Temporale 23-24 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20102013.pdf",
+      "text": "Temporale 20-21 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_05102013.pdf",
+      "text": "Temporale 5 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_29092013.pdf",
+      "text": "Temporale 29-30 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_30032013.pdf",
+      "text": "Pioggia 30 marzo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_11032013.pdf",
+      "text": "Pioggia 11-13 e 17-18 marzo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_19012013.pdf",
+      "text": "Pioggia 19-20 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_27112012.pdf",
+      "text": "Pioggia 27-28 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10112012.pdf",
+      "text": "Pioggia-Temporale 10-12 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_03112012.pdf",
+      "text": "Pioggia 3-5 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_26102012.pdf",
+      "text": "Temporale 26 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_09102012.pdf",
+      "text": "Temporale 9 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_24092012.pdf",
+      "text": "Temporale 24-26 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10022012.pdf",
+      "text": "Neve 10-15 febbraio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_17122011.pdf",
+      "text": "Tromba d'aria 17 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04112011.pdf",
+      "text": "Temporale 4-6 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_25102011.pdf",
+      "text": "Temporale 25 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_07062011.pdf",
+      "text": "Temporale 7-9 giugno"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_05062011.pdf",
+      "text": "Temporale 5 giugno"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_21122010.pdf",
+      "text": "Pioggia 21-25 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/neve_17122010.pdf",
+      "text": "Neve 17 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_20112010.pdf",
+      "text": "Temporale 20-23 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_31102010.pdf",
+      "text": "Pioggia 31 ottobre-1 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04102010.pdf",
+      "text": "Temporale 4-5 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_29072010.pdf",
+      "text": "Temporale 29 luglio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_19062010.pdf",
+      "text": "Temporale 19-20 giugno"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_04012010.pdf",
+      "text": "Pioggia 4-5 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_21122009.pdf",
+      "text": "Pioggia 21-25 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_29112009.pdf",
+      "text": "Pioggia 29-30 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14092009.pdf",
+      "text": "Temporale 14-16 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_21052009.pdf",
+      "text": "Temporale 31 maggio-1 giugno"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_28032009.pdf",
+      "text": "Pioggia 28-29 marzo"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_18012009.pdf",
+      "text": "Pioggia 18-20 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_15122008.pdf",
+      "text": "Pioggia 15-16 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_10122008.pdf",
+      "text": "Temporale 10 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_28112008.pdf",
+      "text": "Pioggia 28 novembre-5 dicembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_28102008.pdf",
+      "text": "Pioggia 28-31 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_15012008.pdf",
+      "text": "Pioggia 15-16 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_22112007.pdf",
+      "text": "Pioggia 22-24 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_26102007.pdf",
+      "text": "Temporale 24-26 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_27052007.pdf",
+      "text": "Pioggia 27-29 maggio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_23012007.pdf",
+      "text": "Pioggia 23-25 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14092006.pdf",
+      "text": "Temporale 14-17 settembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_12082006.pdf",
+      "text": "Temporale 12-14 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_15022006.pdf",
+      "text": "Pioggia 15-16 febbraio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_17012006.pdf",
+      "text": "Pioggia 17-18 gennaio"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14112005.pdf",
+      "text": "Temporale 14-15 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_25112005.pdf",
+      "text": "Pioggia 25-27 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_05112005.pdf",
+      "text": "Pioggia 5-6 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_19102005.pdf",
+      "text": "Pioggia 19-21 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_28082005.pdf",
+      "text": "Temporale 28 agosto"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_08042005.pdf",
+      "text": "Pioggia 8-11 aprile"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_14102004.pdf",
+      "text": "Pioggia 14-17 ottobre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_26102004.pdf",
+      "text": "Pioggia 26 ottobre-2 novembre"
+     },
+     {
+      "url": "https://www.lamma.toscana.it/clima/report/eventi/evento_03122004.pdf",
+      "text": "Pioggia 3-5 dicembre"
+     }
+    ],
+    "text": "Report meteorologici | Consorzio LaMMA var _iub = _iub || []; _iub.csConfiguration = { \"askConsentAtCookiePolicyUpdate\":true, \"countryDetection\":true, \"enableUspr\":true, \"floatingPreferencesButtonDisplay\":\"bottom-right\", \"localConsentDomain\":\"lamma.toscana.it\", \"perPurposeConsent\":true, \"siteId\":2936317, \"whitelabel\":false, \"cookiePolicyId\":17665230, \"lang\":\"it\", \"banner\":{ \"acceptButtonDisplay\":true, \"closeButtonRejects\":true, \"customizeButtonDisplay\":true, \"explicitWithdrawal\":true, \"listPurposes\":true, \"position\":\"float-top-center\", \"rejectButtonDisplay\":true }}; --> Salta al contenuto principale Fondatore GIAMPIERO MARACCHI Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Bollettino Meteo - sintesi Codice Allerta meteo Martedì 1 Dicembre 2026 Codice Allerta meteo Martedì 1 Dicembre 2026 Meteo&Mare Previsioni Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Codice Allerta meteo Codice Allerta meteo Meteo&Mare Previsioni Bollettini Indietro Bollettini BOLLETTINI DI DETTAGLIO Mare Costa Montagna Sinottica Stagionali Report meteorologici ALTRI BOLLETTINI Bollettino Agrometeo Qualità dell'aria Comfort termico Radiazione UV Rischio incendi Siccità Modelli Indietro Modelli MODELLI Atmosfera Vento e mare Qualità dell'aria Correnti PRODOTTI DA MODELLO Meteogrammi Meteogrammi ENS Mappe indice UV Osservazioni e Satellite Indietro Osservazioni e Satellite OSSERVAZIONI Dati stazioni Situazione Italia Fulminazioni Webcam RADAR E SATELLITE Radar meteo Radar mare Mappe satellitari Radiosondaggi Climatologia Guida al meteo Indietro Guida al meteo GUIDA AL METEO Le nostre previsioni Le tappe della previsione Leggere le previsioni Verifica e performance Servizi e progetti Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Servizi e progetti Meteo clima Indietro Meteo clima PUBBLICA UTILITÀ Servizio meteo Emergenze Servizi Capitanerie di Porto SERVIZI Meteo per eventi Previsioni on demand Archivio meteo Potenziale eolico Mare Indietro Mare SICUREZZA Meteo navigazione Gestione incidenti Mappatura rischi FASCIA COSTIERA Rischio mareggiate Linea di riva Gestione integrata Climatologia MONITORAGGIO Balneazione Marine Litter Osservazioni Satellitare Territorio Indietro Territorio GEOMATICA Basi Dati Infrastrutture Geospaziali Telerilevamento BANCHE DATI Geologia Pedologia Beni Culturali Modellistica Indietro Modellistica MODELLISTICA OPERATIVA Modelli atmosferici Modello moto ondoso Modello oceanografico Modelli qualità aria Modelli climatologici ATTIVITÀ DI RICERCA Reanalysis Casi studio Data Assimilation Ensemble Dust Sahariano Open data Progetti Strumenti Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali Consorzio Chi siamo Video News Comunicazione Pubblicazioni scientifiche Convegni e workshop Atti Didattica Indietro Didattica DIDATTICA Attività Formazione docenti Visitare il lamma Studenti al LaMMA App e widget CUG Indietro CUG Cos'è il CUG? Documenti Piano delle azioni positive Relazioni annuali ITA ITA ENG Scegli lingua ITA ENG | Report meteorologici Report meteorologici Toscana Sintesi Toscana 6-15 Condividi Facebook Instagramr Google --> Linkedin Giornaliero Mensile Stagionale Eventi speciali Giorno precedente Data: Seleziona anno 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 Seleziona mese Gennaio Febbraio Marzo Aprile Maggio Giugno Luglio Agosto Settembre Ottobre Novembre Dicembre I report stagionali elaborati dal gruppo climatologia del Consorzio LaMMA sono stati pubblicati sotto forma di news fino al 2022; dal 2023 sono state realizzate delle pubblicazioni in formato pdf di facile lettura e che possono essere consultate e scaricate dal sito della repository Zenodo. Report stagionali precedenti: -- seleziona una stagione -- Infografiche annuali: trend climatici e record sulla Toscana (2012-2025) Qui di seguito le infografiche che sono state create come sintesi visiva dei record e trend meteo climatici dell'anno. Sono disponibili anche le news relative a ciascun anno nel link sotto la grafica. Anno 2025 Vedi anche news Anno 2023 Vedi anche news Anno 2022 Vedi anche news Anno 2021 Vedi anche news Anno 2020 Vedi anche: news Anno 2019 Vedi anche news Anno 2018 Vedi anche news Anno 2017 Vedi anche news Anno 2016 Vedi anche news Anno 2015 Vedi pdf Anno 2014 Vedi pdf Anno 2013 Vedi la news Anno 2012 Vedi la news Archivio news di analisi dell'andamento stagionale: Inverno 2020-2021 I nverno 2019-2020 (video) Inverno 2018-2019 Inverno 2017-2018 Inverno 2015-2016 Inverno 2013-2014 Primavera 2021 Primavera 2020 Primavera 2019 Primavera 2017 Primavera 2016 Primavera 2014 Estate 2022 Estate 2021 Estate 2016 Estate 2015 Estate 2014 Estate 2011 Autunno 2020 Autunno 2013 Bollettini di approfondimento pubblicati in occasione di eventi meteorologici di rilievo (piogge intense, temporali, neve, vento) che hanno interessato la Toscana. Elenco dal piu' recente al piu' vecchio, raggruppato per anno. Cerca: Vai all'anno: -- anno -- 2026 (3) 2025 (4) 2024 (3) 2023 (7) 2022 (2) 2021 (2) 2020 (2) 2019 (3) 2018 (3) 2017 (3) 2016 (3) 2015 (3) 2014 (8) 2013 (9) 2012 (7) 2011 (5) 2010 (8) 2009 (6) 2008 (5) 2007 (4) 2006 (4) 2005 (6) 2004 (3) Espandi tutti Comprimi tutti Anno 2026 (3 eventi) Temporali 20-21 agosto Temporali 9-10 settembre Piogge 10-22 novembre Anno 2025 (4 eventi) Temporali 28 gennaio Piogge e temporali 14-15 febbraio Temporali 20 agosto Temporali 9-10 settembre Anno 2024 (3 eventi) Piogge e temporali 17 ottobre Piogge e temporali 23 settembre Piogge 17-19 settembre Anno 2023 (7 eventi) Piogge e temporali 4-5 novembre Piogge e temporali 2 novembre Piogge e temporali 29-30 ottobre Piogge 26-27 ottobre Piogge e temporali 25 ottobre Piogge 24 ottobre Temporali 18-19 ottobre Anno 2022 (2 eventi) Temporali 18 agosto Temporali 15 agosto Anno 2021 (2 eventi) Pioggia, mare e vento 25-26 gennaio Pioggia e neve 1-6 gennaio Anno 2020 (2 eventi) Pioggia 4-6 dicembre Tromba d'aria 25 settembre Anno 2019 (3 eventi) Pioggia 20 dicembre Pioggia 15-17 novembre Temporale 27-28 luglio Anno 2018 (3 eventi) Vento, mareggiate e temporali 27-30 ottobre Temporale 8 maggio Neve, gelo, pioggia, 25 feb-2 marzo Anno 2017 (3 eventi) Pioggia 11 dicembre Temporale 9 settembre Temporale 1 settembre Anno 2016 (3 eventi) Temporale 5-6 novembre Temporale 9 giugno Pioggia 7-9 febbraio Anno 2015 (3 eventi) Temporale 24 agosto Temporale 1 agosto Vento 4-5 marzo Anno 2014 (8 eventi) Temporale 10-11 novembre Temporale 4-5 novembre Temporale 19-20 settembre Temporale 14 ottobre Pioggia 10-11 febbraio Pioggia 30-31 gennaio Pioggia 17-19 gennaio Pioggia 2-5 gennaio Anno 2013 (9 eventi) Pioggia 10-11 novembre Vento 10-11 novembre Temporale 23-24 ottobre Temporale 20-21 ottobre Temporale 5 ottobre Temporale 29-30 settembre Pioggia 30 marzo Pioggia 11-13 e 17-18 marzo Pioggia 19-20 gennaio Anno 2012 (7 eventi) Pioggia 27-28 novembre Pioggia-Temporale 10-12 novembre Pioggia 3-5 novembre Temporale 26 ottobre Temporale 9 ottobre Temporale 24-26 settembre Neve 10-15 febbraio Anno 2011 (5 eventi) Tromba d'aria 17 dicembre Temporale 4-6 novembre Temporale 25 ottobre Temporale 7-9 giugno Temporale 5 giugno Anno 2010 (8 eventi) Pioggia 21-25 dicembre Neve 17 dicembre Temporale 20-23 novembre Pioggia 31 ottobre-1 novembre Temporale 4-5 ottobre Temporale 29 luglio Temporale 19-20 giugno Pioggia 4-5 gennaio Anno 2009 (6 eventi) Pioggia 21-25 dicembre Pioggia 29-30 novembre Temporale 14-16 settembre Temporale 31 maggio-1 giugno Pioggia 28-29 marzo Pioggia 18-20 gennaio Anno 2008 (5 eventi) Pioggia 15-16 dicembre Temporale 10 dicembre Pioggia 28 novembre-5 dicembre Pioggia 28-31 ottobre Pioggia 15-16 gennaio Anno 2007 (4 eventi) Pioggia 22-24 novembre Temporale 24-26 ottobre Pioggia 27-29 maggio Pioggia 23-25 gennaio Anno 2006 (4 eventi) Temporale 14-17 settembre Temporale 12-14 agosto Pioggia 15-16 febbraio Pioggia 17-18 gennaio Anno 2005 (6 eventi) Temporale 14-15 novembre Pioggia 25-27 novembre Pioggia 5-6 novembre Pioggia 19-21 ottobre Temporale 28 agosto Pioggia 8-11 aprile Anno 2004 (3 eventi) Pioggia 14-17 ottobre Pioggia 26 ottobre-2 novembre Pioggia 3-5 dicembre Nessun evento trovato per la ricerca effettuata. Dati disponibili dal 16-8-2011 I report meteorologici mensili sono di norma disponibili entro il giorno 15 del mese successivo. Il report giornaliero viene pubblicato entro le ore 16 del giorno seguente. Fonte Dati: CONSORZIO LAMMA - SERVIZIO IDROLOGICO REGIONALE - CENTRO FUNZIONALE REGIONE TOSCANA - SERVIZIO METEOROLOGICO AERONAUTICA MILITARE Condividi Facebook Instagramr Google --> Linkedin Contatti Consorzio LaMMA c/o CNR-IBE Area della Ricerca di Firenze Via Madonna del Piano n.10 Edificio D - Piano Primo 50019 Sesto Fiorentino (FI) - Italy Tel +39 055 522 6.100 E-mail info@lamma.toscana.it PEC ammlamma@postacert.toscana.it Seguici su Facebook Youtube Instagram Linkedin APP e Widget LaMMA meteo su App Store Lamma Meteo su Google Play Store Widget LaMMA Bollettino meteo via email Ricevi via mail tutti i giorni i nostri bollettini meteorologici per la Toscana: il servizio è gratuito Iscriviti Amministrazione trasparente Come raggiungerci Privacy policy Disclaimer Area riservata"
+   },
+   {
+    "url": "https://www.toscana-notizie.it/-/clima-in-toscana-il-2025-tra-gli-anni-pi%c3%b9-caldi-dal-1955.-il-lamma-presenta-il-rapporto-annuale",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+   },
+   {
+    "url": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 90154,
+    "sha256": "7590c2da365d36c04672ab82fe4e4fbcbba5cde85a5767dc4dba385bc3c47469",
+    "forms": [
+     {
+      "action": "https://www.greenreport.it/component/finder/search",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "q",
+        "type": "search",
+        "value": "",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.greenreport.it/component/finder/search",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "q",
+        "type": "search",
+        "value": "",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.greenreport.it/component/ajax/?p=theme/newsletter/subscribe&amp;hash=3c978727&amp;templateStyle=9",
+      "method": "post",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "email",
+        "type": "email",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "settings",
+        "type": "hidden",
+        "value": "eyJuYW1lIjoibWFpbGNoaW1wIiwiYWZ0ZXJfc3VibWl0IjoibWVzc2FnZSIsIm1lc3NhZ2UiOiJMYSB0dWEgaXNjcml6aW9uZSBcdTAwZTggYXZ2ZW51dGEg",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.greenreport.it/component/ajax/?p=theme/newsletter/subscribe&amp;hash=3c978727&amp;templateStyle=9",
+      "method": "post",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "first_name",
+        "type": "text",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "last_name",
+        "type": "text",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "email",
+        "type": "email",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "settings",
+        "type": "hidden",
+        "value": "eyJuYW1lIjoibWFpbGNoaW1wIiwiYWZ0ZXJfc3VibWl0IjoibWVzc2FnZSIsIm1lc3NhZ2UiOiJMYSB0dWEgaXNjcml6aW9uZSBcdTAwZTggYXZ2ZW51dGEg",
+        "options": []
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://cs.iubenda.com/autoblocking/3731534.js",
+     "https://cdn.iubenda.com/cs/tcf/stub-v2.js",
+     "https://cdn.iubenda.com/cs/tcf/safe-tcf-v2.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.greenreport.it/plugins/system/yooessentials/modules/element/elements/social_sharing_item/assets/asset.js?3.0.18-11101113",
+     "https://www.greenreport.it/templates/yootheme/assets/site/js/newsletter.js?5.0.56",
+     "https://www.greenreport.it/media/vendor/awesomplete/js/awesomplete.min.js?1.1.7",
+     "https://www.greenreport.it/media/system/js/core.min.js?e5df59",
+     "https://www.greenreport.it/media/com_finder/js/finder.min.js?e5df59",
+     "https://www.greenreport.it/media/system/js/messages.min.js?e5df59",
+     "https://www.greenreport.it/media/vendor/jquery/js/jquery.min.js?3.7.1",
+     "https://www.greenreport.it/media/vendor/jquery/js/jquery-noconflict.min.js?3.7.1",
+     "https://www.greenreport.it/media/vendor/accessibility/js/accessibility.min.js?3.0.17",
+     "https://www.greenreport.it/templates/yootheme/vendor/assets/uikit/dist/js/uikit.min.js?5.0.56",
+     "https://www.greenreport.it/templates/yootheme/vendor/assets/uikit/dist/js/uikit-icons-paladin.min.js?5.0.56",
+     "https://www.greenreport.it/templates/yootheme/assets/site/js/theme.js?5.0.56",
+     "https://www.greenreport.it/media/plg_system_youtuber/assets/fancybox/jquery.fancybox.min.js?v=3.13.1",
+     "https://www.greenreport.it/media/plg_system_youtuber/assets/js/frontend.js?v=3.13.1",
+     "https://www.googletagmanager.com/gtag/js?id=G-CYDY0D236Q"
+    ],
+    "inlineScript": "\r\nvar _iub = _iub || [];\r\n_iub.csConfiguration = {\"siteId\":3731534,\"cookiePolicyId\":25231992,\"lang\":\"it\"};\r\n\n\n\n\n\n\n\n\n{\"joomla.jtext\":{\"COM_FINDER_SEARCH_FORM_LIST_LABEL\":\"Risultati di ricerca\",\"JLIB_JS_AJAX_ERROR_OTHER\":\"Si &#232; verificato un errore durante il recupero dei dati JSON: codice di stato HTTP %s.\",\"JLIB_JS_AJAX_ERROR_PARSE\":\"Si &#232; verificato un errore di analisi durante l'elaborazione dei seguenti dati JSON:<br><code style=\\\"color:inherit;white-space:pre-wrap;padding:0;margin:0;border:0;background:inherit;\\\">%s<\\/code>\",\"ERROR\":\"Errore\",\"MESSAGE\":\"Messaggio\",\"NOTICE\":\"Avviso\",\"WARNING\":\"Attenzione\",\"SUCCESS\":\"Riuscito\",\"JCLOSE\":\"Chiudi\",\"JOK\":\"OK\",\"JOPEN\":\"Apri\"},\"finder-search\":{\"url\":\"\\/component\\/finder\\/?task=suggestions.suggest&amp;format=json&amp;tmpl=component\"},\"system.paths\":{\"root\":\"\",\"rootFull\":\"https:\\/\\/www.greenreport.it\\/\",\"base\":\"\",\"baseFull\":\"https:\\/\\/www.greenreport.it\\/\"},\"csrf.token\":\"1c1c7315bb34e9b40f02447cfca99a81\",\"accessibility-options\":{\"labels\":{\"menuTitle\":\"Opzioni di accessibilit&#224;\",\"increaseText\":\"Aumenta dimensione carattere\",\"decreaseText\":\"Riduci dimensione carattere\",\"increaseTextSpacing\":\"Aumenta spaziatura testo\",\"decreaseTextSpacing\":\"Riduci  spaziatura testo\",\"invertColors\":\"Inverti i colori\",\"grayHues\":\"Toni grigi\",\"underlineLinks\":\"Sottolinea i link\",\"bigCursor\":\"Cursore grande\",\"readingGuide\":\"Guida alla lettura\",\"textToSpeech\":\"Dal testo al discorso\",\"speechToText\":\"Dal discorso al testo\",\"resetTitle\":\"Resetta\",\"closeTitle\":\"Chiudi\"},\"icon\":{\"position\":{\"left\":{\"size\":\"0\",\"units\":\"px\"}},\"useEmojis\":false},\"hotkeys\":{\"enabled\":true,\"helpTitles\":true},\"textToSpeechLang\":[\"it-IT\"],\"speechToTextLang\":[\"it-IT\"]}}\n\n\n\n\n\n\n\n\n\n\n\nwindow.addEventListener(\"load\", function() {new Accessibility(Joomla.getOptions(\"accessibility-options\") || {});});\n{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://www.greenreport.it/#/schema/Organization/base\",\"name\":\"Greenreport.it | Il quotidiano dell\\u0027ecologia e dell\\u0027economia sostenibile\",\"url\":\"https://www.greenreport.it/\",\"logo\":{\"@type\":\"ImageObject\",\"@id\":\"https://www.greenreport.it/#/schema/ImageObject/logo\",\"url\":\"https://www.greenreport.it/images/logo/logo-greenreport-DEFINITIVO.png\",\"contentUrl\":\"https://www.greenreport.it/images/logo/logo-greenreport-DEFINITIVO.png\",\"width\":2400,\"height\":450},\"image\":{\"@id\":\"https://www.greenreport.it/#/schema/ImageObject/logo\"},\"sameAs\":[\"https://www.facebook.com/greenreport.it/\"]},{\"@type\":\"WebSite\",\"@id\":\"https://www.greenreport.it/#/schema/WebSite/base\",\"url\":\"https://www.greenreport.it/\",\"name\":\"Greenreport: il quotidiano dell\\u0027ecologia e dell\\u0027economia sostenibile\",\"publisher\":{\"@id\":\"https://www.greenreport.it/#/schema/Organization/base\"},\"potentialAction\":{\"@type\":\"SearchAction\",\"target\":\"https://www.greenreport.it/component/finder/search?q={search_term_string}\",\"query-input\":\"required name=search_term_string\"}},{\"@type\":\"WebPage\",\"@id\":\"https://www.greenreport.it/#/schema/WebPage/base\",\"url\":\"https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990\",\"name\":\"Lamma, nel 2025 il clima della Toscana segna +2,05&#176;C rispetto al 1961-1990\",\"description\":\"Lamma, nel 2025 il clima della Toscana segna +2,05&#176;C rispetto al 1961-1990\",\"isPartOf\":{\"@id\":\"https://www.greenreport.it/#/schema/WebSite/base\"},\"about\":{\"@id\":\"https://www.greenreport.it/#/schema/Organization/base\"},\"inLanguage\":\"it-IT\"},{\"@type\":\"Article\",\"@id\":\"https://www.greenreport.it/#/schema/com_content/article/60714\",\"name\":\"Lamma, nel 2025 il clima della Toscana segna +2,05&#176;C rispetto al 1961-1990\",\"headline\":\"Lamma, nel 2025 il clima della Toscana segna +2,05&#176;C rispetto al 1961-1990\",\"inLanguage\":\"it-IT\",\"author\":{\"@type\":\"Person\",\"name\":\"Redazione Greenreport\"},\"thumbnailUrl\":\"images/news/clima_toscana_2025_lamma.jpg\",\"image\":\"images/news/clima_toscana_2025_lamma.jpg\",\"articleSection\":\"Toscana\",\"dateCreated\":\"2026-03-16T15:49:01+00:00\",\"isPartOf\":{\"@id\":\"https://www.greenreport.it/#/schema/WebPage/base\"}}]}\nwindow.yootheme ||= {}; yootheme.theme = {\"i18n\":{\"close\":{\"label\":\"Chiudi\"},\"totop\":{\"label\":\"Torna all'inizio\"},\"marker\":{\"label\":\"Apri\"},\"navbarToggleIcon\":{\"label\":\"Apri menu\"},\"paginationPrevious\":{\"label\":\"Pagina precedente\"},\"paginationNext\":{\"label\":\"Pagina successiva\"},\"searchIcon\":{\"toggle\":\"Apri la ricerca\",\"submit\":\"Avvia la ricerca\"},\"slider\":{\"next\":\"Slide successiva\",\"previous\":\"Slide precedente\",\"slideX\":\"Slide %s\",\"slideLabel\":\"%s di %s\"},\"slideshow\":{\"next\":\"Slide successiva\",\"previous\":\"Slide precedente\",\"slideX\":\"Slide %s\",\"slideLabel\":\"%s di %s\"},\"lightboxPanel\":{\"next\":\"Slide successiva\",\"previous\":\"Slide precedente\",\"slideLabel\":\"%s di %s\",\"close\":\"Chiudi\"}}};\n{\"ajax_url\":\"\\/toscana\\/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990\",\"lang\":{\"more\":\"More\",\"less\":\"Less\"},\"fancybox_params\":\"{\\\"type\\\":\\\"iframe\\\",\\\"iframe\\\":{\\\"allowfullscreen\\\":true}}\"}\njQuery(function($) {  \n        $('.tm-toolbar').clone().prependTo('.tm-header-mobile .uk-navbar-container > .uk-container');\n        $('.tm-header-mobile .tm-toolbar').removeClass('uk-visible@l');\n});\n\n\nfunction loadScript(a){var b=document.getElementsByTagName(\"head\")[0],c=document.createElement(\"script\");c.type=\"text/javascript\",c.src=\"https://tracker.metricool.com/resources/be.js\",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:\"f877d53a99019d4584221968b09eba95\"})});\n\n/* Google analytics (gtag.js) */\nwindow.dataLayer = window.dataLayer || [];\n\nfunction gtag(){ dataLayer.push(arguments); }\n\ngtag('js', new Date());\n\n\ngtag('config', 'G-CYDY0D236Q');\n\n\n\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNod",
+    "links": [
+     {
+      "url": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990#tm-main",
+      "text": "Vai al contenuto principale"
+     },
+     {
+      "url": "https://www.greenreport.it/",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990#tm-dialog-mobile",
+      "text": "Menu"
+     },
+     {
+      "url": "https://www.greenreport.it/chi-siamo",
+      "text": "Chi siamo"
+     },
+     {
+      "url": "https://www.greenreport.it/news/acqua",
+      "text": "Acqua-verso il Forum Euromediterraneo 2026"
+     },
+     {
+      "url": "https://www.greenreport.it/news/approfondimenti",
+      "text": "Approfondimenti"
+     },
+     {
+      "url": "https://www.greenreport.it/news/crisi-climatica-e-adattamento",
+      "text": "Crisi climatica e adattamento"
+     },
+     {
+      "url": "https://www.greenreport.it/news/educazione-e-formazione",
+      "text": "Educazione e formazione"
+     },
+     {
+      "url": "https://www.greenreport.it/news/enogastronomia-moda-turismo",
+      "text": "Agricoltura moda turismo"
+     },
+     {
+      "url": "https://www.greenreport.it/news/eventi",
+      "text": "Eventi"
+     },
+     {
+      "url": "https://www.greenreport.it/news/green-economy",
+      "text": "Green economy"
+     },
+     {
+      "url": "https://www.greenreport.it/news/inquinamenti-e-disinquinamenti",
+      "text": "Inquinamenti e disinquinamenti"
+     },
+     {
+      "url": "https://www.greenreport.it/news/interviste",
+      "text": "Interviste"
+     },
+     {
+      "url": "https://www.greenreport.it/news/natura-e-biodiversita",
+      "text": "Natura e biodiversità"
+     },
+     {
+      "url": "https://www.greenreport.it/news/nuove-energie",
+      "text": "Nuove energie"
+     },
+     {
+      "url": "https://www.greenreport.it/news/prevenzione-rischi-naturali",
+      "text": "Prevenzione rischi naturali"
+     },
+     {
+      "url": "https://www.greenreport.it/news/scienza-e-tecnologie",
+      "text": "Scienza e tecnologie"
+     },
+     {
+      "url": "https://www.greenreport.it/news/territorio-e-smart-city",
+      "text": "Territorio e smart city"
+     },
+     {
+      "url": "https://www.greenreport.it/news/trasporti-e-infrastrutture",
+      "text": "Trasporti e infrastrutture"
+     },
+     {
+      "url": "https://www.greenreport.it/toscana",
+      "text": "Toscana"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/a-t-o-toscana-costa",
+      "text": "A.T.O. Toscana Costa"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/aamps-spa",
+      "text": "AAMPS SpA"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/aisa-impianti-spa",
+      "text": "Aisa Impianti S.p.A"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/asa-spa",
+      "text": "Asa S.p.A"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/asja-energy",
+      "text": "Asja Energy"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/autorita-di-sistema-portuale-del-mar-tirreno-settentrionale",
+      "text": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/autorita-idrica-toscana",
+      "text": "Autorità Idrica Toscana"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/cermec",
+      "text": "Cermec"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/cesaro-mac-import",
+      "text": "Cesaro Mac Import"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/confservizi-cispel-toscana",
+      "text": "Confservizi Cispel Toscana"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/cosvig",
+      "text": "CoSviG"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/eca4med",
+      "text": "ECA4MED"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/ecofor-service-spa",
+      "text": "Ecofor Service SpA"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/enel-green-power",
+      "text": "Enel Green Power"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/estra-spa",
+      "text": "Estra Spa"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/iren-spa",
+      "text": "Iren SpA"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/lucart",
+      "text": "Lucart"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/parco-nazionale-dellarcipelago-toscano",
+      "text": "Parco Nazionale dell'Arcipelago Toscano"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/alia-servizi-ambientali-spa",
+      "text": "Plures"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/publiacqua-s-p-a",
+      "text": "Publiacqua S.p.A"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/retiambiente-spa",
+      "text": "Retiambiente S.p.A"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/revet",
+      "text": "Revet"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/scapigliato-srl",
+      "text": "Scapigliato srl"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/sei-toscana",
+      "text": "SEI Toscana"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/sienambiente",
+      "text": "Sienambiente"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/unicoop-tirreno",
+      "text": "Unicoop Tirreno"
+     },
+     {
+      "url": "https://www.greenreport.it/podcasts/la-settimana-di-greenreport",
+      "text": "La settimana di Greenreport"
+     },
+     {
+      "url": "https://www.greenreport.it/podcasts/le-citta-spugna",
+      "text": "Le città spugna"
+     },
+     {
+      "url": "https://www.greenreport.it/podcasts/la-finanza-di-strada",
+      "text": "La finanza di strada"
+     },
+     {
+      "url": "https://www.greenreport.it/podcasts/la-toscana-per-la-geotermia",
+      "text": "La Toscana per la geotermia"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/la-terra-chiamo-il-5-dicembre-a-roma",
+      "text": "La Terra chiamò. Il 5 dicembre a Roma"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/no-al-nucleare-si-alle-rinnovabili",
+      "text": "No al nucleare. Si alle rinnovabili"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-terremoto",
+      "text": "Speciale Terremoto"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/citta-spugna",
+      "text": "Città spugna"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-italia-a-rischio-estinzione",
+      "text": "Speciale Italia a rischio estinzione"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-energie-rinnovabili",
+      "text": "Speciale energie rinnovabili"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-mobilita-elettrica",
+      "text": "Speciale mobilità elettrica"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-geotermia",
+      "text": "Speciale geotermia"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-trilogia-amazzonica",
+      "text": "Speciale Trilogia amazzonica"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-ponte-sullo-stretto",
+      "text": "Speciale Ponte sullo Stretto"
+     },
+     {
+      "url": "https://www.greenreport.it/newsletter",
+      "text": "Newsletter"
+     },
+     {
+      "url": "https://www.greenreport.it/contatti",
+      "text": "Contatti"
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/86",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/140",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/85",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/pubblicita",
+      "text": "Pubblicità"
+     },
+     {
+      "url": "https://www.greenreport.it/faq",
+      "text": "FAQ"
+     },
+     {
+      "url": "https://www.facebook.com/greenreport.it/",
+      "text": "Facebook"
+     },
+     {
+      "url": "https://twitter.com/Greenreport_it",
+      "text": "Twitter"
+     },
+     {
+      "url": "https://www.instagram.com/greenreport.it/",
+      "text": "Instagram"
+     },
+     {
+      "url": "https://it.linkedin.com/company/greenreport-it",
+      "text": "Linkedin"
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/117",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990#search-container-1",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/91",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/55",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/contact/contact/redazione-greenreport?catid=144",
+      "text": "Di Redazione Greenreport"
+     },
+     {
+      "url": "https://www.greenreport.it/editoriale/60524-la-toscana-centrale-verso-le-citta-spugna-dopo-alluvioni-con-danni-da-4-miliardi-di-euro-in-3-anni-plures-ha-un-piano-per-aumentare-la-resilienza-di-firenze-prato-e-pistoia?highlight=WyJsYW1tYSIsImNhc3RlbGxhbW1hcmUiLCJsYW1tYXJpIiwibGFtbWF6emEiLCJpbmZsYW1tYXRpb24iLCJkaWxhbW1hIiwidmlib25hdGktdmlsbGFtbWFyZSIsImluZmxhbW1hc29tZSIsImluZmxhbW1hc29taSIsImwnaW5mbGFtbWFzb21hIl0=&_gl=1*1k2p5ee*_up*MQ..*_ga*MTQ1ODU3NDQzMC4xNzczNjc1NDcz*_ga_CYDY0D236Q*czE3NzM2NzU0NzMkbzEkZzEkdDE3NzM2NzU0NzMkajYwJGwwJGgxMDE5MjA5MDM0",
+      "text": "proposta avanzata nei giorni scorsi"
+     },
+     {
+      "url": "https://www.toscana-notizie.it/-/clima-in-toscana-il-2025-tra-gli-anni-pi%c3%b9-caldi-dal-1955.-il-lamma-presenta-il-rapporto-annuale",
+      "text": "commenta"
+     },
+     {
+      "url": "https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.greenreport.it%2Ftoscana%2F60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990",
+      "text": ""
+     },
+     {
+      "url": "https://x.com/intent/post?url=https%3A%2F%2Fwww.greenreport.it%2Ftoscana%2F60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990&text=",
+      "text": ""
+     },
+     {
+      "url": "https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.greenreport.it%2Ftoscana%2F60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990",
+      "text": ""
+     },
+     {
+      "url": "https://api.whatsapp.com/send?text=https%3A%2F%2Fwww.greenreport.it%2Ftoscana%2F60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990",
+      "text": ""
+     },
+     {
+      "url": "https://t.me/share/url?url=https%3A%2F%2Fwww.greenreport.it%2Ftoscana%2F60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990&text=Voglio+condividere+con+te+questo+articolo%3A",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/toscana/65178-aree-idonee-sulle-rinnovabili-la-toscana-ora-ha-la-sua-legge-ma-non-bastera-serve-triplicare-il-passo",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/toscana/65176-la-raccolta-differenziata-toscana-continua-a-crescere-sfiorando-il-70",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/toscana/65174-buon-vento-in-bolletta-dallimpianto-eolico-estra-un-contratto-ppa-su-misura-per-famiglie",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/toscana/65195-a-capannoli-la-raccolta-differenziata-del-vetro-si-fa-nella-plastica-riciclata-a-km-zero",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/toscana/65183-per-la-settimana-degli-alberi-scapigliato-riporta-la-natura-in-citta-a-rosignano-marittimo",
+      "text": ""
+     },
+     {
+      "url": "https://greenreport.it/privacy-newsletter",
+      "text": "Ho preso visione dell’informativa Privacy"
+     },
+     {
+      "url": "https://www.greenreport.it/news/pubbliredazionali",
+      "text": "Pubbliredazionali"
+     },
+     {
+      "url": "https://www.greenreport.it/oroscopo",
+      "text": "Oroscopo"
+     },
+     {
+      "url": "https://www.greenreport.it/osmap?view=xml&id=1&format=xml",
+      "text": "Sitemap"
+     },
+     {
+      "url": "https://www.greenreport.it/toscana/60714-lamma-nel-2025-il-clima-della-toscana-segna-2-05-c-rispetto-al-1961-1990",
+      "text": ""
+     }
+    ],
+    "text": "Lamma, nel 2025 il clima della Toscana segna +2,05°C rispetto al 1961-1990 Vai al contenuto principale Menu Chi siamo News Acqua-verso il Forum Euromediterraneo 2026 Approfondimenti Crisi climatica e adattamento Educazione e formazione Agricoltura moda turismo Eventi Green economy Inquinamenti e disinquinamenti Interviste Natura e biodiversità Nuove energie Prevenzione rischi naturali Scienza e tecnologie Territorio e smart city Trasporti e infrastrutture Toscana Partners A.T.O. Toscana Costa AAMPS SpA Aisa Impianti S.p.A Asa S.p.A Asja Energy Autorità di Sistema Portuale del Mar Tirreno Settentrionale Autorità Idrica Toscana Cermec Cesaro Mac Import Confservizi Cispel Toscana CoSviG ECA4MED Ecofor Service SpA Enel Green Power Estra Spa Iren SpA Lucart Parco Nazionale dell'Arcipelago Toscano Plures Publiacqua S.p.A Retiambiente S.p.A Revet Scapigliato srl SEI Toscana Sienambiente Unicoop Tirreno Podcasts La settimana di Greenreport Le città spugna La finanza di strada La Toscana per la geotermia Speciali La Terra chiamò. Il 5 dicembre a Roma No al nucleare. Si alle rinnovabili Speciale Terremoto Città spugna Speciale Italia a rischio estinzione Speciale energie rinnovabili Speciale mobilità elettrica Speciale geotermia Speciale Trilogia amazzonica Speciale Ponte sullo Stretto Newsletter Contatti Privacy Policy Pubblicità FAQ Credits Seguici su Facebook Twitter Youtube Instagram Linkedin Chi siamo News Acqua-verso il Forum Euromediterraneo 2026 Approfondimenti Crisi climatica e adattamento Educazione e formazione Agricoltura moda turismo Eventi Green economy Inquinamenti e disinquinamenti Interviste Natura e biodiversità Nuove energie Prevenzione rischi naturali Scienza e tecnologie Territorio e smart city Trasporti e infrastrutture Toscana Partners A.T.O. Toscana Costa AAMPS SpA Aisa Impianti S.p.A Asa S.p.A Asja Energy Autorità di Sistema Portuale del Mar Tirreno Settentrionale Autorità Idrica Toscana Cermec Cesaro Mac Import Confservizi Cispel Toscana CoSviG ECA4MED Ecofor Service SpA Enel Green Power Estra Spa Iren SpA Lucart Parco Nazionale dell'Arcipelago Toscano Plures Publiacqua S.p.A Retiambiente S.p.A Revet Scapigliato srl SEI Toscana Sienambiente Unicoop Tirreno Podcasts La settimana di Greenreport Le città spugna La finanza di strada La Toscana per la geotermia Speciali La Terra chiamò. Il 5 dicembre a Roma No al nucleare. Si alle rinnovabili Speciale Terremoto Città spugna Speciale Italia a rischio estinzione Speciale energie rinnovabili Speciale mobilità elettrica Speciale geotermia Speciale Trilogia amazzonica Speciale Ponte sullo Stretto Newsletter Contatti Home Toscana Lamma, nel 2025 il clima della Toscana segna +2,05°C rispetto al 1961-1990 In corso d’anno il cumulato delle precipitazioni supera la media del 20% Lamma, nel 2025 il clima della Toscana segna +2,05°C rispetto al 1961-1990 Giani: «Fenomeni eccezionali sempre più frequenti, penso ad esempio alle cosiddette ‘bombe d’acqua’ che hanno colpito l’Elba, confermano che la difesa del suolo si pone oggi come una priorità assoluta» Di Redazione Greenreport Di Redazione Greenreport 16 Marzo 2026 | Toscana Il Laboratorio di monitoraggio e modellistica ambientale per lo sviluppo sostenibile (Lamma), ovvero il consorzio pubblico nato dall’impegno congiunto di Regione Toscana e Consiglio nazionale delle ricerche (Cnr), ha presentato oggi a Palazzo Strozzi Sacrati i dati climatici dell’ultimo anno relativi al territorio regionale, mostrando un trend in linea con quello dell’Europa – il continente che si surriscalda più velocemente al mondo. Il 2025 per la Toscana è stato il quarto anno più caldo dal 1955, con una anomalia della temperatura media di +1,11 °C rispetto al periodo 1991-2020, che sale a ben +2,05 °C sopra la media guardando appena al trentennio climatologico precedente (1961-1990). Si registrano anomalie significative anche sul fronte pluviometrico, con un anno caratterizzato da una piovosità eccezionale: +20% in media, più del doppio al nord (+41%) e circa la metà nel centro (+11%) e sud (+10%), suggerendo la necessità di incrementare gli investimenti nelle infrastrutture idriche così come nella progettualità delle “città spugna”, così come peraltro delineato nella proposta avanzata nei giorni scorsi per al Toscana centrale da Plures insieme alla Fondazione Earth and water agenda (Ewa). «Quello del clima è uno dei temi cruciali con i quali, come istituzioni, siamo chiamati a confrontarci per il governo del territorio. Ormai si assiste ad una tendenza consolidata che vede un surriscaldamento globale che si riflette in maniera plastica anche sulla nostra Toscana – commenta il governatore, Eugenio Giani – L’aumento delle piogge con fenomeni eccezionali sempre più frequenti, penso ad esempio alle cosiddette ‘bombe d’acqua’ che hanno colpito l’Elba, confermano che la difesa del suolo si pone oggi come una priorità assoluta. Avere un punto di riferimento regionale- ha detto sempre Giani- resta essenziale per leggere questi fenomeni e per calibrare azioni e programmare interventi mirati. Dalla gestione delle risorse, alle infrastrutture per la difesa dal rischio idrogeologico, tutto ciò sarebbe impossibile senza una solida base scientifica che fa la differenza ogni giorno, in termini di sicurezza per i cittadini, per i terrori e per le comunità». «Il clima sta cambiando anche in Toscana – conferma il direttore del Lamma, Bernardo Gozzini – e i dati lo mostrano con sempre maggiore chiarezza. - Monitorare con continuità quello che accade sul nostro territorio è fondamentale per comprendere i rischi e supportare le politiche pubbliche. Il valore dei centri di competenza a scala regionale è ancora più importante quando parliamo di scenari per il clima del futuro, cioè di quello che accadrà nei prossimi anni grandi centri internazionali producono scenari climatici globali e nazionali molto solidi. La sfida ora è declinarli a livello regionale, per capire con maggiore precisione quali impatti ci attendono in Toscana. Su questo sarebbe importante un ulteriore sforzo della Regione attraverso il Lamma. Investire in questo tipo di conoscenza significa dotare la Toscana di strumenti utili per pianificare il futuro: dall’agricoltura alla gestione dell’acqua, dalla salute alla progettazione delle città». Torna all'indice della sezione \"Toscana\" Redazione Greenreport Greenreport conta, oltre che su una propria redazione giornalistica formata sulle tematiche ambientali, anche su collaboratori specializzati nei singoli specifici settori (acqua, aria, rifiuti, energia, trasporti e mobilità parchi e aree protette, ecc….), nonché su una rete capillare di fornitori di notizie, ovvero di vere e proprie «antenne» sul territorio. Ultimi articoli da \"Toscana\" Aree idonee, sulle rinnovabili la Toscana ora ha la sua legge ma non basterà: serve triplicare il passo La raccolta differenziata toscana continua a crescere, sfiorando il 70% Buon vento in bolletta: dall’impianto eolico Estra un contratto Ppa su misura per famiglie A Capannoli la raccolta differenziata del vetro si fa nella plastica riciclata a km zero Per la Settimana degli alberi Scapigliato riporta la natura in città a Rosignano Marittimo La newsletter di Greenreport! Iscriviti Ho preso visione dell’informativa Privacy . Ho preso visione dell’informativa Privacy . NEWS Acqua Approfondimenti Crisi climatica e adattamento Educazione e formazione Agricoltura moda turismo Eventi Green economy Inquinamenti e disinquinamenti Interviste Natura e biodiversità Nuove energie Prevenzione rischi naturali Pubbliredazionali Scienza e tecnologie Territorio e smart city Toscana Trasporti e infrastrutture MAIN MENU Chi siamo Podcasts Oroscopo Pubblicità Newsletter Contatti Privacy Policy | Cookie Policy | Pubblicità | FAQ | Sitemap | Credits Torna in alto © SICREA srl. Tutti i diritti riservati - ISSN 3103-6554 Testata giornalistica iscritta al numero 1/06 al registro stampa del Tribunale di Livorno con provvedimento del Presidente del Tribunale del 3/1/2006 Sicrea srl editore, c.f. e p. iva 06070980484 – Realizzato da dot360.it ."
+   },
+   {
+    "url": "https://www.piananotizie.it/clima-il-lamma-presenta-il-rapporto-il-2025-fra-gli-anni-piu-caldi-mai-registrati-in-toscana-dal-1955/",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+   },
+   {
+    "url": "https://www.greenreport.it/#mxYouTubeR9fddd353b3bc318e19168487b224d3b**2**",
+    "contentType": "text/html; charset=utf-8",
+    "bytes": 182523,
+    "sha256": "86f03c96f3cf7c7124ea4427c5a82f8a16803cb558a5016d8576084ef1b99b1a",
+    "forms": [
+     {
+      "action": "https://www.greenreport.it/component/finder/search",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "q",
+        "type": "search",
+        "value": "",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.greenreport.it/component/finder/search",
+      "method": "get",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "q",
+        "type": "search",
+        "value": "",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.greenreport.it/component/ajax/?p=theme/newsletter/subscribe&amp;hash=3c978727&amp;templateStyle=9",
+      "method": "post",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "email",
+        "type": "email",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "settings",
+        "type": "hidden",
+        "value": "eyJuYW1lIjoibWFpbGNoaW1wIiwiYWZ0ZXJfc3VibWl0IjoibWVzc2FnZSIsIm1lc3NhZ2UiOiJMYSB0dWEgaXNjcml6aW9uZSBcdTAwZTggYXZ2ZW51dGEg",
+        "options": []
+       }
+      ]
+     },
+     {
+      "action": "https://www.greenreport.it/component/ajax/?p=theme/newsletter/subscribe&amp;hash=3c978727&amp;templateStyle=9",
+      "method": "post",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "first_name",
+        "type": "text",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "last_name",
+        "type": "text",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "email",
+        "type": "email",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "settings",
+        "type": "hidden",
+        "value": "eyJuYW1lIjoibWFpbGNoaW1wIiwiYWZ0ZXJfc3VibWl0IjoibWVzc2FnZSIsIm1lc3NhZ2UiOiJMYSB0dWEgaXNjcml6aW9uZSBcdTAwZTggYXZ2ZW51dGEg",
+        "options": []
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://cs.iubenda.com/autoblocking/3731534.js",
+     "https://cdn.iubenda.com/cs/tcf/stub-v2.js",
+     "https://cdn.iubenda.com/cs/tcf/safe-tcf-v2.js",
+     "https://cdn.iubenda.com/cs/iubenda_cs.js",
+     "https://www.greenreport.it/plugins/system/fs_loadmore/modules/element/assets/vendor/infinite-scroll/5.0.0/infinite-scroll.pkgd.min.js?v=5.0.0",
+     "https://www.greenreport.it/plugins/system/fs_loadmore/modules/element/assets/js/fs-loadmore.init.min.js?v=2.1.2",
+     "https://www.greenreport.it/templates/yootheme/assets/site/js/newsletter.js?5.0.56",
+     "https://www.greenreport.it/media/vendor/awesomplete/js/awesomplete.min.js?1.1.7",
+     "https://www.greenreport.it/media/system/js/core.min.js?e5df59",
+     "https://www.greenreport.it/media/com_finder/js/finder.min.js?e5df59",
+     "https://www.greenreport.it/media/system/js/messages.min.js?e5df59",
+     "https://www.greenreport.it/media/vendor/jquery/js/jquery.min.js?3.7.1",
+     "https://www.greenreport.it/media/vendor/jquery/js/jquery-noconflict.min.js?3.7.1",
+     "https://www.greenreport.it/media/vendor/accessibility/js/accessibility.min.js?3.0.17",
+     "https://www.greenreport.it/templates/yootheme/vendor/assets/uikit/dist/js/uikit.min.js?5.0.56",
+     "https://www.greenreport.it/templates/yootheme/vendor/assets/uikit/dist/js/uikit-icons-paladin.min.js?5.0.56",
+     "https://www.greenreport.it/templates/yootheme/assets/site/js/theme.js?5.0.56",
+     "https://www.greenreport.it/media/plg_system_youtuber/assets/fancybox/jquery.fancybox.min.js?v=3.13.1",
+     "https://www.greenreport.it/media/plg_system_youtuber/assets/js/frontend.js?v=3.13.1",
+     "https://www.googletagmanager.com/gtag/js?id=G-CYDY0D236Q"
+    ],
+    "inlineScript": "\r\nvar _iub = _iub || [];\r\n_iub.csConfiguration = {\"siteId\":3731534,\"cookiePolicyId\":25231992,\"lang\":\"it\"};\r\n\n\n\n\n\n\n\n\n\n{\"joomla.jtext\":{\"COM_FINDER_SEARCH_FORM_LIST_LABEL\":\"Risultati di ricerca\",\"JLIB_JS_AJAX_ERROR_OTHER\":\"Si &#232; verificato un errore durante il recupero dei dati JSON: codice di stato HTTP %s.\",\"JLIB_JS_AJAX_ERROR_PARSE\":\"Si &#232; verificato un errore di analisi durante l'elaborazione dei seguenti dati JSON:<br><code style=\\\"color:inherit;white-space:pre-wrap;padding:0;margin:0;border:0;background:inherit;\\\">%s<\\/code>\",\"ERROR\":\"Errore\",\"MESSAGE\":\"Messaggio\",\"NOTICE\":\"Avviso\",\"WARNING\":\"Attenzione\",\"SUCCESS\":\"Riuscito\",\"JCLOSE\":\"Chiudi\",\"JOK\":\"OK\",\"JOPEN\":\"Apri\"},\"finder-search\":{\"url\":\"\\/component\\/finder\\/?task=suggestions.suggest&amp;format=json&amp;tmpl=component\"},\"system.paths\":{\"root\":\"\",\"rootFull\":\"https:\\/\\/www.greenreport.it\\/\",\"base\":\"\",\"baseFull\":\"https:\\/\\/www.greenreport.it\\/\"},\"csrf.token\":\"1c1c7315bb34e9b40f02447cfca99a81\",\"accessibility-options\":{\"labels\":{\"menuTitle\":\"Opzioni di accessibilit&#224;\",\"increaseText\":\"Aumenta dimensione carattere\",\"decreaseText\":\"Riduci dimensione carattere\",\"increaseTextSpacing\":\"Aumenta spaziatura testo\",\"decreaseTextSpacing\":\"Riduci  spaziatura testo\",\"invertColors\":\"Inverti i colori\",\"grayHues\":\"Toni grigi\",\"underlineLinks\":\"Sottolinea i link\",\"bigCursor\":\"Cursore grande\",\"readingGuide\":\"Guida alla lettura\",\"textToSpeech\":\"Dal testo al discorso\",\"speechToText\":\"Dal discorso al testo\",\"resetTitle\":\"Resetta\",\"closeTitle\":\"Chiudi\"},\"icon\":{\"position\":{\"left\":{\"size\":\"0\",\"units\":\"px\"}},\"useEmojis\":false},\"hotkeys\":{\"enabled\":true,\"helpTitles\":true},\"textToSpeechLang\":[\"it-IT\"],\"speechToTextLang\":[\"it-IT\"]}}\n\n\n\n\n\n\n\n\n\n\n\nwindow.addEventListener(\"load\", function() {new Accessibility(Joomla.getOptions(\"accessibility-options\") || {});});\nwindow.yootheme ||= {}; yootheme.theme = {\"i18n\":{\"close\":{\"label\":\"Chiudi\"},\"totop\":{\"label\":\"Torna all'inizio\"},\"marker\":{\"label\":\"Apri\"},\"navbarToggleIcon\":{\"label\":\"Apri menu\"},\"paginationPrevious\":{\"label\":\"Pagina precedente\"},\"paginationNext\":{\"label\":\"Pagina successiva\"},\"searchIcon\":{\"toggle\":\"Apri la ricerca\",\"submit\":\"Avvia la ricerca\"},\"slider\":{\"next\":\"Slide successiva\",\"previous\":\"Slide precedente\",\"slideX\":\"Slide %s\",\"slideLabel\":\"%s di %s\"},\"slideshow\":{\"next\":\"Slide successiva\",\"previous\":\"Slide precedente\",\"slideX\":\"Slide %s\",\"slideLabel\":\"%s di %s\"},\"lightboxPanel\":{\"next\":\"Slide successiva\",\"previous\":\"Slide precedente\",\"slideLabel\":\"%s di %s\",\"close\":\"Chiudi\"}}};\n{\"ajax_url\":\"\\/\",\"lang\":{\"more\":\"More\",\"less\":\"Less\"},\"fancybox_params\":\"{\\\"type\\\":\\\"iframe\\\",\\\"iframe\\\":{\\\"allowfullscreen\\\":true}}\"}\njQuery(function($) {  \n        $('.tm-toolbar').clone().prependTo('.tm-header-mobile .uk-navbar-container > .uk-container');\n        $('.tm-header-mobile .tm-toolbar').removeClass('uk-visible@l');\n});\n\n\nfunction loadScript(a){var b=document.getElementsByTagName(\"head\")[0],c=document.createElement(\"script\");c.type=\"text/javascript\",c.src=\"https://tracker.metricool.com/resources/be.js\",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:\"f877d53a99019d4584221968b09eba95\"})});\n\n/* Google analytics (gtag.js) */\nwindow.dataLayer = window.dataLayer || [];\n\nfunction gtag(){ dataLayer.push(arguments); }\n\ngtag('js', new Date());\n\n\ngtag('config', 'G-CYDY0D236Q');\n\n\n\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window, document,'script',\n'https://connect.facebook.net/en_US/fbevents.js');\nfbq('init', '1486063765709313');\nfbq('track', 'PageView');\nfbq('track', 'Lead');\n\n\n(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':\nnew Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],\nj=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=\n'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);\n})(window,document,'script','dataLayer','GTM-T4FLTL3P');\n\n\ndocument.addEventListener(\"DOMContentLoaded\", function() {\n    var links = document.getElementsByTagName('a');\n    for (var i = 0; i < links.length; i++) {\n        if (links[i].hostname != window.location.hostname) {\n            links[i].setAttribute('target', '_blank');\n            links[i].setAttribute('rel', 'noopener noreferrer');\n        }\n    }\n});\n\n\r\ndocument.currentScript.insertAdjacentHTML('afterend', '<time class=\"uk-text-small uk-text-emphasis\" datetime=\"' + new Date().toJSON() + '\">' + new Intl.DateTimeFormat(document.documentElement.lang, {weekday: 'long', year: 'numeric', month: 'long', day: 'numeric'}).format() + '');    \r\n\n document.currentScript.insertAdjacentHTML('afterend', '<time datetime=\"' + new Date().toJSON() + '\">' + new Intl.DateTimeFormat(document.documentElement.lang, {year: 'numeric'}).format() + ''); \n\n  var _paq = window._paq = window._paq || [];\n  /* tracker methods like \"setCustomDimension\" should be called before \"trackPageView\" */\n  _paq.push(['trackPageView']);\n  _paq.push(['enableLinkTracking']);\n  (function() {\n    var u=\"https://greenreport.matomo.cloud/\";\n    _paq.push(['setTrackerUrl', u+'matomo.php']);\n    _paq.push(['setSiteId', '1']);\n    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];\n    g.async=true; g.src='https://cdn.matomo.cloud/greenreport.matomo.cloud/matomo.js'; s.parentNode.insertBefore(g,s);\n  })();\n\n\n(function(c,d){\"JUri\"in d||(d.JUri=\"https://www.greenreport.it/\");c.addEventListener(\"click\",function(a){var b=a.target?a.target.closest('[class*=\"ba-click-lightbox-form-\"], [href*=\"ba-click-lightbox-form-\"]'):null;if(b){a.preventDefault();if(\"pending\"==b.clicked)return!1;b.clicked=\"pending\";\"formsAppClk\"in window?formsAppClk.click(b):(a=document.createElement(\"script\"),a.src=JUri+\"components/com_baforms/assets",
+    "links": [
+     {
+      "url": "https://www.greenreport.it/#tm-main",
+      "text": "Vai al contenuto principale"
+     },
+     {
+      "url": "https://www.greenreport.it/",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/#tm-dialog-mobile",
+      "text": "Menu"
+     },
+     {
+      "url": "https://www.greenreport.it/chi-siamo",
+      "text": "Chi siamo"
+     },
+     {
+      "url": "https://www.greenreport.it/news/acqua",
+      "text": "Acqua-verso il Forum Euromediterraneo 2026"
+     },
+     {
+      "url": "https://www.greenreport.it/news/approfondimenti",
+      "text": "Approfondimenti"
+     },
+     {
+      "url": "https://www.greenreport.it/news/crisi-climatica-e-adattamento",
+      "text": "Crisi climatica e adattamento"
+     },
+     {
+      "url": "https://www.greenreport.it/news/educazione-e-formazione",
+      "text": "Educazione e formazione"
+     },
+     {
+      "url": "https://www.greenreport.it/news/enogastronomia-moda-turismo",
+      "text": "Agricoltura moda turismo"
+     },
+     {
+      "url": "https://www.greenreport.it/news/eventi",
+      "text": "Eventi"
+     },
+     {
+      "url": "https://www.greenreport.it/news/green-economy",
+      "text": "Green economy"
+     },
+     {
+      "url": "https://www.greenreport.it/news/inquinamenti-e-disinquinamenti",
+      "text": "Inquinamenti e disinquinamenti"
+     },
+     {
+      "url": "https://www.greenreport.it/news/interviste",
+      "text": "Interviste"
+     },
+     {
+      "url": "https://www.greenreport.it/news/natura-e-biodiversita",
+      "text": "Natura e biodiversità"
+     },
+     {
+      "url": "https://www.greenreport.it/news/nuove-energie",
+      "text": "Nuove energie"
+     },
+     {
+      "url": "https://www.greenreport.it/news/prevenzione-rischi-naturali",
+      "text": "Prevenzione rischi naturali"
+     },
+     {
+      "url": "https://www.greenreport.it/news/scienza-e-tecnologie",
+      "text": "Scienza e tecnologie"
+     },
+     {
+      "url": "https://www.greenreport.it/news/territorio-e-smart-city",
+      "text": "Territorio e smart city"
+     },
+     {
+      "url": "https://www.greenreport.it/news/trasporti-e-infrastrutture",
+      "text": "Trasporti e infrastrutture"
+     },
+     {
+      "url": "https://www.greenreport.it/toscana",
+      "text": "Toscana"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/a-t-o-toscana-costa",
+      "text": "A.T.O. Toscana Costa"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/aamps-spa",
+      "text": "AAMPS SpA"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/aisa-impianti-spa",
+      "text": "Aisa Impianti S.p.A"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/asa-spa",
+      "text": "Asa S.p.A"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/asja-energy",
+      "text": "Asja Energy"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/autorita-di-sistema-portuale-del-mar-tirreno-settentrionale",
+      "text": "Autorità di Sistema Portuale del Mar Tirreno Settentrionale"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/autorita-idrica-toscana",
+      "text": "Autorità Idrica Toscana"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/cermec",
+      "text": "Cermec"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/cesaro-mac-import",
+      "text": "Cesaro Mac Import"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/confservizi-cispel-toscana",
+      "text": "Confservizi Cispel Toscana"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/cosvig",
+      "text": "CoSviG"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/eca4med",
+      "text": "ECA4MED"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/ecofor-service-spa",
+      "text": "Ecofor Service SpA"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/enel-green-power",
+      "text": "Enel Green Power"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/estra-spa",
+      "text": "Estra Spa"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/iren-spa",
+      "text": "Iren SpA"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/lucart",
+      "text": "Lucart"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/parco-nazionale-dellarcipelago-toscano",
+      "text": "Parco Nazionale dell'Arcipelago Toscano"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/alia-servizi-ambientali-spa",
+      "text": "Plures"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/publiacqua-s-p-a",
+      "text": "Publiacqua S.p.A"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/retiambiente-spa",
+      "text": "Retiambiente S.p.A"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/revet",
+      "text": "Revet"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/scapigliato-srl",
+      "text": "Scapigliato srl"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/sei-toscana",
+      "text": "SEI Toscana"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/sienambiente",
+      "text": "Sienambiente"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/unicoop-tirreno",
+      "text": "Unicoop Tirreno"
+     },
+     {
+      "url": "https://www.greenreport.it/podcasts/la-settimana-di-greenreport",
+      "text": "La settimana di Greenreport"
+     },
+     {
+      "url": "https://www.greenreport.it/podcasts/le-citta-spugna",
+      "text": "Le città spugna"
+     },
+     {
+      "url": "https://www.greenreport.it/podcasts/la-finanza-di-strada",
+      "text": "La finanza di strada"
+     },
+     {
+      "url": "https://www.greenreport.it/podcasts/la-toscana-per-la-geotermia",
+      "text": "La Toscana per la geotermia"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/la-terra-chiamo-il-5-dicembre-a-roma",
+      "text": "La Terra chiamò. Il 5 dicembre a Roma"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/no-al-nucleare-si-alle-rinnovabili",
+      "text": "No al nucleare. Si alle rinnovabili"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-terremoto",
+      "text": "Speciale Terremoto"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/citta-spugna",
+      "text": "Città spugna"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-italia-a-rischio-estinzione",
+      "text": "Speciale Italia a rischio estinzione"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-energie-rinnovabili",
+      "text": "Speciale energie rinnovabili"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-mobilita-elettrica",
+      "text": "Speciale mobilità elettrica"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-geotermia",
+      "text": "Speciale geotermia"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-trilogia-amazzonica",
+      "text": "Speciale Trilogia amazzonica"
+     },
+     {
+      "url": "https://www.greenreport.it/speciali/speciale-ponte-sullo-stretto",
+      "text": "Speciale Ponte sullo Stretto"
+     },
+     {
+      "url": "https://www.greenreport.it/newsletter",
+      "text": "Newsletter"
+     },
+     {
+      "url": "https://www.greenreport.it/contatti",
+      "text": "Contatti"
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/151",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/58",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/85",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/pubblicita",
+      "text": "Pubblicità"
+     },
+     {
+      "url": "https://www.greenreport.it/faq",
+      "text": "FAQ"
+     },
+     {
+      "url": "https://www.facebook.com/greenreport.it/",
+      "text": "Facebook"
+     },
+     {
+      "url": "https://twitter.com/Greenreport_it",
+      "text": "Twitter"
+     },
+     {
+      "url": "https://www.instagram.com/greenreport.it/",
+      "text": "Instagram"
+     },
+     {
+      "url": "https://it.linkedin.com/company/greenreport-it",
+      "text": "Linkedin"
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/117",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/#search-container-5",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/140",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/news/nuove-energie/65228-linverno-che-arriva-sara-da-record-per-costi-delle-bollette-50-rispetto-allanno-scorso-e-130-rispetto-al-2020",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/contact/contact/redazione-greenreport?catid=144",
+      "text": "Di Redazione Greenreport"
+     },
+     {
+      "url": "https://www.greenreport.it/editoriale",
+      "text": "L' Editoriale"
+     },
+     {
+      "url": "https://www.greenreport.it/editoriale/65227-lezioni-spagnole-la-sinistra-per-tornare-a-vincere-deve-riuscire-a-dimostrare-che-il-cambiamento-non-e-una-minaccia-da-subire-ma-unopportunita-da-conquistare-insieme-a-partire-dalla-manifestazione-del-5-dicembre-a-roma",
+      "text": "Lezioni spagnole: la sinistra per tornare a vincere deve riuscire a dimostrare che il cambiamento non è una minaccia da subire, ma un'opportunità da conquistare insieme. A partire dalla manifestazione"
+     },
+     {
+      "url": "https://www.greenreport.it/news/nuove-energie/65229-questestate-laumento-per-limport-di-gas-nellue-e-stato-stimato-tra-i-18-e-i-33-miliardi-ora-serve-tagliare-la-domanda",
+      "text": "Nuove energie Quest’estate l’aumento per l’import di gas nell’Ue è stato stimato tra i 18 e i 33 miliardi: ora serve tagliare la domanda"
+     },
+     {
+      "url": "https://www.greenreport.it/news/nuove-energie/65242-il-caro-energia-spinge-linflazione-italiana-al-5-6-il-dato-piu-alto-tra-le-grandi-economie-europee",
+      "text": "Nuove energie Il caro energia spinge l’inflazione italiana al 5,6%, il dato più alto tra le grandi economie europee"
+     },
+     {
+      "url": "https://www.greenreport.it/news/eventi/65232-sondaggio-swg-la-terra-chiamo-per-tre-italiani-su-quattro-il-clima-e-una-questione-di-interesse-collettivo",
+      "text": "Eventi Sondaggio Swg–La Terra chiamò: per tre italiani su quattro il clima è una questione di interesse collettivo"
+     },
+     {
+      "url": "https://www.greenreport.it/news/crisi-climatica-e-adattamento/65240-anche-il-sindacato-deve-cambiare-dopo-il-fallimento-della-cop31",
+      "text": "Crisi climatica e adattamento Anche il sindacato deve cambiare dopo il fallimento della Cop31"
+     },
+     {
+      "url": "https://www.greenreport.it/news/territorio-e-smart-city/65239-litalia-che-sprofonda-letteralmente-sono-oltre-6mila-i-sinkhole-lungo-lo-stivale",
+      "text": "Territorio e smart city L’Italia che sprofonda, letteralmente: sono oltre 6mila i sinkhole lungo lo Stivale"
+     },
+     {
+      "url": "https://www.greenreport.it/news/green-economy/65226-sugli-obiettivi-ue-di-riciclo-litalia-rischia-una-procedura-dinfrazione-che-non-si-merita",
+      "text": "Green economy Sugli obiettivi Ue di riciclo l’Italia rischia una procedura d’infrazione che non si merita"
+     },
+     {
+      "url": "https://www.greenreport.it/news/green-economy/65238-imballaggi-la-tassonomia-ue-e-diventata-piu-debole-sui-contenuti-minimi-di-plastica-riciclata",
+      "text": "Green economy Imballaggi, la Tassonomia Ue è diventata più debole sui contenuti minimi di plastica riciclata"
+     },
+     {
+      "url": "https://www.greenreport.it/news/green-economy/65234-in-italia-gli-investimenti-sui-rifiuti-urbani-sono-oltre-il-quadruplo-rispetto-a-quelli-sugli-speciali",
+      "text": "Green economy In Italia gli investimenti sui rifiuti urbani sono oltre il quadruplo rispetto a quelli sugli speciali"
+     },
+     {
+      "url": "https://www.greenreport.it/news/enogastronomia-moda-turismo/65231-pac-2028-2034-79-associazioni-chiedono-almeno-il-35-del-bilancio-per-clima-ambiente-e-resilienza-agricola",
+      "text": "Agricoltura moda turismo Pac 2028-2034: 79 associazioni chiedono almeno il 35% del bilancio per clima, ambiente e resilienza agricola"
+     },
+     {
+      "url": "https://www.greenreport.it/news/enogastronomia-moda-turismo/65235-stop-agli-allevamenti-intensivi-milano-dice-si-alla-mozione-una-sfida-per-parlamento-e-altri-comuni",
+      "text": "Agricoltura moda turismo Stop agli allevamenti intensivi: Milano dice sì alla mozione, una sfida per Parlamento e altri Comuni"
+     },
+     {
+      "url": "https://www.greenreport.it/?start=10",
+      "text": "Leggi altri articoli"
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/71",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/106",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/43",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/111",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/62",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/139",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/68",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/115",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/149",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/banners/click/44",
+      "text": ""
+     },
+     {
+      "url": "https://www.greenreport.it/component/content/article/6-entertainment?catid=2",
+      "text": "Podcast"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/estra-spa/65237-la-transizione-energetica-che-fa-scuola-incontro-allisis-valdarno-sulla-nuova-edizione-della-formazione-scuola-lavoro-di-estra",
+      "text": "Flash News — “La transizione energetica che fa scuola”: incontro all’ISIS Valdarno sulla nuova edizione della Formazione Scuola-Lavoro di Estra"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/alia-servizi-ambientali-spa/65230-4-dicembre-sciopero-generale-per-lintera-giornata-garantiti-i-servizi-essenziali-del-comparto-ambientale",
+      "text": "Flash News — 4 dicembre, sciopero generale per l'intera giornata Garantiti i servizi essenziali del comparto ambientale"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/parco-nazionale-dellarcipelago-toscano/65208-4-dicembre-2026-assemblea-consultiva-permanente-della-riserva-della-biosfera-mab-unesco-isole-di-toscana-nel-programma-sono-previste-degustazioni-e-uno-spettacolo-teatrale",
+      "text": "Flash News — 4 dicembre 2026 Assemblea Consultiva Permanente della Riserva della Biosfera MAB UNESCO Isole di Toscana. Nel programma sono previste degustazioni e uno spettacolo teatrale."
+     },
+     {
+      "url": "https://www.greenreport.it/partners/sei-toscana/65219-al-cobas-e-lmo-aderiscono-allo-sciopero-generale-proclamato-per-il-4-dicembre-2026",
+      "text": "Flash News — AL COBAS E LMO ADERISCONO ALLO SCIOPERO GENERALE PROCLAMATO PER IL 4 DICEMBRE 2026"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/confservizi-cispel-toscana/65192-nuova-legge-sulle-fonti-energetiche-i-servizi-pubblici-al-centro-della-transizione-nicola-perini-presidente-di-confservizi-cispel-toscana-un-vantaggio-che-arriva-fino-alle-famiglie-e-ai-territori",
+      "text": "Flash News — Nuova legge sulle fonti energetiche, i servizi pubblici al centro della transizione. Nicola Perini, presidente di Confservizi Cispel Toscana: “Un vantaggio che arriva fino alle famiglie e"
+     },
+     {
+      "url": "https://www.greenreport.it/partners/alia-servizi-ambientali-spa/65191-tari-a-prato-informazioni-per-gli-utenti-domestici-interessati-da-avvisi-con-ricalcoli",
+      "text": "Flash News — Tari, a Prato informazioni per gli utenti domestici interessati da avvisi con ricalcoli"
+     },
+     {
+      "url": "https://greenreport.it/privacy-newsletter",
+      "text": "Ho preso visione dell’informativa Privacy"
+     },
+     {
+      "url": "https://www.greenreport.it/news/pubbliredazionali",
+      "text": "Pubbliredazionali"
+     },
+     {
+      "url": "https://www.greenreport.it/oroscopo",
+      "text": "Oroscopo"
+     },
+     {
+      "url": "https://www.greenreport.it/osmap?view=xml&id=1&format=xml",
+      "text": "Sitemap"
+     }
+    ],
+    "text": "Greenreport.it | Il quotidiano dell’ecologia e dell’economia sostenibile Vai al contenuto principale Menu Chi siamo News Acqua-verso il Forum Euromediterraneo 2026 Approfondimenti Crisi climatica e adattamento Educazione e formazione Agricoltura moda turismo Eventi Green economy Inquinamenti e disinquinamenti Interviste Natura e biodiversità Nuove energie Prevenzione rischi naturali Scienza e tecnologie Territorio e smart city Trasporti e infrastrutture Toscana Partners A.T.O. Toscana Costa AAMPS SpA Aisa Impianti S.p.A Asa S.p.A Asja Energy Autorità di Sistema Portuale del Mar Tirreno Settentrionale Autorità Idrica Toscana Cermec Cesaro Mac Import Confservizi Cispel Toscana CoSviG ECA4MED Ecofor Service SpA Enel Green Power Estra Spa Iren SpA Lucart Parco Nazionale dell'Arcipelago Toscano Plures Publiacqua S.p.A Retiambiente S.p.A Revet Scapigliato srl SEI Toscana Sienambiente Unicoop Tirreno Podcasts La settimana di Greenreport Le città spugna La finanza di strada La Toscana per la geotermia Speciali La Terra chiamò. Il 5 dicembre a Roma No al nucleare. Si alle rinnovabili Speciale Terremoto Città spugna Speciale Italia a rischio estinzione Speciale energie rinnovabili Speciale mobilità elettrica Speciale geotermia Speciale Trilogia amazzonica Speciale Ponte sullo Stretto Newsletter Contatti Privacy Policy Pubblicità FAQ Credits Seguici su Facebook Twitter Youtube Instagram Linkedin Chi siamo News Acqua-verso il Forum Euromediterraneo 2026 Approfondimenti Crisi climatica e adattamento Educazione e formazione Agricoltura moda turismo Eventi Green economy Inquinamenti e disinquinamenti Interviste Natura e biodiversità Nuove energie Prevenzione rischi naturali Scienza e tecnologie Territorio e smart city Trasporti e infrastrutture Toscana Partners A.T.O. Toscana Costa AAMPS SpA Aisa Impianti S.p.A Asa S.p.A Asja Energy Autorità di Sistema Portuale del Mar Tirreno Settentrionale Autorità Idrica Toscana Cermec Cesaro Mac Import Confservizi Cispel Toscana CoSviG ECA4MED Ecofor Service SpA Enel Green Power Estra Spa Iren SpA Lucart Parco Nazionale dell'Arcipelago Toscano Plures Publiacqua S.p.A Retiambiente S.p.A Revet Scapigliato srl SEI Toscana Sienambiente Unicoop Tirreno Podcasts La settimana di Greenreport Le città spugna La finanza di strada La Toscana per la geotermia Speciali La Terra chiamò. Il 5 dicembre a Roma No al nucleare. Si alle rinnovabili Speciale Terremoto Città spugna Speciale Italia a rischio estinzione Speciale energie rinnovabili Speciale mobilità elettrica Speciale geotermia Speciale Trilogia amazzonica Speciale Ponte sullo Stretto Newsletter Contatti Nuove energie L’inverno che arriva sarà da record per costi delle bollette: +50% rispetto all’anno scorso e +130% rispetto al 2020 Di Redazione Greenreport Da un nuovo report del think tank ECCO emerge che per il gas i consumatori spenderanno in media circa 480 euro in più rispetto alla scorsa stagione fredda. L’unica via d’uscita rispetto a questa situazione è l’elettrificazione, ma le norme fiscali frenano ancora il passaggio alle pompe di calore e la legge di bilancio non aiuta Il titolo è chiaro, sintetico ma di per sé esaustivo: “Ostaggi del gas: l’inverno più caro di sempre”. A firmare questo nuovo report sono due esperte del think tank italiano per il clima ECCO, Matilde Vietti e Laura Marinelli, che in una ventina di pagine ricche di dati, grafici e tabelle spiegano perché l’inverno 2026/2027 si preannuncia come il più caro di sempre per le bollette del gas in Italia, superando sia la stagione 2024/2025 sia gli inverni della crisi energetica innescata dall’invasione della Russia ai danni dell’Ucraina (soprattutto quello 2022/2023 e poi quello 2023/2024). Secon… Leggi tutto Video Speciale L' Editoriale Lezioni spagnole: la sinistra per tornare a vincere deve riuscire a dimostrare che il cambiamento non è una minaccia da subire, ma un'opportunità da conquistare insieme. A partire dalla manifestazione del 5 dicembre a Roma Francesco Ferrante Per tornare a vincere non basta denunciare i disastri dei sovranisti. Bisogna ricostruire un’idea di società nella quale le persone possano desiderare di vivere. E la transizione ecologica può essere il cuore di questa nuova speranza. C’è una domanda che la sinistra dovrebbe finalmente porsi, senz… Leggi tutto Nuove energie Quest’estate l’aumento per l’import di gas nell’Ue è stato stimato tra i 18 e i 33 miliardi: ora serve tagliare la domanda La Commissione europea si prepara a pubblicare la propria proposta sulla sicurezza dell’approvvigionamento di gas ed elettricità nell’ambito della re… Leggi tutto Nuove energie Il caro energia spinge l’inflazione italiana al 5,6%, il dato più alto tra le grandi economie europee La dipendenza dell’Italia dalle importazioni di gas si fa sentire sempre di più. Ormai è acclarato non solo che siamo il Paese europeo che paga l’ele… Leggi tutto Eventi Sondaggio Swg–La Terra chiamò: per tre italiani su quattro il clima è una questione di interesse collettivo Non solo, checché ne dicano i negazionisti, il problema è vissuto come reale, degno di attenzione, urgente. Ma per il 73% degli italiani il cambiamen… Leggi tutto Crisi climatica e adattamento Anche il sindacato deve cambiare dopo il fallimento della Cop31 Il 22 novembre si è chiusa senza accordo la COP31 di Antalya. Il testo finale presentato dalla presidenza non conteneva nessun riferimento all'uscita… Leggi tutto Territorio e smart city L’Italia che sprofonda, letteralmente: sono oltre 6mila i sinkhole lungo lo Stivale A Firenze le voragini censite sono passate da 7 a 21, il triplo rispetto al 2015. A Genova e Trieste sono raddoppiate. A Roma e Napoli, le due città… Leggi tutto Green economy Sugli obiettivi Ue di riciclo l’Italia rischia una procedura d’infrazione che non si merita Nel 2018 l’Unione Europea ha definito in nuovi target di riciclo per i Paesi membri, individuando un primo obiettivo di riciclo e preparazione per il… Leggi tutto Green economy Imballaggi, la Tassonomia Ue è diventata più debole sui contenuti minimi di plastica riciclata I bassi prezzi della plastica vergine, gli alti costi dell’energia e le importazioni fuori controllo hanno lasciato inutilizzata parte della capacità… Leggi tutto Green economy In Italia gli investimenti sui rifiuti urbani sono oltre il quadruplo rispetto a quelli sugli speciali Nel 2025 i 120 maggiori operatori italiani dei rifiuti urbani hanno investito 1,2 miliardi di euro: circa 4,2 volte i 286 milioni investiti dalle 70… Leggi tutto Agricoltura moda turismo Pac 2028-2034: 79 associazioni chiedono almeno il 35% del bilancio per clima, ambiente e resilienza agricola «Nella proposta della Commissione europea, la spesa ambientale e climatica non beneficia più di un'allocazione certa di bilancio dedicata all'interno… Leggi tutto Agricoltura moda turismo Stop agli allevamenti intensivi: Milano dice sì alla mozione, una sfida per Parlamento e altri Comuni Il Consiglio comunale di Milano ha approvato all’unanimità una mozione per sostenere la proposta di legge nazionale volta a fermare l’espansione degl… Leggi tutto Leggi altri articoli Non ci sono altri articoli da caricare L'Editoriale Lezioni spagnole: la sinistra per tornare a vincere deve riuscire a dimostrare che il cambiamento non è una minaccia da subire, ma un'opportunità da conquistare insieme. A partire dalla manifestazione del 5 dicembre a Roma Francesco Ferrante Per tornare a vincere non basta denunciare i disastri dei sovranisti. Bisogna ricostruire un’idea di società nella quale le persone possano desiderare di vivere. E la transizione ecologica può essere il cuore di questa nuova speranza. C’è una domanda che la sinistra dovrebbe finalmente porsi, senza cercare alibi e senza accontentarsi di spiegazioni troppo facili: perché fatica così tanto a vincere? E soprattutto, perché sembra aver smarrito la capacità di parlare a quella parte della società che più avrebbe bisogno delle sue politiche? I risultati delle elezioni spagnole, con le difficoltà del campo progressista e le contraddizioni di una stagione politica che pure aveva visto Pedro Sánchez rappresentare un argine importante all’avanzata delle destre, sono un’occasione per tornare a riflettere su una questione che riguarda tutta l'Europa, e non soltanto l'Europa. Non si tratta di attribuire a un singolo risultato elettorale un significato universale, ma di riconoscere una tendenza… Leggi tutto Italia a rischio estinzione: il fenicottero Non tutti i fenicotteri sono rosa: i giovani hanno un piumaggio grigio-bruno, che cambia con l’alimentazione. In Italia la specie è tornata a crescere dagli anni Novanta, ma la sua presenza dipende da un numero limitato di zone umide. Inquinamento, perdita degli habitat e disturbo umano minacciano le colonie e il successo della nidificazione. Per proteggerle servono più controlli sulle aree umide e una tutela efficace dei siti riproduttivi. Podcast La settimana di Greenreport C'è una maggioranza che vuole la transizione ecologica Lorem ipsum dolor sit amet. Vai all'indice Le città spugna Italia, viaggio breve Lorem ipsum dolor sit amet. Vai all'indice La finanza di strada Un lago che può tracimare Lorem ipsum dolor sit amet. Vai all'indice La Toscana per la geotermia Buone pratiche dai territori Lorem ipsum dolor sit amet. Vai all'indice Partners Estra Spa Flash News — “La transizione energetica che fa scuola”: incontro all’ISIS Valdarno sulla nuova edizione della Formazione Scuola-Lavoro di Estra Plures Flash News — 4 dicembre, sciopero generale per l'intera giornata Garantiti i servizi essenziali del comparto ambientale Parco Nazionale dell'Arcipelago Toscano Flash News — 4 dicembre 2026 Assemblea Consultiva Permanente della Riserva della Biosfera MAB UNESCO Isole di Toscana. Nel programma sono previste degustazioni e uno spettacolo teatrale. SEI Toscana Flash News — AL COBAS E LMO ADERISCONO ALLO SCIOPERO GENERALE PROCLAMATO PER IL 4 DICEMBRE 2026 Confservizi Cispel Toscana Flash News — Nuova legge sulle fonti energetiche, i servizi pubblici al centro della transizione. Nicola Perini, presidente di Confservizi Cispel Toscana: “Un vantaggio che arriva fino alle famiglie e ai territori” Plures Flash News — Tari, a Prato informazioni per gli utenti domestici interessati da avvisi con ricalcoli La newsletter di Greenreport! Iscriviti Ho preso visione dell’informativa Privacy . Ho preso visione dell’informativa Privacy . NEWS Acqua Approfondimenti Crisi climatica e adattamento Educazione e formazione Agricoltura moda turismo Eventi Green economy Inquinamenti e disinquinamenti Interviste Natura e biodiversità Nuove energie Prevenzione rischi naturali Pubbliredazionali Scienza e tecnologie Territorio e smart city Toscana Trasporti e infrastrutture MAIN MENU Chi siamo Podcasts Oroscopo Pubblicità Newsletter Contatti Privacy Policy | Cookie Policy | Pubblicità | FAQ | Sitemap | Credits Torna in alto © SICREA srl. Tutti i diritti riservati - ISSN 3103-6554 Testata giornalistica iscritta al numero 1/06 al registro stampa del Tribunale di Livorno con provvedimento del Presidente del Tribunale del 3/1/2006 Sicrea srl editore, c.f. e p. iva 06070980484 – Realizzato da dot360.it ."
+   },
+   {
+    "url": "https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb05xlk.shtml",
+    "contentType": "text/html; charset=UTF-8",
+    "bytes": 205091,
+    "sha256": "717813454eedc8083c5c13b6cf0dae66a5153e6620110ecfca44d76dd7f5ff8d",
+    "forms": [
+     {
+      "action": "https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb05xlk.shtml",
+      "method": "post",
+      "fields": [
+       {
+        "tag": "input",
+        "name": "search",
+        "type": "text",
+        "value": "",
+        "options": []
+       },
+       {
+        "tag": "input",
+        "name": "value",
+        "type": "hidden",
+        "value": "Corriere",
+        "options": []
+       }
+      ]
+     }
+    ],
+    "scripts": [
+     "https://fundingchoicesmessages.google.com/i/pub-1003797122955615?ers=1",
+     "https://d1pp3br6kljy5b.cloudfront.net/v1/trovatoreImode.js?Expires=1797337725&Key-Pair-Id=K2UK6HKTG5UCXJ&Signature=EkK-ssGyGvKDQLYcM-Bt-euNxyxiQjO-1bCKHdpB96yd2MFSGvijY82RB34eAAy2XKKr6ENdQc1DtdWsMpxR-CbthK~2etKAr3ind3OJ5YAv2EhAMdoKppERt32yPkjIKA-TG1y8Y2WkrOZe7NqV59xHCiTA5Wi6QbaVFdGz6hGRn6c8nkoV1dWL99Ahz7B3vNjzd6fVRJMiUlWU4EfZIIoWSGnurVgV74FFg~MON8MuyhH5eNW1G8TcRdsckElFJ1flzEWEyX4w8wcAymrF3NPGYto~AqJw6A1fdmi2hBIUevZlJX5E8pvNVZQhzAQupI4M0fP8ajAE9l6cxGL2zw__",
+     "https://components2.corriereobjects.it/rcs_orchestrator/v4/index.legacy.min.js?v=720585e943d7fa2139574e8085fd87a2",
+     "https://components2.corriereobjects.it/rcs_orchestrator/v4/index.min.js?v=1d7078748c32fd086fd761accb5923b3",
+     "https://cdn.cxense.com/ari-ci.js",
+     "https://news.google.com/swg/js/v1/publisher.js",
+     "https://static.chartbeat.com/js/chartbeat_mab.js",
+     "https://components2.corriereobjects.it/rcs_tracking-service/v1/distro/corriere/TrackingService.js?v=3ab11c40f25816eb799c2ec042520dc0",
+     "https://components2.corriereobjects.it/rcs_data-tracking/v1/distro/openx/corriere/openx_async.js?v=027932beaf1d8bc579213027d8a6f47a"
+    ],
+    "inlineScript": "\n        window.rubricheOpinioni = false;\n    \n{\"@context\":\"https://schema.org\",\"@type\":\"NewsArticle\",\"mainEntityOfPage\":{\"@type\":\"WebPage\",\"@id\":\"https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb05xlk.shtml\"},\"headline\":\"Rapporto sul clima in Toscana: a Firenze record di giorni sopra i 39 gradi, la zona più critica è Novoli\",\"alternativeHeadline\":\"Il rapporto sul 2025 del Lamma: «Aumenta il caldo ma anche le piogge (20% in più). Le piantumazione di nuovi alberi in città sono giuste, serve pazienza»\",\"description\":\"Il rapporto sul 2025 del Lamma: «Aumenta il caldo ma anche le piogge (20% in più). Le piantumazione di nuovi alberi in città sono giuste, serve pazienza»\",\"image\":\"https://dimages2.corriereobjects.it/files/og_thumbnail/uploads/2024/07/15/6695563fa6ee1.jpeg\",\"wordCount\":613,\"dateCreated\":\"2026-03-16T14:48:37+0100\",\"datePublished\":\"2026-03-16T14:55:38+0100\",\"dateModified\":\"2026-03-16T15:17:13+0100\",\"articleBody\":\"Piazza del Duomo, Firenze. Ore 12.30 di lunedì 16 marzo. Ci sono 20 gradi. «Una temperatura ben al di là della media stagionale, in linea con i nostri dati», dice Bernardo Gozzini. A Palazzo Strozzi Sacrati il direttore del Lamma ha presentato il rapporto sul clima in Toscana. Il 2025 si è confermato tra gli anni più caldi mai registrati dal 1955: è il quarto dopo il 2003, il 2024 e il 2023. «Una media sopra i 16 gradi – spiega Gozzini – Un’anomalia di oltre un grado rispetto alla temperatura media del periodo 1991-2020 e di oltre due gradi rispetto alla media climatica 1961-1990». Il trend del riscaldamento è accompagnato da altri dati record sulle precipitazioni. Nel 2025, in Toscana, è piovuto il 20% in più della media annuale. Tra gli eventi più significativi spiccano le piogge eccezionali sulla riviera apuana: «A Massa sono caduti 2116 millimetri di pioggia, circa il 75% in più del consueto. Massa non superava mai i 910 millimetri annuali». Il Lamma lavora per supportare la Regione Toscana nelle decisioni su provvedimenti, gestione delle risorse idriche, opere contro il dissesto idrogeologico e interventi per il comparto agricolo. «Abbiamo vissuto anche nel 2025 momenti molto difficili – ricorda Gozzini – L’Isola d’Elba colpita dalle bombe d’acqua il 20 agosto e il 9 settembre, le piogge torrenziali del 14 marzo a Sesto Fiorentino, l’esondazione della Sieve, il contenimento dell’Arno grazie allo scolmatore per proteggere Pisa...». Gozzini sottolinea come non sia solo la temperatura dell’aria a dover essere monitorata: «Abbiamo dati record anche per il mare, in Europa. Il Mediterraneo a giugno 2025 ha raggiunto i 23,8 gradi sul 60% della sua superficie. E non riesce a raffreddarsi durante l’inverno, a causa di gelate troppo brevi, di massimo 15 giorni. Tuttora resta due gradi sopra la media». Firenze è stata la città toscana con il maggior numero di giorni sopra i 39 gradi: «Dal 9 al 14 agosto abbiamo registrato due giorni con 40 e 41 gradi – sottolinea Gozzini –. Questo deve far capire l’importanza della riprogettazione urbana, con il verde a mitigare l’impatto del calore».L’area più critica della città resta Novoli. «Gli alberi hanno un valore fondamentale: tra Rovezzano, dove si trova il giardino di Villa Favard, e la zona di via Gioberti, dove il verde manca, non ci sono nemmeno cinque chilometri di distanza, ma abbiamo due climi differenti». Per Gozzini, il Comune sta lavorando correttamente sul fronte delle ripiantumazioni: «Possono esserci polemiche, come per gli abbattimenti in viale Redi. Ma dobbiamo vedere l’intervento in prospettiva. Quei pini erano vecchi, con un apparato radicale in superficie che li rendeva meno stabili alle raffiche di vento. Alberi più giovani, in pochi anni, possono offrire ombra e un contributo maggiore nell’assorbimento di CO2. Serve pazienza». Per il 2026 il Lamma ha realizzato anche un calendario che propone una serie di scenari sul clima del 2050 indicati dall’Intergovernmental Panel on Climate Change: «Si parla di un raddoppio dei giorni con oltre 35 gradi e dell’anticipo delle fioriture, con conseguenti rischi di gelate tardive sui raccolti». Conclusione con le previsioni per i prossimi giorni: «Il tempo in Toscana sarà buono. Martedì 17 marzo, avremo un rinforzo dei venti di grecale da nord-est, con un abbassamento delle temperature di 6-7 gradi. Mercoledì e giovedì le massime si assesteranno sugli 11 gradi. Mercoledì sarà nuvoloso, con possibili nevicate a 1400-1500 metri nella parte orientale della regione. Pioverà su Pratomagno e sull’aretino. Poi da giovedì tornerà il sole, che resterà per tutto il weekend, con venti moderati fino a venerdì». Il presidente della Regione, Eugenio Giani, ha ringraziato il Consorzio Lamma per «l’eccellenza scientifica che rappresenta a livello nazionale. Il clima è un tema cruciale»\",\"author\":{\"@type\":\"Person\",\"name\":\"Lorenzo Sarra\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"Corriere della Sera\",\"url\":\"https://www.corriere.it\",\"logo\":{\"@type\":\"ImageObject\",\"url\":\"https://images2.corriereobjects.it/includes2013/LIBS/css/assets/ftr_logo_xs.png\",\"width\":\"300\",\"height\":\"60\"},\"sameAs\":[\"https://www.facebook.com/corrieredellasera/\",\"https://twitter.com/Corriere\",\"https://it.wikipedia.org/wiki/Corriere_della_Sera\",\"https://www.instagram.com/corriere/\",\"https://www.threads.com/@corriere\",\"https://www.youtube.com/channel/UC2lCxEqj8bfRfYbK1FNNNkQ\",\"https://www.tiktok.com/@corrieredellasera?lang=it-IT\",\"https://www.linkedin.com/company/corriere-della-sera/\"]},\"isAccessibleForFree\":\"False\",\"hasPart\":{\"@type\":\"WebPageElement\",\"isAccessibleForFree\":\"False\"},\"isPartOf\":{\"@type\":[\"CreativeWork\",\"Product\"],\"name\":\"Corriere della Sera\",\"productID\":\"corriere.it:naviga\"},\"articleSection\":\"Cronaca\"}\n{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Corriere Firenze\",\"item\":{\"@type\":\"Thing\",\"@id",
+    "links": [
+     {
+      "url": "https://www.youreporter.it/",
+      "text": "YouReporter"
+     },
+     {
+      "url": "https://corrierefiorentino.corriere.it/notizie/cronaca/26_marzo_16/rapporto-sul-clima-in-toscana-a-firenze-reord-di-giorni-sopra-i-39-gradi-la-zona-piu-critica-e-novoli-0090b011-0193-40dd-aa72-8dcaeeb05xlk.shtml",
+      "text": "Video"
+     }
+    ],
+    "text": "Rapporto sul clima in Toscana: a Firenze record di giorni sopra i 39 gradi, la zona più critica è Novoli | Corriere.it In evidenza Il Punto Corriere TV Le Serie TV 150 anni Corriere Digital Edition Club Corriere Abbonamenti Newsletter Podcast Le Lezioni Corriere Giochi Archivio Storico Le Conversazioni Contattaci App Corriere della Sera - Online Corriere della Sera - Edicola La Lettura Corriere Economia EconomiaPRO Figli e Genitori Corriere Salute Corriere Giochi Edizioni Locali Bari Belluno Bergamo Bologna Bolzano Brescia Caserta Catania Firenze Foggia Lecce Milano Monza Napoli Padova Palermo Roma Rovigo Salerno Torino Trento Treviso Veneto Venezia Verona Vicenza Scegli la tua città preferita Sezioni Esteri Politica Cronache Opinioni Economia Sport Spettacoli Salute Tecnologia Cultura Dataroom 7 27esimaOra Buone Notizie Motori Cook Scuola Moda Pianeta2030 Animali Scienze Podcast Le Conversazioni del Corriere Magazine Oroscopo Meteo Servizi Abbonamenti Guide ed ebook Corsi di inglese RCS Academy Solferino Libri Cairo Libri Store Corriere Argomenti Speciali Studio Necrologi In Viaggio con Corriere Regala Corriere Gli eventi del Corriere Corsi di francese EconomiaPRO Fuoriscena Libri Dizionari Buon per tutti YouReporter Know how Corriere CairoRCS Media Più popolari Iran Elezioni Spagna 2026 Meloni Ucraina-Russia Cambiamenti climatici Legge di bilancio 2027 Risultati Midterm 2026 Home Esteri Elezioni Spagna 2026 Voci dal vicino Oriente di Antonio Ferrari Visto da vicino di Maria Serena Natale Oriente-Occidente di Federico Rampini Video Home Politica Elezioni Palomar di Antonio Polito Voci dal Parlamento Video Home Cronache Fotosintesi di Beppe Severgnini Video In Viaggio con Corriere Home Opinioni Ultimo Banco di Alessandro D'Avenia Lettere al direttore Lo dico al Corriere Frammenti di Ferruccio de Bortoli Il caffè di Massimo Gramellini Italians di Beppe Severgnini Facce Nuove di Paolo Lepri Oriente-Occidente di Federico Rampini Padiglione Italia di Aldo Grasso Piccole Dosi di Franco Berrino La Vignetta di Emilio Giannelli Le Firme del Corriere Home Economia Finanza Borsa Risparmio Tasse Consumi Casa Mutui Affitti Lavoro Trasporti Nautica Imprese Life Pensioni Chiedi all'Esperto Guide Calcolatori Innovazione Opinioni Professionisti Non solo numeri di Daniele Manca Video Home Sport Calcio Serie A Serie B Champions League Europa League Coppa Italia Calciomercato (Non è) Calcio Femminile Tennis Formula 1 MotoGP Ciclismo Un centimetro alla volta di Paolo Condò Gare e risultati in tempo reale Corri, nuota, pedala Video Home Spettacoli Cinema e Serie Tv Festival di Sanremo Eurovision Oscar Festival di Cannes Televisioni di Aldo Grasso Marilyn di Paolo Baldini Video Home Salute Figli e Genitori Cardiologia Reumatologia Neuroscienze Dermatologia Nutrizione Sportello Cancro Il Medico Risponde E-health Il Tempo della Salute Video Home Tecnologia CampBus A scuola con il Corriere Mal di tech La Scelta Giusta Video Home Cultura laLettura Video Home Dataroom Home 7 Video Home 27esimaOra Il Tempo delle Donne Video Home Buone Notizie Video Home Motori Auto Moto Move Speciali Marche di automobili Marche di moto Video Home Cook Opinioni News Ricette Healthy Vini Ristoranti Hotel Magazine Video Home Scuola Scuole Elementari Scuole Medie Scuole Superiori Università Maturità A scuola con il Corriere Dizionari Home Moda Video Home Pianeta2030 Video Home Animali Cani Gatti Adozioni L'Esperto Risponde Fauna selvatica Mondo marino Biodiversità Guide Opinioni Video Home Scienze Home Podcast Home Le Conversazioni del Corriere Home Magazine IoDonna QuiMamme DOVE Living Style Home Oroscopo Home Meteo Logo Firenze CORRIERE DELLA SERA Accedi Il tuo profilo Il tuo profilo desktop Firenze Cronaca Politica Economia Sport Cultura e Tempo Libero Editoriali e Opinioni Meteo 150 Anni È morto Michael Caine, il leggendario attore britannico aveva 93 anni. È stato Alfred nella trilogia «Batman» I tuoi preferiti Salva questo articolo e leggilo quando vuoi. Il servizio è dedicato agli utenti registrati. Non hai un account? Registrati in 1 minuto Accedi Hai salvato un nuovo articolo Trovi tutti gli articoli salvati nella tua area personale nella sezione preferiti e sull'app Corriere News. Rapporto sul clima in Toscana: a Firenze record di giorni sopra i 39 gradi, la zona più critica è Novoli di Lorenzo Sarra Il rapporto sul 2025 del Lamma: «Aumenta il caldo ma anche le piogge (20% in più). Le piantumazione di nuovi alberi in città sono giuste, serve pazienza» Scegli Corriere come fonte preferita su Google Piazza del Duomo, Firenze. Ore 12.30 di lunedì 16 marzo. Ci sono 20 gradi. «Una temperatura ben al di là della media stagionale, in linea con i nostri dati», dice Bernardo Gozzini. A Palazzo Strozzi Sacrati il direttore del Lamma ha presentato il rapporto sul clima in Toscana. Il 2025 si è confermato tra gli anni più caldi mai registrati dal 1955: è il quarto dopo il 2003, il 2024 e il 2023. «Una media sopra i 16 gradi – spiega Gozzini – Un’anomalia di oltre un grado rispetto alla temperatura media del periodo 1991-2020 e di oltre due gradi rispetto alla media climatica 1961-1990». Il trend del riscaldamento è accompagnato da altri dati record sulle precipitazioni. Nel 2025, in Toscana, è piovuto il 20% in più della media annuale. Tra gli eventi più significativi spiccano le piogge eccezionali sulla riviera apuana: «A Massa sono caduti 2116 millimetri di pioggia, circa il 75% in più del consueto. Massa non superava mai i 910 millimetri annuali». Il Lamma lavora per supportare la Regione Toscana nelle decisioni su provvedimenti, gestione delle risorse idriche, opere contro il dissesto idrogeologico e interventi per il comparto agricolo. «Abbiamo vissuto anche nel 2025 momenti molto difficili – ricorda Gozzini – L’Isola d’Elba colpita dalle bombe d’acqua il 20 agosto e il 9 settembre, le piogge torrenziali del 14 marzo a Sesto Fiorentino, l’esondazione della Sieve, il contenimento dell’Arno grazie allo scolmatore per proteggere Pisa ...». Gozzini sottolinea come non sia solo la temperatura dell’aria a dover essere monitorata: « Abbiamo dati record anche per il mare , in Europa. Il Mediterraneo a giugno 2025 ha raggiunto i 23,8 gradi sul 60% della sua superficie. E non riesce a raffreddarsi durante l’inverno, a causa di gelate troppo brevi, di massimo 15 giorni. Tuttora resta due gradi sopra la media». Firenze è stata la città toscana con il maggior numero di giorni sopra i 39 gradi: «Dal 9 al 14 agosto abbiamo registrato due giorni con 40 e 41 gradi – sottolinea Gozzini –. Questo deve far capire l’importanza della riprogettazione urbana, con il verde a mitigare l’impatto del calore». L’area più critica della città resta Novoli. «Gli alberi hanno un valore fondamentale: tra Rovezzano, dove si trova il giardino di Villa Favard, e la zona di via Gioberti, dove il verde manca, non ci sono nemmeno cinque chilometri di distanza, ma abbiamo due climi differenti». Per Gozzini, il Comune sta lavorando correttamente sul fronte delle ripiantumazioni: «Possono esserci polemiche, come per gli abbattimenti in viale Redi. Ma dobbiamo vedere l’intervento in prospettiva. Quei pini erano vecchi, con un apparato radicale in superficie che li rendeva meno stabili alle raffiche di vento. Alberi più giovani, in pochi anni, possono offrire ombra e un contributo maggiore nell’assorbimento di CO2. Serve pazienza ». Per il 2026 il Lamma ha realizzato anche un calendario che propone una serie di scenari sul clima del 2050 indicati dall’Intergovernmental Panel on Climate Change: «Si parla di un raddoppio dei giorni con oltre 35 gradi e dell’anticipo delle fioriture, con conseguenti rischi di gelate tardive sui raccolti». Conclusione con le previsioni per i prossimi giorni: «Il tempo in Toscana sarà buono. Martedì 17 marzo, avremo un rinforzo dei venti di grecale da nord-est, con un abbassamento delle temperature di 6-7 gradi. Mercoledì e giovedì le massime si assesteranno sugli 11 gradi. Mercoledì sarà nuvoloso, con possibili nevicate a 1400-1500 metri nella parte orientale della regione. Pioverà su Pratomagno e sull’aretino. Poi da giovedì tornerà il sole , che resterà per tutto il weekend, con venti moderati fino a venerdì». Il presidente della Regione, Eugenio Giani, ha ringraziato il Consorzio Lamma per «l’eccellenza scientifica che rappresenta a livello nazionale. Il clima è un tema cruciale» Vai a tutte le notizie di Firenze Corriere della Sera è anche su Whatsapp . È sufficiente cliccare qui per iscriversi al canale ed essere sempre aggiornati.--> 16 marzo 2026 ( modifica il 16 marzo 2026 | 15:17) © RIPRODUZIONE RISERVATA - Leggi e commenta Partecipa alla discussione Caratteri rimanenti 300 INVIA Lucca diventa un «Bosco di Natale» con 200 abeti e piante. Occhi in su alle installazioni artistiche Tra luci, mercatini e pista di ghiaccio, si apre la manifestazione «Lucca Magico Natale» L'informazione nella tua mail Corriere Fiorentino Le news principali su Firenze Ogni giorno alle 12, a cura della redazione Iscriviti Meloni scherza con una cronista per la lunghezza delle domande: «Sta a fa' la conferenza da sola» LA PRIMA PAGINA DI OGGI Chi Siamo | Dichiarazione di accessibilità Abbonati a Corriere della Sera | Gazzetta | El Mundo | Marca | RCS Mediagroup | Fondazione Corriere | Fondazione Cutuli | Quimamme | OFFERTE CORRIERE STORE | Buonpertutti | La Scelta Giusta | Corso di Inglese - Francese | trovolavoro.com | Sudoku | Cruciverba Copyright 2026 © RCS Mediagroup S.p.a. Tutti i diritti sono riservati | Data Mining Policy | Per la pubblicità : CAIRORCS MEDIA SpA - Direzione Pubblicità RCS MediaGroup S.p.A. - Divisione Quotidiani Sede legale: via Angelo Rizzoli, 8 - 20132 Milano | Capitale sociale: Euro 270.000.000,00 Codice Fiscale, Partita I.V.A. e Iscrizione al Registro delle Imprese di Milano n.12086540155 | R.E.A. di Milano: 1524326 | ISSN 2499-0485 Servizi | Scrivi | Cookie policy e privacy | Preferenze sui Cookie Per usufruire del servizio di domande e risposte de ilMedicoRisponde è necessario essere registrati al sito Corriere.it o a un altro dei siti di RCS Mediagroup. Accedi Registrati Non ricordi le credenziali? Recupera il tuo account La lettura di Corriere.it è in corso su un altro dispositivo! Ti informiamo che con il tuo piano puoi leggere Corriere.it su 1 dispositivo alla volta CONTINUA A LEGGERE QUI Cosa succede se seleziono \"continua a leggere qui\"? Questo messaggio verrà visualizzato su un altro dispositivo/accesso e tu potrai continuare a leggere le notizie da qui. L'altro dispositivo/accesso rimarrà collegato a questo account. Puoi accedere con il tuo account su tutti i dispositivi che desideri, ma utilizzandoli in momenti diversi secondo il tuo piano di abbonamento. Perchè visualizzo questo messaggio? Perché tu o qualcun altro sta leggendo Corriere.it con questo account su più di due dispositivi /accessi. Il tuo attuale abbonamento permette di leggere Corriere.it solo su due dispositivi in contemporanea (computer, telefono o tablet). Come posso smettere di vedere questo messaggio? Se sei abbonato con un altro account accedi con le tue credenziali. Se siete in 2 o più che utilizzano lo stesso abbonamento, passa all'offerta Family e condividi l'abbonamento con altre due persone. Altrimenti, fai clic su \"Continua a leggere qui\" e assicurati di essere l'unica persona che visualizza Corriere.it con questo account. Non sai chi altro sta utilizzando questo account? Ti consigliamo di cambiare la tua password cliccando qui"
+   }
+  ]
+ }
+}
