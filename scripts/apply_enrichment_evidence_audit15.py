@@ -353,6 +353,18 @@ for metric_id in ("municipalFragility", "lowProductivityEmployment"):
         "costruzione ogni classe contiene la stessa quota di Comuni italiani e una classe media della Toscana o dell'Italia "
         "non è una misura confrontabile.", IFC_FLOW_REF)
 
+# Lotto 6, PMO del Consorzio di Bonifica Toscana Nord (decisione di Ema, 1 dicembre 2026): il layer operativo pubblica solo
+# lo stato corrente degli interventi del piano in corso. Le date di inizio e fine sono attributi di quello stato, non una
+# serie pubblicata: gli stati precedenti non sono archiviati alla fonte e ricostruirli vorrebbe dire dedurli.
+PMO_REF = "https://cbtoscananord.it/comunicazione/pmo-manutenzione-mappa-navigabile/"
+for metric_id in ("pabCompletedOperationalGrossValue", "pabInProgressOperationalGrossValue",
+                  "pabInterventionsCompleted", "pabInterventionsInProgress"):
+    (_revise_metric if "serie_storica" in METRIC_EVIDENCE.get(metric_id, {}) else _add_metric)(
+        metric_id, "serie_storica", UNAVAILABLE,
+        "Il PMO pubblica soltanto lo stato corrente degli interventi del piano in corso; le date di inizio e fine sono "
+        "attributi di quello stato e la fonte non archivia gli stati precedenti, quindi una serie dell'indicatore non esiste "
+        "alla fonte.", PMO_REF)
+
 def main() -> None:
     ns["main"]()
 

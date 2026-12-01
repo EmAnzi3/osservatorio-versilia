@@ -8,64 +8,43 @@
   "mefFiscalProbe": [],
   "sourceProbe": [
     {
-      "name": "lotto6b-agri2010-struttura",
-      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BULK_CAG2010_DICA_UTILTERR?references=all",
-      "match": "(?i)https?://[^<\"' ]+"
+      "name": "lotto6b-lamma-report-2025",
+      "url": "https://www.lamma.toscana.it/sites/default/files/doc/meteo/report/Lamma_report_2025.pdf"
     },
     {
-      "name": "lotto6b-agri2010-tavole",
-      "url": "https://www.istat.it/wp-content/uploads/2024/02/Tavole-censAgric.zip",
+      "name": "lotto6b-lamma-news-2025",
+      "url": "https://www.lamma.toscana.it/news/il-clima-toscana-nel-2025-tra-record-di-caldo-e-piogge-eccezionali-presentato-il-rapporto",
+      "follow": "(?i)\\.pdf|rapporto|report"
+    },
+    {
+      "name": "lotto6b-snpa-rapporto-2025",
+      "url": "https://www.snpambiente.it/wp-content/uploads/2026/07/Rapporto-SNPA-clima-2025.pdf",
+      "match": "(?i)[^\\n]{0,160}toscana[^\\n]{0,160}"
+    },
+    {
+      "name": "lotto6b-arpat-classi-2010-2024",
+      "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-classificazioni/balneazione-qualita-aree-2010-2024.pdf",
+      "match": "(?i)[^\\n]*(camaiore|forte dei marmi|massarosa|pietrasanta|viareggio|totale)[^\\n]*"
+    },
+    {
+      "name": "lotto6b-agri2010-utilterr",
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERR-data.zip",
+      "match": "046005|046013|046018|046024|046028|046030|046033|IT1|ITI1|ITI12"
+    },
+    {
+      "name": "lotto6b-agri2010-dwl",
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/",
+      "follow": "(?i)\\.zip"
+    },
+    {
+      "name": "lotto6b-agri2010-rt-tavole",
+      "url": "http://www.regione.toscana.it/documents/10180/479267/Censimento agricoltura 2010 tavole dati/0234a63a-2749-4537-8cef-e3e88f4d11ef",
       "match": "(?i)camaiore|massarosa|viareggio|lucca"
-    },
-    {
-      "name": "lotto6b-agri2010-pagina",
-      "url": "https://www.istat.it/statistiche-per-temi/censimenti/censimenti-storici/agricoltura/agricoltura-2010/",
-      "follow": "(?i)tavole|dati|comun|xls|zip|csv"
-    },
-    {
-      "name": "lotto6b-agri2010-rt",
-      "url": "https://www.regione.toscana.it/-/censimento-agricoltura-2010-i-dati-definitivi",
-      "follow": "(?i)xls|zip|csv|comun|tavol|pdf"
-    },
-    {
-      "name": "lotto6b-ispra-temperatura",
-      "url": "https://indicatoriambientali.isprambiente.it/it/clima/temperatura-media",
-      "follow": "(?i)\\.(csv|xlsx?|zip)|scia|dati"
-    },
-    {
-      "name": "lotto6b-ispra-clima",
-      "url": "https://indicatoriambientali.isprambiente.it/it/clima",
-      "follow": "(?i)/it/clima/"
-    },
-    {
-      "name": "lotto6b-snpa-clima-2025",
-      "url": "https://www.snpambiente.it/",
-      "follow": "(?i)clima.*2025|rapporto.*clima"
-    },
-    {
-      "name": "lotto6b-lamma-clima",
-      "url": "https://www.lamma.toscana.it/",
-      "follow": "(?i)clima|report|rapporto"
     },
     {
       "name": "lotto6b-mit-dataset",
       "url": "https://dati.mit.gov.it/catalog/dataset/concessioni-demaniali-marittime-a-agosto-2026",
       "follow": "(?i)\\.(csv|xlsx?|zip)|download|resource"
-    },
-    {
-      "name": "lotto6b-pab-rt",
-      "url": "https://www.regione.toscana.it/-/manutenzione-del-reticolo-idrografico-piani-delle-attivit%C3%A0-dei-consorzi-di-bonifica",
-      "follow": "(?i)pab|piano|attivit|delibera|documents|\\.pdf"
-    },
-    {
-      "name": "lotto6b-geografie-tavole",
-      "url": "https://www.istat.it/wp-content/uploads/2026/03/Tavole_FUA_degurba_ZoneCostiere.xlsx",
-      "match": "(?i)toscana|italia|camaiore|lucca"
-    },
-    {
-      "name": "lotto6b-istat-classificazioni",
-      "url": "https://www.istat.it/classificazione/principali-statistiche-geografiche-sui-comuni/",
-      "follow": "(?i)\\.(zip|xlsx?|csv)|degurba|urbanizzazione|sll|litoran"
     }
   ],
   "ispraSoil": [],
@@ -101,7 +80,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto6b-1",
+  "pass": "lotto6b-2",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,

@@ -2159,6 +2159,25 @@ def source_probe_cases(tmp: Path) -> None:
         assert probe.analyse("https://a.it/static/main.js", None, match=r"(?:https?://[^\"]+)?/api/[^\"]+")["matches"] == ["/api/v1/stats", "https://a.it/api/v1/stats"]
     finally:
         probe.fetch = orig_fetch
+    # PDF: testo per pagina (qui una pagina vuota); collegamento con spazi codificato prima della richiesta.
+    from pypdf import PdfWriter
+    pbuf = _io.BytesIO(); w = PdfWriter(); w.add_blank_page(width=100, height=100); w.write(pbuf)
+    probe.fetch = lambda url, data=None: (pbuf.getvalue(), "application/pdf")
+    try:
+        out = probe.analyse("https://a.it/r.pdf", None, match=r"x")
+        assert out["pdfPages"] == [""] and out["matches"] == [], out
+    finally:
+        probe.fetch = orig_fetch
+    seen_urls = []
+    class _Resp(_io.BytesIO):
+        headers = {"Content-Type": "text/html"}
+    orig_opener = probe.OPENER
+    probe.OPENER = type("O", (), {"open": lambda self, req, timeout=0: (seen_urls.append(req.full_url), _Resp(b"ok"))[1]})()
+    try:
+        assert probe.fetch("http://a.it/documents/1/Censimento agricoltura 2010/0a?x=1%20") == (b"ok", "text/html")
+        assert seen_urls == ["http://a.it/documents/1/Censimento%20agricoltura%202010/0a?x=1%20"], seen_urls
+    finally:
+        probe.OPENER = orig_opener
 
 
 def lotto6_environment_cases() -> None:
