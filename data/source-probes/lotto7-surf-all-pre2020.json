@@ -1,0 +1,17 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-02T16:16:57Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_DCAT_CENSAGRIC2020_SURF_ALL/A.046005+046013+046018+046024+046028+046030+046033.HO+ARU+FUAA/IT1?startPeriod=2000&endPeriod=2019",
+  "contentType": "application/vnd.sdmx.genericdata+xml; version=2.1; charset=utf-8",
+  "bytes": 10016,
+  "sha256": "525417a0ba56648e49dcacc17d6c9210ae3cc01a632385e00e15690bc47820f2",
+  "forms": [],
+  "scripts": [],
+  "inlineScript": "",
+  "links": [],
+  "text": "IREF021715 false 2026-12-02T17:16:57 Information DCAT_CENSAGRIC2020_SURF"
+ }
+}
