@@ -77,9 +77,10 @@ def zip_head(head: bytes, limit: int = 6000) -> dict[str, Any]:
 
 
 LARGE_LIMIT = 2_000_000_000
+LARGE_DEADLINE = 35 * 60  # secondi per archivio: oltre si registra lo stato invece di far scadere il workflow
 
 
-def scan_large_zip(url: str, match: str, opener_get=None) -> dict[str, Any]:
+def scan_large_zip(url: str, match: str, opener_get=None, deadline: float | None = None) -> dict[str, Any]:
     """Archivio ZIP oltre il limite della sonda: lo scarica su disco a blocchi e scorre i CSV riga per riga.
     Restituisce, per colonna, i valori distinti (se al più 80) e le righe che corrispondono a `match` (al più 400)."""
     import csv as _csv
@@ -88,12 +89,16 @@ def scan_large_zip(url: str, match: str, opener_get=None) -> dict[str, Any]:
     out: dict[str, Any] = {}
     with tempfile.TemporaryFile() as tmp:
         get = opener_get or (lambda u: OPENER.open(urllib.request.Request(u, headers=UA), timeout=600))
+        import time as _time
+        stop = _time.monotonic() + (LARGE_DEADLINE if deadline is None else deadline)
         with get(url) as r:
             total = 0
             while chunk := r.read(1 << 20):
                 total += len(chunk)
                 if total > LARGE_LIMIT:
                     return {"error": f"oltre {LARGE_LIMIT} byte"}
+                if _time.monotonic() > stop:
+                    return {"error": "tempo scaduto durante lo scaricamento", "bytesDownloaded": total}
                 tmp.write(chunk)
         tmp.seek(0)
         with zipfile.ZipFile(tmp) as z:
@@ -109,6 +114,9 @@ def scan_large_zip(url: str, match: str, opener_get=None) -> dict[str, Any]:
                     hits, rows = [], 0
                     for line in lines:
                         rows += 1
+                        if rows % 100000 == 0 and _time.monotonic() > stop:
+                            out[name] = {"header": header, "rows": rows, "hits": hits, "partial": "tempo scaduto durante la lettura"}
+                            return out
                         values = next(_csv.reader([line], delimiter=sep), [])
                         for i, v in enumerate(values[:len(header)]):
                             d = distinct[i]

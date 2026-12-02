@@ -2149,6 +2149,9 @@ def source_probe_cases(tmp: Path) -> None:
         assert probe.zip_head(zbuf.getvalue()[:300])["text"].startswith("ITTER107;Territorio;Value"), probe.zip_head(zbuf.getvalue()[:300])
         import contextlib as _cl
         scan = probe.scan_large_zip("https://a.it/f.zip", r"^046018", opener_get=lambda u: _cl.closing(_io.BytesIO(zbuf.getvalue())))
+        # Tempo esaurito: stato registrato, nessuna eccezione che faccia scadere il workflow.
+        late = probe.scan_large_zip("https://a.it/f.zip", r"^046018", opener_get=lambda u: _cl.closing(_io.BytesIO(zbuf.getvalue())), deadline=-1)
+        assert late["error"].startswith("tempo scaduto") and late["bytesDownloaded"] > 0, late
         member = scan["dati.csv"]
         assert member["header"] == ["ITTER107", "Territorio", "Value"] and member["rows"] == 99 and len(member["hits"]) == 50, member
         assert member["distinct"]["ITTER107"] == {"046018": 50, "ITTER107": 49}, member["distinct"]
