@@ -2165,7 +2165,13 @@ def source_probe_cases(tmp: Path) -> None:
     probe.fetch = lambda url, data=None: (pbuf.getvalue(), "application/pdf")
     try:
         out = probe.analyse("https://a.it/r.pdf", None, match=r"x")
-        assert out["pdfPages"] == [""] and out["matches"] == [], out
+        assert out["pdfPages"] == [""] and out["matches"] == [] and out["pdfLayout"] == [""], out
+    finally:
+        probe.fetch = orig_fetch
+    # Pagina generica (XML/HTML) con espressione: occorrenze uniche su tutto il documento, oltre il testo troncato.
+    probe.fetch = lambda url, data=None: (b'<a id="DICA_X"/><a id="DCSP_Y"/><a id="DICA_X"/>' + b" " * 20000 + b'<a id="DICA_Z"/>', "application/xml")
+    try:
+        assert probe.analyse("https://a.it/dataflow", None, match=r'id="DICA_[A-Z]+"')["matches"] == ['id="DICA_X"', 'id="DICA_Z"']
     finally:
         probe.fetch = orig_fetch
     seen_urls = []

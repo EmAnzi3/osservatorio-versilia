@@ -123,10 +123,18 @@ def scan_large_zip(url: str, match: str, opener_get=None) -> dict[str, Any]:
     return out
 
 
-def pdf_pages(data: bytes, limit: int = 8000, pages: int = 80) -> list[str]:
-    """Testo delle pagine di un PDF (al più `pages` pagine, `limit` caratteri ciascuna)."""
+def pdf_pages(data: bytes, limit: int = 8000, pages: int = 80, layout: bool = False) -> list[str]:
+    """Testo delle pagine di un PDF (al più `pages` pagine, `limit` caratteri ciascuna). Con `layout` il testo conserva
+    l'allineamento delle colonne (le celle vuote restano spazi), utile per le tabelle."""
     from pypdf import PdfReader
-    return [(page.extract_text() or "")[:limit] for page in PdfReader(io.BytesIO(data)).pages[:pages]]
+    kwargs = {"extraction_mode": "layout"} if layout else {}
+
+    def text(page: Any) -> str:
+        if "/Contents" not in page:  # pagina senza contenuto (la modalità layout la rifiuta)
+            return ""
+        return (page.extract_text(**kwargs) or "")[:limit]
+
+    return [text(page) for page in PdfReader(io.BytesIO(data)).pages[:pages]]
 
 
 def fetch(url: str, tries: int = 3, data: bytes | None = None) -> tuple[bytes, str]:
@@ -254,6 +262,9 @@ def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = Non
                 item["memberCsv"] = {n: csv_table(z.read(n), match) for n in z.namelist() if n.lower().endswith((".csv", ".txt"))}
         elif data[:5] == b"%PDF-":
             item["pdfPages"] = pdf_pages(data)
+            if len(item["pdfPages"]) <= 20:
+                # Documenti brevi (tabelle): anche il testo con le colonne allineate.
+                item["pdfLayout"] = pdf_pages(data, limit=20000, layout=True)
             if match:
                 item["matches"] = [m.group(0) for page in item["pdfPages"] for m in re.finditer(match, page)][:300]
         elif "csv" in ctype.lower() or re.search(r"\.csv(?:[/?#]|$)", url, re.I):
@@ -275,6 +286,8 @@ def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = Non
             item["scripts"] = [urllib.parse.urljoin(url, s) for s in re.findall(r"<script\b[^>]*src=[\"']([^\"']+)", page, flags=re.I)][:20]
             item["inlineScript"] = "\n".join(re.findall(r"<script\b[^>]*>(.*?)</script>", page, flags=re.I | re.S))[:6000]
             item["links"] = [l for l in ls if re.search(r"\.(xlsx?|zip|csv|ods|pdf)\b", l["url"], re.I) or (follow and re.search(follow, l["url"] + " " + l["text"], re.I))]
+            if match:
+                item["matches"] = list(dict.fromkeys(m.group(0) for m in re.finditer(match, page)))[:300]
             item["text"] = re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<(script|style)\b.*?</\1>|<[^>]+>", " ", page, flags=re.I | re.S))).strip()[:15000]
             if follow and depth == 0:
                 targets = [l["url"] for l in ls if re.search(follow, l["url"] + " " + l["text"], re.I)][:MAX_FOLLOW]
