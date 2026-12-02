@@ -6,7 +6,22 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [],
+  "sourceProbe": [
+    {
+      "name": "lotto7-dataflow-censagric",
+      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1",
+      "match": "id=\"[A-Za-z0-9_]*(?:CENSAGR|CENS_AGR|AGRIC|DICA)[A-Za-z0-9_]*\""
+    },
+    {
+      "name": "lotto7-surf-all-pre2020",
+      "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_DCAT_CENSAGRIC2020_SURF_ALL/A.046005+046013+046018+046024+046028+046030+046033.HO+ARU+FUAA/IT1?startPeriod=2000&endPeriod=2019"
+    },
+    {
+      "name": "lotto7-istat-censagri2010",
+      "url": "http://dati-censimentoagricoltura.istat.it/Index.aspx",
+      "match": "(?i)[^<>]{0,120}(comun|dataset|query)[^<>]{0,120}"
+    }
+  ],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -40,7 +55,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto6c-3",
+  "pass": "lotto7-1",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
