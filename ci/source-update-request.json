@@ -8,18 +8,14 @@
   "mefFiscalProbe": [],
   "sourceProbe": [
     {
-      "name": "lotto7-dataflow-censagric",
+      "name": "lotto7-dataflow-cag2010",
       "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1",
-      "match": "id=\"[A-Za-z0-9_]*(?:CENSAGR|CENS_AGR|AGRIC|DICA)[A-Za-z0-9_]*\""
+      "match": "id=\"DF_BULK_CAG2010[^\"]*\".{0,700}?</(?:structure:)?Dataflow>"
     },
     {
-      "name": "lotto7-surf-all-pre2020",
-      "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_DCAT_CENSAGRIC2020_SURF_ALL/A.046005+046013+046018+046024+046028+046030+046033.HO+ARU+FUAA/IT1?startPeriod=2000&endPeriod=2019"
-    },
-    {
-      "name": "lotto7-istat-censagri2010",
-      "url": "http://dati-censimentoagricoltura.istat.it/Index.aspx",
-      "match": "(?i)[^<>]{0,120}(comun|dataset|query)[^<>]{0,120}"
+      "name": "lotto7-dsd-utilterr",
+      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BULK_CAG2010_DICA_UTILTERR?references=datastructure",
+      "match": "<(?:structure:)?Dimension [^>]*id=\"[^\"]+\"[^>]*position=\"\\d+\"|<(?:structure:)?Dimension [^>]*position=\"\\d+\"[^>]*id=\"[^\"]+\"|<(?:structure:)?(?:Enumeration|LocalRepresentation)>.{0,200}"
     }
   ],
   "ispraSoil": [],
@@ -55,7 +51,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto7-1",
+  "pass": "lotto7-2",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
