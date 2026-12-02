@@ -1526,6 +1526,29 @@ def update_lotto6_environment(dry_run: bool, fetch=None) -> Changes:
         raise UpdateError("Lotto 6 ambiente: " + "; ".join(failures))
     return changes
 
+def update_lotto6b_environment(dry_run: bool, fetch=None, pdf_pages=None) -> Changes:
+    """Lotto 6 (2/2), ambiente: riferimento di contesto Toscana/Italia per il clima (LaMMA, ISPRA, SNPA; metodo diverso)."""
+    import climate_reference as cr
+    import probe_source_files as psf
+
+    if fetch is None:
+        def fetch(url: str) -> bytes:
+            return psf.fetch(url)[0]
+    if pdf_pages is None:
+        def pdf_pages(data: bytes) -> list[str]:
+            return psf.pdf_pages(data, limit=20000, pages=200)
+    try:
+        snap = cr.build_snapshot(fetch, pdf_pages)
+    except (cr.ClimateReferenceError, KeyError, ValueError) as error:
+        raise UpdateError(f"Clima, riferimento di contesto: {error}") from error
+    changes = Changes()
+    for key, item in snap["indicators"].items():
+        changes.note(f"clima {key} Toscana/Italia", None, [item["tuscany"]["value"], item["italy"]["value"]])
+    if not dry_run:
+        snap["acquisitionEvidence"] = {"script": "scripts/update_source_data.py lotto6b-environment", "where": _where()}
+        save(ROOT / cr.BENCHMARK, snap)
+    return changes
+
 def update_school_sites_history(dry_run: bool, fetch=None) -> Changes:
     """Sedi scolastiche statali dall'a.s. 2015/16 all'anno pubblicato e confronto Toscana/Italia (richiede la serie POSAS)."""
     import school_sites_history as sh
@@ -2404,6 +2427,7 @@ def main() -> int:
     sub.add_parser("istat-posas-history", help="serie delle fasce d'età e residenti Toscana/Italia (Istat POSAS 2019–2026)").add_argument("--dry-run", action="store_true")
     sub.add_parser("istat-social-spending-history", help="spesa sociale per area di utenza: serie e confronto Toscana/Italia (Istat 10a)").add_argument("--dry-run", action="store_true")
     sub.add_parser("lotto6-environment", help="lotto 6 ambiente: balneazione, boscosità, litorale, IdroGEO (serie e confronti)").add_argument("--dry-run", action="store_true")
+    sub.add_parser("lotto6b-environment", help="lotto 6 (2/2) ambiente: riferimento di contesto clima Toscana/Italia").add_argument("--dry-run", action="store_true")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
     sub.add_parser("salute-hospitals", help="stabilimenti ospedalieri e posti letto 2010–2023 con confronto (Ministero della Salute)").add_argument("--dry-run", action="store_true")
     ih_p.add_argument("--dry-run", action="store_true")
@@ -2477,6 +2501,8 @@ def main() -> int:
             update_social_spending_history(args.dry_run).report("Spesa sociale per area:")
         elif args.updater == "lotto6-environment":
             update_lotto6_environment(args.dry_run).report("Lotto 6 ambiente:")
+        elif args.updater == "lotto6b-environment":
+            update_lotto6b_environment(args.dry_run).report("Lotto 6 (2/2) ambiente:")
         elif args.updater == "mim-school-sites-history":
             update_school_sites_history(args.dry_run).report("Sedi scolastiche:")
         elif args.updater == "salute-hospitals":

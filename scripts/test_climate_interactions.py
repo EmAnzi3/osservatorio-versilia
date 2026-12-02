@@ -77,6 +77,36 @@ def main() -> None:
         assert shell.locator('.bar-rank, .ux-bar-rank').count() == 0, 'Climate current view must not contain rankings'
         assert 'Nessuna graduatoria' in shell.inner_text()
 
+        # Riferimento di contesto (metodo diverso): presente solo quando lo snapshot del bot è nel catalogo.
+        # Valori trascritti dal rapporto LaMMA 2025, dalla scheda ISPRA e dal Rapporto SNPA; Versilia dalle serie del sito.
+        has_context = page.evaluate("""async () => {
+          const site = await fetch(new URL('../../data/site-data.json', location.href)).then(r => r.json());
+          return Boolean(site.metrics.climateTemperatureTrend50y.meta.contextBenchmark);
+        }""")
+        bench = page.locator('#compare-benchmark')
+        expected_context = {
+            'climateTemperatureTrend50y': ('+1,27 °C', '+1,11 °C', '+1,03 °C'),
+            'climatePrecipitationTrend50y': ('+17%', '+20%', '+1%'),
+            'climateTminTrend': ('+1,46 °C', '+1,10 °C', '+1,05 °C'),
+            'climateTmaxTrend': ('+1,14 °C', '+1,14 °C', '+1,01 °C'),
+        }
+        for key, values in expected_context.items():
+            select_metric(page, key, 'Ambiente')
+            page.locator(f'[data-ov-climate-shell="compare-{key}"]').wait_for(state='visible')
+            if not has_context:
+                assert not bench.is_visible() or not bench.inner_text().strip(), f'{key}: confronto mostrato senza riferimento'
+                continue
+            block = bench.locator(f'[data-ov-climate-context="{key}"]')
+            block.wait_for(state='visible')
+            text = block.inner_text()
+            overline = block.locator('.overline').inner_text().lower()
+            assert overline == 'riferimento di contesto · metodo diverso' and 'non confronto omogeneo' in text, (overline, text)
+            cards = [c.inner_text() for c in block.locator('.benchmark-card strong').all()]
+            assert cards == list(values), (key, cards)
+            assert block.locator('a[href^="https://"]').count() >= 1
+        select_metric(page, 'climateTemperatureTrend50y', 'Ambiente')
+        shell.wait_for(state='visible')
+
         shell.locator('[data-ov-climate-view="history"]').click()
         assert shell.locator('[data-ov-climate-pane="history"] > .ux-history-card').is_visible(), 'Climate history must use the shared history card surface'
         chart = shell.locator('.ov-climate-compare-lines')

@@ -1,5 +1,14 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Chiusura definitiva di storici e confronti: lotto 6 (2/2), clima e PMO (1 dicembre 2026)
+
+- PMO (decisione di Ema: «non disponibile»): i quattro indicatori del piano di manutenzione ordinaria hanno `serie_storica` SOURCE_UNAVAILABLE; il layer pubblica solo lo stato corrente e non archivia gli stati precedenti.
+- Storico clima: la serie annuale per Comune (file esterni `data/meteo-clima-*.json`) è riconosciuta da A3 tramite la `seriesKey` dichiarata in `dataStorage` (`_find_declared_series`) e risulta pubblica se file, metrica e `seriesKey` arrivano al runtime clima (`_external_climate_history`).
+- Clima, riferimento di contesto (decisione di Ema: Toscana e Italia «specificando che il metodo è diverso», niente elaborazione ERA5): `climate_reference.py`, aggiornatore del bot `lotto6b-environment` (flag `lotto6bEnvironment`). Legge le frasi del rapporto LaMMA «dati climatici 2025», della scheda ISPRA e del Rapporto SNPA 2025 (ogni frase univoca, intervalli di plausibilità): anomalia 2025 sul 1991–2020 Toscana +1,11 °C (min +1,10, max +1,14), Italia +1,03 °C (min +1,05, max +1,01); piogge Toscana +20% («rispetto alla media», trentennio non indicato da LaMMA), Italia +1%. Versilia = media semplice delle anomalie dei 7 Comuni sulle serie del sito (+1,27 °C; min +1,46; max +1,14; piogge +17%).
+- Catalogo: `meta.contextBenchmark` (non `meta.benchmark`: non è un confronto omogeneo), disegnato da `climate-ux-v3.js` in `#compare-benchmark` con «Riferimento di contesto · metodo diverso». A3: confronto ACQUIRED e pubblico tramite `_context_benchmark`. Ripinnata `climate#1` (runtime clima); Chiedi continua a rifiutare il confronto geografico del clima.
+- Sonde: il client delle sonde codifica gli URL con spazi e legge il testo dei PDF (`pdfPages`).
+- Restano: classificazione balneazione (nel PDF ARPAT 2010–2024 le colonne vuote si perdono nel testo: serve l'estrazione per posizione), agricoltura 2010 (file comunale 403; tavole nazionali da verificare), geografie funzionali, confronti solo Toscana della Regione, PAB, MIT (503), storici di litorale e costa protetta.
+
 ## Chiusura definitiva di storici e confronti: lotto 6 (1/2), ambiente (1 dicembre 2026)
 
 - Aggiornatore del bot `lotto6-environment` (flag `lotto6Environment`): quattro lettori indipendenti, ognuno salva il proprio snapshot se completo; l'errore di uno non blocca gli altri. Usa il client di `probe_source_files` (ARPAT rifiuta con 403 il client generico).

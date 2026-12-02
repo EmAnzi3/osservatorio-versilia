@@ -794,19 +794,20 @@ jobs:
           }
 
           operational_available_missing_expected = {
-              ('pabCompletedOperationalGrossValue', 'serie_storica'),
               ('pabCompletedOperationalGrossValue', 'frequenza_infra_annuale'),
-              ('pabInProgressOperationalGrossValue', 'serie_storica'),
               ('pabInProgressOperationalGrossValue', 'frequenza_infra_annuale'),
-              ('pabInterventionsCompleted', 'serie_storica'),
               ('pabInterventionsCompleted', 'frequenza_infra_annuale'),
-              ('pabInterventionsInProgress', 'serie_storica'),
               ('pabInterventionsInProgress', 'frequenza_infra_annuale'),
               ('foreignTourismShare', 'assoluto_normalizzato'),
               ('tourismIntensity', 'frequenza_infra_annuale'),
               ('tourismSeasonality', 'assoluto_normalizzato'),
           }
           operational_source_unavailable_expected = {
+              # Lotto 6: il PMO pubblica solo lo stato corrente, la fonte non archivia gli stati precedenti.
+              ('pabCompletedOperationalGrossValue', 'serie_storica'),
+              ('pabInProgressOperationalGrossValue', 'serie_storica'),
+              ('pabInterventionsCompleted', 'serie_storica'),
+              ('pabInterventionsInProgress', 'serie_storica'),
               ('pabCompletedOperationalGrossValue', 'assoluto_normalizzato'),
               ('pabInProgressOperationalGrossValue', 'assoluto_normalizzato'),
               ('pabInterventionsCompleted', 'assoluto_normalizzato'),

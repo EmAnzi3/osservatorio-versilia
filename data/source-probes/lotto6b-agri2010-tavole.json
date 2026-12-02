@@ -1,0 +1,352 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-01T17:24:18Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://www.istat.it/wp-content/uploads/2024/02/Tavole-censAgric.zip",
+  "contentType": "application/zip",
+  "bytes": 637078,
+  "sha256": "4ca37a6a8b18126cfb4f013ab1a9bbdd0ef6bba5b41a4b1be455ee4f9755ba28",
+  "members": [
+   {
+    "name": "Tavola_1_01_CensAgr_2010.xls",
+    "bytes": 19968
+   },
+   {
+    "name": "Tavola_1_02_CensAgr_2010.xls",
+    "bytes": 19968
+   },
+   {
+    "name": "Tavola_1_03_CensAgr_2010.xls",
+    "bytes": 20992
+   },
+   {
+    "name": "Tavola_1_04_CensAgr_2010.xls",
+    "bytes": 20480
+   },
+   {
+    "name": "Tavola_1_05_CensAgr_2010.xls",
+    "bytes": 16896
+   },
+   {
+    "name": "Tavola_1_06_CensAgr_2010.xls",
+    "bytes": 16896
+   },
+   {
+    "name": "Tavola_1_07_CensAgr_2010.xls",
+    "bytes": 18432
+   },
+   {
+    "name": "Tavola_2_01_CensAgr_2010.xls",
+    "bytes": 20992
+   },
+   {
+    "name": "Tavola_2_02_CensAgr_2010.xls",
+    "bytes": 20480
+   },
+   {
+    "name": "Tavola_2_03_CensAgr_2010.xls",
+    "bytes": 84992
+   },
+   {
+    "name": "Tavola_2_04_CensAgr_2010.xls",
+    "bytes": 81920
+   },
+   {
+    "name": "Tavola_2_05_CensAgr_2010.xls",
+    "bytes": 16896
+   },
+   {
+    "name": "Tavola_2_06_CensAgr_2010.xls",
+    "bytes": 17408
+   },
+   {
+    "name": "Tavola_2_07_CensAgr_2010.xls",
+    "bytes": 17408
+   },
+   {
+    "name": "Tavola_2_08_CensAgr_2010.xls",
+    "bytes": 22528
+   },
+   {
+    "name": "Tavola_2_09_CensAgr_2010.xls",
+    "bytes": 99328
+   },
+   {
+    "name": "Tavola_2_10_CensAgr_2010.xls",
+    "bytes": 25600
+   },
+   {
+    "name": "Tavola_2_11_CensAgr_2010.xls",
+    "bytes": 17408
+   },
+   {
+    "name": "Tavola_2_12_CensAgr_2010.xls",
+    "bytes": 22016
+   },
+   {
+    "name": "Tavola_2_13_CensAgr_2010.xls",
+    "bytes": 16896
+   },
+   {
+    "name": "Tavola_2_14_CensAgr_2010.xls",
+    "bytes": 22528
+   },
+   {
+    "name": "Tavola_2_15_CensAgr_2010.xls",
+    "bytes": 20992
+   },
+   {
+    "name": "Tavola_2_16_CensAgr_2010.xls",
+    "bytes": 19456
+   },
+   {
+    "name": "Tavola_2_17_CensAgr_2010.xls",
+    "bytes": 23040
+   },
+   {
+    "name": "Tavola_2_18_CensAgr_2010.xls",
+    "bytes": 26112
+   },
+   {
+    "name": "Tavola_2_19_CensAgr_2010.xls",
+    "bytes": 18432
+   },
+   {
+    "name": "Tavola_2_20_CensAgr_2010.xls",
+    "bytes": 20992
+   },
+   {
+    "name": "Tavola_2_21_CensAgr_2010.xls",
+    "bytes": 24064
+   },
+   {
+    "name": "Tavola_2_22_CensAgr_2010.xls",
+    "bytes": 18432
+   },
+   {
+    "name": "Tavola_2_23_CensAgr_2010.xls",
+    "bytes": 23040
+   },
+   {
+    "name": "Tavola_2_24_CensAgr_2010.xls",
+    "bytes": 18432
+   },
+   {
+    "name": "Tavola_2_25_CensAgr_2010.xls",
+    "bytes": 23040
+   },
+   {
+    "name": "Tavola_2_26_CensAgr_2010.xls",
+    "bytes": 18432
+   },
+   {
+    "name": "Tavola_2_27_CensAgr_2010.xls",
+    "bytes": 23040
+   },
+   {
+    "name": "Tavola_2_28_CensAgr_2010.xls",
+    "bytes": 18432
+   },
+   {
+    "name": "Tavola_2_29_CensAgr_2010.xls",
+    "bytes": 21504
+   },
+   {
+    "name": "Tavola_2_30_CensAgr_2010.xls",
+    "bytes": 17920
+   },
+   {
+    "name": "Tavola_2_31_CensAgr_2010.xls",
+    "bytes": 22528
+   },
+   {
+    "name": "Tavola_2_32_CensAgr_2010.xls",
+    "bytes": 17920
+   },
+   {
+    "name": "Tavola_2_33_CensAgr_2010.xls",
+    "bytes": 21504
+   },
+   {
+    "name": "Tavola_2_34_CensAgr_2010.xls",
+    "bytes": 18432
+   },
+   {
+    "name": "Tavola_2_35_CensAgr_2010.xls",
+    "bytes": 16384
+   },
+   {
+    "name": "Tavola_2_36_CensAgr_2010.xls",
+    "bytes": 16896
+   },
+   {
+    "name": "Tavola_2_37_CensAgr_2010.xls",
+    "bytes": 25600
+   },
+   {
+    "name": "Tavola_2_38_CensAgr_2010.xls",
+    "bytes": 20480
+   },
+   {
+    "name": "Tavola_2_39_CensAgr_2010.xls",
+    "bytes": 26112
+   },
+   {
+    "name": "Tavola_2_40_CensAgr_2010.xls",
+    "bytes": 29696
+   },
+   {
+    "name": "Tavola_2_41_CensAgr_2010.xls",
+    "bytes": 23040
+   },
+   {
+    "name": "Tavola_2_42_CensAgr_2010.xls",
+    "bytes": 24576
+   },
+   {
+    "name": "Tavola_2_43_CensAgr_2010.xls",
+    "bytes": 25088
+   },
+   {
+    "name": "Tavola_2_44_CensAgr_2010.xls",
+    "bytes": 23552
+   },
+   {
+    "name": "Tavola_2_45_CensAgr_2010.xls",
+    "bytes": 34816
+   },
+   {
+    "name": "Tavola_2_46_CensAgr_2010.xls",
+    "bytes": 24064
+   },
+   {
+    "name": "Tavola_2_47_CensAgr_2010.xls",
+    "bytes": 25088
+   },
+   {
+    "name": "Tavola_2_48_CensAgr_2010.xls",
+    "bytes": 24064
+   },
+   {
+    "name": "Tavola_2_49_CensAgr_2010.xls",
+    "bytes": 21504
+   },
+   {
+    "name": "Tavola_2_50_CensAgr_2010.xls",
+    "bytes": 22016
+   },
+   {
+    "name": "Tavola_3_01_CensAgr_2010.xls",
+    "bytes": 36864
+   },
+   {
+    "name": "Tavola_3_02_CensAgr_2010.xls",
+    "bytes": 36864
+   },
+   {
+    "name": "Tavola_3_03_CensAgr_2010.xls",
+    "bytes": 38912
+   },
+   {
+    "name": "Tavola_3_04_CensAgr_2010.xls",
+    "bytes": 37888
+   },
+   {
+    "name": "Tavola_3_05_CensAgr_2010.xls",
+    "bytes": 29696
+   },
+   {
+    "name": "Tavola_3_06_CensAgr_2010.xls",
+    "bytes": 31232
+   },
+   {
+    "name": "Tavola_3_07_CensAgr_2010.xls",
+    "bytes": 34304
+   },
+   {
+    "name": "Tavola_3_08_CensAgr_2010.xls",
+    "bytes": 31232
+   },
+   {
+    "name": "Tavola_3_09_CensAgr_2010.xls",
+    "bytes": 32256
+   },
+   {
+    "name": "Tavola_3_10_CensAgr_2010.xls",
+    "bytes": 32256
+   },
+   {
+    "name": "Tavola_3_11_CensAgr_2010.xls",
+    "bytes": 34816
+   },
+   {
+    "name": "Tavola_3_12_CensAgr_2010.xls",
+    "bytes": 41984
+   },
+   {
+    "name": "Tavola_3_13_CensAgr_2010.xls",
+    "bytes": 42496
+   },
+   {
+    "name": "Tavola_3_14_CensAgr_2010.xls",
+    "bytes": 41472
+   },
+   {
+    "name": "Tavola_3_15_CensAgr_2010.xls",
+    "bytes": 44032
+   },
+   {
+    "name": "Tavola_3_16_CensAgr_2010.xls",
+    "bytes": 40960
+   },
+   {
+    "name": "Tavola_3_17_CensAgr_2010.xls",
+    "bytes": 27648
+   },
+   {
+    "name": "Tavola_3_18_CensAgr_2010.xls",
+    "bytes": 28672
+   },
+   {
+    "name": "Tavola_3_19_CensAgr_2010.xls",
+    "bytes": 36864
+   },
+   {
+    "name": "Tavola_3_20_CensAgr_2010.xls",
+    "bytes": 54272
+   },
+   {
+    "name": "Tavola_3_21_CensAgr_2010.xls",
+    "bytes": 33792
+   },
+   {
+    "name": "Tavola_3_22_CensAgr_2010.xls",
+    "bytes": 30720
+   },
+   {
+    "name": "Tavola_3_23_CensAgr_2010.xls",
+    "bytes": 38912
+   },
+   {
+    "name": "Tavola_3_24_CensAgr_2010.xls",
+    "bytes": 35328
+   },
+   {
+    "name": "Tavola_3_25_CensAgr_2010.xls",
+    "bytes": 36352
+   },
+   {
+    "name": "Tavola_3_26_CensAgr_2010.xls",
+    "bytes": 35840
+   },
+   {
+    "name": "Tavola_3_27_CensAgr_2010.xls",
+    "bytes": 37888
+   }
+  ],
+  "memberWorkbooks": {},
+  "memberCsv": {}
+ }
+}

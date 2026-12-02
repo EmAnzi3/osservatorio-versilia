@@ -123,7 +123,15 @@ def scan_large_zip(url: str, match: str, opener_get=None) -> dict[str, Any]:
     return out
 
 
+def pdf_pages(data: bytes, limit: int = 8000, pages: int = 80) -> list[str]:
+    """Testo delle pagine di un PDF (al più `pages` pagine, `limit` caratteri ciascuna)."""
+    from pypdf import PdfReader
+    return [(page.extract_text() or "")[:limit] for page in PdfReader(io.BytesIO(data)).pages[:pages]]
+
+
 def fetch(url: str, tries: int = 3, data: bytes | None = None) -> tuple[bytes, str]:
+    # collegamenti con spazi o caratteri non ASCII (documenti di Liferay): codificati come farebbe il browser
+    url = urllib.parse.quote(url, safe=":/?#[]@!$&'()*+,;=%~")
     error: Exception | None = None
     opener = OPENER
     for attempt in range(tries):
@@ -244,6 +252,10 @@ def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = Non
                 item["members"] = [{"name": i.filename, "bytes": i.file_size} for i in z.infolist()]
                 item["memberWorkbooks"] = {n: workbook(z.read(n)) for n in z.namelist() if n.lower().endswith((".xlsx", ".xlsm"))}
                 item["memberCsv"] = {n: csv_table(z.read(n), match) for n in z.namelist() if n.lower().endswith((".csv", ".txt"))}
+        elif data[:5] == b"%PDF-":
+            item["pdfPages"] = pdf_pages(data)
+            if match:
+                item["matches"] = [m.group(0) for page in item["pdfPages"] for m in re.finditer(match, page)][:300]
         elif "csv" in ctype.lower() or re.search(r"\.csv(?:[/?#]|$)", url, re.I):
             item["csv"] = csv_table(data, match)
         elif match and ("javascript" in ctype.lower() or re.search(r"\.m?js(?:[?#]|$)", url, re.I)):

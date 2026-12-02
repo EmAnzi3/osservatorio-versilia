@@ -1,0 +1,10 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-01T20:16:24Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": "(?i)\\.zip",
+ "result": {
+  "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ }
+}

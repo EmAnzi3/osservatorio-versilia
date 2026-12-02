@@ -170,6 +170,22 @@ def test_route_evidence() -> None:
         assert "normalizedPercent" in evidence
         assert structured_route_evidence(climate, "serie_storica", root) is None
 
+        # Clima: serie annuali per Comune dichiarate da `seriesKey`, allineate agli anni.
+        (root / "data").mkdir(exist_ok=True)
+        towns = {"A": {"years": [2024, 2025], "temperature": [15.1, 15.7], "normal1991_2020": {"temperature": 14.5}},
+                 "B": {"years": [2024, 2025], "temperature": [14.9, 15.2], "normal1991_2020": {"temperature": 14.2}}}
+        (root / "data/clima.json").write_text(json.dumps({"municipalities": towns}), encoding="utf-8")
+        declared = {"dataStorage": {"type": "external-climate", "path": "data/clima.json", "seriesKey": "temperature"}}
+        assert structured_route_evidence(declared, "serie_storica", root) == "storage:data/clima.json:municipalities.*.temperature"
+        for broken in ({"seriesKey": "tmin"}, {"seriesKey": ""}):
+            assert structured_route_evidence({"dataStorage": {**declared["dataStorage"], **broken}}, "serie_storica", root) is None
+        towns["B"]["temperature"] = [14.9]
+        (root / "data/clima.json").write_text(json.dumps({"municipalities": towns}), encoding="utf-8")
+        assert structured_route_evidence(declared, "serie_storica", root) is None
+        towns["B"]["temperature"] = [14.9, None]
+        (root / "data/clima.json").write_text(json.dumps({"municipalities": towns}), encoding="utf-8")
+        assert structured_route_evidence(declared, "serie_storica", root) is None
+
         undeclared = {"rows": payload["series"]}
         assert structured_route_evidence(undeclared, "serie_storica", root) is None
 

@@ -2159,6 +2159,92 @@ def source_probe_cases(tmp: Path) -> None:
         assert probe.analyse("https://a.it/static/main.js", None, match=r"(?:https?://[^\"]+)?/api/[^\"]+")["matches"] == ["/api/v1/stats", "https://a.it/api/v1/stats"]
     finally:
         probe.fetch = orig_fetch
+    # PDF: testo per pagina (qui una pagina vuota); collegamento con spazi codificato prima della richiesta.
+    from pypdf import PdfWriter
+    pbuf = _io.BytesIO(); w = PdfWriter(); w.add_blank_page(width=100, height=100); w.write(pbuf)
+    probe.fetch = lambda url, data=None: (pbuf.getvalue(), "application/pdf")
+    try:
+        out = probe.analyse("https://a.it/r.pdf", None, match=r"x")
+        assert out["pdfPages"] == [""] and out["matches"] == [], out
+    finally:
+        probe.fetch = orig_fetch
+    seen_urls = []
+    class _Resp(_io.BytesIO):
+        headers = {"Content-Type": "text/html"}
+    orig_opener = probe.OPENER
+    probe.OPENER = type("O", (), {"open": lambda self, req, timeout=0: (seen_urls.append(req.full_url), _Resp(b"ok"))[1]})()
+    try:
+        assert probe.fetch("http://a.it/documents/1/Censimento agricoltura 2010/0a?x=1%20") == (b"ok", "text/html")
+        assert seen_urls == ["http://a.it/documents/1/Censimento%20agricoltura%202010/0a?x=1%20"], seen_urls
+    finally:
+        probe.OPENER = orig_opener
+
+
+def climate_reference_cases() -> None:
+    """Clima, riferimento di contesto: frasi delle fonti lette come scritte, valori univoci, Versilia dalle serie del sito."""
+    import json as _json
+    import tempfile as _tempfile
+    import climate_reference as cr
+
+    pages = {
+        cr.ISPRA_T: "<p>Nel 2025 l&rsquo;anomalia, rispetto alla media climatologica 1991-2020, della temperatura media in "
+                    "Italia (+1,03\u00a0°C) è stata superiore a quella globale.</p>",
+        cr.ISPRA_CLIMA: "<p>Nel 2025 le precipitazioni cumulate annuali in Italia sono state complessivamente prossime alla media "
+                        "climatologica 1991-2020 (+1%).</p>",
+        cr.SNPA: b"%PDF-snpa",
+        cr.LAMMA: b"%PDF-lamma",
+    }
+    pdf = {
+        b"%PDF-snpa": ["Il 2025 si colloca al quarto posto della serie anche per l\u2019anomalia della temperatura massima \n"
+                       "(+1.01 °C) e al terzo posto per l\u2019anomalia di temperatura minima (+1.05 °C).",
+                       "Il 2025 si colloca al quarto posto della serie anche per l'anomalia della temperatura massima "
+                       "(+1.01 °C) e al terzo posto per l'anomalia di temperatura minima (+1.05 °C), dopo il record"],
+        b"%PDF-lamma": ["Il 2025 è risultato in Toscana il\nquarto anno più caldo a partire dal\n1955. L'anomalia di temperatura\n"
+                        "media, rispetto al periodo 1991-\n2020, è stata di +1.11°C. \nStesso andamento per l\u2019anomalia\n"
+                        "delle temperature minime (+1.10 °C)\ne delle massime (+1.14 °C).",
+                        "2025: piogge sopra media \n+20%\ntotale\nToscana", "+20% totale Toscana"],
+    }
+    fetch = lambda url: pages[url] if isinstance(pages[url], bytes) else pages[url].encode()
+    snap = cr.build_snapshot(fetch, lambda data: pdf[data])
+    got = {k: (v["tuscany"]["value"], v["italy"]["value"]) for k, v in snap["indicators"].items()}
+    assert got == {"climateTemperatureTrend50y": (1.11, 1.03), "climatePrecipitationTrend50y": (20.0, 1.0),
+                   "climateTminTrend": (1.10, 1.05), "climateTmaxTrend": (1.14, 1.01)}, got
+    assert snap["indicators"]["climatePrecipitationTrend50y"]["unit"] == "percent" and snap["qualityGate"]["status"] == "PASS"
+    # Due valori diversi per la stessa frase, frase assente, valore implausibile: nessuno snapshot.
+    for broken in (["2025: piogge sopra media +20% totale Toscana", "2025: piogge sopra media +21% totale Toscana"],
+                   ["Stesso andamento per l'anomalia delle temperature minime (+1.10 °C)"],
+                   ["2025: piogge sopra media +920% totale Toscana"]):
+        bad = {**pdf, b"%PDF-lamma": pdf[b"%PDF-lamma"][:1] + broken}
+        try:
+            cr.build_snapshot(fetch, lambda data: bad[data])
+            raise AssertionError(f"riferimento clima accettato con {broken}")
+        except cr.ClimateReferenceError:
+            pass
+    # Versilia: media semplice delle anomalie comunali 2025 sul 1991–2020 della stessa serie; serie incompleta rifiutata.
+    years = list(range(1991, 2026))
+    towns = {f"T{i}": {"years": years, "temperature": [10.0 + i] * 30 + [10.0] * 4 + [11.0 + i + i / 10]} for i in range(7)}
+    with _tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        (root / "data").mkdir()
+        (root / "data/clima.json").write_text(_json.dumps({"municipalities": towns}), encoding="utf-8")
+        metric = {"meta": {}, "dataStorage": {"type": "external-climate", "path": "data/clima.json", "seriesKey": "temperature"}}
+        cr.apply_benchmark("climateTemperatureTrend50y", metric, snap, cr.BENCHMARK, root)
+        context = metric["meta"]["contextBenchmark"]
+        assert abs(context["versilia"]["value"] - 1.3) < 1e-9, context  # (1.0 + 1.1 + … + 1.6) / 7
+        assert context["tuscany"]["value"] == 1.11 and context["italy"]["url"] == cr.ISPRA_T and "metodi propri" in context["note"]
+        towns["T3"]["temperature"][5] = None
+        (root / "data/clima.json").write_text(_json.dumps({"municipalities": towns}), encoding="utf-8")
+        try:
+            cr.apply_benchmark("climateTemperatureTrend50y", metric, snap, cr.BENCHMARK, root)
+            raise AssertionError("serie comunale incompleta accettata")
+        except cr.ClimateReferenceError:
+            pass
+        wrong = {"meta": {}, "dataStorage": {**metric["dataStorage"], "seriesKey": "tmin"}}
+        try:
+            cr.apply_benchmark("climateTemperatureTrend50y", wrong, snap, cr.BENCHMARK, root)
+            raise AssertionError("seriesKey diversa accettata")
+        except cr.ClimateReferenceError:
+            pass
 
 
 def lotto6_environment_cases() -> None:
@@ -2562,6 +2648,7 @@ def main() -> None:
     lotto5_history_cases()
     social_spending_history_cases()
     lotto6_environment_cases()
+    climate_reference_cases()
     pharmacy_history_cases()
     imu_benchmark_cases()
     with tempfile.TemporaryDirectory() as tmp:
