@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "metric": "bathingWaterQuality",
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "towns": {
+    "046005": {
+      "2020": {
+        "excellent": 3,
+        "total": 3
+      },
+      "2021": {
+        "excellent": 2,
+        "total": 3
+      },
+      "2022": {
+        "excellent": 3,
+        "total": 3
+      },
+      "2023": {
+        "excellent": 2,
+        "total": 3
+      },
+      "2024": {
+        "excellent": 2,
+        "total": 3
+      },
+      "2025": {
+        "excellent": 2,
+        "total": 3
+      }
+    },
+    "046013": {
+      "2020": {
+        "excellent": 3,
+        "total": 3
+      },
+      "2021": {
+        "excellent": 3,
+        "total": 3
+      },
+      "2022": {
+        "excellent": 3,
+        "total": 3
+      },
+      "2023": {
+        "excellent": 3,
+        "total": 3
+      },
+      "2024": {
+        "excellent": 3,
+        "total": 3
+      },
+      "2025": {
+        "excellent": 3,
+        "total": 3
+      }
+    },
+    "046024": {
+      "2020": {
+        "excellent": 8,
+        "total": 9
+      },
+      "2021": {
+        "excellent": 6,
+        "total": 9
+      },
+      "2022": {
+        "excellent": 6,
+        "total": 9
+      },
+      "2023": {
+        "excellent": 7,
+        "total": 9
+      },
+      "2024": {
+        "excellent": 5,
+        "total": 9
+      },
+      "2025": {
+        "excellent": 4,
+        "total": 9
+      }
+    },
+    "046033": {
+      "2020": {
+        "excellent": 6,
+        "total": 6
+      },
+      "2021": {
+        "excellent": 6,
+        "total": 6
+      },
+      "2022": {
+        "excellent": 6,
+        "total": 6
+      },
+      "2023": {
+        "excellent": 6,
+        "total": 6
+      },
+      "2024": {
+        "excellent": 5,
+        "total": 6
+      },
+      "2025": {
+        "excellent": 5,
+        "total": 6
+      }
+    }
+  },
+  "tuscany": {
+    "2025": {
+      "areas": {
+        "total": 277,
+        "excellent": 257,
+        "good": 18,
+        "sufficient": 1,
+        "poor": 1
+      },
+      "kilometres": {
+        "total": 620.8,
+        "excellent": 605.1,
+        "good": 12.2,
+        "sufficient": 3.1,
+        "poor": 0.3
+      }
+    }
+  },
+  "stoppedAt": {
+    "page": 6,
+    "reason": "2019: riga Totale senza le quattro classi"
+  },
+  "source": {
+    "history": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-classificazioni/balneazione-qualita-aree-2010-2024.pdf",
+    "report": "https://www.arpat.toscana.it/app/uploads/2026/07/controllo-acque-balneazione-2025.pdf",
+    "reportPage": "https://www.arpat.toscana.it/pubblicazione/il-controllo-delle-acque-di-balneazione-stagione-2025/",
+    "files": {
+      "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-classificazioni/balneazione-qualita-aree-2010-2024.pdf": {
+        "sha256": "ddf4d3c0e286e676413b4a6e5cb4f3d27f90619460200fcedf597d231ec983e1",
+        "bytes": 630913
+      },
+      "https://www.arpat.toscana.it/app/uploads/2026/07/controllo-acque-balneazione-2025.pdf": {
+        "sha256": "c190a78c0cf0d8a3e728d84aaa5fd50c7aefc6c0918cb8efa06305d0b965e76a",
+        "bytes": 7269797
+      }
+    }
+  },
+  "rule": "Classificazione quadriennale ARPAT (D.Lgs. 116/2008); classe dalla posizione del numero rispetto alla cella dei km; pagina valida solo se aree eccellenti e classificate dei Comuni riproducono la riga Totale.",
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "aree eccellenti e aree classificate = riga Totale in ogni anno letto",
+      "aree per Comune = numero dichiarato dove presente",
+      "provincia di Lucca 2024 e 2025 = PDF storico e pubblicato",
+      "totali toscani = frase di sintesi del rapporto"
+    ]
+  },
+  "createdAt": "2026-12-02T08:57:26Z",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py lotto6c-bathing",
+    "where": "runner GitHub Actions"
+  }
+}

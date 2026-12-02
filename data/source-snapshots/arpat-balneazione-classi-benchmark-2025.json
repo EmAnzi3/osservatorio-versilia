@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "metric": "bathingWaterQuality",
+  "year": 2025,
+  "tuscanyCounts": {
+    "areas": {
+      "total": 277,
+      "excellent": 257,
+      "good": 18,
+      "sufficient": 1,
+      "poor": 1
+    },
+    "kilometres": {
+      "total": 620.8,
+      "excellent": 605.1,
+      "good": 12.2,
+      "sufficient": 3.1,
+      "poor": 0.3
+    }
+  },
+  "tuscany": {
+    "areas": 92.7797833935018,
+    "kilometres": 97.47100515463919
+  },
+  "source": {
+    "report": "https://www.arpat.toscana.it/app/uploads/2026/07/controllo-acque-balneazione-2025.pdf",
+    "reportPage": "https://www.arpat.toscana.it/pubblicazione/il-controllo-delle-acque-di-balneazione-stagione-2025/",
+    "file": {
+      "sha256": "c190a78c0cf0d8a3e728d84aaa5fd50c7aefc6c0918cb8efa06305d0b965e76a",
+      "bytes": 7269797
+    }
+  },
+  "rule": "Rapporto ARPAT 2025, tabelle 26 (aree) e 27 (km): eccellenti sul totale regionale.",
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "aree eccellenti e aree classificate = riga Totale in ogni anno letto",
+      "aree per Comune = numero dichiarato dove presente",
+      "provincia di Lucca 2024 e 2025 = PDF storico e pubblicato",
+      "totali toscani = frase di sintesi del rapporto"
+    ]
+  },
+  "createdAt": "2026-12-02T08:57:26Z",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py lotto6c-bathing",
+    "where": "runner GitHub Actions"
+  }
+}
