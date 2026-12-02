@@ -1,0 +1,20 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-02T19:08:27Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BULK_CAG2010_DICA_UTILTERR?references=datastructure",
+  "contentType": "application/vnd.sdmx.structure+xml; charset=utf-8; version=2.1",
+  "bytes": 3710,
+  "sha256": "f41697a5a217b0b88f9789a54cf9fa284e8edec3e5237bd19b0e1b7b7037b615",
+  "forms": [],
+  "scripts": [],
+  "inlineScript": "",
+  "links": [],
+  "matches": [
+   "<structure:Dimension id=\"DimId\" position=\"1\""
+  ],
+  "text": "IDREF402 false 2026-12-02T20:08:26.5345879+01:00 NonProductionDataflow true ONLY_FILE DATAFLOW_CATALOG_TYPE ATTACHED_DATA_FILES https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERR-data.zip|DOWNLOAD_ZIP https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERR-data.zip|SCARICA_ZIP ONLY_FILE DATAFLOW_CATALOG_TYPE Land use Utilizzazione del terreno delle aziende Virtual DSD"
+ }
+}
