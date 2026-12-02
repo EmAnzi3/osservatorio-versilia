@@ -2253,6 +2253,90 @@ def climate_reference_cases() -> None:
             pass
 
 
+def bathing_quality_cases() -> None:
+    """Classificazione di balneazione: numeri alle classi dalla posizione rispetto ai km, riga Totale come verifica,
+    righe incollate dei laghi interni, Lucca 2024/2025 e frase di sintesi toscana come riscontri."""
+    import bathing_quality_history as bq
+
+    def row(prov, town, km, ecc="", buono="", areas=""):
+        return f"{prov:<12}{town:<26}{areas:>4}{km:>10}{ecc:>12}{buono:>10}"
+
+    def page(year, rows, total, areas_col=False):
+        head = " " * 52 + ("    " if areas_col else "") + "  Eccellente     Buono     Sufficiente    Scarso"
+        body = "\n".join(rows)
+        return f"Qualità delle aree di balneazione {year}\n\n{head}\n{body}\n\n{total}\n\nNote:\n(1) dati 2021-2024"
+
+    def pages(exc):
+        out = []
+        for i, year in enumerate((2024, 2023, 2022)):
+            v = exc[i]
+            rows = [row("MASSA", "Carrara", "1,66", "2", "1"),
+                    row("LUCCA", "Pietrasanta", "4,75", str(v), str(9 - v)),
+                    row("", "Forte dei Marmi", "5,20", "3"), row("", "Camaiore", "3,24", "2", "1"),
+                    row("", "Viareggio", "7,43", "5", "1"),
+                    row("FIRENZE", "Barberino di Mugello2", "1,09", "3") + "Signa2" + " " * 20 + "0,33" + " " * 11 + "1"]
+            total = f"{'':<12}{'Totale':<26}    620,81   {2 + v + 3 + 2 + 5 + 3 + 1}  {1 + 9 - v + 1 + 1}  0  0"
+            out.append(page(year, rows, total))
+        out.append("Qualità delle aree di balneazione 2019\n  Eccellente Buono Sufficiente Scarso\n Totale 599,8 265 198 7 1 1")
+        return out
+
+    year, towns = bq.read_page(pages([5, 7, 6])[0])
+    assert year == 2024 and towns["pietrasanta"] == {"excellent": 5, "good": 4, "sufficient": 0, "poor": 0, "total": 9}, towns
+    assert towns["signa"]["total"] == 1 and towns["barberino di mugello"]["excellent"] == 3, towns
+    history, stopped = bq.read_history(pages([5, 7, 6]))
+    assert sorted(history) == [2022, 2023, 2024] and stopped["page"] == 4, (sorted(history), stopped)
+    import re as _re
+    bad = _re.sub(r"(620,81\s+)(\d+)", lambda m: m.group(1) + str(int(m.group(2)) + 1), pages([5, 7, 6])[0])
+    assert bad != pages([5, 7, 6])[0]
+    try:
+        bq.read_page(bad)
+        raise AssertionError("riga Totale non verificata")
+    except bq.BathingQualityError:
+        pass
+    report = ("con il 92,8% delle aree (257 su 277) ed il 97,5% dei km di costa controllati che si colloca "
+              "Tabella 26 – classe Massa Carrara 17 15 2 17 14 3 Lucca 21 15 6 21 14 6 1 Pisa 14 13 14 14 "
+              "Totale 277 260 16 0 1 277 257 18 1 1 93,8% "
+              "Tabella 27 – km Lucca 20,6 19,4 1,2 20,6 18,8 1,5 0,3 Totale 620,8 606,7 13,6 0,5 620,8 605,1 12,2 3,1 0,3 97,7%")
+    pub = {"046005": {"excellent": 2, "total": 3}, "046013": {"excellent": 3, "total": 3},
+           "046024": {"excellent": 4, "total": 9}, "046033": {"excellent": 5, "total": 6}}
+    pdfs = {bq.HISTORY_PDF: b"%PDF-h", bq.REPORT_PDF: b"%PDF-r"}
+    snap = bq.build_snapshot(pdfs.__getitem__, lambda d: pages([5, 7, 6]), lambda d: [report], pub, 2025)
+    assert snap["years"] == [2022, 2023, 2024, 2025] and snap["towns"]["046024"]["2025"] == {"excellent": 4, "total": 9}
+    assert snap["towns"]["046024"]["2023"] == {"excellent": 7, "total": 9}
+    series, bench = bq.split(snap)
+    assert abs(bench["tuscany"]["areas"] - 257 / 277 * 100) < 1e-9 and abs(bench["tuscany"]["kilometres"] - 605.1 / 620.8 * 100) < 1e-9
+    # Lucca 2024 diversa dal PDF storico (15 = 2 + 5 + 3 + 5): fermo.
+    for wrong in (pages([6, 7, 6]), ):
+        try:
+            bq.build_snapshot(pdfs.__getitem__, lambda d: wrong, lambda d: [report], pub, 2025)
+            raise AssertionError("Lucca 2024 non verificata")
+        except bq.BathingQualityError:
+            pass
+    try:
+        bq.build_snapshot(pdfs.__getitem__, lambda d: pages([5, 7, 6]), lambda d: [report.replace("(257 su 277)", "(256 su 277)")], pub, 2025)
+        raise AssertionError("frase di sintesi non verificata")
+    except bq.BathingQualityError:
+        pass
+    parts = lambda v: [{"key": "areas", "label": "Aree eccellenti", "selectorLabel": "Aree", "value": v},
+                       {"key": "kilometres", "label": "Costa classificata eccellente", "selectorLabel": "km di costa", "value": 90.0}]
+    metric = {"meta": {"year": "2025"}, "method": {}, "rows": [
+        {"town": "Massarosa", "code": "046018", "notApplicable": True, "parts": parts(None)},
+        *({"town": c, "code": c, "parts": parts(pub[c]["excellent"] / pub[c]["total"] * 100)} for c in pub)]}
+    bq.apply({bq.METRIC: metric}, series, bq.SNAPSHOT)
+    pie = metric["rows"][3]
+    assert pie["componentSeries"] == {"Aree": {"years": [2022, 2023, 2024, 2025], "values": [6 / 9 * 100, 7 / 9 * 100, 5 / 9 * 100, 4 / 9 * 100]}}
+    assert "series" not in pie and "componentSeries" not in metric["rows"][0]
+    bq.apply_benchmark(bq.METRIC, metric, bench, "x.json")
+    b = metric["meta"]["benchmark"]
+    assert b["parts"]["tuscany"] == [bench["tuscany"]["areas"], bench["tuscany"]["kilometres"]] and b["italy"] is None and "257 aree" in b["note"]
+    metric["rows"][3]["parts"][0]["value"] = 50.0
+    try:
+        bq.apply({bq.METRIC: metric}, series, bq.SNAPSHOT)
+        raise AssertionError("anno pubblicato non verificato")
+    except bq.BathingQualityError:
+        pass
+
+
 def lotto6_environment_cases() -> None:
     """Lotto 6 ambiente: lettori ARPAT, Foreste in Comune, ISPRA litorale e IdroGEO su file sintetici e ancore ufficiali."""
     import io as _io
@@ -2654,6 +2738,7 @@ def main() -> None:
     lotto5_history_cases()
     social_spending_history_cases()
     lotto6_environment_cases()
+    bathing_quality_cases()
     climate_reference_cases()
     pharmacy_history_cases()
     imu_benchmark_cases()

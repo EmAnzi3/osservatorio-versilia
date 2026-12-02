@@ -1549,6 +1549,31 @@ def update_lotto6b_environment(dry_run: bool, fetch=None, pdf_pages=None) -> Cha
         save(ROOT / cr.BENCHMARK, snap)
     return changes
 
+def update_lotto6c_bathing(dry_run: bool, fetch=None, layout_pages=None, text_pages=None) -> Changes:
+    """Lotto 6 (3/3): serie delle aree di balneazione eccellenti 2020–2025 e confronto Toscana 2025 (ARPAT)."""
+    import bathing_quality_history as bq
+    import probe_source_files as psf
+
+    if fetch is None:
+        def fetch(url: str) -> bytes:
+            return psf.fetch(url)[0]
+    layout_pages = layout_pages or (lambda data: psf.pdf_pages(data, limit=40000, pages=20, layout=True))
+    text_pages = text_pages or (lambda data: psf.pdf_pages(data, limit=20000, pages=200))
+    metric = load(SITE)["metrics"][bq.METRIC]
+    native = load(ROOT / metric["meta"]["sourceMeta"]["snapshot"])
+    try:
+        series, bench = bq.split(bq.build_snapshot(fetch, layout_pages, text_pages, bq.published(native), int(metric["meta"]["year"])))
+    except (bq.BathingQualityError, KeyError, ValueError) as error:
+        raise UpdateError(f"Balneazione, classificazione: {error}") from error
+    changes = Changes()
+    changes.note(f"balneazione classi {series['years'][0]}–{series['years'][-1]}, Toscana {bench['year']}", None,
+                 [round(bench["tuscany"]["areas"], 2), round(bench["tuscany"]["kilometres"], 2)])
+    if not dry_run:
+        evidence = {"script": "scripts/update_source_data.py lotto6c-bathing", "where": _where()}
+        for path, snap in ((bq.SNAPSHOT, series), (bq.BENCHMARK.format(year=bench["year"]), bench)):
+            save(ROOT / path, {**snap, "acquisitionEvidence": evidence})
+    return changes
+
 def update_school_sites_history(dry_run: bool, fetch=None) -> Changes:
     """Sedi scolastiche statali dall'a.s. 2015/16 all'anno pubblicato e confronto Toscana/Italia (richiede la serie POSAS)."""
     import school_sites_history as sh
@@ -2428,6 +2453,7 @@ def main() -> int:
     sub.add_parser("istat-social-spending-history", help="spesa sociale per area di utenza: serie e confronto Toscana/Italia (Istat 10a)").add_argument("--dry-run", action="store_true")
     sub.add_parser("lotto6-environment", help="lotto 6 ambiente: balneazione, boscosità, litorale, IdroGEO (serie e confronti)").add_argument("--dry-run", action="store_true")
     sub.add_parser("lotto6b-environment", help="lotto 6 (2/2) ambiente: riferimento di contesto clima Toscana/Italia").add_argument("--dry-run", action="store_true")
+    sub.add_parser("lotto6c-bathing", help="lotto 6 (3/3): serie e confronto Toscana della classificazione di balneazione").add_argument("--dry-run", action="store_true")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
     sub.add_parser("salute-hospitals", help="stabilimenti ospedalieri e posti letto 2010–2023 con confronto (Ministero della Salute)").add_argument("--dry-run", action="store_true")
     ih_p.add_argument("--dry-run", action="store_true")
@@ -2503,6 +2529,8 @@ def main() -> int:
             update_lotto6_environment(args.dry_run).report("Lotto 6 ambiente:")
         elif args.updater == "lotto6b-environment":
             update_lotto6b_environment(args.dry_run).report("Lotto 6 (2/2) ambiente:")
+        elif args.updater == "lotto6c-bathing":
+            update_lotto6c_bathing(args.dry_run).report("Lotto 6 (3/3) balneazione:")
         elif args.updater == "mim-school-sites-history":
             update_school_sites_history(args.dry_run).report("Sedi scolastiche:")
         elif args.updater == "salute-hospitals":

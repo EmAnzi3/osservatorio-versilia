@@ -6,22 +6,7 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [
-    {
-      "name": "lotto6c-arpat-classi-2010-2024",
-      "url": "https://www.arpat.toscana.it/app/uploads/datiemappe/dati/aree-di-balneazione-classificazioni/balneazione-qualita-aree-2010-2024.pdf"
-    },
-    {
-      "name": "lotto6c-arpat-controllo-2025",
-      "url": "https://www.arpat.toscana.it/app/uploads/2026/07/controllo-acque-balneazione-2025.pdf",
-      "match": "(?i)[^\\n]*(eccellent|classificaz|totale)[^\\n]*"
-    },
-    {
-      "name": "lotto6c-istat-dataflow-agri2010",
-      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1",
-      "match": "id=\"[^\"]*(DICA|AGRI|CENSAGR|AGR_)[^\"]*\"[^>]*>\\s*<common:Name xml:lang=\"it\">[^<]*"
-    }
-  ],
+  "sourceProbe": [],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -55,11 +40,12 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto6c-1",
+  "pass": "lotto6c-2",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
   "istatSocialSpendingHistory": false,
   "lotto6Environment": false,
-  "lotto6bEnvironment": false
+  "lotto6bEnvironment": false,
+  "lotto6cBathing": true
 }
