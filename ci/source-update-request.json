@@ -6,13 +6,7 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [
-    {
-      "name": "lotto6c-istat-dataflow-agri2010b",
-      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1",
-      "match": "<structure:Dataflow [^>]*id=\"[^\"]+\"[^>]*>(?:(?!</structure:Dataflow>).){0,3000}?<common:Name xml:lang=\"it\">[^<]*(?:[Cc]ensimento|[Aa]gricol|[Aa]ziend)[^<]*</common:Name>"
-    }
-  ],
+  "sourceProbe": [],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
