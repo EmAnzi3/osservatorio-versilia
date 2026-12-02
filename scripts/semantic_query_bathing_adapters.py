@@ -12,6 +12,9 @@ FEE='data/source-snapshots/a3-fee-blue-flag-benchmark-2026.json'
 HISTORY='data/source-snapshots/arpat-balneazione-campioni-serie.json'
 # Byte e oggetto dello snapshot della serie dei campioni, verificati anche dopo l'accesso in cache.
 HISTORY_HASHES=(_pin('bathing#5'),_pin('bathing#6'))
+QUALITY='data/source-snapshots/arpat-balneazione-classi-serie.json'
+# Byte e oggetto dello snapshot della serie delle aree eccellenti (solo la parte «Aree»; i km non hanno serie).
+QUALITY_HASHES=(_pin('bathing#7'),_pin('bathing#8'))
 ARPAT='https://www.arpat.toscana.it/pubblicazione/il-controllo-delle-acque-di-balneazione-stagione-2025/'
 BLUE='https://www.bandierablu.org/common/blueflag.asp?anno=2026&tipo=bb'
 URLS=dict(zip(KEYS,(ARPAT,ARPAT,BLUE)))
@@ -68,8 +71,9 @@ def identity(engine,key,row):
     if not any(t['name']==row['town'] and t['code']==row['code'] for t in engine._catalog['towns']) or row['slug']!='-'.join(row['town'].lower().split()):raise ValueError('bathing_row_identity_changed')
     if row['code'] in NA:
         if row.get('value') is not None or row.get('notApplicable') is not True or row.get('series') is not None or row.get('coastDetail') is not None or any(any(p.get(f) is not None for f in ('value','nonCompliant','total')) for p in row.get('parts',[])):raise ValueError('bathing_not_applicable_changed')
-    elif row.get('notApplicable') or key==KEYS[0] and (row.get('series') is not None or row.get('componentSeries') is not None):raise ValueError('bathing_applicability_or_history_changed')
+    elif row.get('notApplicable'):raise ValueError('bathing_applicability_or_history_changed')
     elif key==KEYS[1]:history_checked(engine,key,row)
+    else:quality_history_checked(engine,key,row)
 
 def history_checked(engine,key,row):
     """La serie dei campioni nel catalogo costruito deve essere esattamente quella dello snapshot fissato (interrogazioni sul tempo ancora bloccate)."""
@@ -81,6 +85,19 @@ def history_checked(engine,key,row):
     share=lambda c:c[0]/c[1]*100 if c[1] else None
     want={p['selectorLabel']:{'years':years,'values':[share(towns[row['code']][str(y)][k]) for y in years]} for p,k in zip(row['parts'],SAMPLES)}
     if len(row['parts'])!=len(SAMPLES) or row.get('componentSeries')!=want or row.get('series')!=want[row['parts'][0]['selectorLabel']]:raise ValueError('bathing_history_changed')
+
+def quality_history_checked(engine,key,row):
+    """Classificazione: nessuna serie di riga; la serie della parte «Aree» deve essere esattamente quella dello snapshot fissato."""
+    if key!=KEYS[0]:return
+    if row.get('series') is not None:raise ValueError('bathing_applicability_or_history_changed')
+    if row.get('componentSeries') is None:return
+    snap,ref=engine.file(QUALITY)
+    if ref.get('path')!=QUALITY or (ref.get('sha256'),fingerprint(snap))!=QUALITY_HASHES or snap.get('qualityGate',{}).get('status')!='PASS' or snap.get('metric')!=key:raise ValueError('bathing_history_changed')
+    years=list(snap['years']);towns=snap['towns']
+    if str(years[-1])!=LABELS[key] or set(towns)!=set(COASTAL) or row['parts'][0].get('key')!='areas':raise ValueError('bathing_history_changed')
+    t=towns[row['code']]
+    want={row['parts'][0]['selectorLabel']:{'years':years,'values':[t[str(y)]['excellent']/t[str(y)]['total']*100 for y in years]}}
+    if row.get('componentSeries')!=want:raise ValueError('bathing_history_changed')
 
 def native(engine,key,row):
     identity(engine,key,row);s,ref=engine.file(NATIVE);family=FAMILIES[key];data=s[family];towns=data['towns'];extra=[]

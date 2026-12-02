@@ -1,5 +1,14 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Chiusura definitiva di storici e confronti: lotto 6 (3/3), classificazione della balneazione (2 dicembre 2026)
+
+- `bathing_quality_history.py`, aggiornatore del bot `lotto6c-bathing` (flag `lotto6cBathing`). Serie della quota di aree eccellenti per Comune costiero 2020–2025: 2020–2024 dal PDF ARPAT «Qualità delle aree di balneazione 2010–2024» letto con le colonne allineate (`pdf_pages(..., layout=True)`); la classe di ogni numero si ricava dalla distanza dalla cella dei km, perché le righe non hanno colonne fisse. Una pagina vale solo se aree eccellenti e aree classificate dei Comuni riproducono la riga «Totale» (e il numero di aree dichiarato dove c'è). Si conservano solo eccellenti e totale: la ripartizione tra le classi inferiori non è garantita. Il 2019 e il 2010–2018 hanno un'altra impaginazione e non entrano. Il 2025 è il valore pubblicato.
+- Versilia (aree eccellenti / classificate): 2020 20/21, 2021 17/21, 2022 18/21, 2023 18/21, 2024 15/21, 2025 14/21.
+- Confronto Toscana 2025 (rapporto ARPAT 2025, tabelle 26 e 27, riscontrato con la frase di sintesi): aree 257/277 (92,8%), km 605,1/620,8 (97,5%). La riga della provincia di Lucca (coincide con i 4 Comuni costieri) deve riprodurre le eccellenti 2024 del PDF storico (15) e quelle 2025 pubblicate (14).
+- I km per classe non sono nel PDF storico: la parte «km di costa» non ha serie (solo `componentSeries["Aree"]`, nessuna `series` di riga, così la lettura km non eredita la serie delle aree). Il riquadro Toscana compare sulla lettura «Aree»; il valore km è nella nota.
+- Chiedi: la serie della classificazione è verificata contro lo snapshot fissato (`bathing#7`/`bathing#8`); le interrogazioni sul tempo restano bloccate.
+- Sonde: testo PDF con colonne allineate (`pdfLayout`, documenti fino a 20 pagine) e occorrenze dell'espressione su pagine generiche (XML/HTML) oltre il testo troncato.
+
 ## Chiusura definitiva di storici e confronti: lotto 6 (2/2), clima e PMO (1 dicembre 2026)
 
 - PMO (decisione di Ema: «non disponibile»): i quattro indicatori del piano di manutenzione ordinaria hanno `serie_storica` SOURCE_UNAVAILABLE; il layer pubblica solo lo stato corrente e non archivia gli stati precedenti.

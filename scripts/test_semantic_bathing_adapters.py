@@ -61,6 +61,13 @@ def regressions(path):
   if key==b.KEYS[0]:
    g=QueryEngine(path,layer='effective');next(r for r in g._catalog['metrics'][key]['rows'] if r['code']=='046005')['series']={'years':[2025],'values':[1.0]}
    rejected(g,dict(request('compare',key),allowPartial=True),'bathing_applicability_or_history_changed')
+   # serie delle aree eccellenti: verificata contro lo snapshot fissato; valori, anni o una parte km aggiunta non sono calcolati
+   if any(r.get('componentSeries') for r in e._catalog['metrics'][key]['rows']):
+    for change in [lambda r:next(iter(r['componentSeries'].values()))['values'].__setitem__(0,1.0),
+                   lambda r:next(iter(r['componentSeries'].values()))['years'].__setitem__(0,2000),
+                   lambda r:r['componentSeries'].__setitem__('km di costa',{'years':[2025],'values':[90.0]})]:
+     g=QueryEngine(path,layer='effective');change(next(r for r in g._catalog['metrics'][key]['rows'] if r['code']=='046033'))
+     rejected(g,dict(request('compare',key),allowPartial=True),'bathing_history_changed')
   r=e.query(dict(request('rank',key),allowPartial=True));assert r['status']=='computed',r
   g=QueryEngine(path,layer='effective');next(r for r in g._catalog['metrics'][key]['rows'] if r['code']=='046018')['value']=0
   rejected(g,dict(request('compare',key),allowPartial=True),'bathing_not_applicable_changed')
