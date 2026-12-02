@@ -8,14 +8,34 @@
   "mefFiscalProbe": [],
   "sourceProbe": [
     {
-      "name": "lotto7-dataflow-cag2010",
-      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1",
-      "match": "id=\"DF_BULK_CAG2010[^\"]*\".{0,700}?</(?:structure:)?Dataflow>"
+      "name": "lotto7-dwl-utilterr",
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERR-data.zip",
+      "match": "(?:^|[;|,\"])(?:046005|046013|046018|046024|046028|046030|046033)(?:[;|,\"]|$)"
     },
     {
-      "name": "lotto7-dsd-utilterr",
-      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BULK_CAG2010_DICA_UTILTERR?references=datastructure",
-      "match": "<(?:structure:)?Dimension [^>]*id=\"[^\"]+\"[^>]*position=\"\\d+\"|<(?:structure:)?Dimension [^>]*position=\"\\d+\"[^>]*id=\"[^\"]+\"|<(?:structure:)?(?:Enumeration|LocalRepresentation)>.{0,200}"
+      "name": "lotto7-dwl-notgen",
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_NOTGEN-data.zip",
+      "match": "(?:^|[;|,\"])(?:046005|046013|046018|046024|046028|046030|046033)(?:[;|,\"]|$)"
+    },
+    {
+      "name": "lotto7-dwl-irrigab",
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_IRRIGAB-data.zip",
+      "match": "(?:^|[;|,\"])(?:046005|046013|046018|046024|046028|046030|046033)(?:[;|,\"]|$)"
+    },
+    {
+      "name": "lotto7-dwl-attivcon",
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_ATTIVCON-data.zip",
+      "match": "(?:^|[;|,\"])(?:046005|046013|046018|046024|046028|046030|046033)(?:[;|,\"]|$)"
+    },
+    {
+      "name": "lotto7-dwl-capoaz",
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_CAPOAZ-data.zip",
+      "match": "(?:^|[;|,\"])(?:046005|046013|046018|046024|046028|046030|046033)(?:[;|,\"]|$)"
+    },
+    {
+      "name": "lotto7-dwl-impenrin",
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_IMPENRIN-data.zip",
+      "match": "(?:^|[;|,\"])(?:046005|046013|046018|046024|046028|046030|046033)(?:[;|,\"]|$)"
     }
   ],
   "ispraSoil": [],
@@ -51,7 +71,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto7-2",
+  "pass": "lotto7-3",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
