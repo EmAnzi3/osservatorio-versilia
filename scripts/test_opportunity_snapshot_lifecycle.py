@@ -81,8 +81,35 @@ def _assert_municipal_contract(payload: dict[str, Any], opportunities: list[dict
     assert headline_total == headline_current + headline_upcoming, municipal
     assert partnership_total == partnership_current + partnership_upcoming, municipal
     assert len(opportunities) == headline_total + partnership_total + review_excluded, municipal
-    assert headline_current > 0 and partnership_current > 0, municipal
+    # Il lifecycle può esaurire una categoria: non imporre quote minime
+    # artificiali. Verificare invece i conteggi contro le schede effettive.
+    from opportunity_municipal_relevance import summarize
+    expected = summarize(opportunities)
+    assert municipal == expected, (municipal, expected)
     return headline_current, headline_upcoming, partnership_current, partnership_upcoming
+
+
+def _test_municipal_lifecycle_contract() -> None:
+    from opportunity_municipal_relevance import summarize
+
+    current = {"municipal_relevance_class": "direct_conditional", "lifecycle_stage": "application_open"}
+    upcoming = {"municipal_relevance_class": "support_finance", "lifecycle_stage": "announced_upcoming"}
+    partner = {"municipal_relevance_class": "partner", "lifecycle_stage": "application_open"}
+    for items in ([current, upcoming, partner], [current, upcoming], [partner], [upcoming]):
+        summary = summarize(items)
+        _assert_municipal_contract({"municipalRelevance": summary}, items)
+
+    # La scomparsa apparente di una partnership ancora presente deve fallire,
+    # anche se i totali dichiarati sono internamente coerenti.
+    forged = summarize([current, upcoming, partner])
+    forged.update(headlineCurrentOrRolling=2, headlineTotal=3,
+                  partnershipCurrentOrRolling=0, partnershipTotal=0)
+    try:
+        _assert_municipal_contract({"municipalRelevance": forged}, [current, upcoming, partner])
+    except AssertionError:
+        pass
+    else:
+        raise AssertionError("Conteggi municipali incoerenti accettati")
 
 
 def verify_release(path: Path) -> None:
@@ -172,6 +199,7 @@ def verify_daily(path: Path) -> None:
 
 
 def main() -> int:
+    _test_municipal_lifecycle_contract()
     parser = argparse.ArgumentParser()
     parser.add_argument("--file", required=True, type=Path)
     parser.add_argument("--mode", choices=("release", "daily"), required=True)
