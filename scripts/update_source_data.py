@@ -2407,6 +2407,7 @@ def main() -> int:
     g.add_argument("--follow", help="espressione regolare dei collegamenti da analizzare")
     g.add_argument("--post", action="append", default=[], help="passo successivo URL::campi (POST, stessa sessione); ripetibile")
     g.add_argument("--match", help="CSV: espressione regolare delle righe da riportare (al posto dei Comuni della Versilia)")
+    g.add_argument("--member", help="ZIP: espressione regolare del solo membro CSV da scorrere riga per riga")
     bb_p = sub.add_parser("bdi-branches", help="sportelli bancari Banca d'Italia (GIAVA)")
     bb_p.add_argument("--year", type=int, required=True, help="anno concluso, es. 2025 (sportelli al 31 dicembre)")
     bb_p.add_argument("--dir", type=Path, help="cartella con succursali.zip e localita.zip già scaricati")
@@ -2561,7 +2562,7 @@ def main() -> int:
         elif args.updater == "source-probe":
             import probe_source_files
 
-            probe_source_files.run(args.name, args.url, args.follow, args.post, args.match)
+            probe_source_files.run(args.name, args.url, args.follow, args.post, args.match, args.member)
         elif args.updater == "mef-fiscal-probe":
             import probe_mef_fiscal
 

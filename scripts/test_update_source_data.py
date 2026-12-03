@@ -2151,6 +2151,9 @@ def source_probe_cases(tmp: Path) -> None:
         scan = probe.scan_large_zip("https://a.it/f.zip", r"^046018", opener_get=lambda u: _cl.closing(_io.BytesIO(zbuf.getvalue())))
         # Tempo esaurito: stato registrato, nessuna eccezione che faccia scadere il workflow.
         late = probe.scan_large_zip("https://a.it/f.zip", r"^046018", opener_get=lambda u: _cl.closing(_io.BytesIO(zbuf.getvalue())), deadline=-1)
+        # Solo il membro scelto: gli altri CSV dell'archivio non vengono letti.
+        only = probe.scan_large_zip("https://a.it/f.zip", r"^046018", opener_get=lambda u: _cl.closing(_io.BytesIO(zbuf.getvalue())), member=r"nessuno")
+        assert only == {}, only
         assert late["error"].startswith("tempo scaduto") and late["bytesDownloaded"] > 0, late
         member = scan["dati.csv"]
         assert member["header"] == ["ITTER107", "Territorio", "Value"] and member["rows"] == 99 and len(member["hits"]) == 50, member

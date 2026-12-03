@@ -80,7 +80,7 @@ LARGE_LIMIT = 2_000_000_000
 LARGE_DEADLINE = 35 * 60  # secondi per archivio: oltre si registra lo stato invece di far scadere il workflow
 
 
-def scan_large_zip(url: str, match: str, opener_get=None, deadline: float | None = None) -> dict[str, Any]:
+def scan_large_zip(url: str, match: str, opener_get=None, deadline: float | None = None, member: str | None = None) -> dict[str, Any]:
     """Archivio ZIP oltre il limite della sonda: lo scarica su disco a blocchi e scorre i CSV riga per riga.
     Restituisce, per colonna, i valori distinti (se al più 80) e le righe che corrispondono a `match` (al più 400)."""
     import csv as _csv
@@ -103,7 +103,7 @@ def scan_large_zip(url: str, match: str, opener_get=None, deadline: float | None
         tmp.seek(0)
         with zipfile.ZipFile(tmp) as z:
             for name in z.namelist():
-                if not name.lower().endswith((".csv", ".txt")):
+                if not name.lower().endswith((".csv", ".txt")) or member and not re.search(member, name):
                     continue
                 with z.open(name) as fh:
                     lines = (raw.decode("utf-8-sig", errors="replace") for raw in fh)
@@ -244,7 +244,8 @@ def forms(page: str, url: str) -> list[dict[str, Any]]:
     return out[:10]
 
 
-def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = None, match: str | None = None) -> dict[str, Any]:
+def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = None, match: str | None = None,
+            member: str | None = None) -> dict[str, Any]:
     item: dict[str, Any] = {"url": url, **({"post": post} if post is not None else {})}
     try:
         data, ctype = fetch(url, data=post.encode() if post is not None else None)
@@ -254,7 +255,7 @@ def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = Non
         if big.head.startswith(b"PK\x03\x04"):
             item["zipHead"] = zip_head(big.head)
             if match:
-                item["zipScan"] = scan_large_zip(url, match)
+                item["zipScan"] = scan_large_zip(url, match, member=member)
         return item
     except RuntimeError as exc:
         item["error"] = str(exc)
@@ -263,6 +264,11 @@ def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = Non
     try:
         if data[:2] == b"PK" and b"xl/" in data[:4000]:
             item["workbook"] = workbook(data)
+        elif data[:2] == b"PK" and member and match:
+            # Archivio con CSV molto grandi una volta estratti: si scorre solo il membro scelto, riga per riga.
+            with zipfile.ZipFile(io.BytesIO(data)) as z:
+                item["members"] = [{"name": i.filename, "bytes": i.file_size} for i in z.infolist()]
+            item["zipScan"] = scan_large_zip(url, match, opener_get=lambda u: __import__("contextlib").closing(io.BytesIO(data)), member=member)
         elif data[:2] == b"PK":
             with zipfile.ZipFile(io.BytesIO(data)) as z:
                 item["members"] = [{"name": i.filename, "bytes": i.file_size} for i in z.infolist()]
@@ -305,14 +311,15 @@ def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = Non
     return item
 
 
-def run(name: str, url: str, follow: str | None = None, posts: list[str] | None = None, match: str | None = None) -> Path:
+def run(name: str, url: str, follow: str | None = None, posts: list[str] | None = None, match: str | None = None,
+        member: str | None = None) -> Path:
     """`posts`: passi successivi «URL::campi urlencoded» inviati in POST nella stessa sessione."""
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{2,60}", name):
         raise RuntimeError("Nome della sonda non valido: minuscole, cifre e trattini")
     path = ROOT / "data" / "source-probes" / f"{name}.json"
     probe = {"schemaVersion": 1, "createdAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
              "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.", "follow": follow,
-             "result": analyse(url, follow, match=match)}
+             "result": analyse(url, follow, match=match, member=member)}
     if posts:
         probe["steps"] = [analyse(target, None, 0, fields) for target, _, fields in (step.partition("::") for step in posts)]
     path.parent.mkdir(parents=True, exist_ok=True)
