@@ -1,0 +1,10 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-03T10:28:28Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://www.regione.toscana.it/-/manutenzione-del-reticolo-idrografico-piani-delle-attivit%C3%A0-dei-consorzi-di-bonifica",
+  "error": "HTTPError: HTTP Error 403: Forbidden"
+ }
+}
