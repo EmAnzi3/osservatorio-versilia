@@ -6,7 +6,23 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [],
+  "sourceProbe": [
+    {
+      "name": "lotto8-regione-pab",
+      "url": "https://www.regione.toscana.it/-/manutenzione-del-reticolo-idrografico-piani-delle-attivit%C3%A0-dei-consorzi-di-bonifica",
+      "match": "(?i)[^<>]{0,160}(allegato|delibera|piano delle attivit|PAB)[^<>]{0,160}"
+    },
+    {
+      "name": "lotto8-mit-search",
+      "url": "https://dati.mit.gov.it/catalog/api/3/action/package_search?q=concessioni%20demaniali%20marittime&rows=30",
+      "match": "\"(?:name|title|url|metadata_modified|format)\": \"[^\"]*\""
+    },
+    {
+      "name": "lotto8-mit-2026",
+      "url": "https://dati.mit.gov.it/catalog/api/3/action/package_show?id=concessioni-demaniali-marittime-a-agosto-2026",
+      "match": "\"(?:name|url|format|size|last_modified)\": \"[^\"]*\""
+    }
+  ],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -40,7 +56,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto7-7",
+  "pass": "lotto8-1",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
