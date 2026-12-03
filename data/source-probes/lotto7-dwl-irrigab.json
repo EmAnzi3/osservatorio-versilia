@@ -1,0 +1,96 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-03T00:58:41Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_IRRIGAB-data.zip",
+  "contentType": "application/x-zip-compressed",
+  "bytes": 70242054,
+  "sha256": "1151a4c8b9d6f5d80701e5a87f93a5a57bc172e85ef56a916e49d4b45c0edc72",
+  "members": [
+   {
+    "name": "CSV - DATI CODICI E DESCRIZIONI - DATA AND DESCRIPTION/",
+    "bytes": 0
+   },
+   {
+    "name": "CSV - DATI CODICI E DESCRIZIONI - DATA AND DESCRIPTION/DICA_IRRIGAB-data-en.csv",
+    "bytes": 722298428
+   },
+   {
+    "name": "CSV - DATI CODICI E DESCRIZIONI - DATA AND DESCRIPTION/DICA_IRRIGAB-data-it.csv",
+    "bytes": 770748065
+   },
+   {
+    "name": "CSV - DATI SOLO CODICI - DATA ONLY CODES/",
+    "bytes": 0
+   },
+   {
+    "name": "CSV - DATI SOLO CODICI - DATA ONLY CODES/DICA_IRRIGAB-data.csv",
+    "bytes": 199177275
+   },
+   {
+    "name": "METADATA/",
+    "bytes": 0
+   },
+   {
+    "name": "METADATA/DICA_IRRIGAB-lower-20251020220049.xls",
+    "bytes": 190976
+   },
+   {
+    "name": "METADATA/DICA_IRRIGAB-topmeta-20251020220049.xls",
+    "bytes": 44032
+   },
+   {
+    "name": "METADATA/DimCLASSE_SAU-data.csv",
+    "bytes": 2082
+   },
+   {
+    "name": "METADATA/DimCOLTIV_CONDUZ-data.csv",
+    "bytes": 644
+   },
+   {
+    "name": "METADATA/DimFONTE_RISNATUR-data.csv",
+    "bytes": 1710
+   },
+   {
+    "name": "METADATA/DimFORMGIUR-data.csv",
+    "bytes": 18976
+   },
+   {
+    "name": "METADATA/DimITTER107-data.csv",
+    "bytes": 1032408
+   },
+   {
+    "name": "METADATA/DimSI_NO-data.csv",
+    "bytes": 130
+   },
+   {
+    "name": "METADATA/DimTIME-data.csv",
+    "bytes": 168022
+   },
+   {
+    "name": "METADATA/DimTIPO_DATO5-data.csv",
+    "bytes": 6342
+   },
+   {
+    "name": "METADATA/DimTIPO_DATO5_DETT-data.csv",
+    "bytes": 22726
+   },
+   {
+    "name": "METADATA/DimTITOLO_STUDIO-data.csv",
+    "bytes": 9888
+   },
+   {
+    "name": "METADATA/DimTIT_POSSESSO-data.csv",
+    "bytes": 2148
+   },
+   {
+    "name": "METADATA/DimZONA_ALTIM-data.csv",
+    "bytes": 538
+   }
+  ],
+  "memberWorkbooks": {},
+  "parseError": "Error: new-line character seen in unquoted field - do you need to open the file with newline=''?"
+ }
+}
