@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "status": "PASS",
-  "catalogSha256": "1164acfba0e77f7adf8245599e687d10602f269bb55f0484bd2260a226adfe38",
+  "catalogSha256": "17ff7f9b76fbb75b91721057520e2c9583a8bc2c3279267f4a5a3a4c30c6c881",
   "engineSha256": "2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7",
   "programSha256": "c37e0defcade0ebdcb768631ba0f99d4413e5718b869e4c3ca7c66b196a2a109",
   "limits": [
@@ -17,7 +17,7 @@
   "expectedRefusals": 91,
   "unexpectedFailures": 0,
   "baselineQuestions": 20,
-  "evidenceSha256": "997dca45c8434d1ab9c250265563bf1d9ddf0ccc950df0952e3528dc36e657ed",
+  "evidenceSha256": "57b531062b19d454d50229938c13c96d0fb15bdc94f480b094b552675d65b425",
   "evidenceHashFormat": "UTF-8, sorted JSON keys, indent 2, trailing LF; declared catalog locations addressed by matching SHA256; distinct source paths and all pointers preserved",
   "baselineQuestionsSha256": "a90db8e808a49542860fe74cc3db2c92a6372d6e3354b61f8644decfebcc92ca",
   "questionPlans": 51,

@@ -1,5 +1,13 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Chiusura definitiva di storici e confronti: lotto 7, agricoltura (censimento 2010) (3 dicembre 2026)
+
+- I dati comunali del censimento 2010 sono solo negli archivi Istat `DWL/censtatv5db/Agricoltura/DICA_<X>-data.zip` (i flussi SDMX `DF_BULK_CAG2010_*` sono «solo file»; il 403 era sull'elenco della cartella, non sui file). Gli archivi sono grandi (NOTGEN 943 MB, UTILTERR 1,56 GB) e scaricano a ~35 MB/min: le sonde ZIP ora hanno un tempo massimo per archivio (`LARGE_DEADLINE`, stato registrato invece della scadenza del workflow) e `--member` per scorrere un solo CSV (quello con i soli codici).
+- `agri2010_history.py`, aggiornatore del bot `lotto7-agriculture` (flag `lotto7Agriculture`): righe dei totali di DICA_NOTGEN. Aziende = HO per centro aziendale (stessa definizione 2020); dimensione media = ARU / (HO − HO nella classe HE_0), come ARU/FUAA del 2020. Riscontro sui totali pubblicati 2010: Toscana (ITE1, NUTS 2006) 72.686 aziende e 754.345 ha, Italia 1.620.884 e 12.856.048 ha.
+- Serie 2010–2020 pubblicate per `agriculturalFarms` e `averageAgriculturalFarmSize` (es. Camaiore 778 → 319 aziende; Massarosa 3,9 → 5,2 ha per azienda).
+- Fuori, con motivo: SAU territoriale (il 2020 usa la localizzazione dei terreni, NOTGEN il centro aziendale; serve UTILTERR, troppo lento per un giro del bot); superficie irrigata (IRRIGAB 2010 dà la superficie irrigabile, non quella irrigata); colture, diversificazione, ricambio (archivi non ancora letti).
+- Ambiente locale: dopo il riavvio del container Playwright di sistema è 1.63 e fallisce `test_a7_static_pilot` per la CSP (`unsafe-eval`); il preflight locale gira con Playwright 1.62.0 come `requirements-ci.txt` (venv con i browser esistenti collegati).
+
 ## Chiusura definitiva di storici e confronti: lotto 6 (3/3), classificazione della balneazione (2 dicembre 2026)
 
 - `bathing_quality_history.py`, aggiornatore del bot `lotto6c-bathing` (flag `lotto6cBathing`). Serie della quota di aree eccellenti per Comune costiero 2020–2025: 2020–2024 dal PDF ARPAT «Qualità delle aree di balneazione 2010–2024» letto con le colonne allineate (`pdf_pages(..., layout=True)`); la classe di ogni numero si ricava dalla distanza dalla cella dei km, perché le righe non hanno colonne fisse. Una pagina vale solo se aree eccellenti e aree classificate dei Comuni riproducono la riga «Totale» (e il numero di aree dichiarato dove c'è). Si conservano solo eccellenti e totale: la ripartizione tra le classi inferiori non è garantita. Il 2019 e il 2010–2018 hanno un'altra impaginazione e non entrano. Il 2025 è il valore pubblicato.

@@ -1,0 +1,10 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-02T16:16:59Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "http://dati-censimentoagricoltura.istat.it/Index.aspx",
+  "error": "InvalidURL: URL can't contain control characters. 'esploradati.istat.it ' (found at least ' ')"
+ }
+}

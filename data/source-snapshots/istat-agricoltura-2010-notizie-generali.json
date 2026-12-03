@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "referenceYear": 2010,
+  "years": [
+    2010,
+    2020
+  ],
+  "source": {
+    "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_NOTGEN-data.zip",
+    "member": "DATA ONLY CODES",
+    "rowsRead": 27092310
+  },
+  "towns": {
+    "046005": {
+      "farms": 778,
+      "farmsWithSau": 777,
+      "sauCenterHa": 1116.77
+    },
+    "046013": {
+      "farms": 19,
+      "farmsWithSau": 19,
+      "sauCenterHa": 42.87
+    },
+    "046018": {
+      "farms": 318,
+      "farmsWithSau": 315,
+      "sauCenterHa": 1236.95
+    },
+    "046024": {
+      "farms": 260,
+      "farmsWithSau": 260,
+      "sauCenterHa": 486.58
+    },
+    "046028": {
+      "farms": 175,
+      "farmsWithSau": 175,
+      "sauCenterHa": 344.92
+    },
+    "046030": {
+      "farms": 111,
+      "farmsWithSau": 110,
+      "sauCenterHa": 318.98
+    },
+    "046033": {
+      "farms": 266,
+      "farmsWithSau": 260,
+      "sauCenterHa": 525.1
+    }
+  },
+  "checks": {
+    "ITE1": {
+      "sauCenterHa": 754344.83,
+      "farms": 72686.0,
+      "farmsWithoutSau": 206.0
+    },
+    "IT": {
+      "farmsWithoutSau": 5294.0,
+      "farms": 1620884.0,
+      "sauCenterHa": 12856047.82
+    }
+  },
+  "rule": "Righe dei totali (tutte le dimensioni a TOT/ALL/TOTAL). Aziende = HO per centro aziendale; aziende con SAU = HO − HO nella classe HE_0; SAU = ARU per centro aziendale.",
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "7/7 Comuni con aziende e SAU",
+      "ogni totale presente una sola volta",
+      "Toscana e Italia = totali pubblicati del censimento 2010"
+    ]
+  },
+  "createdAt": "2026-12-03T04:52:16Z",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py lotto7-agriculture",
+    "where": "runner GitHub Actions"
+  }
+}

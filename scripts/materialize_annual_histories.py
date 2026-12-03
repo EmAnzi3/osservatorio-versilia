@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "site-data.json"
 MODULES = ("waste_cost_history", "seasonality_history", "fiscal_recovery_history", "rgs_staff_history", "ftth_history", "rsa_history", "infancy_history", "posas_history",
            "school_sites_history", "hospital_history", "social_spending_history", "bathing_history",
-           "bathing_quality_history")
+           "bathing_quality_history", "agri2010_history")
 
 
 def main() -> None:

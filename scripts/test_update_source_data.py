@@ -2149,6 +2149,12 @@ def source_probe_cases(tmp: Path) -> None:
         assert probe.zip_head(zbuf.getvalue()[:300])["text"].startswith("ITTER107;Territorio;Value"), probe.zip_head(zbuf.getvalue()[:300])
         import contextlib as _cl
         scan = probe.scan_large_zip("https://a.it/f.zip", r"^046018", opener_get=lambda u: _cl.closing(_io.BytesIO(zbuf.getvalue())))
+        # Tempo esaurito: stato registrato, nessuna eccezione che faccia scadere il workflow.
+        late = probe.scan_large_zip("https://a.it/f.zip", r"^046018", opener_get=lambda u: _cl.closing(_io.BytesIO(zbuf.getvalue())), deadline=-1)
+        # Solo il membro scelto: gli altri CSV dell'archivio non vengono letti.
+        only = probe.scan_large_zip("https://a.it/f.zip", r"^046018", opener_get=lambda u: _cl.closing(_io.BytesIO(zbuf.getvalue())), member=r"nessuno")
+        assert only == {}, only
+        assert late["error"].startswith("tempo scaduto") and late["bytesDownloaded"] > 0, late
         member = scan["dati.csv"]
         assert member["header"] == ["ITTER107", "Territorio", "Value"] and member["rows"] == 99 and len(member["hits"]) == 50, member
         assert member["distinct"]["ITTER107"] == {"046018": 50, "ITTER107": 49}, member["distinct"]
@@ -2335,6 +2341,49 @@ def bathing_quality_cases() -> None:
         raise AssertionError("anno pubblicato non verificato")
     except bq.BathingQualityError:
         pass
+
+
+def agri2010_cases() -> None:
+    """Censimento 2010: righe dei totali lette una volta sola, aziende con SAU = aziende − classe HE_0, riscontro sui totali
+    pubblicati di Toscana e Italia; la serie 2010–2020 si appoggia al valore 2020 pubblicato."""
+    import re as _re
+    import agri2010_history as ag
+
+    def line(code, kind, value, sau="TOT"):
+        return [code, kind, "ALL", "TOT", sau, "TOT", "TOT", "TOT", "ALL", "TOT", "TOT", "ALL", "TOTAL", "2010", str(value), " "]
+    data = {"046005": (778, 1, 1116.77), "046013": (19, 0, 42.87), "046018": (318, 3, 1236.95), "046024": (260, 0, 486.58),
+            "046028": (175, 0, 344.92), "046030": (111, 1, 318.98), "046033": (266, 6, 525.1),
+            "ITE1": (72686, 206, 754344.83), "IT": (1620884, 0, 12856047.82)}
+    rows = []
+    for code, (ho, zero, aru) in data.items():
+        rows += [line(code, "HO", ho), line(code, "ARU", aru)] + ([line(code, "HO", zero, "HE_0")] if zero else [])
+    pat = _re.compile(ag.pattern())
+    noise = [line("046005", "HO", 5, "HE1-1_99"), line("046005", "ART", 9), ["046005", "HO", "ALL", "TOT", "TOT", "TOT", "X11"] + ["TOT"] * 6 + ["2010", "3", " "]]
+    assert all(pat.search("|".join(r)) for r in rows) and not any(pat.search("|".join(r)) for r in noise)
+    scan = lambda url, match, member: {"DICA_NOTGEN-data.csv": {"rows": 27092310, "hits": rows}} if member == ag.MEMBER else {}
+    snap = ag.build_snapshot(scan)
+    assert snap["towns"]["046018"] == {"farms": 318, "farmsWithSau": 315, "sauCenterHa": 1236.95}, snap["towns"]["046018"]
+    assert snap["towns"]["046013"]["farmsWithSau"] == 19 and snap["years"] == [2010, 2020]
+    for broken in (rows + [line("046005", "HO", 779)], [r for r in rows if r[0] != "046030"],
+                   [line("IT", "HO", 1620885) if r[0] == "IT" and r[1] == "HO" and r[4] == "TOT" else r for r in rows]):
+        try:
+            ag.build_snapshot(lambda u, m, mem: {"x.csv": {"rows": 1, "hits": broken}})
+            raise AssertionError("totali 2010 non verificati")
+        except ag.Agri2010Error:
+            pass
+    for incomplete in ({"error": "tempo scaduto durante lo scaricamento"}, {"x.csv": {"rows": 1, "hits": rows, "partial": "tempo"}}):
+        try:
+            ag.build_snapshot(lambda u, m, mem: incomplete)
+            raise AssertionError("lettura incompleta accettata")
+        except ag.Agri2010Error:
+            pass
+    metrics = {k: {"meta": {"year": "2020"}, "method": {}, "rows": [{"town": c, "code": c, "value": v, "year": 2020}
+                                                                    for c, v in (("046018", 192 if k == "agriculturalFarms" else 5.16),)]}
+               for k in ag.METRICS}
+    snap["towns"] = {"046018": snap["towns"]["046018"]}
+    ag.apply(metrics, snap, ag.SNAPSHOT)
+    assert metrics["agriculturalFarms"]["rows"][0]["series"] == {"years": [2010, 2020], "values": [318, 192]}
+    assert metrics["averageAgriculturalFarmSize"]["rows"][0]["series"]["values"] == [1236.95 / 315, 5.16]
 
 
 def lotto6_environment_cases() -> None:
@@ -2738,6 +2787,7 @@ def main() -> None:
     lotto5_history_cases()
     social_spending_history_cases()
     lotto6_environment_cases()
+    agri2010_cases()
     bathing_quality_cases()
     climate_reference_cases()
     pharmacy_history_cases()
