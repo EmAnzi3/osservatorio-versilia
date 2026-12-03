@@ -245,7 +245,7 @@ def forms(page: str, url: str) -> list[dict[str, Any]]:
 
 
 def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = None, match: str | None = None,
-            member: str | None = None) -> dict[str, Any]:
+            member: str | None = None, deadline: float | None = None) -> dict[str, Any]:
     item: dict[str, Any] = {"url": url, **({"post": post} if post is not None else {})}
     try:
         data, ctype = fetch(url, data=post.encode() if post is not None else None)
@@ -255,7 +255,7 @@ def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = Non
         if big.head.startswith(b"PK\x03\x04"):
             item["zipHead"] = zip_head(big.head)
             if match:
-                item["zipScan"] = scan_large_zip(url, match, member=member)
+                item["zipScan"] = scan_large_zip(url, match, member=member, deadline=deadline)
         return item
     except RuntimeError as exc:
         item["error"] = str(exc)
@@ -312,14 +312,14 @@ def analyse(url: str, follow: str | None, depth: int = 0, post: str | None = Non
 
 
 def run(name: str, url: str, follow: str | None = None, posts: list[str] | None = None, match: str | None = None,
-        member: str | None = None) -> Path:
+        member: str | None = None, deadline: float | None = None) -> Path:
     """`posts`: passi successivi «URL::campi urlencoded» inviati in POST nella stessa sessione."""
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{2,60}", name):
         raise RuntimeError("Nome della sonda non valido: minuscole, cifre e trattini")
     path = ROOT / "data" / "source-probes" / f"{name}.json"
     probe = {"schemaVersion": 1, "createdAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
              "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.", "follow": follow,
-             "result": analyse(url, follow, match=match, member=member)}
+             "result": analyse(url, follow, match=match, member=member, deadline=deadline)}
     if posts:
         probe["steps"] = [analyse(target, None, 0, fields) for target, _, fields in (step.partition("::") for step in posts)]
     path.parent.mkdir(parents=True, exist_ok=True)

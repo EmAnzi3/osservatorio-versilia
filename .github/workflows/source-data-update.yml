@@ -171,7 +171,7 @@ jobs:
           commands += [["mef-imu-benchmark", "--year", str(int(r["year"])), "--scope", r.get("scope", "toscana")] + (["--deadline", str(float(r["deadline"]))] if r.get("deadline") is not None else []) for r in request.get("mefImuBenchmark", [])]
           commands += [["opencivitas-needs"] + (["--year", str(int(y))] if y else []) for y in request.get("opencivitasNeeds", [])]
           commands += [["sdmx-probe", "--name", str(p["name"])] + (["--find", str(p["find"])] if p.get("find") else ["--flow", str(p["flow"]), "--key", str(p.get("key", "all"))]) + (["--start", str(p["start"])] if p.get("start") else []) for p in request.get("sdmxProbe", [])]
-          commands += [["source-probe", "--name", str(p["name"]), "--url", str(p["url"])] + (["--follow", str(p["follow"])] if p.get("follow") else []) + [a for step in p.get("post", []) for a in ("--post", str(step))] + (["--match", str(p["match"])] if p.get("match") else []) + (["--member", str(p["member"])] if p.get("member") else []) for p in request.get("sourceProbe", [])]
+          commands += [["source-probe", "--name", str(p["name"]), "--url", str(p["url"])] + (["--follow", str(p["follow"])] if p.get("follow") else []) + [a for step in p.get("post", []) for a in ("--post", str(step))] + (["--match", str(p["match"])] if p.get("match") else []) + (["--member", str(p["member"])] if p.get("member") else []) + (["--deadline", str(p["deadline"])] if p.get("deadline") else []) for p in request.get("sourceProbe", [])]
           failed = 0
           for args in commands:
               print("::group::" + " ".join(args))
