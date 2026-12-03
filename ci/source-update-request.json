@@ -6,20 +6,7 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [
-    {
-      "name": "lotto7-dwl-notgen-sau0",
-      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_NOTGEN-data.zip",
-      "match": "^\"?(?:046005|046013|046018|046024|046028|046030|046033|ITE1|ITE12|ITI1|ITI12)\"?[;|,]\"?HO\"?[;|,]\"?ALL\"?[;|,]\"?TOT\"?[;|,]\"?HE_0\"?[;|,]\"?TOT\"?[;|,]\"?TOT\"?[;|,]\"?TOT\"?[;|,]\"?ALL\"?[;|,]\"?TOT\"?[;|,]\"?TOT\"?[;|,]\"?ALL\"?[;|,]\"?TOTAL\"?[;|,]|^\"?(?:046005|046013|046018|046024|046028|046030|046033|ITE1|ITE12|ITI1|ITI12)\"?[;|,]\"?(?:HO|ARU)\"?[;|,]\"?ALL\"?[;|,]\"?TOT\"?[;|,]\"?TOT\"?[;|,]\"?TOT\"?[;|,]\"?TOT\"?[;|,]\"?TOT\"?[;|,]\"?ALL\"?[;|,]\"?TOT\"?[;|,]\"?TOT\"?[;|,]\"?ALL\"?[;|,]\"?TOTAL\"?[;|,]",
-      "member": "DATA ONLY CODES"
-    },
-    {
-      "name": "lotto7-dwl-irrigab-codici",
-      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_IRRIGAB-data.zip",
-      "match": "^\"?(?:046005|046013|046018|046024|046028|046030|046033)\"?[;|,]",
-      "member": "DATA ONLY CODES"
-    }
-  ],
+  "sourceProbe": [],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -53,12 +40,13 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto7-6",
+  "pass": "lotto7-7",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
   "istatSocialSpendingHistory": false,
   "lotto6Environment": false,
   "lotto6bEnvironment": false,
-  "lotto6cBathing": false
+  "lotto6cBathing": false,
+  "lotto7Agriculture": true
 }
