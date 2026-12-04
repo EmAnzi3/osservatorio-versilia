@@ -140,6 +140,131 @@
   },
   "verifiedEntries": [
     {
+      "coverage_id": "auto-9b0d97585d3b107d",
+      "municipal_relevance_class": "direct_conditional",
+      "replace_existing": true,
+      "source_id": "regione-toscana-tutti",
+      "title": "Tutela della natura e della biodiversità: bando per la selezione di beneficiari e interventi",
+      "url": "https://www.regione.toscana.it/it/-/tutela-della-natura-e-della-biodiversit%C3%A0-bando-per-la-selezione-di-beneficiari-e-interventi",
+      "source_label": "Regione Toscana",
+      "publisher": "Regione Toscana",
+      "required_terms": [
+        "26227 del 23 novembre 2026",
+        "forma associata",
+        "14:00 del 3 marzo"
+      ],
+      "published_at": "2026-12-02",
+      "opens_at": "2026-12-03",
+      "deadline_at": "2027-03-03",
+      "deadline_time": "14:00",
+      "applicant_type": "Enti locali toscani e altri soggetti pubblici previsti dal bando",
+      "final_beneficiaries": "Habitat, specie e patrimonio naturale della Toscana",
+      "geographic_scope": "Toscana",
+      "project_requirements": "Il Comune può presentare domanda singolarmente; in forma associata è richiesta una ATS con capofila. Verificare le tipologie di intervento e la premialità per aree protette e siti Natura 2000.",
+      "category": "ambiente",
+      "description": "Interventi di tutela e ripristino di habitat e biodiversità. Dotazione iniziale 823.775,40 euro, contributo fino al 100% delle spese ammissibili.",
+      "condition_label": "Intervento ammissibile secondo il bando FESR",
+      "evidence_verified_at": "2026-12-04",
+      "allow_recent_evidence_fallback": true,
+      "first_seen_at": "2026-12-04",
+      "lifecycle_stage": "application_open",
+      "eligibility": "conditional",
+      "municipality_role": "direct_applicant",
+      "municipality_status_overrides": {
+        "Camaiore": {
+          "status": "conditional",
+          "reason": "Il Comune toscano è un ente locale ammissibile anche singolarmente, con progetto conforme al bando."
+        },
+        "Forte dei Marmi": {
+          "status": "conditional",
+          "reason": "Il Comune toscano è un ente locale ammissibile anche singolarmente, con progetto conforme al bando."
+        },
+        "Massarosa": {
+          "status": "conditional",
+          "reason": "Il Comune toscano è un ente locale ammissibile anche singolarmente, con progetto conforme al bando."
+        },
+        "Pietrasanta": {
+          "status": "conditional",
+          "reason": "Il Comune toscano è un ente locale ammissibile anche singolarmente, con progetto conforme al bando."
+        },
+        "Seravezza": {
+          "status": "conditional",
+          "reason": "Il Comune toscano è un ente locale ammissibile anche singolarmente, con progetto conforme al bando."
+        },
+        "Stazzema": {
+          "status": "conditional",
+          "reason": "Il Comune toscano è un ente locale ammissibile anche singolarmente, con progetto conforme al bando."
+        },
+        "Viareggio": {
+          "status": "conditional",
+          "reason": "Il Comune toscano è un ente locale ammissibile anche singolarmente, con progetto conforme al bando."
+        }
+      }
+    },
+    {
+      "coverage_id": "mlps-dimore-2026",
+      "municipal_relevance_class": "direct_conditional",
+      "replace_existing": true,
+      "source_id": "mlps-social-services",
+      "source_label": "Ministero del Lavoro e delle Politiche Sociali",
+      "publisher": "Ministero del Lavoro e delle Politiche Sociali",
+      "title": "D.I.Mo.R.E. · Soluzioni abitative per persone fragili",
+      "url": "https://trasparenza.lavoro.gov.it/archivio105_procedure-dal-01012024_0_631_984_1.html",
+      "required_terms": [
+        "D.I.Mo.R.E.",
+        "5 marzo 2027",
+        "23:59",
+        "Ambiti Territoriali Sociali"
+      ],
+      "published_at": "2026-12-01",
+      "opens_at": "2026-12-02",
+      "deadline_at": "2027-03-05",
+      "deadline_time": "23:59",
+      "applicant_type": "Comune o Ambito Territoriale Sociale",
+      "final_beneficiaries": "Anziani, persone con disabilità e persone senza dimora in condizioni di fragilità economica",
+      "geographic_scope": "Italia · assegnazione per categoria regionale e linea di intervento",
+      "project_requirements": "Recupero di immobili esistenti di proprietà pubblica o destinati a uso pubblico. Non sono ammesse nuove costruzioni o immobili collabenti. Domanda tramite Multifondo; una proposta per ciascuna linea.",
+      "category": "sociale",
+      "description": "Dotazione nazionale di 278,5 milioni di euro per soluzioni alloggiative inclusive e cohousing per anziani.",
+      "condition_label": "Disponibilità di immobile ammissibile e progetto conforme",
+      "evidence_verified_at": "2026-12-04",
+      "allow_recent_evidence_fallback": true,
+      "first_seen_at": "2026-12-04",
+      "lifecycle_stage": "application_open",
+      "eligibility": "conditional",
+      "municipality_role": "direct_applicant",
+      "municipality_status_overrides": {
+        "Camaiore": {
+          "status": "conditional",
+          "reason": "Il Comune può candidarsi direttamente, se dispone di un immobile ammissibile e di un progetto conforme."
+        },
+        "Forte dei Marmi": {
+          "status": "conditional",
+          "reason": "Il Comune può candidarsi direttamente, se dispone di un immobile ammissibile e di un progetto conforme."
+        },
+        "Massarosa": {
+          "status": "conditional",
+          "reason": "Il Comune può candidarsi direttamente, se dispone di un immobile ammissibile e di un progetto conforme."
+        },
+        "Pietrasanta": {
+          "status": "conditional",
+          "reason": "Il Comune può candidarsi direttamente, se dispone di un immobile ammissibile e di un progetto conforme."
+        },
+        "Seravezza": {
+          "status": "conditional",
+          "reason": "Il Comune può candidarsi direttamente, se dispone di un immobile ammissibile e di un progetto conforme."
+        },
+        "Stazzema": {
+          "status": "conditional",
+          "reason": "Il Comune può candidarsi direttamente, se dispone di un immobile ammissibile e di un progetto conforme."
+        },
+        "Viareggio": {
+          "status": "conditional",
+          "reason": "Il Comune può candidarsi direttamente, se dispone di un immobile ammissibile e di un progetto conforme."
+        }
+      }
+    },
+    {
       "coverage_id": "eu-c4t-groundwork-2026",
       "source_id": "eu-c4t-groundwork",
       "source_label": "UE · C4T GROUNDWORK",
@@ -1251,6 +1376,13 @@
     }
   ],
   "publicationExclusions": [
+    {
+      "coverage_id": "auto-14e1274467d3fa06",
+      "url": "https://www.statocitta.it/home/notizie-e-comunicati/2026/",
+      "reasonCode": "aggregate_listing_mixed_distinct_calls",
+      "reason": "Pagina indice, non un bando: il 15 gennaio appartiene al Fondo spese di progettazione e non all’avviso D.I.Mo.R.E. La scheda D.I.Mo.R.E. usa il permalink del Ministero del Lavoro.",
+      "reviewed_at": "2026-12-04"
+    },
     {
       "coverage_id": "rt-artea-immobile-sede-2026",
       "url": "https://www.regione.toscana.it/it/-/avviso-pubblico-per-ricerca-di-un-immobile-da-destinare-a-sede-di-artea",

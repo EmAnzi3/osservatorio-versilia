@@ -175,7 +175,46 @@ def test_verified_policy_keeps_gaps_visible_and_content_gates_blocking() -> None
         else:
             raise AssertionError("Strict policy stopped blocking discovery gaps")
 
+def test_december_municipal_cards_use_reviewed_details() -> None:
+    from opportunity_daily_refresh_audit_fixed import _inject_fix_entries, _load_fixes
+    from opportunity_municipal_relevance import apply_to_payload
+
+    bio_id = "auto-9b0d97585d3b107d"
+    dimore_id = "mlps-dimore-2026"
+    old_id = "auto-14e1274467d3fa06"
+    entries = {x["coverage_id"]: x for x in _load_fixes()["verifiedEntries"]}
+    bio, dimore = entries[bio_id], entries[dimore_id]
+    old = next(x for x in _load_fixes()["publicationExclusions"] if x["coverage_id"] == old_id)
+    hold = {"coverage_id": "unrelated-hold", "reason": "unresolved"}
+    result = {
+        "opportunities": [
+            {"coverage_id": "unclassified-bio", "url": bio["url"],
+             "municipality_role": "partner", "partnership_required": True, "auto_qualification": {}},
+            {"coverage_id": old_id, "url": old["url"], "deadline_at": "2027-01-15"},
+        ],
+        "continuityHold": [{"coverage_id": old_id, "url": old["url"]}],
+        "coverageHold": [hold],
+    }
+    details = {entry["url"]: "<p>" + " ".join(entry["required_terms"]) + "</p>"
+               for entry in (bio, dimore)}
+    for _ in range(2):
+        _inject_fix_entries(result, date(2026, 12, 4), detail_payloads=details, live=False)
+    cards = {row["coverage_id"]: row for row in result["opportunities"]}
+    assert sum(row["url"] == bio["url"] for row in result["opportunities"]) == 1
+    assert sum(row["url"] == dimore["url"] for row in result["opportunities"]) == 1
+    assert old_id not in cards and result["continuityHold"] == []
+    assert hold in result["coverageHold"]
+    apply_to_payload(result)
+    assert cards[bio_id]["municipality_role"] == "direct_applicant"
+    assert cards[bio_id]["municipal_headline"]
+    assert not cards[bio_id]["partnership_required"] and "auto_qualification" not in cards[bio_id]
+    assert (cards[bio_id]["deadline_at"], cards[bio_id]["deadline_time"]) == ("2027-03-03", "14:00")
+    assert cards[dimore_id]["url"] == dimore["url"]
+    assert (cards[dimore_id]["deadline_at"], cards[dimore_id]["deadline_time"]) == ("2027-03-05", "23:59")
+
+
 def main() -> int:
+    test_december_municipal_cards_use_reviewed_details()
     test_verified_policy_keeps_gaps_visible_and_content_gates_blocking()
     test_scan_budget_exhaustion_blocks_publication()
     test_clean_run()
