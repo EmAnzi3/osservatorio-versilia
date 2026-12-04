@@ -8,18 +8,18 @@
   "mefFiscalProbe": [],
   "sourceProbe": [
     {
-      "name": "lotto8-dwl-utilterrubi",
+      "name": "lotto8-dwl-utilterrubi-tot",
       "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERRUBI-data.zip",
-      "match": "^\"?(?:046005|046013|046018|046024|046028|046030|046033)\"?[;|,]",
       "member": "DATA ONLY CODES",
-      "deadline": 2400
+      "deadline": 2400,
+      "match": "^\"?(?:046018|ITE1|ITI1|IT)\"?\\|[^|]+\\|[^|]+\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|[^|]+\\|[^|]+\\|\"?AREAUTI\"?\\|"
     },
     {
-      "name": "lotto8-dwl-irrigatfg",
+      "name": "lotto8-dwl-irrigatfg-tot",
       "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_IRRIGATFG-data.zip",
-      "match": "^\"?(?:046005|046013|046018|046024|046028|046030|046033)\"?[;|,]",
       "member": "DATA ONLY CODES",
-      "deadline": 2400
+      "deadline": 2400,
+      "match": "^\"?(?:046005|046013|046018|046024|046028|046030|046033|ITE1|ITI1|IT)\"?\\|\"?(?:IA|HO)\"?\\|\"?FIATED\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|[^|]+\\|\"?ALL\"?\\|\"?TOT\"?\\|\"?ALL\"?\\|\"?ALL\"?\\|"
     }
   ],
   "ispraSoil": [],
@@ -55,7 +55,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto8-5",
+  "pass": "lotto8-6",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
