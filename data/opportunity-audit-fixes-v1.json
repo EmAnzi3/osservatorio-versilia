@@ -141,6 +141,7 @@
   "verifiedEntries": [
     {
       "coverage_id": "auto-9b0d97585d3b107d",
+      "municipal_relevance_class": "direct_conditional",
       "replace_existing": true,
       "source_id": "regione-toscana-tutti",
       "title": "Tutela della natura e della biodiversità: bando per la selezione di beneficiari e interventi",
@@ -202,6 +203,7 @@
     },
     {
       "coverage_id": "mlps-dimore-2026",
+      "municipal_relevance_class": "direct_conditional",
       "replace_existing": true,
       "source_id": "mlps-social-services",
       "source_label": "Ministero del Lavoro e delle Politiche Sociali",
