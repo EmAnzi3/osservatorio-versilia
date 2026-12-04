@@ -8,18 +8,11 @@
   "mefFiscalProbe": [],
   "sourceProbe": [
     {
-      "name": "lotto8-dwl-utilterrubi-labels",
+      "name": "lotto8-dwl-utilterrubi-labels2",
       "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERRUBI-data.zip",
-      "member": "DATA AND DESCRIPTION/.*-it",
-      "deadline": 1500,
-      "match": "(?:^|[;|,])\"?(?:ARM|ARTM|ARUM|AU)\"?[;|,].*[;|,]\"?(?:ALA|AUC|AUOC|ALLAU)\"?[;|,]"
-    },
-    {
-      "name": "lotto8-dwl-utilterrubi-massarosa",
-      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERRUBI-data.zip",
-      "member": "DATA ONLY CODES",
-      "deadline": 2400,
-      "match": "^\"?046018\"?\\|\"?ARM\"?\\|\"?AUC\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?9\"?\\|\"?9\"?\\|"
+      "member": "DATA AND DESCRIPTION/.*-en|DATA ONLY CODES",
+      "deadline": 4200,
+      "match": "^\"?046018\"?\\|\"?ARM\"?\\|\"?AUC\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?9\"?\\|\"?9\"?\\||^(?=.*[A-Za-z]{3,} [A-Za-z]{3,})(?=.*[;|,]\"?ARM\"?[;|,])(?=.*[;|,]\"?(?:ALA|AUC|AUOC)\"?[;|,]).*[;|,]\"?AREAUTI\"?[;|,]"
     }
   ],
   "ispraSoil": [],
@@ -55,7 +48,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto8-8",
+  "pass": "lotto8-9",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
