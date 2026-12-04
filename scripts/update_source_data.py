@@ -1593,6 +1593,27 @@ def update_lotto7_agriculture(dry_run: bool, scan=None) -> Changes:
                                                                    "where": _where()}})
     return changes
 
+def update_lotto8_agriculture(dry_run: bool, scan=None) -> Changes:
+    """Lotto 8: censimento dell'agricoltura 2010 (archivi Istat DICA_UTILTERRUBI e DICA_IRRIGATFG), secondo punto di SAU
+    territoriale e superficie irrigata."""
+    import agri2010_territory as at
+    import probe_source_files as psf
+
+    if scan is None:
+        def scan(url: str, match: str, member: str) -> dict:
+            return psf.scan_large_zip(url, match, member=member, deadline=(45 if "UTILTERRUBI" in url else 30) * 60)
+    try:
+        snap = at.build_snapshot(scan)
+    except (at.Agri2010TerritoryError, KeyError, ValueError) as error:
+        raise UpdateError(f"Agricoltura 2010 territorio: {error}") from error
+    changes = Changes()
+    changes.note("agricoltura 2010 SAU territoriale", None, [snap["towns"][c]["sauLocalizedHa"] for c in at.TOWNS])
+    changes.note("agricoltura 2010 superficie irrigata", None, [snap["towns"][c]["irrigatedHa"] for c in at.TOWNS])
+    if not dry_run:
+        save(ROOT / at.SNAPSHOT, {**snap, "acquisitionEvidence": {"script": "scripts/update_source_data.py lotto8-agriculture",
+                                                                   "where": _where()}})
+    return changes
+
 def update_school_sites_history(dry_run: bool, fetch=None) -> Changes:
     """Sedi scolastiche statali dall'a.s. 2015/16 all'anno pubblicato e confronto Toscana/Italia (richiede la serie POSAS)."""
     import school_sites_history as sh
@@ -2476,6 +2497,7 @@ def main() -> int:
     sub.add_parser("lotto6b-environment", help="lotto 6 (2/2) ambiente: riferimento di contesto clima Toscana/Italia").add_argument("--dry-run", action="store_true")
     sub.add_parser("lotto6c-bathing", help="lotto 6 (3/3): serie e confronto Toscana della classificazione di balneazione").add_argument("--dry-run", action="store_true")
     sub.add_parser("lotto7-agriculture", help="lotto 7: censimento dell'agricoltura 2010, aziende e dimensione media").add_argument("--dry-run", action="store_true")
+    sub.add_parser("lotto8-agriculture", help="lotto 8: censimento dell'agricoltura 2010, SAU territoriale e superficie irrigata").add_argument("--dry-run", action="store_true")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
     sub.add_parser("salute-hospitals", help="stabilimenti ospedalieri e posti letto 2010–2023 con confronto (Ministero della Salute)").add_argument("--dry-run", action="store_true")
     ih_p.add_argument("--dry-run", action="store_true")
@@ -2555,6 +2577,8 @@ def main() -> int:
             update_lotto6c_bathing(args.dry_run).report("Lotto 6 (3/3) balneazione:")
         elif args.updater == "lotto7-agriculture":
             update_lotto7_agriculture(args.dry_run).report("Lotto 7 agricoltura:")
+        elif args.updater == "lotto8-agriculture":
+            update_lotto8_agriculture(args.dry_run).report("Lotto 8 agricoltura:")
         elif args.updater == "mim-school-sites-history":
             update_school_sites_history(args.dry_run).report("Sedi scolastiche:")
         elif args.updater == "salute-hospitals":

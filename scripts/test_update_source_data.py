@@ -2386,6 +2386,62 @@ def agri2010_cases() -> None:
     assert metrics["averageAgriculturalFarmSize"]["rows"][0]["series"]["values"] == [1236.95 / 315, 5.16]
 
 
+def agri2010_territory_cases() -> None:
+    """Censimento 2010, SAU per localizzazione (UTILTERRUBI, ALA = AUC) e superficie irrigata per centro (IRRIGATFG):
+    righe dei totali, riscontro su Italia (e Toscana entro l'1%), serie 2010–2020 sul valore 2020 pubblicato."""
+    import re as _re
+    import agri2010_territory as at
+
+    def sau_line(code, kind, value, flags=("9", "9"), use="AREAUTI"):
+        return [code, "ARM", kind, "TOT", "TOT", "TOT", "TOT", *flags, use, "2010", str(value), " "]
+
+    def irr_line(code, value, kind="IA", tenure="ALL"):
+        return [code, kind, "FIATED", "TOT", "TOT", "TOT", "TOT", "TOT", tenure, "ALL", "TOT", "ALL", "ALL", "2010", str(value), " "]
+    sau = {"046005": 1063.37, "046013": 39.24, "046018": 1151.93, "046024": 510.17, "046028": 282.63, "046030": 399.34,
+           "046033": 414.08, "ITE1": 757431.01, "IT": 12856047.82}
+    irr = {"046005": 199.39, "046013": 2.94, "046018": 172.93, "046024": 19.16, "046028": 13.02, "046030": 1.75,
+           "046033": 162.24, "ITE1": 32521.76, "IT": 2418920.7}
+    sau_rows = [sau_line(c, k, v) for c, v in sau.items() for k in ("ALA", "AUC")]
+    irr_rows = [irr_line(c, v) for c, v in irr.items()]
+    ps, pi = _re.compile(at.sau_pattern()), _re.compile(at.irr_pattern())
+    assert all(ps.search("|".join(r)) for r in sau_rows) and all(pi.search("|".join(r)) for r in irr_rows)
+    sau_noise = [sau_line("046018", "AUOC", 1001.14), sau_line("046018", "ALA", 986.83, ("1", "9")),
+                 sau_line("046018", "ALA", 734.08, use="ARLAND"), ["046018", "AU", "ALA", "TOT", "TOT", "TOT", "TOT", "9", "9", "AREAUTI", "2010", "345", " "]]
+    irr_noise = [irr_line("046018", 50, tenure="OO"), irr_line("046018", 300, kind="HO")]
+    assert not any(ps.search("|".join(r)) for r in sau_noise) and not any(pi.search("|".join(r)) for r in irr_noise)
+
+    def scan_for(srows, irows):
+        return lambda url, match, member: {"x.csv": {"rows": 7, "hits": srows if "UTILTERRUBI" in url else irows}}
+    snap = at.build_snapshot(scan_for(sau_rows, irr_rows))
+    assert snap["towns"]["046018"] == {"sauLocalizedHa": 1151.93, "irrigatedHa": 172.93}, snap["towns"]["046018"]
+    assert snap["checks"]["IT"]["irrigatedHa"] == 2418920.7 and snap["years"] == [2010, 2020]
+    broken_sau = (sau_rows + [sau_line("046005", "ALA", 1)], [r for r in sau_rows if not (r[0] == "046030" and r[2] == "AUC")],
+                  [sau_line("046024", "AUC", 511) if r[0] == "046024" and r[2] == "AUC" else r for r in sau_rows],
+                  [sau_line("IT", r[2], 12856100) if r[0] == "IT" else r for r in sau_rows],
+                  [sau_line("ITE1", r[2], 770000) if r[0] == "ITE1" else r for r in sau_rows])
+    broken_irr = (irr_rows + [irr_line("046013", 3)], [r for r in irr_rows if r[0] != "046028"],
+                  [irr_line("IT", 2418000) if r[0] == "IT" else r for r in irr_rows])
+    for srows, irows in [(b, irr_rows) for b in broken_sau] + [(sau_rows, b) for b in broken_irr]:
+        try:
+            at.build_snapshot(scan_for(srows, irows))
+            raise AssertionError("totali 2010 territoriali non verificati")
+        except at.Agri2010TerritoryError:
+            pass
+    for incomplete in ({"error": "tempo scaduto durante lo scaricamento"}, {"x.csv": {"rows": 1, "hits": sau_rows, "partial": "tempo"}}):
+        try:
+            at.build_snapshot(lambda u, m, mem: incomplete)
+            raise AssertionError("lettura incompleta accettata")
+        except at.Agri2010TerritoryError:
+            pass
+    metrics = {k: {"meta": {"year": "2020"}, "method": {}, "rows": [{"town": "Massarosa", "code": "046018", "year": 2020,
+                                                                     "value": 1370.61 if k == "agriculturalUsedArea" else 241.67}]}
+               for k in at.METRICS}
+    at.apply(metrics, snap, at.SNAPSHOT)
+    assert metrics["agriculturalUsedArea"]["rows"][0]["series"] == {"years": [2010, 2020], "values": [1151.93, 1370.61]}
+    assert metrics["irrigatedAgriculturalArea"]["rows"][0]["series"]["values"] == [172.93, 241.67]
+    assert "cautela" in metrics["irrigatedAgriculturalArea"]["method"]["historyNote"]
+
+
 def lotto6_environment_cases() -> None:
     """Lotto 6 ambiente: lettori ARPAT, Foreste in Comune, ISPRA litorale e IdroGEO su file sintetici e ancore ufficiali."""
     import io as _io
@@ -2788,6 +2844,7 @@ def main() -> None:
     social_spending_history_cases()
     lotto6_environment_cases()
     agri2010_cases()
+    agri2010_territory_cases()
     bathing_quality_cases()
     climate_reference_cases()
     pharmacy_history_cases()

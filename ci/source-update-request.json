@@ -6,15 +6,7 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [
-    {
-      "name": "lotto8-dwl-utilterrubi-labels2",
-      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERRUBI-data.zip",
-      "member": "DATA AND DESCRIPTION/.*-en|DATA ONLY CODES",
-      "deadline": 4200,
-      "match": "^\"?046018\"?\\|\"?ARM\"?\\|\"?AUC\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?9\"?\\|\"?9\"?\\||^(?=.*[A-Za-z]{3,} [A-Za-z]{3,})(?=.*[;|,]\"?ARM\"?[;|,])(?=.*[;|,]\"?(?:ALA|AUC|AUOC)\"?[;|,]).*[;|,]\"?AREAUTI\"?[;|,]"
-    }
-  ],
+  "sourceProbe": [],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -48,7 +40,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto8-9",
+  "pass": "lotto8-10",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
@@ -56,5 +48,6 @@
   "lotto6Environment": false,
   "lotto6bEnvironment": false,
   "lotto6cBathing": false,
-  "lotto7Agriculture": false
+  "lotto7Agriculture": false,
+  "lotto8Agriculture": true
 }

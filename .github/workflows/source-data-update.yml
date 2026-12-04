@@ -164,6 +164,7 @@ jobs:
           commands += [["lotto6b-environment"]] if request.get("lotto6bEnvironment") else []
           commands += [["lotto6c-bathing"]] if request.get("lotto6cBathing") else []
           commands += [["lotto7-agriculture"]] if request.get("lotto7Agriculture") else []
+          commands += [["lotto8-agriculture"]] if request.get("lotto8Agriculture") else []
           commands += [["mim-school-sites-history"]] if request.get("mimSchoolSitesHistory") else []
           commands += [["tpl-gtfs", "--date", str(r["date"]), "--label", str(r["label"])] for r in request.get("tplGtfs", [])]
           commands += [["omi-history"]] if request.get("omiHistory") else []
