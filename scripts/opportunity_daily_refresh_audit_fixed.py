@@ -166,6 +166,12 @@ def _inject_fix_entries(
             for current in result.get("opportunities") or []:
                 current_norm = core.radar.v025.normalized_url(str(current.get("url") or ""))
                 if str(current.get("coverage_id") or "") == coverage_id or (norm_url and current_norm == norm_url):
+                    if entry.get("replace_existing"):
+                        # An explicitly reviewed correction owns the whole card;
+                        # do not retain conflicting auto-qualification evidence.
+                        current.clear()
+                        current.update(item)
+                        break
                     current.setdefault("coverage_id", coverage_id)
                     current.setdefault("first_seen_at", item["first_seen_at"])
                     if entry.get("municipal_relevance_class"):
