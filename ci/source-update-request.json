@@ -8,11 +8,9 @@
   "mefFiscalProbe": [],
   "sourceProbe": [
     {
-      "name": "lotto8-dwl-utilterr-massarosa",
-      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERR-data.zip",
-      "match": "^\"?(?:046018|046005)\"?[;|]\"?AR\"?[;|]\"?[A-Z]+\"?[;|]\"?TOT\"?[;|]\"?TOT\"?[;|]\"?TOT\"?[;|]\"?TOT\"?[;|]\"?TOT\"?[;|]\"?ALL\"?[;|]\"?TOT\"?[;|]\"?[A-Z0-9_]+\"?[;|]\"?2010\"?[;|]",
-      "member": "DATA ONLY CODES",
-      "deadline": 4800
+      "name": "lotto8-dataflow-cag2010-ids",
+      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1",
+      "match": "id=\"[^\"]*CAG2010_[A-Z_]+\""
     }
   ],
   "ispraSoil": [],
@@ -48,7 +46,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto8-3",
+  "pass": "lotto8-4",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
