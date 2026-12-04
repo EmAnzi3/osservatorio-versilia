@@ -8,16 +8,18 @@
   "mefFiscalProbe": [],
   "sourceProbe": [
     {
-      "name": "lotto8-sdmx-utilterrubi",
-      "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BULK_CAG2010_DICA_UTILTERRUBI/latest?references=descendants",
-      "match": "<structure:(?:Dimension|TimeDimension) id=\"[^\"]+\"[^>]*>|<structure:Codelist id=\"[^\"]+\"|<structure:Code id=\"(?:AU|ARM|ARUM|ARTM|AUC|AUOC|ALA|ALLAU|AREAUTI|OLIV[A-Z]*)\"[^>]*>\\s*(?:<common:Name xml:lang=\"[a-z]+\">[^<]*</common:Name>\\s*)+|<structure:Code id=\"[019]\"[^>]*>\\s*(?:<common:Name xml:lang=\"[a-z]+\">[^<]*</common:Name>\\s*)+"
+      "name": "lotto8-dwl-utilterrubi-labels",
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERRUBI-data.zip",
+      "member": "DATA AND DESCRIPTION/.*-it",
+      "deadline": 1500,
+      "match": "(?:^|[;|,])\"?(?:ARM|ARTM|ARUM|AU)\"?[;|,].*[;|,]\"?(?:ALA|AUC|AUOC|ALLAU)\"?[;|,]"
     },
     {
-      "name": "lotto8-dwl-utilterrubi-crops",
+      "name": "lotto8-dwl-utilterrubi-massarosa",
       "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERRUBI-data.zip",
       "member": "DATA ONLY CODES",
       "deadline": 2400,
-      "match": "^\"?(?:046005|046013|046018|046024|046028|046030|046033|ITE1|IT)\"?\\|\"?ARM\"?\\|\"?(?:AUC|ALA)\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?9\"?\\|\"?9\"?\\|\"?(?:AREAUTI|ARLAND|OLIV[A-Z]*|VINEY|PGRAPM)\"?\\|"
+      "match": "^\"?046018\"?\\|\"?ARM\"?\\|\"?AUC\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?TOT\"?\\|\"?9\"?\\|\"?9\"?\\|"
     }
   ],
   "ispraSoil": [],
@@ -53,7 +55,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto8-7",
+  "pass": "lotto8-8",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
