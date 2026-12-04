@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "referenceYear": 2010,
+  "years": [
+    2010,
+    2020
+  ],
+  "source": {
+    "sau": {
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERRUBI-data.zip",
+      "member": "DATA ONLY CODES",
+      "rowsRead": 23278540
+    },
+    "irrigated": {
+      "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_IRRIGATFG-data.zip",
+      "member": "DATA ONLY CODES",
+      "rowsRead": 12118625
+    }
+  },
+  "towns": {
+    "046005": {
+      "sauLocalizedHa": 1063.37,
+      "irrigatedHa": 199.39
+    },
+    "046013": {
+      "sauLocalizedHa": 39.24,
+      "irrigatedHa": 2.94
+    },
+    "046018": {
+      "sauLocalizedHa": 1151.93,
+      "irrigatedHa": 172.93
+    },
+    "046024": {
+      "sauLocalizedHa": 510.17,
+      "irrigatedHa": 19.16
+    },
+    "046028": {
+      "sauLocalizedHa": 282.63,
+      "irrigatedHa": 13.02
+    },
+    "046030": {
+      "sauLocalizedHa": 399.34,
+      "irrigatedHa": 1.75
+    },
+    "046033": {
+      "sauLocalizedHa": 414.08,
+      "irrigatedHa": 162.24
+    }
+  },
+  "checks": {
+    "ITE1": {
+      "sauLocalizedHa": 757431.01,
+      "irrigatedHa": 32521.76
+    },
+    "IT": {
+      "sauLocalizedHa": 12856047.82,
+      "irrigatedHa": 2418920.7
+    }
+  },
+  "rule": "SAU = ARM/AREAUTI delle unità agricole con terreni (ALA, uguale alle unità con coltivazioni AUC), tutte le dimensioni a totale (centro aziendale e tipo di localizzazione «totale»): terreni attribuiti al Comune in cui si trovano. Superficie irrigata = IA per centro aziendale, tutte le dimensioni a totale, possesso ALL.",
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "7/7 Comuni con SAU e superficie irrigata",
+      "ogni valore presente una sola volta; ALA = AUC",
+      "SAU Italia = 12.856.048 ha pubblicati; Toscana entro l'1% dei 754.345 ha per centro aziendale",
+      "superficie irrigata Italia = 2.418.921 ha pubblicati"
+    ]
+  },
+  "createdAt": "2026-12-04T23:52:08Z",
+  "acquisitionEvidence": {
+    "script": "scripts/update_source_data.py lotto8-agriculture",
+    "where": "runner GitHub Actions"
+  }
+}
