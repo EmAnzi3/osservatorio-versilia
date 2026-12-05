@@ -212,7 +212,7 @@ def test_concrete_versilia_scope_excludes_only_reviewed_calls() -> None:
 def test_c4t_source_and_verified_seed() -> None:
     fixes = fixed._load_fixes()
     entries = fixes.get("verifiedEntries") or []
-    assert {e["coverage_id"] for e in entries} == {C4T_ID, PROLOCO_ID, "rt-artea-immobile-sede-2026", "rt-risorse-genetiche-agrarie-aca16b-2026", "rt-spreco-alimentare-ets-partner-2026", "mlps-assistenti-sociali-manifestazione-2026", "rt-generatori-kiev-cooperazione-2026", SMARTOSCANA_DATI_ID, "auto-9b0d97585d3b107d", "mlps-dimore-2026"}
+    assert {e["coverage_id"] for e in entries} == {C4T_ID, PROLOCO_ID, "rt-artea-immobile-sede-2026", "rt-risorse-genetiche-agrarie-aca16b-2026", "rt-spreco-alimentare-ets-partner-2026", "mlps-assistenti-sociali-manifestazione-2026", "rt-generatori-kiev-cooperazione-2026", SMARTOSCANA_DATI_ID, "auto-9b0d97585d3b107d", "mlps-dimore-2026", "auto-571b3ac4bf027071"}
     entry = next(e for e in entries if e["coverage_id"] == C4T_ID)
     assert entry.get("coverage_id") == C4T_ID
     assert entry.get("deadline_at") == "2026-09-11"
