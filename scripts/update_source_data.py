@@ -24,6 +24,7 @@ attesa o i Comuni non sono 7/7, si ferma senza scrivere.
     python scripts/update_source_data.py erp-arrears --year 2025
     python scripts/update_source_data.py gaia-water --period 2026-S1
     python scripts/update_source_data.py mim-schools --year 2026 [--file SCUANAGRAFESTAT20262720260901.csv]
+    python scripts/update_source_data.py ispra-coast-layers
     python scripts/update_source_data.py source-probe --name NOME --url URL [--follow REGEX] [--post URL::CAMPI ...]
 
 Con `--dry-run` mostra le differenze senza scrivere. I server GitHub raggiungono
@@ -2498,6 +2499,7 @@ def main() -> int:
     sub.add_parser("lotto6c-bathing", help="lotto 6 (3/3): serie e confronto Toscana della classificazione di balneazione").add_argument("--dry-run", action="store_true")
     sub.add_parser("lotto7-agriculture", help="lotto 7: censimento dell'agricoltura 2010, aziende e dimensione media").add_argument("--dry-run", action="store_true")
     sub.add_parser("lotto8-agriculture", help="lotto 8: censimento dell'agricoltura 2010, SAU territoriale e superficie irrigata").add_argument("--dry-run", action="store_true")
+    sub.add_parser("ispra-coast-layers", help="lotto 10: sonda dei tratti di costa ISPRA 2000, 2006 e 2020 (non modifica il catalogo)")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
     sub.add_parser("salute-hospitals", help="stabilimenti ospedalieri e posti letto 2010–2023 con confronto (Ministero della Salute)").add_argument("--dry-run", action="store_true")
     ih_p.add_argument("--dry-run", action="store_true")
@@ -2579,6 +2581,11 @@ def main() -> int:
             update_lotto7_agriculture(args.dry_run).report("Lotto 7 agricoltura:")
         elif args.updater == "lotto8-agriculture":
             update_lotto8_agriculture(args.dry_run).report("Lotto 8 agricoltura:")
+        elif args.updater == "ispra-coast-layers":
+            import probe_ispra_coast_layers
+
+            print("Lotto 10 costa (sonda):")
+            probe_ispra_coast_layers.run()
         elif args.updater == "mim-school-sites-history":
             update_school_sites_history(args.dry_run).report("Sedi scolastiche:")
         elif args.updater == "salute-hospitals":

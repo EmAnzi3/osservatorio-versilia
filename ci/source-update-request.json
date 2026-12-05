@@ -6,25 +6,7 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [
-    {
-      "name": "ispra-dinamica-litoranea-tab1",
-      "url": "https://indicatoriambientali.isprambiente.it/sites/default/files/indicatori_ambientali/dinamica-litoranea/Tabella1%20variazioni%20costa%20bassa%20nei%20periodi%201950-2000%2C%202000-2006%20e%202006-2020_7.xlsx"
-    },
-    {
-      "name": "ispra-dinamica-litoranea-pagina",
-      "url": "https://indicatoriambientali.isprambiente.it/it/coste/dinamica-litoranea",
-      "follow": "\\.(xlsx|zip|csv)"
-    },
-    {
-      "name": "ispra-costa-protetta-tab1",
-      "url": "https://indicatoriambientali.isprambiente.it/sites/default/files/indicatori_ambientali/costa-protetta/01_TB1_CProtetta2020%20%28rev%29.xlsx"
-    },
-    {
-      "name": "ispra-costa-protetta-tab2",
-      "url": "https://indicatoriambientali.isprambiente.it/sites/default/files/indicatori_ambientali/costa-protetta/06_TB2_CProtetta2020%20rev.xlsx"
-    }
-  ],
+  "sourceProbe": [],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -58,7 +40,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto10-1",
+  "pass": "lotto10-2",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
@@ -67,5 +49,6 @@
   "lotto6bEnvironment": false,
   "lotto6cBathing": false,
   "lotto7Agriculture": false,
-  "lotto8Agriculture": false
+  "lotto8Agriculture": false,
+  "lotto10CoastProbe": true
 }
