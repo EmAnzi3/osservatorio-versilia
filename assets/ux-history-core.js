@@ -225,14 +225,19 @@
     chart.addEventListener('mouseleave', hideAll);
   }
 
+  // Serie per periodi di rilievo (es. dinamica del litorale): `meta.historyPeriodLabels` dà l'etichetta di ogni chiave.
+  function periodLabel(metric, year) {
+    return metric?.meta?.historyPeriodLabels?.[String(year)] || year;
+  }
+
   function twoPointChartMarkup(metric, series, selectedSlug = '') {
     const rows = [...series.rows].sort((a, b) => a.town.localeCompare(b.town, 'it'));
     const values = rows.flatMap(row => row.values);
     const rawMin = Math.min(...values), rawMax = Math.max(...values);
     const range = rawMax - rawMin || 1;
     const position = value => ((value - rawMin) / range * 100).toFixed(3);
-    const startYear = series.years[0];
-    const endYear = series.years[1];
+    const startYear = periodLabel(metric, series.years[0]);
+    const endYear = periodLabel(metric, series.years[1]);
 
     const rowMarkup = rows.map(row => {
       const start = Number(row.values[0]);
@@ -250,9 +255,12 @@
   function historicalChartMarkup(metric, series, selectedSlug = '') {
     if (!series) return '<div class="ux-history-unavailable"><strong>Serie storica non disponibile</strong><p>Servono almeno due anni omogenei e comuni a tutti e sette i territori.</p></div>';
 
-    const legend = series.rows.map(row => `<button type="button" data-history-select="${escapeHtml(row.slug)}" data-town="${escapeHtml(row.town)}" data-start="${row.values[0]}" data-end="${row.values.at(-1)}" data-start-year="${escapeHtml(series.years[0])}" data-end-year="${escapeHtml(series.years.at(-1))}" aria-pressed="${row.slug === selectedSlug}" style="--series-color:${row.color}">${escapeHtml(row.town)}</button>`).join('');
+    const legend = series.rows.map(row => `<button type="button" data-history-select="${escapeHtml(row.slug)}" data-town="${escapeHtml(row.town)}" data-start="${row.values[0]}" data-end="${row.values.at(-1)}" data-start-year="${escapeHtml(periodLabel(metric, series.years[0]))}" data-end-year="${escapeHtml(periodLabel(metric, series.years.at(-1)))}" aria-pressed="${row.slug === selectedSlug}" style="--series-color:${row.color}">${escapeHtml(row.town)}</button>`).join('');
     const isTwoPoint = series.years.length === 2;
-    const modeLabel = isTwoPoint
+    const hasPeriods = Boolean(metric?.meta?.historyPeriodLabels);
+    const modeLabel = isTwoPoint && hasPeriods
+      ? `Confronto tra i periodi ${periodLabel(metric, series.years[0])} e ${periodLabel(metric, series.years[1])}`
+      : isTwoPoint
       ? `Confronto a due punti ${series.years[0]}–${series.years[1]}`
       : `Andamento ${series.years[0]}–${series.years.at(-1)}`;
     let chartMarkup;
@@ -334,7 +342,7 @@
       chartMarkup = `<div class="ux-history-scroll"><div class="ux-history-chart ${selectedSlug ? 'has-selection' : ''}" data-unit="${escapeHtml(metric.meta.unit)}"><svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${escapeHtml(`${metric.meta.label}: confronto storico dei sette comuni`)}">${ticks}${zero}${paths}${yearLabels}</svg></div></div><p class="ux-history-scroll-hint">Scorri il grafico orizzontalmente per leggere l’intera serie.</p>`;
     }
 
-    return `<div class="ux-history-card"><div class="ux-history-head"><div><strong>${escapeHtml(modeLabel)}</strong><span>${isTwoPoint ? 'Confronto diretto tra le due annualità disponibili, in ordine alfabetico e senza graduatorie.' : 'Una linea per territorio; sono mostrati solo gli anni disponibili in modo omogeneo.'}</span></div><span>${escapeHtml(metric.meta.historySource || metric.meta.source)}</span></div>${chartMarkup}<div class="ux-history-legend" aria-label="Comuni">${legend}</div><div class="ux-history-summary" aria-live="polite">${summaryMarkup(null, metric.meta.unit)}</div></div>`;
+    return `<div class="ux-history-card"><div class="ux-history-head"><div><strong>${escapeHtml(modeLabel)}</strong><span>${isTwoPoint && hasPeriods ? 'Confronto diretto tra i due periodi di rilievo disponibili, in ordine alfabetico e senza graduatorie.' : isTwoPoint ? 'Confronto diretto tra le due annualità disponibili, in ordine alfabetico e senza graduatorie.' : 'Una linea per territorio; sono mostrati solo gli anni disponibili in modo omogeneo.'}</span></div><span>${escapeHtml(metric.meta.historySource || metric.meta.source)}</span></div>${chartMarkup}<div class="ux-history-legend" aria-label="Comuni">${legend}</div><div class="ux-history-summary" aria-live="polite">${summaryMarkup(null, metric.meta.unit)}</div></div>`;
   }
 
   function comparisonBarsMarkup(metric, selectedSlug = '') {
