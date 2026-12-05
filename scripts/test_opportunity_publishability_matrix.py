@@ -213,7 +213,49 @@ def test_december_municipal_cards_use_reviewed_details() -> None:
     assert (cards[dimore_id]["deadline_at"], cards[dimore_id]["deadline_time"]) == ("2027-03-05", "23:59")
 
 
+def test_december_road_fund_and_design_fund_cleanup() -> None:
+    from opportunity_daily_refresh_audit_fixed import _inject_fix_entries, _load_fixes
+    from opportunity_municipal_relevance import apply_to_payload
+    from run_opportunity_radar_v04 import _active_current_sentinel, _load, VERIFIED_V04
+
+    design_id = "auto-571b3ac4bf027071"
+    road_ids = {"auto-5d94682f2f8d1853", "mit-fondo-piccoli-comuni-2026"}
+    design = next(x for x in _load_fixes()["verifiedEntries"] if x["coverage_id"] == design_id)
+    archived = {"id": "auto-0793e7af19460540", "deadline_at": "2026-11-30",
+                "url": "https://ancitoscana.it/fondo-investimenti-stradale-nei-piccoli-comuni-2026/"}
+    seeds = {row["coverage_id"]: row for row in _load(VERIFIED_V04)["entries"]}
+    case = {"expected": "current", "coverage_id": "mit-fondo-piccoli-comuni-2026"}
+    assert _active_current_sentinel(case, date(2026, 8, 22), seeds)
+    assert not _active_current_sentinel(case, date(2026, 12, 5), seeds)
+
+    rows = [{"coverage_id": x["coverage_id"], "url": x["url"]}
+            for x in _load_fixes()["publicationExclusions"] if x["coverage_id"] in road_ids]
+    assert len(rows) == 2
+    result = {"opportunities": [
+        *rows,
+        {"coverage_id": design_id, "title": "Comunicato del 27 novembre 2026",
+         "url": "https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-27-novembre-2026"},
+    ], "continuityHold": list(rows), "archive": [archived]}
+    details = {x["url"]: "<p>" + " ".join(x["required_terms"]) + "</p>"
+               for x in _load_fixes()["verifiedEntries"]}
+    for _ in range(2):
+        _inject_fix_entries(result, date(2026, 12, 5), detail_payloads=details, live=False)
+    apply_to_payload(result)
+    assert not road_ids.intersection(x["coverage_id"] for x in result["opportunities"])
+    assert result["continuityHold"] == []
+    assert archived in result["archive"]
+    design_cards = [x for x in result["opportunities"] if x["coverage_id"] == design_id]
+    assert len(design_cards) == 1
+    card = design_cards[0]
+    assert card["title"] == "Fondo spese di progettazione 2027 — enti locali"
+    assert (card["deadline_at"], card["deadline_time"]) == ("2027-01-15", "23:59")
+    assert "2025–2026" in card["project_requirements"] and "GLF-MOP" in card["project_requirements"]
+    assert card["municipal_headline"]
+    assert len(card["municipalities"]) == 7
+
+
 def main() -> int:
+    test_december_road_fund_and_design_fund_cleanup()
     test_december_municipal_cards_use_reviewed_details()
     test_verified_policy_keeps_gaps_visible_and_content_gates_blocking()
     test_scan_budget_exhaustion_blocks_publication()

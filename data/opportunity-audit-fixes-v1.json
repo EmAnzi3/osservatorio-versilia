@@ -140,6 +140,76 @@
   },
   "verifiedEntries": [
     {
+      "coverage_id": "auto-571b3ac4bf027071",
+      "municipal_relevance_class": "direct_conditional",
+      "replace_existing": true,
+      "source_id": "ministero-interno",
+      "source_label": "Conferenza Stato-città · Ministero dell’Interno",
+      "publisher": "Conferenza Stato-città ed autonomie locali",
+      "title": "Fondo spese di progettazione 2027 — enti locali",
+      "url": "https://www.statocitta.pcm.gov.it/home/notizie-e-comunicati/2026/fondo-spese-di-progettazione-2027-domande-degli-enti-locali-entro-il-15-gennaio/",
+      "required_terms": [
+        "23:59 del 15 gennaio 2027",
+        "completato le attività di progettazione",
+        "26 novembre 2026"
+      ],
+      "evidence_verified_at": "2026-12-05",
+      "allow_recent_evidence_fallback": true,
+      "published_at": "2026-11-27",
+      "first_seen_at": "2026-11-27",
+      "lifecycle_stage": "application_open",
+      "opens_at": "2026-12-01",
+      "deadline_at": "2027-01-15",
+      "deadline_time": "23:59",
+      "eligibility": "conditional",
+      "applicant_type": "Comuni e altri enti locali ammessi dal decreto del 26 novembre 2026",
+      "municipality_role": "direct_applicant",
+      "final_beneficiaries": "Enti locali e comunità interessate dalle opere",
+      "geographic_scope": "Italia, escluse le Province autonome di Trento e Bolzano",
+      "project_requirements": "Domanda su GLF-MOP per nuove progettazioni inserite nella programmazione dell’ente, con CUP attivo. Gli enti già beneficiari nel 2025–2026 possono ricandidarsi solo dopo aver dimostrato nei sistemi di monitoraggio il completamento delle progettazioni finanziate nel biennio.",
+      "category": "infrastrutture",
+      "description": "Contributi agli enti locali per progettare interventi di messa in sicurezza del territorio, di strade e ponti e di messa in sicurezza o efficientamento degli edifici pubblici.",
+      "condition_label": "Nuova progettazione via GLF-MOP",
+      "municipality_status_overrides": {
+        "Camaiore": {
+          "status": "conditional",
+          "reason": "Comune ammissibile; verificare il completamento delle progettazioni finanziate nel 2025–2026 se già beneficiario."
+        },
+        "Forte dei Marmi": {
+          "status": "conditional",
+          "reason": "Comune ammissibile; verificare il completamento delle progettazioni finanziate nel 2025–2026 se già beneficiario."
+        },
+        "Massarosa": {
+          "status": "conditional",
+          "reason": "Comune ammissibile; verificare il completamento delle progettazioni finanziate nel 2025–2026 se già beneficiario."
+        },
+        "Pietrasanta": {
+          "status": "conditional",
+          "reason": "Comune ammissibile; verificare il completamento delle progettazioni finanziate nel 2025–2026 se già beneficiario."
+        },
+        "Seravezza": {
+          "status": "conditional",
+          "reason": "Comune ammissibile; verificare il completamento delle progettazioni finanziate nel 2025–2026 se già beneficiario."
+        },
+        "Stazzema": {
+          "status": "conditional",
+          "reason": "Comune ammissibile; verificare il completamento delle progettazioni finanziate nel 2025–2026 se già beneficiario."
+        },
+        "Viareggio": {
+          "status": "conditional",
+          "reason": "Comune ammissibile; verificare il completamento delle progettazioni finanziate nel 2025–2026 se già beneficiario."
+        }
+      },
+      "supporting_documents": [
+        {
+          "url": "https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-27-novembre-2026"
+        },
+        {
+          "url": "https://dait.interno.gov.it/documenti/decreto-fl-26-11-2026.pdf"
+        }
+      ]
+    },
+    {
       "coverage_id": "auto-9b0d97585d3b107d",
       "municipal_relevance_class": "direct_conditional",
       "replace_existing": true,
@@ -1376,6 +1446,20 @@
     }
   ],
   "publicationExclusions": [
+    {
+      "coverage_id": "auto-5d94682f2f8d1853",
+      "url": "https://www.mit.gov.it/documentazione/bonus-e-finanziamenti-cittadini-enti-locali-ed-imprese",
+      "reasonCode": "catalog_or_navigation",
+      "reason": "Indice MIT, non avviso autonomo. La data del 31 dicembre è del Bonus Patente, non del Fondo investimenti stradali 2026, chiuso il 30 novembre 2026 alle 12:00 (avviso prot. 26286).",
+      "reviewed_at": "2026-12-05"
+    },
+    {
+      "coverage_id": "mit-fondo-piccoli-comuni-2026",
+      "url": "https://www.mit.gov.it/comunicazione/news/fondo-piccoli-comuni-il-mit-finanzia-altri-292-interventi-per-40-milioni",
+      "reasonCode": "administrative_update",
+      "reason": "Anticipazione di agosto superata dall’avviso MIT prot. 26286 del 3 novembre 2026, chiuso il 30 novembre 2026 alle 12:00. L’avviso effettivo è già conservato in archivio.",
+      "reviewed_at": "2026-12-05"
+    },
     {
       "coverage_id": "auto-14e1274467d3fa06",
       "url": "https://www.statocitta.it/home/notizie-e-comunicati/2026/",

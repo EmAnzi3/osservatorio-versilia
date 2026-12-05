@@ -230,6 +230,11 @@ def _append_archive(result: dict[str, Any], item: dict[str, Any]) -> None:
     })
 
 
+def _is_retired_seed(entry: dict[str, Any], today: date) -> bool:
+    retired_after = entry.get("retired_after")
+    return bool(retired_after and today > date.fromisoformat(str(retired_after)))
+
+
 def inject_verified_v04(
     result: dict[str, Any],
     today: date,
@@ -245,6 +250,8 @@ def inject_verified_v04(
 
     for entry in payload.get("entries") or []:
         coverage_id = str(entry.get("coverage_id") or "")
+        if _is_retired_seed(entry, today):
+            continue
         ok, verification_status, error = verify_entry(
             entry, today, detail_payloads=detail_payloads, live=live, fallback_max_days=max_days
         )
@@ -286,7 +293,7 @@ def _active_current_sentinel(case: dict[str, Any], today: date, verified_by_id: 
     if case.get("expected") != "current":
         return False
     entry = verified_by_id.get(str(case.get("coverage_id") or "")) or {}
-    return not _is_expired_application(entry, today)
+    return not (_is_retired_seed(entry, today) or _is_expired_application(entry, today))
 
 
 def build_coverage_audit(result: dict[str, Any], resolved: set[str], today: date) -> dict[str, Any]:
