@@ -2817,6 +2817,66 @@ def mim_cases(tmp: Path) -> None:
         upd.SITE, upd.ROOT = real_site, real_root
 
 
+def pab_history_cases() -> None:
+    """PAB 2025: righe congelate dall'A-1 riconciliate al totale stampato, righe lette a vista, serie 2025–2026."""
+    import copy
+    import pab_history as ph
+    snap = json.loads((Path(__file__).resolve().parents[1] / ph.SNAPSHOT).read_text(encoding="utf-8"))
+    assert snap["qualityGate"]["status"] == "PASS" and snap["years"] == [2025, 2026]
+    assert snap["source"]["sha256"] == "7828c9afac113dbbe4e7279879ba44fc8ceeac928b81b76a74aa0767a0ba906f"
+    assert snap["totals"] == {"rows": 6221, "uniqueCodes": 4544, "programmedCents": 1535504956,
+                              "unscheduledCents": 34600000, "allegatoBA1Cents": 1570104956}
+    # Pagina 12 dell'Allegato A-1 letta a vista: codice, Comune, importo.
+    rows = {(r[0], r[3]): r for r in snap["records"]}
+    for code, town, cents in (("2025CB1E4081", "Massarosa", 172419), ("2025CB1E4082", "Massarosa", 154401),
+                              ("2025CB1E4083", "Massarosa", 496833), ("2025CB1E3644", "Camaiore", 177185)):
+        r = rows[(code, cents)]
+        assert r[1] == town and r[2] == "Lucca" and r[4] == 12, r
+    towns = ph.by_town(snap)
+    assert towns["massarosa"] == {"rows": 482, "amountEur": 1621608.94}
+    assert towns["forte dei marmi"] == {"rows": 27, "amountEur": 97822.44}
+    assert sum(t["rows"] for k, t in towns.items()) + sum(1 for r in snap["records"] if r[1] == "NULL") == 6221
+
+    def metrics(year: str = "2026") -> dict:
+        out = {}
+        for key, values in (("pabProgrammedInterventions", (464, 27)), ("pabProgrammedMaintenanceValue", (1998372.37, 98194.06))):
+            out[key] = {"meta": {"year": year}, "method": {}, "rows": [
+                {"town": "Massarosa", "value": values[0]}, {"town": "Forte dei Marmi", "value": values[1]}]}
+        out[ph.LENGTH] = {"meta": {"year": year}, "method": {}, "rows": []}
+        return out
+
+    m = metrics()
+    ph.apply(m, snap, ph.SNAPSHOT)
+    assert m["pabProgrammedInterventions"]["rows"][0]["series"] == {"years": [2025, 2026], "values": [482, 464]}
+    assert m["pabProgrammedMaintenanceValue"]["rows"][1]["series"] == {"years": [2025, 2026], "values": [97822.44, 98194.06]}
+    assert "oscurato" in m["pabProgrammedInterventions"]["method"]["historyNote"]
+    assert "non disponibile alla fonte" in m[ph.LENGTH]["method"]["historyNote"] and "series" not in str(m[ph.LENGTH]["rows"])
+    broken = copy.deepcopy(snap)
+    broken["records"][0][3] += 1
+    for bad, why in ((broken, "riga modificata"), ({**snap, "referenceYear": 2024}, "anno diverso")):
+        try:
+            ph.apply(metrics(), bad, ph.SNAPSHOT)
+        except ph.PabHistoryError:
+            pass
+        else:
+            raise AssertionError(why)
+    for bad_metrics, why in ((metrics("2025"), "anno pubblicato"),):
+        try:
+            ph.apply(bad_metrics, snap, ph.SNAPSHOT)
+        except ph.PabHistoryError:
+            pass
+        else:
+            raise AssertionError(why)
+    unknown = metrics()
+    unknown["pabProgrammedInterventions"]["rows"].append({"town": "Firenze", "value": 1})
+    try:
+        ph.apply(unknown, snap, ph.SNAPSHOT)
+    except ph.PabHistoryError:
+        pass
+    else:
+        raise AssertionError("Comune assente dal PAB 2025")
+
+
 def main() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         ars_cases(Path(tmp))
@@ -2871,6 +2931,7 @@ def main() -> None:
     lotto6_environment_cases()
     agri2010_cases()
     agri2010_territory_cases()
+    pab_history_cases()
     bathing_quality_cases()
     climate_reference_cases()
     pharmacy_history_cases()

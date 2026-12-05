@@ -1,5 +1,14 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Chiusura definitiva di storici e confronti: lotto 9, colture e PAB 2025 (5 dicembre 2026)
+
+- La PR #695 è stata fusa con SAU e superficie irrigata; il profilo colture (commit ripreso qui) e il PAB proseguono in questa PR.
+- PAB del Consorzio 1 Toscana Nord: `pab_a1_2025_extract.py` legge l'Allegato A-1 del PAB 2025 (DGR 483 del 15/04/2025, codprat 2025DG00000000563, `Contenuto.xml?id=5463447`, sha256 7828c9af…). Il testo del PDF non è estraibile (font Calibri ridotto senza mappa Unicode): i glifi uniF001–uniF04C sono ricondotti ai caratteri con la tabella `GLYPHS`, nessun OCR. Righe congelate in `data/source-snapshots/pab-cb1-a1-2025.json` (6.221 righe, 4.544 codici); somma = 15.355.049,56 € stampati, + 346.000 € di attività non programmata = 15.701.049,56 € dell'Allegato B. Serve PyMuPDF solo per rigenerare lo snapshot, non in CI.
+- `pab_history.py` (in `materialize_annual_histories.py`): serie 2025–2026 di `pabProgrammedInterventions` (righe dell'A-1: nel 2025 i passaggi successivi sullo stesso tratto ripetono il codice, nel 2026 ogni passaggio ha un codice proprio, 5.331 codici tutti distinti) e `pabProgrammedMaintenanceValue` (somma degli importi). Es. Massarosa 482 → 464 interventi, 1.621.608,94 → 1.998.372,37 €.
+- Fuori, con motivo: PAB 2024 e precedenti (allegati della DGR 360/2024 e anteriori oscurati dalla Regione per protezione dei dati personali, «oscurato in data 31-12-2024»); `pabProgrammedInterventionLength` (i metri vengono dagli export del portale del Consorzio, solo anno in corso; l'A-1 non riporta lunghezze). L'A-1 2025 sarà probabilmente oscurato a fine 2026: lo snapshot congelato è l'unica copia riproducibile.
+- API atti della Regione Toscana raggiungibili dal container: ricerca `bancadati/atti/RicercaAttiG.json?oggetto=…`, dettaglio `bancadati/traspamm/atti/DettaglioAttiG.json?codprat=…`, file `bancadati/atti/Contenuto.xml?id=…`.
+- Resta: MIT demanio marittimo (CSV 2022, 2021 e 2018, portale in manutenzione).
+
 ## Chiusura definitiva di storici e confronti: lotto 8 (1/n), agricoltura territoriale (censimento 2010) (5 dicembre 2026)
 
 - `agri2010_territory.py`, aggiornatore del bot `lotto8-agriculture` (flag `lotto8Agriculture`, a riposo): due archivi Istat del censimento 2010 letti riga per riga (membro «DATA ONLY CODES»). SAU = DICA_UTILTERRUBI, ARM/AREAUTI delle unità agricole con terreni (ALA, deve coincidere con AUC), tutte le dimensioni a totale (centro aziendale e tipo di localizzazione 9): terreni attribuiti al Comune in cui si trovano, la stessa definizione della SAU 2020. Superficie irrigata = DICA_IRRIGATFG, IA per centro aziendale, possesso ALL, come l'indicatore IA 2020.
