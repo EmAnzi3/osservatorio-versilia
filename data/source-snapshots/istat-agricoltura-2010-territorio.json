@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "referenceYear": 2010,
   "years": [
     2010,
@@ -20,54 +20,100 @@
   "towns": {
     "046005": {
       "sauLocalizedHa": 1063.37,
-      "irrigatedHa": 199.39
+      "irrigatedHa": 199.39,
+      "cropsHa": {
+        "ARLAND": 351.22,
+        "VINEY": 28.29,
+        "PGRAPM": 175.07
+      }
     },
     "046013": {
       "sauLocalizedHa": 39.24,
-      "irrigatedHa": 2.94
+      "irrigatedHa": 2.94,
+      "cropsHa": {
+        "ARLAND": 26.8,
+        "VINEY": 0.09,
+        "PGRAPM": 9.68
+      }
     },
     "046018": {
       "sauLocalizedHa": 1151.93,
-      "irrigatedHa": 172.93
+      "irrigatedHa": 172.93,
+      "cropsHa": {
+        "ARLAND": 734.08,
+        "VINEY": 14.0,
+        "PGRAPM": 60.91
+      }
     },
     "046024": {
       "sauLocalizedHa": 510.17,
-      "irrigatedHa": 19.16
+      "irrigatedHa": 19.16,
+      "cropsHa": {
+        "ARLAND": 232.1,
+        "VINEY": 23.08,
+        "PGRAPM": 68.87
+      }
     },
     "046028": {
       "sauLocalizedHa": 282.63,
-      "irrigatedHa": 13.02
+      "irrigatedHa": 13.02,
+      "cropsHa": {
+        "ARLAND": 39.32,
+        "VINEY": 1.78,
+        "PGRAPM": 28.42
+      }
     },
     "046030": {
       "sauLocalizedHa": 399.34,
-      "irrigatedHa": 1.75
+      "irrigatedHa": 1.75,
+      "cropsHa": {
+        "ARLAND": 59.87,
+        "VINEY": 0.73,
+        "PGRAPM": 101.18
+      }
     },
     "046033": {
       "sauLocalizedHa": 414.08,
-      "irrigatedHa": 162.24
+      "irrigatedHa": 162.24,
+      "cropsHa": {
+        "ARLAND": 371.35,
+        "VINEY": 5.26,
+        "PGRAPM": 15.2
+      }
     }
   },
   "checks": {
     "ITE1": {
       "sauLocalizedHa": 757431.01,
-      "irrigatedHa": 32521.76
+      "irrigatedHa": 32521.76,
+      "cropsHa": {
+        "ARLAND": 481924.21,
+        "VINEY": 60202.46,
+        "PGRAPM": 95580.28
+      }
     },
     "IT": {
       "sauLocalizedHa": 12856047.82,
-      "irrigatedHa": 2418920.7
+      "irrigatedHa": 2418920.7,
+      "cropsHa": {
+        "ARLAND": 7009310.69,
+        "VINEY": 664296.18,
+        "PGRAPM": 3434073.04
+      }
     }
   },
-  "rule": "SAU = ARM/AREAUTI delle unità agricole con terreni (ALA, uguale alle unità con coltivazioni AUC), tutte le dimensioni a totale (centro aziendale e tipo di localizzazione «totale»): terreni attribuiti al Comune in cui si trovano. Superficie irrigata = IA per centro aziendale, tutte le dimensioni a totale, possesso ALL.",
+  "rule": "SAU = ARM/AREAUTI delle unità agricole con terreni (ALA, uguale alle unità con coltivazioni AUC), tutte le dimensioni a totale (centro aziendale e tipo di localizzazione «totale»): terreni attribuiti al Comune in cui si trovano; colture ARLAND, VINEY e PGRAPM con le stesse dimensioni. Superficie irrigata = IA per centro aziendale, tutte le dimensioni a totale, possesso ALL.",
   "qualityGate": {
     "status": "PASS",
     "checks": [
       "7/7 Comuni con SAU e superficie irrigata",
       "ogni valore presente una sola volta; ALA = AUC",
       "SAU Italia = 12.856.048 ha pubblicati; Toscana entro l'1% dei 754.345 ha per centro aziendale",
-      "superficie irrigata Italia = 2.418.921 ha pubblicati"
+      "superficie irrigata Italia = 2.418.921 ha pubblicati",
+      "colture Italia = seminativi 7.009.311, vite 664.296, prati e pascoli 3.434.073 ha pubblicati; colture entro la SAU"
     ]
   },
-  "createdAt": "2026-12-04T23:52:08Z",
+  "createdAt": "2026-12-05T12:40:14Z",
   "acquisitionEvidence": {
     "script": "scripts/update_source_data.py lotto8-agriculture",
     "where": "runner GitHub Actions"

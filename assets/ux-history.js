@@ -109,6 +109,7 @@
 }
 
   function historyMetric(metric) {
+    if (metric?.meta?.compositeType === 'agricultureProfile') return agricultureHistoryMetric(metric, currentCompositeChoice());
     if (metric?.meta?.key === 'fuelPrices') {
       return {
         ...metric,
@@ -268,7 +269,7 @@
     const note = years.includes(2020)
       ? 'Gli anni senza dato restano vuoti e non vengono interpolati. * 2020: anno pandemico anomalo.'
       : 'Gli anni senza dato restano vuoti e non vengono interpolati.';
-    return `<div class="ux-history-card library-history-chart"><div class="ux-history-head"><div><strong>Andamento ${firstYear}–${lastYear}</strong><span>Una linea per Comune; tooltip sui valori osservati e vuoti dove il dato manca.</span></div><span>${toolkit.escapeHtml(metric.meta.source)}</span></div><div class="ux-history-scroll"><div class="ux-history-chart ${selectedTown ? 'has-selection' : ''}" data-unit="${toolkit.escapeHtml(metric.meta.unit)}"><svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${toolkit.escapeHtml(`${metric.meta.label}: confronto storico`)}">${ticks}${groups}${yearLabels}</svg></div></div><p class="ux-history-scroll-hint">Scorri il grafico orizzontalmente per leggere l’intera serie.</p><div class="ux-history-legend" aria-label="Comuni">${legend}</div><p class="aggregate-note">${toolkit.escapeHtml(note)}</p></div>`;
+    return `<div class="ux-history-card library-history-chart"><div class="ux-history-head"><div><strong>Andamento ${firstYear}–${lastYear}</strong><span>Una linea per Comune; tooltip sui valori osservati e vuoti dove il dato manca.</span></div><span>${toolkit.escapeHtml(metric.meta.historySource || metric.meta.source)}</span></div><div class="ux-history-scroll"><div class="ux-history-chart ${selectedTown ? 'has-selection' : ''}" data-unit="${toolkit.escapeHtml(metric.meta.unit)}"><svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${toolkit.escapeHtml(`${metric.meta.label}: confronto storico`)}">${ticks}${groups}${yearLabels}</svg></div></div><p class="ux-history-scroll-hint">Scorri il grafico orizzontalmente per leggere l’intera serie.</p><div class="ux-history-legend" aria-label="Comuni">${legend}</div><p class="aggregate-note">${toolkit.escapeHtml(note)}</p></div>`;
   }
 
   function enhanceCompare(data) {
@@ -327,12 +328,16 @@
       ? 'La vista storica è disponibile sulla scala assoluta, perché le serie normalizzate non sono presenti per tutti gli anni.'
       : historyAvailable && selected.metric?.meta?.key === 'incomeVsInflation'
         ? selected.metric.historyPresentation?.note
+        : historyAvailable && selected.metric?.historyPresentation?.note
+          ? selected.metric.historyPresentation.note
         : historyAvailable && selected.metric?.meta?.key === 'income'
           ? selected.metric.meta.longHistoryNote
           : historyAvailable && distributionHistoryNote(selected.metric, historyChoice)
             ? distributionHistoryNote(selected.metric, historyChoice)
           : historyAvailable && selected.metric?.meta?.key === 'fuelPrices'
             ? 'Serie mensile MIMIT gennaio 2022–giugno 2026: media delle mediane comunali giornaliere self-service; Stazzema resta n.d. perché non risultano impianti attivi.'
+            : historyView?.meta?.compositeType === 'agricultureProfile'
+              ? agricultureHistoryNote(historyView, null)
             : historyAvailable
               ? 'Lo storico utilizza esclusivamente gli anni omogenei presenti per tutti e sette i comuni.'
               : selected.metric?.meta?.compositeType === 'demographicBreakdown' ? demographicHistoryAvailabilityNote(selected.metric) : 'Per questo indicatore non esistono almeno due anni omogenei per tutti e sette i comuni.';
@@ -459,6 +464,29 @@
     return clone;
   }
 
+  // Profilo colture: lo storico della coltura scelta è in row.componentSeries[<voce>] (mai row.series, che varrebbe per
+  // tutte le colture). Un Comune senza dato 2020 per quella coltura (n.d.) esce dallo storico; una coltura senza storico
+  // alla fonte (olivo) non ha serie in nessun Comune.
+  function agricultureHistoryMetric(metric, choice) {
+    const index = Math.max(0, Number(String(choice || 'part-0').replace('part-','')) || 0);
+    const template = metric.rows?.[0]?.parts?.[index] || {};
+    const rows = (metric.rows || []).map(row => {
+      const part = row.parts?.[index] || {};
+      const value = part.value === null || part.value === undefined ? undefined : Number(part.value);
+      const series = row.componentSeries?.[part.key] || null;
+      return { ...row, value, formatted:Number.isFinite(value) ? `${number1.format(value)} ha` : 'n.d.', series, notApplicable:!series };
+    });
+    return { ...metric, meta:{ ...metric.meta, label:`${metric.meta.label} · ${template.label || ''}`, unit:template.unit || metric.meta.unit, agricultureCrop:template.label || '' }, aggregate:null, rows };
+  }
+
+  function agricultureHistoryNote(view, selectedRow) {
+    const crop = view?.meta?.agricultureCrop || 'questa coltura';
+    if (!view?.rows?.some(row => row.series)) return `Storico non disponibile alla fonte per «${crop}»: nel censimento 2010 Istat pubblica l’olivo a livello comunale solo dentro le legnose agrarie esclusa la vite. Lo storico 2010–2020 è disponibile per seminativi, vite e prati permanenti e pascoli.`;
+    if (selectedRow?.notApplicable) return `${selectedRow.town}: superficie a «${crop}» 2020 non disponibile (n.d.), lo storico non è calcolabile per questo Comune.`;
+    const missing = view.rows.filter(row => row.notApplicable).map(row => row.town);
+    return `Censimenti 2010 e 2020, terreni localizzati nel Comune (stessa definizione).${missing.length ? ` ${missing.join(', ')}: dato 2020 n.d. per questa coltura, fuori dallo storico.` : ''}`;
+  }
+
   function refreshTownCompositeCurrent(data, metric, shell, selectedTown, choice) {
     if (!shell || !['distribution','omi','stock','securityMeasures','sexBreakdown'].includes(metric?.meta?.compositeType)) return;
     const currentPane = shell.querySelector('[data-view-pane="current"]');
@@ -580,10 +608,14 @@
     const historyMarkup = renderHistoryMarkup(historyView, series, selectedTown);
     const note = historyAvailable && selected.metric?.meta?.key === 'incomeVsInflation'
       ? selected.metric.historyPresentation?.note
+      : historyAvailable && selected.metric?.historyPresentation?.note
+        ? selected.metric.historyPresentation.note
       : historyAvailable && selected.metric?.meta?.key === 'income'
         ? selected.metric.meta.longHistoryNote
         : historyAvailable && distributionHistoryNote(selected.metric, selectedChoice)
           ? distributionHistoryNote(selected.metric, selectedChoice)
+        : historyView?.meta?.compositeType === 'agricultureProfile'
+          ? agricultureHistoryNote(historyView, selectedRow)
         : selectedRow?.notApplicable
           ? 'Questo Comune non ha costa marina: lo storico non è applicabile e resta n.a.'
           : historyAvailable
@@ -631,6 +663,21 @@
         wrapper.innerHTML = toolkit.viewShellMarkup(
           townCurrentComparisonMarkup(data, { key:metricKey }, selectedTown, viewMetric),
           renderHistoryMarkup(historyView, series, selectedTown), Boolean(series), note);
+        const replacementShell = wrapper.firstElementChild;
+        shell.replaceWith(replacementShell);
+        wireShell(replacementShell, 'ov-town-view', selectedTown, false);
+        return;
+      }
+      if (metric.meta?.compositeType === 'agricultureProfile') {
+        // Cambio coltura: nota, pulsante «Storico» e grafico seguono la coltura scelta; il valore attuale resta quello già disegnato.
+        const selectedTown = document.body.dataset.town || '';
+        const historyView = agricultureHistoryMetric(metric, choice);
+        const selectedRow = historyView.rows.find(row => (row.slug || '') === selectedTown);
+        const series = selectedRow?.notApplicable ? null : toolkit.comparableSeries(historyView);
+        const currentPane = shell.querySelector('[data-view-pane="current"]');
+        const wrapper = document.createElement('div');
+        wrapper.innerHTML = toolkit.viewShellMarkup(currentPane ? currentPane.innerHTML : '',
+          renderHistoryMarkup(historyView, series, selectedTown), Boolean(series), agricultureHistoryNote(historyView, selectedRow));
         const replacementShell = wrapper.firstElementChild;
         shell.replaceWith(replacementShell);
         wireShell(replacementShell, 'ov-town-view', selectedTown, false);
