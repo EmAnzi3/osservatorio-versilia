@@ -1,0 +1,20 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-04T19:28:06Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://esploradati.istat.it/SDMXWS/rest/dataflow/IT1/DF_BULK_CAG2010_DICA_UTILTERRUBI/latest?references=descendants",
+  "contentType": "application/vnd.sdmx.structure+xml; version=2.1; charset=utf-8",
+  "bytes": 6107,
+  "sha256": "43c50722864d25ef9ee8facb662685297e78ff39e7c31c6cba1378e00ce2a5d0",
+  "forms": [],
+  "scripts": [],
+  "inlineScript": "",
+  "links": [],
+  "matches": [
+   "<structure:Dimension id=\"DimId\" position=\"1\">"
+  ],
+  "text": "IDREF6293 false 2026-12-04T20:28:07.3710154+01:00 NonProductionDataflow true ONLY_FILE DATAFLOW_CATALOG_TYPE ATTACHED_DATA_FILES https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERRUBI-data.zip|DOWNLOAD_ZIP https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_UTILTERRUBI-data.zip|SCARICA_ZIP ONLY_FILE DATAFLOW_CATALOG_TYPE Land use by agricultural unit location Utilizzazione del terreno per ubicazione delle unità agricole COMPONENT_ROLES FREQUENCY COUNT GEOGRAPHY IDENTITY NON_OBS_TIME Time Format UNIT_OF_MEASURE ENTITY Virtual DSD"
+ }
+}

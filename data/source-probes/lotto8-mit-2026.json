@@ -1,0 +1,10 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-03T10:29:18Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://dati.mit.gov.it/catalog/api/3/action/package_show?id=concessioni-demaniali-marittime-a-agosto-2026",
+  "error": "HTTPError: HTTP Error 503: Service Unavailable"
+ }
+}
