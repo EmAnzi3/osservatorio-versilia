@@ -59,6 +59,18 @@ def regressions(path):
   r=g.query(dict(request('compare',key,towns=list(c.COASTAL)),allowPartial=True));assert r['status']=='computed' and len(r['excluded'])==1
   g=QueryEngine(path,layer='effective');row=next(r for r in g._catalog['metrics'][key]['rows'] if r['code']=='046018');row['value']=0
   rejected(g,dict(request('compare',key),allowPartial=True),'coast_not_applicable_changed')
+ # storico 2000–2006 / 2006–2020 della dinamica del litorale: verificato sui tratti congelati
+ key=c.KEYS[2];rows=lambda g:g._catalog['metrics'][key]['rows']
+ if any(r.get('componentSeries') for r in rows(e)):
+  fdm=next(r for r in rows(e) if r['code']=='046013')['componentSeries']
+  assert fdm['Erosione']['years']==[2006,2020] and abs(fdm['Erosione']['values'][0]-0.847/(0.847+1.808+2.289)*100)<0.05
+  for mode,reason in [('history2006','coast_applicability_or_history_changed'),('history2020','coast_applicability_or_history_changed'),('historyNA','coast_not_applicable_changed'),('historySnapshot','coast_history_changed')]:
+   g=QueryEngine(path,layer='effective')
+   if mode=='history2006':next(r for r in rows(g) if r['code']=='046013')['componentSeries']['Erosione']['values'][0]+=1
+   elif mode=='history2020':next(r for r in rows(g) if r['code']=='046033')['componentSeries']['Stabile']['values'][1]+=1
+   elif mode=='historyNA':next(r for r in rows(g) if r['code']=='046018')['componentSeries']=fdm
+   else:g.files[c.HISTORY]=(dict(g.file(c.HISTORY)[0],createdAt='2026-12-07T00:00:00Z'),g.file(c.HISTORY)[1])
+   rejected(g,dict(request('compare',key),allowPartial=True),reason);count+=1
  for mode,reason in [('denominator','coast_invalid_native_components'),('partition','coast_catalog_source_mismatch'),('public','coast_public_components_changed'),('definition','coast_native_definition_changed'),('identity','coast_row_identity_changed'),('hash','coast_native_reference_changed'),('bench','coast_catalog_source_mismatch')]:
   key=c.KEYS[1] if mode in ('denominator','public','identity','hash','bench') else c.KEYS[2];g=QueryEngine(path,layer='effective');s,ref=g.file(c.NATIVE);s=copy.deepcopy(s)
   family='rigidDefenceProtectedCoast2020' if key==c.KEYS[1] else 'shorelineDynamics2006_2020';n=s[family]['towns']['046005']

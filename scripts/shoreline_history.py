@@ -39,6 +39,11 @@ DISPLAY_NOTE = ("Ogni punto è un periodo di rilievo, non un anno: 2000–2006 e
                 "naturale bassa (tratti del Portale Coste ISPRA). Il 1950–2000 usa la soglia di ±25 m e resta fuori.")
 
 
+PROTECTED = "rigidDefenceProtectedCoast"
+PROTECTED_NOTE = ("Storico comunale non disponibile alla fonte: le tabelle ISPRA della costa protetta (2000, 2006, 2020) sono "
+                  "regionali e gli strati 2000 e 2006 del Portale Coste non contengono le opere di difesa.")
+
+
 class ShorelineHistoryError(RuntimeError):
     pass
 
@@ -157,6 +162,8 @@ def apply(metrics: dict[str, Any], snapshot: dict[str, Any], path: str) -> None:
     m["meta"]["historyPeriodLabels"] = {str(y): p for y, p in PERIODS.items()}
     m["method"]["historyNote"] = NOTE
     m["historyPresentation"] = {"note": DISPLAY_NOTE}
+    if PROTECTED in metrics:
+        metrics[PROTECTED]["method"]["historyNote"] = PROTECTED_NOTE
 
 
 def main() -> None:
