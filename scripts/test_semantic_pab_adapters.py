@@ -34,7 +34,7 @@ def regressions(path):
   g=QueryEngine(path,layer='effective');g._catalog['metrics'][key]['rows'][0]['value']=None
   rejected(g,request('compare',key),'partial_coverage_requires_opt_in');assert g.query(dict(request('compare',key),allowPartial=True))['status']=='computed'
  rejected(e,request('compare',x.COUNTS[1],dimension='share:approved'),'dimension_adapter_not_implemented')
- for mode,reason in [('duplicate','pab_duplicate_or_invalid_approved_records'),('fractionalCents','pab_duplicate_or_invalid_approved_records'),('record','pab_approved_records_changed'),('pdfHash','pab_native_reference_changed'),('exportHash','pab_native_reference_changed'),('publishedUnit','pab_native_reference_changed'),('a1count','pab_catalog_source_mismatch'),('exportLength','pab_catalog_source_mismatch'),('match','pab_operational_matching_changed'),('punctual','pab_operational_matching_changed'),('date','pab_operational_reference_or_rule_changed'),('rule','pab_operational_reference_or_rule_changed'),('negative','pab_invalid_operational_components'),('fractionalCount','pab_invalid_operational_components'),('statusCount','pab_catalog_source_mismatch'),('aggregate','pab_catalog_source_mismatch'),('approvedGross','pab_catalog_source_mismatch'),('public','pab_catalog_source_mismatch'),('history','pab_public_identity_or_history_changed')]:
+ for mode,reason in [('duplicate','pab_duplicate_or_invalid_approved_records'),('fractionalCents','pab_duplicate_or_invalid_approved_records'),('record','pab_approved_records_changed'),('pdfHash','pab_native_reference_changed'),('exportHash','pab_native_reference_changed'),('publishedUnit','pab_native_reference_changed'),('a1count','pab_catalog_source_mismatch'),('exportLength','pab_catalog_source_mismatch'),('match','pab_operational_matching_changed'),('punctual','pab_operational_matching_changed'),('date','pab_operational_reference_or_rule_changed'),('rule','pab_operational_reference_or_rule_changed'),('negative','pab_invalid_operational_components'),('fractionalCount','pab_invalid_operational_components'),('statusCount','pab_catalog_source_mismatch'),('aggregate','pab_catalog_source_mismatch'),('approvedGross','pab_catalog_source_mismatch'),('public','pab_catalog_source_mismatch'),('history','pab_public_identity_or_history_changed'),('history2025','pab_public_identity_or_history_changed'),('historySnapshot','pab_history_changed')]:
   g=QueryEngine(path,layer='effective');key=x.PLAN[1];s,sref=g.file(x.NATIVE);a,aref=g.file(x.A1);t,tref=g.file(x.STATUS);s=copy.deepcopy(s);a=copy.deepcopy(a);t=copy.deepcopy(t)
   if mode=='duplicate':a['cb1A1']['records'][1][0]=a['cb1A1']['records'][0][0]
   elif mode=='fractionalCents':a['cb1A1']['records'][0][3]=1.5
@@ -55,6 +55,8 @@ def regressions(path):
   elif mode=='approvedGross':t['economicField']['pabA1ApprovedProgrammedAmountEur']+=1
   elif mode=='public':g._catalog['metrics'][key]['rows'][0]['value']+=1
   elif mode=='history':g._catalog['metrics'][key]['rows'][0]['series']={'years':[2025],'values':[1]}
+  elif mode=='history2025':g._catalog['metrics'][key]['rows'][0]['series']['values'][0]+=1
+  elif mode=='historySnapshot':g.files[x.HISTORY]=(dict(g.file(x.HISTORY)[0],createdAt='2026-12-06T00:00:00Z'),g.file(x.HISTORY)[1])
   g.files.update({x.NATIVE:(s,sref),x.A1:(a,aref),x.STATUS:(t,tref)});rejected(g,request('compare',key),reason)
  # Validation cache is per selector, never inherited after a cached native object mutates.
  g=QueryEngine(path,layer='effective');assert g.query(request('compare',x.COUNTS[1]))['status']=='computed'

@@ -2401,24 +2401,36 @@ def agri2010_territory_cases() -> None:
            "046033": 414.08, "ITE1": 757431.01, "IT": 12856047.82}
     irr = {"046005": 199.39, "046013": 2.94, "046018": 172.93, "046024": 19.16, "046028": 13.02, "046030": 1.75,
            "046033": 162.24, "ITE1": 32521.76, "IT": 2418920.7}
+    crops = {"046005": (351.22, 28.29, 175.07), "046013": (26.8, 0.09, 9.68), "046018": (734.08, 14, 60.91),
+             "046024": (232.1, 23.08, 68.87), "046028": (39.32, 1.78, 28.42), "046030": (59.87, 0.73, 101.18),
+             "046033": (371.35, 5.26, 15.2), "ITE1": (481924.21, 60202.46, 95580.28), "IT": (7009310.69, 664296.18, 3434073.04)}
     sau_rows = [sau_line(c, k, v) for c, v in sau.items() for k in ("ALA", "AUC")]
+    sau_rows += [sau_line(c, k, v, use=u) for c, vs in crops.items() for u, v in zip(("ARLAND", "VINEY", "PGRAPM"), vs)
+                 for k in ("AUC", "ALA")]
     irr_rows = [irr_line(c, v) for c, v in irr.items()]
     ps, pi = _re.compile(at.sau_pattern()), _re.compile(at.irr_pattern())
     assert all(ps.search("|".join(r)) for r in sau_rows) and all(pi.search("|".join(r)) for r in irr_rows)
     sau_noise = [sau_line("046018", "AUOC", 1001.14), sau_line("046018", "ALA", 986.83, ("1", "9")),
-                 sau_line("046018", "ALA", 734.08, use="ARLAND"), ["046018", "AU", "ALA", "TOT", "TOT", "TOT", "TOT", "9", "9", "AREAUTI", "2010", "345", " "]]
+                 sau_line("046018", "ALA", 336.89, use="PCROV"), sau_line("046018", "ALA", 15895, use="OLIV"),
+                 sau_line("046018", "AUOC", 734.08, use="ARLAND"), ["046018", "AU", "ALA", "TOT", "TOT", "TOT", "TOT", "9", "9", "AREAUTI", "2010", "345", " "]]
     irr_noise = [irr_line("046018", 50, tenure="OO"), irr_line("046018", 300, kind="HO")]
     assert not any(ps.search("|".join(r)) for r in sau_noise) and not any(pi.search("|".join(r)) for r in irr_noise)
 
     def scan_for(srows, irows):
         return lambda url, match, member: {"x.csv": {"rows": 7, "hits": srows if "UTILTERRUBI" in url else irows}}
     snap = at.build_snapshot(scan_for(sau_rows, irr_rows))
-    assert snap["towns"]["046018"] == {"sauLocalizedHa": 1151.93, "irrigatedHa": 172.93}, snap["towns"]["046018"]
+    assert snap["towns"]["046018"] == {"sauLocalizedHa": 1151.93, "irrigatedHa": 172.93,
+                                       "cropsHa": {"ARLAND": 734.08, "VINEY": 14.0, "PGRAPM": 60.91}}, snap["towns"]["046018"]
     assert snap["checks"]["IT"]["irrigatedHa"] == 2418920.7 and snap["years"] == [2010, 2020]
-    broken_sau = (sau_rows + [sau_line("046005", "ALA", 1)], [r for r in sau_rows if not (r[0] == "046030" and r[2] == "AUC")],
-                  [sau_line("046024", "AUC", 511) if r[0] == "046024" and r[2] == "AUC" else r for r in sau_rows],
-                  [sau_line("IT", r[2], 12856100) if r[0] == "IT" else r for r in sau_rows],
-                  [sau_line("ITE1", r[2], 770000) if r[0] == "ITE1" else r for r in sau_rows])
+    broken_sau = (sau_rows + [sau_line("046005", "ALA", 1)], [r for r in sau_rows if not (r[0] == "046030" and r[2] == "AUC" and r[9] == "AREAUTI")],
+                  [sau_line("046024", "AUC", 511) if r[0] == "046024" and r[2] == "AUC" and r[9] == "AREAUTI" else r for r in sau_rows],
+                  [sau_line("IT", r[2], 12856100) if r[0] == "IT" and r[9] == "AREAUTI" else r for r in sau_rows],
+                  [sau_line("ITE1", r[2], 770000) if r[0] == "ITE1" and r[9] == "AREAUTI" else r for r in sau_rows],
+                  [r for r in sau_rows if not (r[0] == "046013" and r[9] == "VINEY" and r[2] == "ALA")],
+                  [sau_line("046030", r[2], 0.74, use="VINEY") if r[0] == "046030" and r[9] == "VINEY" and r[2] == "AUC" else r
+                   for r in sau_rows],
+                  [sau_line("IT", r[2], 7010000, use="ARLAND") if r[0] == "IT" and r[9] == "ARLAND" else r for r in sau_rows],
+                  [sau_line("046013", r[2], 30, use="ARLAND") if r[0] == "046013" and r[9] == "ARLAND" else r for r in sau_rows])
     broken_irr = (irr_rows + [irr_line("046013", 3)], [r for r in irr_rows if r[0] != "046028"],
                   [irr_line("IT", 2418000) if r[0] == "IT" else r for r in irr_rows])
     for srows, irows in [(b, irr_rows) for b in broken_sau] + [(sau_rows, b) for b in broken_irr]:
@@ -2436,7 +2448,21 @@ def agri2010_territory_cases() -> None:
     metrics = {k: {"meta": {"year": "2020"}, "method": {}, "rows": [{"town": "Massarosa", "code": "046018", "year": 2020,
                                                                      "value": 1370.61 if k == "agriculturalUsedArea" else 241.67}]}
                for k in at.METRICS}
+    parts = lambda vals: [{"key": k, "value": v} for k, v in zip(("ARLAND", "OLIVOOILTR", "OLIVTTR", "VINEY", "PGRAPM"), vals)]
+    metrics["cropProfile"] = {"meta": {"year": "2020", "compositeType": "agricultureProfile"}, "method": {}, "rows": [
+        {"town": "Massarosa", "code": "046018", "value": 1370.61, "parts": parts((888.46, 165.77, 0.23, 4.09, 274.85))},
+        {"town": "Forte dei Marmi", "code": "046013", "value": 19.29, "parts": parts((0.83, 0.6, None, None, 16.92))}]}
     at.apply(metrics, snap, at.SNAPSHOT)
+    crop_rows = metrics["cropProfile"]["rows"]
+    assert crop_rows[0]["componentSeries"] == {"ARLAND": {"years": [2010, 2020], "values": [734.08, 888.46]},
+                                               "VINEY": {"years": [2010, 2020], "values": [14.0, 4.09]},
+                                               "PGRAPM": {"years": [2010, 2020], "values": [60.91, 274.85]}}, crop_rows[0]
+    assert set(crop_rows[1]["componentSeries"]) == {"ARLAND", "PGRAPM"} and all("series" not in r for r in crop_rows)
+    assert "non disponibile alla fonte" in metrics["cropProfile"]["method"]["historyNote"]
+    old = {k: v for k, v in snap.items()}
+    old["towns"] = {c: {k: v for k, v in t.items() if k != "cropsHa"} for c, t in snap["towns"].items()}
+    metrics.pop("cropProfile")
+    at.apply(metrics, old, at.SNAPSHOT)  # snapshot senza colture (schema 1): solo SAU e irrigata
     assert metrics["agriculturalUsedArea"]["rows"][0]["series"] == {"years": [2010, 2020], "values": [1151.93, 1370.61]}
     assert metrics["irrigatedAgriculturalArea"]["rows"][0]["series"]["values"] == [172.93, 241.67]
     assert "cautela" in metrics["irrigatedAgriculturalArea"]["method"]["historyNote"]
@@ -2791,6 +2817,71 @@ def mim_cases(tmp: Path) -> None:
         upd.SITE, upd.ROOT = real_site, real_root
 
 
+def pab_history_cases() -> None:
+    """PAB 2025: righe congelate dall'A-1 riconciliate al totale stampato, righe lette a vista, serie 2025–2026."""
+    import copy
+    import pab_history as ph
+    snap = json.loads((Path(__file__).resolve().parents[1] / ph.SNAPSHOT).read_text(encoding="utf-8"))
+    assert snap["qualityGate"]["status"] == "PASS" and snap["years"] == [2025, 2026]
+    assert snap["source"]["sha256"] == "7828c9afac113dbbe4e7279879ba44fc8ceeac928b81b76a74aa0767a0ba906f"
+    assert snap["totals"] == {"rows": 6221, "uniqueCodes": 4544, "programmedCents": 1535504956,
+                              "unscheduledCents": 34600000, "allegatoBA1Cents": 1570104956}
+    # Pagina 12 dell'Allegato A-1 letta a vista: codice, Comune, importo.
+    rows = {(r[0], r[3]): r for r in snap["records"]}
+    for code, town, cents in (("2025CB1E4081", "Massarosa", 172419), ("2025CB1E4082", "Massarosa", 154401),
+                              ("2025CB1E4083", "Massarosa", 496833), ("2025CB1E3644", "Camaiore", 177185)):
+        r = rows[(code, cents)]
+        assert r[1] == town and r[2] == "Lucca" and r[4] == 12, r
+    towns = ph.by_town(snap)
+    assert towns["massarosa"] == {"rows": 482, "amountEur": 1621608.94}
+    assert towns["forte dei marmi"] == {"rows": 27, "amountEur": 97822.44}
+    assert sum(t["rows"] for k, t in towns.items()) + sum(1 for r in snap["records"] if r[1] == "NULL") == 6221
+
+    def metrics(year: str = "2026") -> dict:
+        out = {}
+        for key, values in (("pabProgrammedInterventions", (464, 27)), ("pabProgrammedMaintenanceValue", (1998372.37, 98194.06))):
+            out[key] = {"meta": {"year": year}, "method": {}, "rows": [
+                {"town": "Massarosa", "value": values[0]}, {"town": "Forte dei Marmi", "value": values[1]}]}
+        out[ph.LENGTH] = {"meta": {"year": year}, "method": {}, "rows": []}
+        return out
+
+    m = metrics()
+    ph.apply(m, snap, ph.SNAPSHOT)
+    assert m["pabProgrammedInterventions"]["rows"][0]["series"] == {"years": [2025, 2026], "values": [482, 464]}
+    assert m["pabProgrammedMaintenanceValue"]["rows"][1]["series"] == {"years": [2025, 2026], "values": [97822.44, 98194.06]}
+    assert "oscurato" in m["pabProgrammedInterventions"]["method"]["historyNote"]
+    assert "non disponibile alla fonte" in m[ph.LENGTH]["method"]["historyNote"] and "series" not in str(m[ph.LENGTH]["rows"])
+    for key in ph.METRICS:
+        assert m[key]["meta"]["historySource"].endswith("PAB 2025 e 2026, Allegato A-1")
+    assert "codice proprio" in m["pabProgrammedInterventions"]["historyPresentation"]["note"]
+    assert "non spesa sostenuta" in m["pabProgrammedMaintenanceValue"]["historyPresentation"]["note"]
+    assert "historySource" not in m[ph.LENGTH]["meta"] and "historyPresentation" not in m[ph.LENGTH]
+    broken = copy.deepcopy(snap)
+    broken["records"][0][3] += 1
+    for bad, why in ((broken, "riga modificata"), ({**snap, "referenceYear": 2024}, "anno diverso")):
+        try:
+            ph.apply(metrics(), bad, ph.SNAPSHOT)
+        except ph.PabHistoryError:
+            pass
+        else:
+            raise AssertionError(why)
+    for bad_metrics, why in ((metrics("2025"), "anno pubblicato"),):
+        try:
+            ph.apply(bad_metrics, snap, ph.SNAPSHOT)
+        except ph.PabHistoryError:
+            pass
+        else:
+            raise AssertionError(why)
+    unknown = metrics()
+    unknown["pabProgrammedInterventions"]["rows"].append({"town": "Firenze", "value": 1})
+    try:
+        ph.apply(unknown, snap, ph.SNAPSHOT)
+    except ph.PabHistoryError:
+        pass
+    else:
+        raise AssertionError("Comune assente dal PAB 2025")
+
+
 def main() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         ars_cases(Path(tmp))
@@ -2845,6 +2936,7 @@ def main() -> None:
     lotto6_environment_cases()
     agri2010_cases()
     agri2010_territory_cases()
+    pab_history_cases()
     bathing_quality_cases()
     climate_reference_cases()
     pharmacy_history_cases()

@@ -15,6 +15,9 @@ PORTAL='https://cbtoscananord.it/comunicazione/pmo-manutenzione-mappa-navigabile
 PDF_SHA=_pin('pab#1')
 RECORD_SHA=_pin('pab#2')
 WFS_SHA=_pin('pab#3')
+HISTORY='data/source-snapshots/pab-cb1-a1-2025.json'
+# Righe dell'A-1 2025 congelate (byte del file e oggetto letto): sola verifica della serie pubblicata, operazioni sul tempo bloccate.
+HISTORY_HASHES=(_pin('pab#11'),_pin('pab#12'))
 EXPORT_SHA={'Camaiore': _pin('pab#4'), 'Forte dei Marmi': _pin('pab#5'), 'Massarosa': _pin('pab#6'), 'Pietrasanta': _pin('pab#7'), 'Seravezza': _pin('pab#8'), 'Stazzema': _pin('pab#9'), 'Viareggio': _pin('pab#10')}
 STAMP='2026-08-31T17:19:31+02:00'
 STATES=('programmato','in_corso','completato')
@@ -45,6 +48,21 @@ def context(m,key,dim):
     basis='approved unique A-1 regional codes, assigned to native municipality; excluded A-3 and unallocated NULL' if key in PLAN[1:] else 'portal municipal export activity rows, repeated interventions on same physical reach retained' if key==PLAN[0] else 'municipal export matched WFS cb_pmo_lineare operational features; alternative punctual representation excluded'
     definition='planned activity kilometres, not unique physical network length' if key==PLAN[0] else 'approved planned intervention count' if key==PLAN[1] else 'approved planned EUR, not paid or liquidated spending' if key==PLAN[2] else phase(key)+' features / all operational features * 100, not approved A-1 execution rate' if weighted(key,dim) else phase(key)+' operational '+('feature counts' if key in COUNTS else 'importo_lordo EUR; not approved budget or payments')
     return dict(unit='percent' if weighted(key,dim) else unit,population=basis,definition=definition,method='frozen native A-1 records in cents' if key in PLAN[1:] else 'frozen municipal export sums' if key==PLAN[0] else 'frozen reviewed WFS aggregate; individual WFS IDs and actual work dates are not replayed by this adapter',frequency='annual' if key in PLAN else 'irregular_snapshot',periodBasis='PAB 2026 approved 30 March; municipal portal acquisition 31 August for activity length' if key in PLAN else 'work-status snapshot '+STAMP+'; annual PAB reference 2026, not year-end or live completion',adapter='pab/'+key+'/'+dim+'/v1')
+
+def history_checked(engine,key,row):
+    """La serie 2025–2026 di interventi e valore programmati deve coincidere con le righe congelate dell'A-1 2025."""
+    series=row.get('series')
+    if series is None:return
+    if not isinstance(series,dict):raise ValueError('pab_public_identity_or_history_changed')
+    if key not in PLAN[1:]:raise ValueError('pab_public_identity_or_history_changed')
+    import pab_history
+    from semantic_query_library_adapters import fingerprint
+    snap,ref=engine.file(HISTORY)
+    if ref.get('path')!=HISTORY or (ref.get('sha256'),fingerprint(snap))!=HISTORY_HASHES or snap.get('qualityGate',{}).get('status')!='PASS':raise ValueError('pab_history_changed')
+    got=pab_history.by_town(snap).get(row['town'].lower())
+    first=got['rows'] if key==PLAN[1] and got else got['amountEur'] if got else None
+    values=series.get('values') if isinstance(series,dict) else None
+    if first is None or series.get('years')!=[2025,2026] or not isinstance(values,list) or len(values)!=2 or not all(finite(v) for v in values) or not math.isclose(values[0],first,rel_tol=0,abs_tol=1e-8) or (row.get('value') is not None and not math.isclose(values[1],row['value'],rel_tol=0,abs_tol=1e-8)):raise ValueError('pab_public_identity_or_history_changed')
 
 def native(engine):
     if getattr(engine,'_pab_validation',None) is not None:return engine._pab_validation
@@ -98,7 +116,7 @@ def observation(engine,key,index,dim,period,historical):
     m=engine._catalog['metrics'][key];row=m['rows'][index];ctx=context(m,key,dim)
     if period!=('2026' if key in PLAN else '2026-08-31'):raise ValueError('pab_period_not_frozen')
     s,sref,a,aref,t,tref,totals=native(engine);name=row['town'];n=totals.get(name)
-    if n is None or not any(r['name']==name and r['code']==row['code'] for r in engine._catalog['towns']) or row['slug']!='-'.join(name.lower().split()) or row.get('notApplicable') or row.get('series') is not None or len(m['rows'])!=7 or len({r['code'] for r in m['rows']})!=7:raise ValueError('pab_public_identity_or_history_changed')
+    if n is None or not any(r['name']==name and r['code']==row['code'] for r in engine._catalog['towns']) or row['slug']!='-'.join(name.lower().split()) or row.get('notApplicable') or len(m['rows'])!=7 or len({r['code'] for r in m['rows']})!=7:raise ValueError('pab_public_identity_or_history_changed')
     refs=[];parts={}
     if key in PLAN:
         field=('km','approvedCount','approvedAmount')[PLAN.index(key)];expected=n[field]
@@ -108,6 +126,7 @@ def observation(engine,key,index,dim,period,historical):
         field='features' if key in COUNTS else 'grossAmountEur';expected=t['byTown'][name][phase(key)][field]
         refs=[dict(tref,kind='source_snapshot',recordPointer='/byTown/'+name+'/'+phase(key)+'/'+field),dict(tref,kind='source_snapshot',recordPointer='/matching')]
     if row.get('value') is not None:close(row['value'],expected)
+    history_checked(engine,key,row)
     value=row.get('value');pointer=f'/metrics/{key}/rows/{index}/value'
     if weighted(key,dim):
         if n['features']<=0:raise ValueError('pab_operational_denominator_not_positive')
