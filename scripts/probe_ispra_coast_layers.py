@@ -23,7 +23,10 @@ import release_period_probes as probes
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://sinacloud.isprambiente.it/arcgisadv/rest/services/coste/Assetto_costiero_anno_{year}/FeatureServer/0"
 YEARS = (2000, 2006, 2020)
-TOWNS = {46005: "Camaiore", 46013: "Forte dei Marmi", 46024: "Pietrasanta", 46033: "Viareggio"}
+# `cod_istat` = codice regione (9 = Toscana) seguito dal codice comunale a sei cifre; si accetta anche la forma breve.
+TOWNS = {9046005: "Camaiore", 9046013: "Forte dei Marmi", 9046024: "Pietrasanta", 9046033: "Viareggio",
+         46005: "Camaiore", 46013: "Forte dei Marmi", 46024: "Pietrasanta", 46033: "Viareggio"}
+TUSCANY = "(cod_istat >= 9000000 AND cod_istat < 10000000) OR (cod_istat >= 45000 AND cod_istat < 54000)"
 OUT_SR = 25832
 PAGE = 1000
 
@@ -65,7 +68,7 @@ def layer(year: int) -> dict[str, Any]:
             break
         offset += len(batch)
     count = _get(url + "/query", {"where": where, "returnCountOnly": "true"}).get("count")
-    stats = _get(url + "/query", {"where": "cod_istat >= 45000 AND cod_istat < 54000", "groupByFieldsForStatistics": "tipo_costa",
+    stats = _get(url + "/query", {"where": TUSCANY, "groupByFieldsForStatistics": "tipo_costa",
                                   "outStatistics": json.dumps([{"statisticType": "sum", "onStatisticField": "Shape__Length",
                                                                 "outStatisticFieldName": "len"},
                                                                {"statisticType": "count", "onStatisticField": "objectid_1",
