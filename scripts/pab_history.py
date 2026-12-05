@@ -31,6 +31,16 @@ NOTES = {
         "programmati nell'Allegato A-1 (non spesa sostenuta), attività non programmata esclusa. PAB 2024 e precedenti "
         "non consultabili: la Regione ne ha oscurato gli allegati."),
 }
+HISTORY_SOURCE = "Regione Toscana / Consorzio 1 Toscana Nord — PAB 2025 e 2026, Allegato A-1"
+DISPLAY_NOTES = {
+    "pabProgrammedInterventions": (
+        "Si confrontano le righe di attività programmata: nel PAB 2025 lo stesso codice si ripete per i passaggi "
+        "successivi sullo stesso tratto, nel 2026 ogni passaggio ha un codice proprio. PAB 2024 e precedenti non "
+        "consultabili: la Regione ne ha oscurato gli allegati."),
+    "pabProgrammedMaintenanceValue": (
+        "Importi programmati negli Allegati A-1 dei PAB 2025 e 2026, non spesa sostenuta. PAB 2024 e precedenti non "
+        "consultabili: la Regione ne ha oscurato gli allegati."),
+}
 LENGTH_NOTE = ("Storico non disponibile alla fonte: i metri vengono dagli export del portale del Consorzio, che coprono solo "
                "l'anno in corso; l'Allegato A-1 del PAB 2025 non riporta la lunghezza degli interventi.")
 
@@ -72,4 +82,6 @@ def apply(metrics: dict[str, Any], snapshot: dict[str, Any], path: str) -> None:
             row["series"] = {"years": [YEAR, 2026], "values": [first, value]}
         m["meta"].setdefault("sourceMeta", {})["historySnapshot"] = path
         m["method"]["historyNote"] = NOTES[key]
+        m["meta"]["historySource"] = HISTORY_SOURCE
+        m["historyPresentation"] = {"note": DISPLAY_NOTES[key]}
     metrics[LENGTH]["method"]["historyNote"] = LENGTH_NOTE

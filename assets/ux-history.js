@@ -269,7 +269,7 @@
     const note = years.includes(2020)
       ? 'Gli anni senza dato restano vuoti e non vengono interpolati. * 2020: anno pandemico anomalo.'
       : 'Gli anni senza dato restano vuoti e non vengono interpolati.';
-    return `<div class="ux-history-card library-history-chart"><div class="ux-history-head"><div><strong>Andamento ${firstYear}–${lastYear}</strong><span>Una linea per Comune; tooltip sui valori osservati e vuoti dove il dato manca.</span></div><span>${toolkit.escapeHtml(metric.meta.source)}</span></div><div class="ux-history-scroll"><div class="ux-history-chart ${selectedTown ? 'has-selection' : ''}" data-unit="${toolkit.escapeHtml(metric.meta.unit)}"><svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${toolkit.escapeHtml(`${metric.meta.label}: confronto storico`)}">${ticks}${groups}${yearLabels}</svg></div></div><p class="ux-history-scroll-hint">Scorri il grafico orizzontalmente per leggere l’intera serie.</p><div class="ux-history-legend" aria-label="Comuni">${legend}</div><p class="aggregate-note">${toolkit.escapeHtml(note)}</p></div>`;
+    return `<div class="ux-history-card library-history-chart"><div class="ux-history-head"><div><strong>Andamento ${firstYear}–${lastYear}</strong><span>Una linea per Comune; tooltip sui valori osservati e vuoti dove il dato manca.</span></div><span>${toolkit.escapeHtml(metric.meta.historySource || metric.meta.source)}</span></div><div class="ux-history-scroll"><div class="ux-history-chart ${selectedTown ? 'has-selection' : ''}" data-unit="${toolkit.escapeHtml(metric.meta.unit)}"><svg viewBox="0 0 ${width} ${height}" role="img" aria-label="${toolkit.escapeHtml(`${metric.meta.label}: confronto storico`)}">${ticks}${groups}${yearLabels}</svg></div></div><p class="ux-history-scroll-hint">Scorri il grafico orizzontalmente per leggere l’intera serie.</p><div class="ux-history-legend" aria-label="Comuni">${legend}</div><p class="aggregate-note">${toolkit.escapeHtml(note)}</p></div>`;
   }
 
   function enhanceCompare(data) {
@@ -328,6 +328,8 @@
       ? 'La vista storica è disponibile sulla scala assoluta, perché le serie normalizzate non sono presenti per tutti gli anni.'
       : historyAvailable && selected.metric?.meta?.key === 'incomeVsInflation'
         ? selected.metric.historyPresentation?.note
+        : historyAvailable && selected.metric?.historyPresentation?.note
+          ? selected.metric.historyPresentation.note
         : historyAvailable && selected.metric?.meta?.key === 'income'
           ? selected.metric.meta.longHistoryNote
           : historyAvailable && distributionHistoryNote(selected.metric, historyChoice)
@@ -606,6 +608,8 @@
     const historyMarkup = renderHistoryMarkup(historyView, series, selectedTown);
     const note = historyAvailable && selected.metric?.meta?.key === 'incomeVsInflation'
       ? selected.metric.historyPresentation?.note
+      : historyAvailable && selected.metric?.historyPresentation?.note
+        ? selected.metric.historyPresentation.note
       : historyAvailable && selected.metric?.meta?.key === 'income'
         ? selected.metric.meta.longHistoryNote
         : historyAvailable && distributionHistoryNote(selected.metric, selectedChoice)

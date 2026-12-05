@@ -2851,6 +2851,11 @@ def pab_history_cases() -> None:
     assert m["pabProgrammedMaintenanceValue"]["rows"][1]["series"] == {"years": [2025, 2026], "values": [97822.44, 98194.06]}
     assert "oscurato" in m["pabProgrammedInterventions"]["method"]["historyNote"]
     assert "non disponibile alla fonte" in m[ph.LENGTH]["method"]["historyNote"] and "series" not in str(m[ph.LENGTH]["rows"])
+    for key in ph.METRICS:
+        assert m[key]["meta"]["historySource"].endswith("PAB 2025 e 2026, Allegato A-1")
+    assert "codice proprio" in m["pabProgrammedInterventions"]["historyPresentation"]["note"]
+    assert "non spesa sostenuta" in m["pabProgrammedMaintenanceValue"]["historyPresentation"]["note"]
+    assert "historySource" not in m[ph.LENGTH]["meta"] and "historyPresentation" not in m[ph.LENGTH]
     broken = copy.deepcopy(snap)
     broken["records"][0][3] += 1
     for bad, why in ((broken, "riga modificata"), ({**snap, "referenceYear": 2024}, "anno diverso")):
