@@ -1,5 +1,14 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Chiusura definitiva di storici e confronti: lotto 8 (1/n), agricoltura territoriale (censimento 2010) (5 dicembre 2026)
+
+- `agri2010_territory.py`, aggiornatore del bot `lotto8-agriculture` (flag `lotto8Agriculture`, a riposo): due archivi Istat del censimento 2010 letti riga per riga (membro «DATA ONLY CODES»). SAU = DICA_UTILTERRUBI, ARM/AREAUTI delle unità agricole con terreni (ALA, deve coincidere con AUC), tutte le dimensioni a totale (centro aziendale e tipo di localizzazione 9): terreni attribuiti al Comune in cui si trovano, la stessa definizione della SAU 2020. Superficie irrigata = DICA_IRRIGATFG, IA per centro aziendale, possesso ALL, come l'indicatore IA 2020.
+- Riscontri: SAU Italia = 12.856.048 ha pubblicati; Toscana (ITE1) entro l'1% dei 754.345 ha per centro aziendale (757.431); superficie irrigata Italia = 2.418.921 ha pubblicati. Righe lette: 23,3 milioni (UTILTERRUBI) e 12,1 milioni (IRRIGATFG).
+- Serie 2010–2020 pubblicate per `agriculturalUsedArea` (es. Massarosa 1.151,9 → 1.370,6 ha; Camaiore 1.063,4 → 589,8) e `irrigatedAgriculturalArea` (Massarosa 172,9 → 241,7; Viareggio 162,2 → 95,9). Nota di metodo sulla superficie irrigata: Istat la descrive per il 2010 al netto delle aziende che irrigano solo colture protette o orti familiari; per il 2020 l'esclusione non è dichiarata, il confronto va letto con cautela.
+- Profilo colture (`cropProfile`, tipo composito `agricultureProfile`): il 2010 comunale esiste per seminativi, vite e prati/pascoli, non per l'olivo (in UTILTERRUBI è dentro le legnose agrarie esclusa la vite). In attesa della decisione di Ema: storico per tre colture (serve il ramo in `assets/ux-history.js`, oggi una `series` di riga finirebbe su tutte le colture) oppure tutto «non disponibile alla fonte».
+- Verifica locale: la build vera è `scripts/build_static_brand.py` (è lì che girano i materializzatori), non `build_static.py`.
+- Restano per il lotto 8: PAB (allegati dei Consorzi di bonifica), MIT demanio marittimo (CSV 2022, 2021 e 2018, portale in manutenzione).
+
 ## Chiusura definitiva di storici e confronti: lotto 7, agricoltura (censimento 2010) (3 dicembre 2026)
 
 - I dati comunali del censimento 2010 sono solo negli archivi Istat `DWL/censtatv5db/Agricoltura/DICA_<X>-data.zip` (i flussi SDMX `DF_BULK_CAG2010_*` sono «solo file»; il 403 era sull'elenco della cartella, non sui file). Gli archivi sono grandi (NOTGEN 943 MB, UTILTERR 1,56 GB) e scaricano a ~35 MB/min: le sonde ZIP ora hanno un tempo massimo per archivio (`LARGE_DEADLINE`, stato registrato invece della scadenza del workflow) e `--member` per scorrere un solo CSV (quello con i soli codici).
