@@ -6,7 +6,38 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [],
+  "sourceProbe": [
+    {
+      "name": "lotto11-pianocave-page",
+      "url": "https://www502.regione.toscana.it/geoscopio/pianocave.html",
+      "match": "map=\\w+|wms\\w+|typename=[\\w.]+"
+    },
+    {
+      "name": "lotto11-prc-wfs",
+      "url": "https://www502.regione.toscana.it/wmsraster/com.rt.wms.RTmap/wms?service=WFS&version=2.0.0&request=GetCapabilities&map=wmspianocave",
+      "match": "(?:Name|Title)>[^<]{2,120}<"
+    },
+    {
+      "name": "lotto11-ambamm-wfs",
+      "url": "https://www502.regione.toscana.it/wmsraster/com.rt.wms.RTmap/wms?service=WFS&version=2.0.0&request=GetCapabilities&map=wmsambamm",
+      "match": "(?:Name|Title)>[^<]{2,120}<"
+    },
+    {
+      "name": "lotto11-arprot-wfs",
+      "url": "https://www502.regione.toscana.it/wmsraster/com.rt.wms.RTmap/wms?service=WFS&version=2.0.0&request=GetCapabilities&map=wmsarprot",
+      "match": "(?:Name|Title)>[^<]{2,120}<"
+    },
+    {
+      "name": "lotto11-ucs-page",
+      "url": "https://dati.toscana.it/dataset/ucs",
+      "follow": "zip|resource"
+    },
+    {
+      "name": "lotto11-rtcave",
+      "url": "https://cave.regione.toscana.it/api/v1/cave_public",
+      "match": "\\\"stato\\\":\\\"[^\\\"]+\\\"|\\\"tipologia\\\":\\\"[^\\\"]+\\\""
+    }
+  ],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -40,7 +71,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto10-4",
+  "pass": "lotto11-1",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
