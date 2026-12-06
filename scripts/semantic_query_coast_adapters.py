@@ -10,6 +10,8 @@ NATIVE='data/source-snapshots/costa-mare-v123.json'
 ISTAT='data/source-snapshots/territorio-ucs-v136.json'
 LINE_BENCHMARK='data/source-snapshots/a3-istat-coastline-benchmark-2021.json'
 BENCHMARK='data/source-snapshots/a3-ispra-coast-benchmark-2020.json'
+HISTORY='data/source-snapshots/ispra-dinamica-litoranea-comuni-2000-2020.json'
+HISTORY_HASHES=(_pin('coast#4'),_pin('coast#5'))
 URLS={KEYS[0]:'https://www.istat.it/classificazione/principali-statistiche-geografiche-sui-comuni/',KEYS[1]:'https://indicatoriambientali.isprambiente.it/it/coste/costa-protetta',KEYS[2]:'https://indicatoriambientali.isprambiente.it/it/coste/dinamica-litoranea'}
 LABELS=dict(zip(KEYS,('31 dicembre 2021','2020','2006–2020')))
 PERIODS=dict(zip(KEYS,('2021','2020','2006-2020')))
@@ -56,8 +58,26 @@ def identity(engine,key,row):
     if not any(t['name']==row['town'] and t['code']==row['code'] for t in engine._catalog['towns']):raise ValueError('coast_row_identity_changed')
     if row['slug']!='-'.join(row['town'].lower().split()):raise ValueError('coast_row_identity_changed')
     if row['code'] in NA:
-        if row.get('value') is not None or row.get('notApplicable') is not True or row.get('series') is not None or row.get('coastDetail') is not None or any(p.get('value') is not None or p.get('kilometres') is not None for p in row.get('parts',[])):raise ValueError('coast_not_applicable_changed')
+        if row.get('value') is not None or row.get('notApplicable') is not True or row.get('series') is not None or row.get('componentSeries') is not None or row.get('coastDetail') is not None or any(p.get('value') is not None or p.get('kilometres') is not None for p in row.get('parts',[])):raise ValueError('coast_not_applicable_changed')
     elif row.get('notApplicable') or row.get('series') is not None:raise ValueError('coast_applicability_or_history_changed')
+    history_checked(engine,key,row)
+
+def history_checked(engine,key,row):
+    """Le letture 2000–2006 / 2006–2020 della dinamica del litorale devono coincidere con i tratti congelati del Portale Coste."""
+    cs=row.get('componentSeries')
+    if cs is None:return
+    if key!=KEYS[2] or row['code'] not in COASTAL or not isinstance(cs,dict):raise ValueError('coast_applicability_or_history_changed')
+    import shoreline_history as sh
+    from semantic_query_library_adapters import fingerprint
+    snap,ref=engine.file(HISTORY)
+    if ref.get('path')!=HISTORY or (ref.get('sha256'),fingerprint(snap))!=HISTORY_HASHES or snap.get('qualityGate',{}).get('status')!='PASS':raise ValueError('coast_history_changed')
+    try:expected=sh.component_series(snap)[row['code']]
+    except (sh.ShorelineHistoryError,KeyError):raise ValueError('coast_history_changed')
+    parts={p.get('key'):p for p in row.get('parts',[])}
+    if set(cs)!=set(sh.LABELS.values()):raise ValueError('coast_applicability_or_history_changed')
+    for part,label in sh.LABELS.items():
+        s=cs[label];values=s.get('values') if isinstance(s,dict) else None;published=parts.get(part,{}).get('value')
+        if not isinstance(s,dict) or s.get('years')!=[2006,2020] or not isinstance(values,list) or len(values)!=2 or not all(finite(v) for v in values) or not finite(published) or not math.isclose(values[0],expected[label]['values'][0],rel_tol=0,abs_tol=1e-8) or not math.isclose(values[1],published,rel_tol=0,abs_tol=1e-8):raise ValueError('coast_applicability_or_history_changed')
 
 def native(engine,key,row):
     identity(engine,key,row)

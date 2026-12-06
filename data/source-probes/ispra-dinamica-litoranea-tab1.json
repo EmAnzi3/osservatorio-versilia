@@ -1,0 +1,170 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-05T21:04:24Z",
+ "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.",
+ "follow": null,
+ "result": {
+  "url": "https://indicatoriambientali.isprambiente.it/sites/default/files/indicatori_ambientali/dinamica-litoranea/Tabella1%20variazioni%20costa%20bassa%20nei%20periodi%201950-2000%2C%202000-2006%20e%202006-2020_7.xlsx",
+  "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "bytes": 13022,
+  "sha256": "c197d4c25af8f702a8337567ffa5a3a585c7ecdc0da820c9f2bd289d78b26531",
+  "workbook": {
+   "sheets": [
+    {
+     "name": "Tabella 1",
+     "rows": 16,
+     "head": [
+      [
+       null,
+       "1950-2000",
+       null,
+       "2000-2006",
+       null,
+       "2006-2020"
+      ],
+      [
+       null,
+       "(variazioni >+/-25m)",
+       null,
+       "(variazioni >+/-5m)",
+       null,
+       "(variazioni >+/-5m)"
+      ],
+      [
+       null,
+       "km",
+       "%",
+       "km",
+       "%",
+       "km",
+       "%"
+      ],
+      [
+       "TOTALE ",
+       8353,
+       100,
+       8274,
+       100,
+       8328.967302734,
+       100
+      ],
+      [
+       "Naturale",
+       7520.754375698,
+       90.0365662121154,
+       7469.518070492,
+       90.27698900763839,
+       7521.660454446,
+       90.30723955390005
+      ],
+      [
+       "Artificiale",
+       383.11254849,
+       4.586526379624087,
+       385.16968896599997,
+       4.6551811574329225,
+       366.250347603,
+       4.397308025003023
+      ],
+      [
+       "Fittizie",
+       393.55701452700004,
+       4.7115648812043585,
+       419.328688339,
+       5.068028623869954,
+       441.056500685,
+       5.295452421096939
+      ],
+      [
+       "Bassa sabbiosa",
+       3317,
+       39.71028373039627,
+       3287,
+       39.72685520908871,
+       3418,
+       41.037500517957795
+      ],
+      [
+       "Stabile ",
+       1426,
+       17.071710762600265,
+       1509,
+       18.237853517041334,
+       1469.46906021,
+       17.64287224092768
+      ],
+      [
+       "Modificata",
+       1814,
+       21.716748473602298,
+       1808,
+       21.85158327290307,
+       1913,
+       22.968033496446242
+      ],
+      [
+       "Non definito",
+       520,
+       6.225308272476955,
+       619,
+       7.481266618322456,
+       "-",
+       "-"
+      ],
+      [],
+      [
+       "Modificata",
+       1814,
+       21.716748473602298,
+       1774,
+       21.440657481266616,
+       1913,
+       22.968033496446242
+      ],
+      [
+       "Arretramento",
+       946,
+       11.325272357236921,
+       895,
+       10.817017162194826,
+       943.4181586870001,
+       11.32695236271754
+      ],
+      [
+       "Avanzamento",
+       868,
+       10.391476116365379,
+       849,
+       10.261058738216098,
+       970,
+       11.646101668349635
+      ],
+      []
+     ],
+     "hits": []
+    },
+    {
+     "name": "Foglio1",
+     "rows": 4,
+     "head": [
+      [
+       "Titolo",
+       "Tabella 1: Variazioni relative alla sola costa bassa nei periodi 1950-2000, 2000-2006 e 2006-2020"
+      ],
+      [
+       "Fonte",
+       "ISPRA"
+      ],
+      [
+       "Legenda"
+      ],
+      [
+       "Note"
+      ]
+     ],
+     "hits": []
+    }
+   ]
+  }
+ }
+}

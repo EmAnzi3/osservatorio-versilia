@@ -1,5 +1,14 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Chiusura definitiva di storici e confronti: lotto 10, costa (6 dicembre 2026)
+
+- Le tabelle degli indicatori ISPRA «Dinamica litoranea» (1950–2000, 2000–2006, 2006–2020) e «Costa protetta» (2000, 2006, 2020) sono solo nazionali o regionali (sonde `data/source-probes/ispra-*-tab*.json`).
+- Portale Coste ISPRA (CC BY 4.0): FeatureServer `coste/Assetto_costiero_anno_{2000,2006,2020}`, strato 0 «linea di costa», con `cod_istat` = regione + Comune (Viareggio 9046033), `tipo_costa`, `descrizion`, dinamica (`modifica_o` nel 2006 = 2000–2006; `modifica_2006_2020` nel 2020). Sonda del bot `ispra-coast-layers` (flag `lotto10CoastProbe`, a riposo) → `data/source-probes/lotto10-ispra-assetto-<anno>.json` (tratti dei 4 Comuni costieri con attributi e geometrie in EPSG:25832).
+- `shoreline_history.py` (in `materialize_annual_histories.py`): regola costa naturale bassa (`tipo_costa` 1, «Bassa»), km = `Shape__Length`, classi Erosione/Stabilità/Avanzamento. Sui tratti 2020 riproduce i km comunali 2006–2020 pubblicati (costa-mare-v123) entro 1 m per Comune e classe: è il cancello che rende confrontabile il 2000–2006 (stessa soglia di ±5 m). Snapshot `data/source-snapshots/ispra-dinamica-litoranea-comuni-2000-2020.json` (367 tratti), si rigenera con `python3 scripts/shoreline_history.py` dalle sonde.
+- `shorelineDynamics`: `row.componentSeries` per lettura (Erosione/Stabile/Avanzamento), chiavi 2006 e 2020 = periodi 2000–2006 e 2006–2020; il punto 2006–2020 è il valore pubblicato. `meta.historyPeriodLabels` fa leggere al confronto a due punti i periodi al posto degli anni («Confronto tra i periodi 2000–2006 e 2006–2020»). Es. erosione Forte dei Marmi 17,1% → 7,9%, Viareggio 7,7% → 1,5%, Pietrasanta 0,0% → 0,5%.
+- Adattatore A6 costa: `history_checked` confronta le letture con lo snapshot (pin `coast#4` file, `coast#5` impronta); i Comuni non costieri non possono avere serie.
+- Fuori, con motivo: 1950–2000 (soglia ±25 m); costa protetta comunale (tabelle regionali, strati 2000 e 2006 senza opere di difesa: nota in `method.historyNote`). Confronti Toscana/Italia per periodo non aggiunti (2000–2006 regionale non pubblicato).
+
 ## Chiusura definitiva di storici e confronti: lotto 9, colture e PAB 2025 (5 dicembre 2026)
 
 - La PR #695 è stata fusa con SAU e superficie irrigata; il profilo colture (commit ripreso qui) e il PAB proseguono in questa PR (#702). Snapshot colture riacquisito dal bot (schemaVersion 2, `cropsHa` uguali alla sonda); `lotto8Agriculture` di nuovo a riposo.

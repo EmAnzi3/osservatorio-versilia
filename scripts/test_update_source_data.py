@@ -2817,6 +2817,64 @@ def mim_cases(tmp: Path) -> None:
         upd.SITE, upd.ROOT = real_site, real_root
 
 
+def shoreline_history_cases() -> None:
+    """Dinamica del litorale 2000–2006 / 2006–2020 dai tratti del Portale Coste ISPRA."""
+    import copy
+    import shoreline_history as sh
+
+    root = Path(__file__).resolve().parents[1]
+    snap = json.loads((root / sh.SNAPSHOT).read_text(encoding="utf-8"))
+    probes = {y: json.loads((root / sh.PROBE.format(year=y)).read_text(encoding="utf-8")) for y in (2006, 2020)}
+    baseline = json.loads((root / sh.BASELINE).read_text(encoding="utf-8"))
+    rebuilt = sh.build_snapshot(probes, baseline, snap["createdAt"])
+    assert json.loads(json.dumps(rebuilt, ensure_ascii=False)) == snap, "lo snapshot non si ricostruisce identico dalle sonde"
+    km = sh.verified(snap)
+    # km 2000–2006 letti dal riepilogo della sonda (lunghezze ricalcolate in UTM 32N, non Shape__Length, che ISPRA misura nella proiezione d'origine): scarto di scala ≈ 0,2%, tolleranza 0,3% + 2 m
+    for code, erosion, stable, advance in (("046005", 0.204, 0.942, 1.737), ("046013", 0.847, 1.808, 2.289),
+                                           ("046024", 0.0, 0.861, 3.210), ("046033", 0.609, 1.449, 5.869)):
+        got = km["2000–2006"][code]
+        assert all(abs(a - b) <= 0.003 * b + 0.002 for a, b in ((got["erosion"], erosion), (got["stable"], stable), (got["advance"], advance))), (code, got)
+    # 2006–2020 = km pubblicati (costa-mare-v123)
+    assert abs(km["2006–2020"]["046033"]["erosion"] - 0.117421940399078) < 1e-6
+    series = sh.component_series(snap)
+    assert series["046024"]["Erosione"]["values"][0] == 0.0
+    assert abs(series["046013"]["Erosione"]["values"][0] - 17.12) < 0.01 and abs(series["046013"]["Erosione"]["values"][1] - 7.93) < 0.01
+
+    def metric(period: str = "2006–2020", shift: float = 0.0) -> dict:
+        rows = [{"town": "Massarosa", "code": "046018", "notApplicable": True, "parts": []}]
+        for code, town in (("046005", "Camaiore"), ("046013", "Forte dei Marmi"), ("046024", "Pietrasanta"), ("046033", "Viareggio")):
+            late = sh.shares(km["2006–2020"][code])
+            rows.append({"town": town, "code": code, "parts": [{"key": k, "value": late[k] + (shift if k == "erosion" else 0)} for k in sh.LABELS]})
+        return {sh.METRIC: {"meta": {"year": period}, "method": {}, "rows": rows}, sh.PROTECTED: {"meta": {}, "method": {}, "rows": []}}
+
+    m = metric()
+    sh.apply(m, snap, sh.SNAPSHOT)
+    rows = m[sh.METRIC]["rows"]
+    assert "componentSeries" not in rows[0] and all(set(r["componentSeries"]) == {"Erosione", "Stabile", "Avanzamento"} for r in rows[1:])
+    assert m[sh.METRIC]["meta"]["historyPeriodLabels"] == {"2006": "2000–2006", "2020": "2006–2020"}
+    assert "non disponibile alla fonte" in m[sh.PROTECTED]["method"]["historyNote"]
+    assert "±25 m" in m[sh.METRIC]["historyPresentation"]["note"] and "Portale Coste" in m[sh.METRIC]["meta"]["historySource"]
+    for bad in (metric("2020"), metric(shift=0.01)):
+        try:
+            sh.apply(bad, snap, sh.SNAPSHOT)
+            raise AssertionError("dinamica del litorale: periodo o valore pubblicato diverso accettato")
+        except sh.ShorelineHistoryError:
+            pass
+    tampered = copy.deepcopy(snap)
+    tampered["layers"]["2006"]["records"][0][5] += 1
+    broken_baseline = copy.deepcopy(baseline)
+    broken_baseline["shorelineDynamics2006_2020"]["towns"]["046013"]["stableKm"] += 0.001
+    broken_probe = copy.deepcopy(probes)
+    broken_probe[2006]["result"]["features"][0]["attributes"]["Shape__Length"] += 1
+    for action in (lambda: sh.verified(tampered), lambda: sh.build_snapshot(probes, broken_baseline, "x"),
+                   lambda: sh.build_snapshot(broken_probe, baseline, "x")):
+        try:
+            action()
+            raise AssertionError("dinamica del litorale: righe, sonda o km pubblicati alterati accettati")
+        except sh.ShorelineHistoryError:
+            pass
+
+
 def pab_history_cases() -> None:
     """PAB 2025: righe congelate dall'A-1 riconciliate al totale stampato, righe lette a vista, serie 2025–2026."""
     import copy
@@ -2937,6 +2995,7 @@ def main() -> None:
     agri2010_cases()
     agri2010_territory_cases()
     pab_history_cases()
+    shoreline_history_cases()
     bathing_quality_cases()
     climate_reference_cases()
     pharmacy_history_cases()
