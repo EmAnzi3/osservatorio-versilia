@@ -6,13 +6,7 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [
-    {
-      "name": "lotto11-pianocave-params",
-      "url": "https://www502.regione.toscana.it/geoscopio_support/ToloExtParamsJSServlet?paramPreset=LegendaPianoCave",
-      "match": "map=\\w+|rt_\\w+(?:\\.[\\w]+)+|wms\\w+"
-    }
-  ],
+  "sourceProbe": [],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -46,7 +40,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto11-2",
+  "pass": "lotto11-3",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
@@ -58,5 +52,6 @@
   "lotto8Agriculture": false,
   "lotto10CoastProbe": false,
   "lotto11Territory": true,
-  "lotto11UcsProbe": true
+  "lotto11UcsProbe": false,
+  "lotto11PrcProbe": true
 }

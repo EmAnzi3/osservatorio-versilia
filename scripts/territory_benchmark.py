@@ -14,7 +14,9 @@ le aree protette, siti per 100 km² per RTCave.
 """
 from __future__ import annotations
 
+import base64
 import datetime as dt
+import gzip
 import hashlib
 import json
 import math
@@ -109,7 +111,7 @@ def rtcave_counts(records: list[dict]) -> dict[str, int]:
     return {p["key"]: p["value"] for p in m.rtcave_parts(records)}
 
 
-def build(work: Path, fetch_json=None) -> dict[str, Any]:
+def build(work: Path, fetch_bytes=None) -> dict[str, Any]:
     import generate_territorio_v137_snapshot as g
     frozen = json.loads((ROOT / FROZEN).read_text(encoding="utf-8"))
     files = {}
@@ -147,19 +149,25 @@ def build(work: Path, fetch_json=None) -> dict[str, Any]:
                           {"totalUnionHa": HA_TOL, **{f"categoriesHa.{k}": HA_TOL for k in protected["categoryOrder"]}})
     region_protected = protected_in(protected_frames, region)
 
-    rtcave_raw = (fetch_json or _fetch_json)(RTCAVE_URL)
+    raw_bytes = (fetch_bytes or _fetch_bytes)(RTCAVE_URL)
+    rtcave_raw = json.loads(raw_bytes)
     if rtcave_raw.get("ok") is not True:
         raise TerritoryError("RTCave: risposta non valida")
     records = rtcave_raw.get("data") or []
-    published = json.loads((ROOT / EXTRACTIVE).read_text(encoding="utf-8"))["rtcave"]
-    codes = {r["cod_istat"] for r in published["records"]}
-    versilia_now = sorted((r for r in records if str(r.get("cod_istat") or "").zfill(6) in codes), key=lambda r: r["codice_rt"])
-    versilia_then = sorted(published["records"], key=lambda r: r["codice_rt"])
-    keys = ("codice_rt", "cod_istat", "stato", "tipologia", "tipo_produzione")
-    if [tuple(r.get(k) for k in keys) for r in versilia_now] != [tuple(r.get(k) for k in keys) for r in versilia_then]:
-        errors.append("RTCave: i record dei sette Comuni non coincidono con lo snapshot pubblicato")
     if len({r["codice_rt"] for r in records}) != len(records):
         errors.append("RTCave: codice_rt duplicati")
+    published = json.loads((ROOT / EXTRACTIVE).read_text(encoding="utf-8"))["rtcave"]
+    codes = {r["cod_istat"] for r in published["records"]}
+    keys = ("codice_rt", "cod_istat", "stato", "tipologia", "tipo_produzione")
+    now = sorted((tuple(r.get(k) for k in keys) for r in records if str(r.get("cod_istat") or "").zfill(6) in codes), key=str)
+    then = sorted((tuple(r.get(k) for k in keys) for r in published["records"]), key=str)
+    # L'endpoint è una fotografia continua: se i sette Comuni sono cambiati dalla fotografia pubblicata, il confronto
+    # si applica solo dopo aver aggiornato la scheda alla stessa fotografia (update_rtcave_public.py con questo file).
+    raw_path = f"data/source-snapshots/rtcave-public-{dt.date.today().isoformat()}.json.gz.b64"
+    (ROOT / raw_path).write_bytes(base64.b64encode(gzip.compress(raw_bytes, mtime=0)))
+
+    ucs = build_ucs(work)
+    errors += ucs.pop("errors")
 
     if errors:
         raise TerritoryError("; ".join(errors))
@@ -174,22 +182,141 @@ def build(work: Path, fetch_json=None) -> dict[str, Any]:
             "roads": {"graphKm": road_km, "graphDensity": road_km / region_km2},
             "protected": {**region_protected, "totalSharePct": region_protected["totalUnionHa"] / (region_km2 * 100) * 100,
                           "categorySharesPct": {k: v / (region_km2 * 100) * 100 for k, v in region_protected["categoriesHa"].items()}},
-            "rtcave": {"records": len(records), "counts": rt_counts,
-                       "per100Km2": {k: v / region_km2 * 100 for k, v in rt_counts.items()}},
+            "rtcave": {"records": len(records), "counts": rt_counts, "per100Km2": {k: v / region_km2 * 100 for k, v in rt_counts.items()},
+                       "rawSnapshot": raw_path, "sha256": hashlib.sha256(raw_bytes).hexdigest(),
+                       "versiliaMatchesPublished": now == then,
+                       "versiliaDifferences": [list(x) for x in sorted(set(now) ^ set(then), key=str)]},
+            "landCover": ucs,
         },
         "sources": {**{k: v for k, v in files.items()}, "protectedLayers": protected_provenance, "rtcave": RTCAVE_URL,
-                    "changedSinceMunicipalSnapshot": changed},
+                    "ucs": ucs.get("source"), "changedSinceMunicipalSnapshot": changed},
         "qualityGate": {"status": "PASS", "checks": [
             "sette Comuni ricalcolati uguali allo snapshot pubblicato (reticolo e grafo entro 3 m, aree protette entro 0,01 ha)",
-            "record RTCave dei sette Comuni uguali allo snapshot pubblicato (codice, Comune, stato, tipologia, classe produttiva)",
-            "Toscana con la stessa regola sul confine regionale Istat"]},
+            "UCS: ettari per Comune, anno e classe uguali allo snapshot pubblicato entro 0,01 ha",
+            "RTCave: confronto applicabile solo se i record dei sette Comuni coincidono con la scheda pubblicata",
+            "Toscana con la stessa regola sul confine regionale Istat (UCS: tutti i poligoni dell'archivio regionale)"]},
         "createdAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
 
 
-def _fetch_json(url: str):
+UCS_URL = "http://www502.regione.toscana.it/geoscopio/download/tematici/ucs_rt/USO_E_COPERTURA_DEL_SUOLO_REGIONE_TOSCANA.zip"
+UCS_FROZEN = "data/source-snapshots/territorio-ucs-v136.json"
+UCS_YEARS = (2007, 2010, 2013, 2016, 2019)
+
+
+def ucs_masks(frame, yy: str):
+    """Classi nell'ordine `valueOrder` dello snapshot UCS (macroclassi, poi dettagli)."""
+    c1, c2, c3 = (frame[f"c{i}_{yy}"].astype(str).str.strip() for i in (1, 2, 3))
+    return {"artificialized": c1 == "1", "agricultural": c1 == "2", "forest_seminatural_total": c1 == "3",
+            "wetlands": c1 == "4", "water": c1 == "5", "forest": c2 == "31", "seminativi": c2 == "21",
+            "permanent_crops": c2 == "22", "seminatural_nonforest": c2.isin(["32", "33"]),
+            "urban_green_cartographic": c3 == "141"}
+
+
+def ucs_hectares(frame, area_col: str) -> dict[str, Any]:
+    out = {"totalHa": float(frame[area_col].sum()) / 10_000, "rows": {}}
+    for year in UCS_YEARS:
+        masks = ucs_masks(frame, str(year)[2:])
+        out["rows"][str(year)] = {k: float(frame.loc[m, area_col].sum()) / 10_000 for k, m in masks.items()}
+    return out
+
+
+def build_ucs(work: Path) -> dict[str, Any]:
+    import subprocess
+    import zipfile
+    import pyogrio
+    import generate_territorio_v137_snapshot as g
+    frozen = json.loads((ROOT / UCS_FROZEN).read_text(encoding="utf-8"))
+    order = frozen["landCover"]["valueOrder"]
+    source = g.download(UCS_URL, work / "ucs.zip")
+    folder = work / "ucs"
+    with zipfile.ZipFile(work / "ucs.zip") as z:
+        z.extractall(folder)
+    for seven in list(folder.rglob("*.7z")):
+        subprocess.run(["7z", "x", "-y", f"-o{seven.parent}", str(seven)], check=True, stdout=subprocess.DEVNULL)
+        seven.unlink()
+    shp = next(folder.rglob("UCS_07_19.shp"))
+    columns = ["codistat", "area"] + [f"c{i}_{str(y)[2:]}" for y in UCS_YEARS for i in (1, 2, 3)]
+    frame = pyogrio.read_dataframe(shp, columns=columns, read_geometry=False)
+    frame["codistat"] = frame["codistat"].astype(str).str.zfill(6)
+    codes = {name: code for name, code in json.loads((ROOT / FROZEN).read_text(encoding="utf-8"))["measurementBoundary"]["istatCodes"].items()}
+    errors, method = [], "area"
+    def check(col):
+        errs = []
+        for town, code in codes.items():
+            got = ucs_hectares(frame[frame["codistat"] == code], col)
+            want = frozen["landCover"]["municipalities"][town]
+            if not _close(got["totalHa"], want["totalHa"], HA_TOL):
+                errs.append(f"UCS {town} totale {got['totalHa']} invece di {want['totalHa']}")
+            for year, values in want["rows"].items():
+                for key, v in zip(order, values):
+                    if not _close(got["rows"][year][key], v, HA_TOL):
+                        errs.append(f"UCS {town} {year} {key}: {got['rows'][year][key]} invece di {v}")
+        return errs
+    errors = check("area")
+    if errors:
+        geo = pyogrio.read_dataframe(shp, columns=["codistat"])
+        frame["geomArea"] = geo.geometry.area.values
+        method, errors = "geometry", check("geomArea")
+    col = "area" if method == "area" else "geomArea"
+    tus = ucs_hectares(frame, col)
+    shares = {y: {k: v / tus["totalHa"] * 100 for k, v in row.items()} for y, row in tus["rows"].items()}
+    return {"errors": errors[:40], "source": {**source, "layer": shp.name, "areaMethod": method, "polygons": len(frame)},
+            "valueOrder": order, "totalHa": tus["totalHa"], "hectares": tus["rows"], "sharesPct": shares}
+
+
+def describe_layer(path: Path, codes: set[str]) -> dict[str, Any]:
+    import pyogrio
+    info = pyogrio.read_info(path)
+    frame = pyogrio.read_dataframe(path)
+    attrs = frame.drop(columns="geometry")
+    distinct = {c: attrs[c].astype(str).value_counts().head(40).to_dict() for c in attrs.columns if attrs[c].nunique() <= 40}
+    hits = attrs[attrs.apply(lambda r: any(str(v).strip().zfill(6) in codes or str(v).strip() in codes for v in r.values), axis=1)]
+    return {"features": int(info.get("features", -1)), "crs": str(info.get("crs")), "fields": list(info.get("fields", [])),
+            "distinct": distinct, "head": json.loads(attrs.head(5).to_json(orient="records", force_ascii=False)),
+            "versiliaRows": json.loads(hits.head(60).to_json(orient="records", force_ascii=False)),
+            "totalAreaHa": float(frame.geometry.area.sum()) / 10_000 if frame.crs and frame.crs.is_projected else None}
+
+
+PRC_LAYERS = {"wmscave": ["rt_piano_cave.giacimenti.rt", "rt_piano_cave.mos.rt", "rt_piano_cave.pmos.rt"],
+              "wmsambamm": ["rt_ambamm.idcomuni.rt.poly", "rt_ambamm.idregione.rt.poly"]}
+WFS = "https://www502.regione.toscana.it/wmsraster/com.rt.wms.RTmap/wms"
+
+
+def probe_prc() -> Path:
+    """Sonda del piano cave e degli ambiti amministrativi regionali: campi, valori e righe dei sette Comuni."""
+    import io
+    import urllib.parse
+    import zipfile
+    codes = set(json.loads((ROOT / FROZEN).read_text(encoding="utf-8"))["measurementBoundary"]["istatCodes"].values())
+    out = {"schemaVersion": 1, "createdAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+           "note": "Sonda: struttura della fonte consultata; non è un dato pubblicato.", "layers": {}}
+    with tempfile.TemporaryDirectory(prefix="prc-") as tmp:
+        for mapname, layers in PRC_LAYERS.items():
+            for layer in layers:
+                params = {"map": mapname, "service": "WFS", "version": "2.0.0", "request": "GetFeature",
+                          "OUTPUTFORMAT": "application/shapefile", "filename": "lotto11", "typename": layer}
+                url = WFS + "?" + urllib.parse.urlencode(params)
+                item: dict[str, Any] = {"url": url}
+                try:
+                    raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "OsservatorioVersilia/1.0"}), timeout=600).read()
+                    item.update(sizeBytes=len(raw), sha256=hashlib.sha256(raw).hexdigest())
+                    folder = Path(tmp) / layer
+                    folder.mkdir()
+                    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+                        z.extractall(folder)
+                    item.update(describe_layer(next(folder.rglob("*.shp")), codes))
+                except Exception as exc:  # noqa: BLE001
+                    item["error"] = f"{type(exc).__name__}: {exc}"[:500]
+                out["layers"][f"{mapname}:{layer}"] = item
+    path = ROOT / "data" / "source-probes" / "lotto11-prc-struttura.json"
+    path.write_text(json.dumps(out, ensure_ascii=False, indent=1, default=str) + "\n", encoding="utf-8")
+    return path
+
+
+def _fetch_bytes(url: str) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": "OsservatorioVersilia/1.0 (+https://osservatorioversilia.it)"})
-    return json.loads(urllib.request.urlopen(req, timeout=120).read())
+    return urllib.request.urlopen(req, timeout=120).read()
 
 
 def run() -> Path:

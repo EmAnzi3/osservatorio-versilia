@@ -2503,6 +2503,7 @@ def main() -> int:
     sub.add_parser("lotto8-agriculture", help="lotto 8: censimento dell'agricoltura 2010, SAU territoriale e superficie irrigata").add_argument("--dry-run", action="store_true")
     sub.add_parser("ispra-coast-layers", help="lotto 10: sonda dei tratti di costa ISPRA 2000, 2006 e 2020 (non modifica il catalogo)")
     sub.add_parser("lotto11-territory", help="lotto 11: confronto Toscana di reticolo, grafo stradale, aree protette e siti RTCave")
+    sub.add_parser("lotto11-prc-probe", help="lotto 11: sonda del piano cave e degli ambiti amministrativi regionali (non modifica il catalogo)")
     sub.add_parser("lotto11-ucs-probe", help="lotto 11: sonda dell'archivio UCS della Regione Toscana (non modifica il catalogo)")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
     sub.add_parser("salute-hospitals", help="stabilimenti ospedalieri e posti letto 2010–2023 con confronto (Ministero della Salute)").add_argument("--dry-run", action="store_true")
@@ -2594,6 +2595,10 @@ def main() -> int:
             import territory_benchmark
 
             print("Lotto 11 territorio:", territory_benchmark.run().relative_to(ROOT))
+        elif args.updater == "lotto11-prc-probe":
+            import territory_benchmark
+
+            print("Lotto 11 piano cave (sonda):", territory_benchmark.probe_prc().relative_to(ROOT))
         elif args.updater == "lotto11-ucs-probe":
             import probe_ucs_rt
 
