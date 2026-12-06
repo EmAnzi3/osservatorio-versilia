@@ -2996,6 +2996,20 @@ def lotto11_territory_cases() -> None:
     tb.apply_benchmark("extractiveSites", sites, other, tb.BENCHMARK)
     assert "benchmark" not in sites["meta"], "RTCave applicato con fotografie diverse"
 
+    # PRC: quote toscane = ettari dell'unione per categoria / superficie dei 273 Comuni toscani; la somma delle categorie
+    # coincide con l'area totale delle geometrie (sonda: 12.816,96 ha), perché G, GP e ACC non si sovrappongono.
+    prc = json.loads((root / tb.PRC_BENCHMARK).read_text(encoding="utf-8"))
+    assert prc["qualityGate"]["status"] == "PASS" and prc["region"]["municipalities"] == 273 and prc["region"]["excluded"] == ["036016"]
+    assert prc["tuscany"]["counts"] == {"g": 229, "gp": 205, "acc": 45}
+    assert abs(sum(prc["tuscany"]["hectares"].values()) - 12816.96) < 1.0
+    for k, ha in prc["tuscany"]["hectares"].items():
+        assert abs(prc["tuscany"]["sharePct"][k] - ha / prc["region"]["areaHa"] * 100) < 1e-12
+    plan = {"meta": {"year": "PRC vigente · variante 2026"}, "aggregate": {"parts": [
+        {"key": f"{c}_pct", "label": c, "value": v, "unit": "%"} for c, v in (("g", 0.16), ("gp", 0.032), ("acc", 1.559))]}}
+    tb.apply_benchmark("extractivePlanning", plan, snap, tb.BENCHMARK)
+    pb = plan["meta"]["benchmark"]
+    assert pb["sourceSnapshot"] == tb.PRC_BENCHMARK and pb["byPart"]["g_ha"] is pb["byPart"]["g_pct"] and pb["byPart"]["acc_pct"]["versilia"] == 1.559
+
     # SISBON: stessa regola dei Comuni sull'elenco regionale. Conteggi indipendenti per stato (trascritti dal CSV del
     # 11/10/2026): attivi 10+40+50+60+70+120+135+140 = 2.308, più 20, 30 e 90 = 41 → 2.349; chiusi 200..280 = 3.608; 300 = 14.
     rsnap = json.loads((root / rb.BENCHMARK).read_text(encoding="utf-8"))

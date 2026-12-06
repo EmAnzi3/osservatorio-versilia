@@ -487,7 +487,8 @@ def _prc_entries(metric: dict[str, Any], prc: dict[str, Any]) -> tuple[dict[str,
     agg = _parts(metric["aggregate"])
     out = {}
     for k in PRC_CATEGORIES:
-        e = {"label": agg[f"{k}_pct"]["label"], "unit": "percent", "tuscany": prc["tuscany"]["sharePct"][k],
+        # stessa unità della lettura pubblicata ('%', due decimali): le quote PRC sono frazioni di punto
+        e = {"label": agg[f"{k}_pct"]["label"], "unit": "%", "tuscany": prc["tuscany"]["sharePct"][k],
              "versilia": agg[f"{k}_pct"]["value"], "townPart": f"{k}_pct"}
         out[f"{k}_pct"] = e
         out[f"{k}_ha"] = e
