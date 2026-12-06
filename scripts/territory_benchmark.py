@@ -338,7 +338,9 @@ def _wfs_frame(mapname: str, layer: str, work: Path):
     import urllib.parse
     import zipfile
     import geopandas as gpd
-    params = {"map": mapname, "service": "WFS", "version": "2.0.0", "request": "GetFeature",
+    # Geometrie richieste direttamente in EPSG:3003 (come la scheda PRC): una riproiezione da EPSG:6707 sposta i
+    # confini di pochi decimetri e cambia gli ettari alla terza cifra decimale.
+    params = {"map": mapname, "service": "WFS", "version": "2.0.0", "request": "GetFeature", "SRSNAME": "EPSG:3003",
               "OUTPUTFORMAT": "application/shapefile", "filename": "lotto11", "typename": layer}
     url = WFS + "?" + urllib.parse.urlencode(params)
     raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "OsservatorioVersilia/1.0"}), timeout=600).read()
@@ -396,3 +398,127 @@ def run_prc() -> Path:
     path = ROOT / PRC_BENCHMARK
     path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return path
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Applicazione in build (`materialize_closure_benchmarks.py`). `meta.benchmark.byPart` porta, per ogni lettura del
+# profilo confrontabile, il valore Toscana, quello Versilia con la stessa unità e, se esiste, la lettura comunale
+# con la stessa unità (`townPart`). `tuscany` è il valore della lettura predefinita (`defaultPart`).
+METRICS = ("managedReticulumLength", "roadNetworkProfile", "protectedNaturalAreas", "extractiveSites", "landCoverProfile",
+           "extractivePlanning")
+SOURCES = {
+    "managedReticulumLength": ("Regione Toscana — Reticolo idrografico e di gestione, DCRT 24/2025", "https://www.regione.toscana.it/-/reticolo-idrografico-e-di-gestione"),
+    "roadNetworkProfile": ("Regione Toscana — Grafo stradale Iter.Net 4.48", "https://www502.regione.toscana.it/geoscopio/download/grafo_stradale/"),
+    "protectedNaturalAreas": ("Regione Toscana — Archivi geografici delle aree protette, Natura 2000 e Ramsar", "https://www.regione.toscana.it/sistema-aree-naturali-protette"),
+    "extractiveSites": ("Regione Toscana — RTCave, endpoint pubblico", "https://cave.regione.toscana.it/"),
+    "landCoverProfile": ("Regione Toscana — Uso e copertura del suolo (UCS) 2007–2019", "https://dati.toscana.it/dataset/ucs"),
+    "extractivePlanning": ("Regione Toscana — Piano regionale cave, giacimenti e ambiti amministrativi", "https://www.regione.toscana.it/piano-regionale-cave"),
+}
+
+
+def _it(x: float, digits: int = 1) -> str:
+    return f"{x:,.{digits}f}".replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def _parts(obj: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    return {p["key"]: p for p in obj.get("parts") or []}
+
+
+def _entries(key: str, metric: dict[str, Any], snap: dict[str, Any]) -> tuple[dict[str, dict[str, Any]], str, str]:
+    t = snap["tuscany"]
+    frozen = json.loads((ROOT / FROZEN).read_text(encoding="utf-8"))
+    v_area = frozen["reticulum"]["versilia"]["unionAreaKm2"]
+    agg = _parts(metric["aggregate"])
+    area = snap["region"]["areaKm2"]
+    if key == "managedReticulumLength":
+        r = t["reticulum"]
+        full = {"label": "Densità del reticolo complessivo", "unit": "km_per_km2", "tuscany": r["fullNetworkDensity"],
+                "versilia": agg["density"]["value"], "townPart": "density",
+                "versiliaNote": "Km del reticolo complessivo / km² del perimetro unito dei sette Comuni."}
+        managed = {"label": "Densità del reticolo in gestione", "unit": "km_per_km2", "tuscany": r["managedNetworkDensity"],
+                   "versilia": frozen["reticulum"]["versilia"]["managedNetworkKm"] / v_area,
+                   "versiliaNote": "Km in gestione al Consorzio 1 Toscana Nord / km² del perimetro unito dei sette Comuni."}
+        note = (f"Km del reticolo per km² di territorio. Toscana: {_it(r['fullNetworkKm'], 0)} km di reticolo complessivo e "
+                f"{_it(r['managedNetworkKm'], 0)} km in gestione (tutti i comprensori) su {_it(area, 0)} km²; per la Versilia il "
+                "reticolo in gestione è quello del Consorzio 1 Toscana Nord, come nel valore pubblicato.")
+        return {"full": full, "density": full, "managed": managed}, "density", note
+    if key == "roadNetworkProfile":
+        e = {"label": "Densità del grafo", "unit": "km_per_km2", "tuscany": t["roads"]["graphDensity"],
+             "versilia": agg["density"]["value"], "townPart": "density",
+             "versiliaNote": "Km del grafo Iter.Net / km² del perimetro unito dei sette Comuni."}
+        note = f"Km del grafo Iter.Net per km² di territorio. Toscana: {_it(t['roads']['graphKm'], 0)} km su {_it(area, 0)} km²."
+        return {"length": e, "density": e}, "density", note
+    if key == "protectedNaturalAreas":
+        p = t["protected"]
+        shares = {"total": p["totalSharePct"], **p["categorySharesPct"]}
+        out = {k: {"label": agg[k]["label"], "unit": "percent", "tuscany": shares[k], "versilia": agg[k]["value"], "townPart": k}
+               for k in shares if k in agg}
+        note = (f"Quota del territorio con la stessa unione geometrica delle categorie usata per i Comuni. Toscana: "
+                f"{_it(p['totalUnionHa'] / 100, 0)} km² tutelati su {_it(area, 0)} km².")
+        return out, "total", note
+    if key == "extractiveSites":
+        r = t["rtcave"]
+        out = {k: {"label": f"{agg[k]['label']} ogni 100 km²", "unit": "per100Km2", "tuscany": v, "versilia": agg[k]["value"] / v_area * 100,
+                    "versiliaNote": f"{agg[k]['value']} record / {_it(v_area, 1)} km² dei sette Comuni × 100."}
+               for k, v in r["per100Km2"].items() if k in agg}
+        note = (f"Siti RTCave ogni 100 km² di territorio, stessa fotografia dell'endpoint per Comuni e Toscana "
+                f"({r['records']} record in Toscana su {_it(area, 0)} km²; Versilia {_it(v_area, 1)} km²).")
+        return out, "total", note
+    if key == "landCoverProfile":
+        lc = t["landCover"]
+        series = metric["aggregate"].get("coverSeries") or {}
+        out = {}
+        for k in lc["valueOrder"]:
+            vs = series.get(k) or {}
+            years = [str(y) for y in vs.get("years") or []]
+            out[k] = {"label": next((d.get("shortLabel") or d["label"] for d in metric.get("categoryDefinitions") or [] if d["key"] == k), k),
+                      "unit": "percent", "tuscany": lc["sharesPct"]["2019"][k], "versilia": dict(zip(years, vs.get("pct") or [])).get("2019"),
+                      "tuscanyByYear": {y: row[k] for y, row in lc["sharesPct"].items()},
+                      "versiliaByYear": dict(zip(years, vs.get("pct") or []))}
+        note = (f"Quota sul totale UCS, stessa regola dei Comuni (Σ ettari della classe / Σ ettari UCS) su tutti i "
+                f"{_it(lc['source']['polygons'], 0)} poligoni dell'archivio regionale.")
+        return out, "artificialized", note
+    raise TerritoryError(key)
+
+
+def _prc_entries(metric: dict[str, Any], prc: dict[str, Any]) -> tuple[dict[str, dict[str, Any]], str, str]:
+    agg = _parts(metric["aggregate"])
+    out = {}
+    for k in PRC_CATEGORIES:
+        e = {"label": agg[f"{k}_pct"]["label"], "unit": "percent", "tuscany": prc["tuscany"]["sharePct"][k],
+             "versilia": agg[f"{k}_pct"]["value"], "townPart": f"{k}_pct"}
+        out[f"{k}_pct"] = e
+        out[f"{k}_ha"] = e
+    note = (f"Quota del territorio coperta dalle geometrie PRC, stessa regola dei Comuni (unione per categoria, ambiti "
+            f"amministrativi regionali). Toscana: giacimenti {_it(prc['tuscany']['hectares']['g'], 0)} ha, giacimenti potenziali "
+            f"{_it(prc['tuscany']['hectares']['gp'], 0)} ha, aree contigue {_it(prc['tuscany']['hectares']['acc'], 0)} ha su "
+            f"{_it(prc['region']['areaHa'] / 100, 0)} km².")
+    return out, "g_pct", note
+
+
+def apply_benchmark(key: str, metric: dict[str, Any], snap: dict[str, Any], path: str) -> None:
+    if key == "extractiveSites" and not snap["tuscany"]["rtcave"]["versiliaMatchesPublished"]:
+        published = json.loads((ROOT / EXTRACTIVE).read_text(encoding="utf-8"))["rtcave"]["sha256"]
+        if published != snap["tuscany"]["rtcave"]["sha256"]:
+            return  # fotografie diverse: nessun confronto finché la scheda non è aggiornata alla stessa fotografia
+    if key == "extractivePlanning":
+        prc_path = ROOT / PRC_BENCHMARK
+        if not prc_path.exists():
+            return
+        prc = json.loads(prc_path.read_text(encoding="utf-8"))
+        if prc.get("qualityGate", {}).get("status") != "PASS":
+            raise TerritoryError("PRC: snapshot senza controllo di qualità")
+        entries, default, note = _prc_entries(metric, prc)
+        path = PRC_BENCHMARK
+        year = "PRC vigente"
+    else:
+        entries, default, note = _entries(key, metric, snap)
+        year = {"landCoverProfile": "2019", "extractiveSites": metric["meta"]["year"]}.get(key, str(metric["meta"]["year"]))
+    if key == "extractiveSites" and metric["meta"]["year"] != "6 dicembre 2026":
+        raise TerritoryError(f"RTCave: scheda alla fotografia {metric['meta']['year']}, confronto al 6 dicembre 2026")
+    source, url = SOURCES[key]
+    metric["meta"]["benchmark"] = {
+        "year": year, "tuscany": entries[default]["tuscany"], "italy": None, "unit": entries[default]["unit"],
+        "source": source, "url": url, "sourceSnapshot": path, "defaultPart": default, "byPart": entries,
+        "note": note + " Per l'Italia non esiste una fonte con la stessa regola (archivi regionali).",
+    }

@@ -7,10 +7,10 @@
     "prcMonitor": "https://www.regione.toscana.it/it/-/monitoraggio-del-piano-regionale-cave"
   },
   "rtcave": {
-    "sha256": "51e27af42c70a34e9c93011e78c157d1a0c623b26cebc5739bbd3bdf866b01a6",
-    "regionalRecordCount": 667,
-    "regionalUniqueCodiceRt": 667,
-    "regionalUniqueIdCava": 667,
+    "sha256": "6ef043e04eb2a1691f65a8a859ec48d88c17753886e1035b360208245180bc95",
+    "regionalRecordCount": 668,
+    "regionalUniqueCodiceRt": 668,
+    "regionalUniqueIdCava": 668,
     "versiliaRecordCount": 90,
     "rawFieldNames": [
       "cod_comprensorio",
@@ -1238,7 +1238,7 @@
         "id_comprensorio": 9,
         "id_comune": 84,
         "id_giacimento": 76,
-        "id_stato": null,
+        "id_stato": 1,
         "id_tipo_prestito": null,
         "id_tipo_prima_prod": 3,
         "id_tipologia": 1,
@@ -1251,7 +1251,7 @@
         "nome_giacimento": "ACC Bacino Monte Macina",
         "nome_provincia": "Lucca",
         "sigla_provincia": "LU",
-        "stato": null,
+        "stato": "Attiva",
         "tipo_produzione": "ORNAMENTALE",
         "tipologia": "Cava Ordinaria"
       },
@@ -2472,7 +2472,7 @@
       }
     ],
     "note": "Record pubblici conservati senza rinominare o scartare i campi dell’endpoint. I contatori sono ricalcolati dai valori originali, senza il fallback UI che assegna valori sconosciuti all’ultima categoria.",
-    "retrievedAt": "2026-11-05T16:04:00+00:00"
+    "retrievedAt": "2026-12-06T11:08:45+00:00"
   },
   "production": {
     "046028": {
@@ -2795,7 +2795,7 @@
     "expectedMetrics": 180,
     "expectedInline": 176,
     "expectedExternal": 4,
-    "expectedRtcaveRegionalRecords": 667,
+    "expectedRtcaveRegionalRecords": 668,
     "expectedRtcaveVersiliaRecords": 90
   }
 }
