@@ -8373,7 +8373,7 @@
             ]
           },
           "normalized": {
-            "value": 116.44693473961763,
+            "value": 116.44693473961762,
             "label": "Unità locali ogni 1.000 residenti",
             "description": "Unità locali attive rapportate alla popolazione residente.",
             "unit": "per1000"
@@ -8475,7 +8475,7 @@
             ]
           },
           "normalized": {
-            "value": 104.68902637577338,
+            "value": 104.6890263757734,
             "label": "Unità locali ogni 1.000 residenti",
             "description": "Unità locali attive rapportate alla popolazione residente.",
             "unit": "per1000"
@@ -8509,7 +8509,7 @@
             ]
           },
           "normalized": {
-            "value": 195.7251908396947,
+            "value": 195.72519083969473,
             "label": "Unità locali ogni 1.000 residenti",
             "description": "Unità locali attive rapportate alla popolazione residente.",
             "unit": "per1000"
@@ -8557,7 +8557,7 @@
         "note": "Somma delle unità locali attive nei sette Comuni."
       },
       "normalizedAggregate": {
-        "value": 113.67019934393137,
+        "value": 113.67019934393134,
         "label": "Valore rapportato Versilia",
         "note": "Calcolato sul totale dei sette comuni, ponderato per popolazione."
       },
@@ -22086,7 +22086,7 @@
           "code": "046018",
           "slug": "massarosa",
           "value": 41.09,
-          "formatted": "41,09 ogni 100",
+          "formatted": "41,09 ogni 100.000",
           "series": null,
           "normalized": null,
           "benchmarkValue": 41.09
@@ -22096,7 +22096,7 @@
           "code": "046033",
           "slug": "viareggio",
           "value": 43.7,
-          "formatted": "43,70 ogni 100",
+          "formatted": "43,70 ogni 100.000",
           "series": null,
           "normalized": null,
           "benchmarkValue": 43.7
@@ -22106,7 +22106,7 @@
           "code": "046005",
           "slug": "camaiore",
           "value": 43.34,
-          "formatted": "43,34 ogni 100",
+          "formatted": "43,34 ogni 100.000",
           "series": null,
           "normalized": null,
           "benchmarkValue": 43.34
@@ -22116,7 +22116,7 @@
           "code": "046024",
           "slug": "pietrasanta",
           "value": 39.8,
-          "formatted": "39,80 ogni 100",
+          "formatted": "39,80 ogni 100.000",
           "series": null,
           "normalized": null,
           "benchmarkValue": 39.8
@@ -22126,7 +22126,7 @@
           "code": "046028",
           "slug": "seravezza",
           "value": 42.01,
-          "formatted": "42,01 ogni 100",
+          "formatted": "42,01 ogni 100.000",
           "series": null,
           "normalized": null,
           "benchmarkValue": 42.01
@@ -22136,7 +22136,7 @@
           "code": "046013",
           "slug": "forte-dei-marmi",
           "value": 31.46,
-          "formatted": "31,46 ogni 100",
+          "formatted": "31,46 ogni 100.000",
           "series": null,
           "normalized": null,
           "benchmarkValue": 31.46
@@ -22146,7 +22146,7 @@
           "code": "046030",
           "slug": "stazzema",
           "value": 42.54,
-          "formatted": "42,54 ogni 100",
+          "formatted": "42,54 ogni 100.000",
           "series": null,
           "normalized": null,
           "benchmarkValue": 42.54
