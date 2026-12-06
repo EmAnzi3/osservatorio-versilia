@@ -24,13 +24,13 @@ EXPECTED_TOWNS = {
     "046033": ("Viareggio", 0),
 }
 EXPECTED_STATE = {
-    "Attiva": 16,
+    "Attiva": 17,
     "Inattiva": 2,
     "Sospesa": 4,
     "Scaduta": 3,
     "Ripristino": 0,
     "Chiusa": 64,
-    "n.d.": 1,
+    "n.d.": 0,
 }
 RAW_FIELDS = {
     "cod_comprensorio", "cod_istat", "codice_giacimento", "codice_rt",
@@ -69,13 +69,13 @@ def main() -> None:
     sites = site["metrics"]["extractiveSites"]
     assert sites["aggregate"]["value"] == 90
     aggregate_parts = parts(sites["aggregate"])
-    assert aggregate_parts["state_active"] == 16
+    assert aggregate_parts["state_active"] == 17
     assert aggregate_parts["state_inactive"] == 2
     assert aggregate_parts["state_suspended"] == 4
     assert aggregate_parts["state_expired"] == 3
     assert aggregate_parts["state_restoration"] == 0
     assert aggregate_parts["state_closed"] == 64
-    assert aggregate_parts["state_nd"] == 1
+    assert aggregate_parts["state_nd"] == 0
     assert aggregate_parts["type_ordinary"] == 82
     assert aggregate_parts["type_restoreworks"] == 2
     assert aggregate_parts["type_recovery"] == 6
@@ -112,8 +112,9 @@ def main() -> None:
 
     stazzema_records = rows["046030"]["extractiveDetail"]["records"]
     assert len(stazzema_records) == 43
-    assert sum(r["stato"] is None for r in stazzema_records) == 1
-    assert any(r["nome_cava"] == "TOMBACCIO" and r["stato"] is None for r in stazzema_records)
+    assert sum(r["stato"] is None for r in stazzema_records) == 0
+    # Fotografia RTCave del 6/12/2026: TOMBACCIO (09046030001), prima senza stato, è ora «Attiva».
+    assert any(r["nome_cava"] == "TOMBACCIO" and r["stato"] == "Attiva" for r in stazzema_records)
 
     production = site["metrics"]["extractiveProduction"]
     assert production["aggregate"]["value"] == 79452
@@ -148,9 +149,9 @@ def main() -> None:
     assert plan_agg["acc_n"] == 19 and plan_agg["acc_ha"] == 556.495 and plan_agg["acc_pct"] == 1.559
     assert next(p for p in planning["aggregate"]["parts"] if p["key"] == "g_pct")["unit"] == "%"
 
-    assert snapshot["rtcave"]["regionalRecordCount"] == 667
-    assert snapshot["rtcave"]["regionalUniqueCodiceRt"] == 667
-    assert snapshot["rtcave"]["regionalUniqueIdCava"] == 667
+    assert snapshot["rtcave"]["regionalRecordCount"] == 668
+    assert snapshot["rtcave"]["regionalUniqueCodiceRt"] == 668
+    assert snapshot["rtcave"]["regionalUniqueIdCava"] == 668
     assert snapshot["rtcave"]["versiliaRecordCount"] == 90
     assert set(snapshot["rtcave"]["rawFieldNames"]) == RAW_FIELDS
     assert len(snapshot["rtcave"]["records"]) == 90
@@ -159,7 +160,7 @@ def main() -> None:
 
     # Il contratto del lotto protegge il periodo pubblicato; una sonda successiva
     # non può certificare un giorno usando soltanto un mese osservato.
-    assert sites["meta"]["year"] == "5 novembre 2026"
+    assert sites["meta"]["year"] == "6 dicembre 2026"
     assert production["meta"]["year"] == "2025"
     for key in ("extractiveSites", "extractiveProduction", "extractivePlanning"):
         operational = state["metrics"][key]
