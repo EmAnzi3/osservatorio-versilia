@@ -330,7 +330,9 @@ def run() -> Path:
 PRC_BENCHMARK = "data/source-snapshots/prc-toscana-benchmark-2026.json"
 PRC_CATEGORIES = {"g": "G", "gp": "GP", "acc": "ACC"}
 TUSCAN_PROVINCES = {"045", "046", "047", "048", "049", "050", "051", "052", "053", "100"}
-PRC_HA_TOL = 0.0006  # lo snapshot comunale riporta gli ettari arrotondati a tre decimali
+# Decisione di Ema (6/12/2026): la scheda PRC pubblicata riporta gli ettari a tre decimali e la riproiezione dei confini
+# regionali (EPSG:6707 → 3003) sposta le linee di pochi decimetri: scarti osservati fino a 0,0019 ha, ammessi fino a 0,005.
+PRC_HA_TOL = 0.005
 
 
 def _wfs_frame(mapname: str, layer: str, work: Path):
@@ -338,9 +340,9 @@ def _wfs_frame(mapname: str, layer: str, work: Path):
     import urllib.parse
     import zipfile
     import geopandas as gpd
-    # Geometrie richieste direttamente in EPSG:3003 (come la scheda PRC): una riproiezione da EPSG:6707 sposta i
-    # confini di pochi decimetri e cambia gli ettari alla terza cifra decimale.
-    params = {"map": mapname, "service": "WFS", "version": "2.0.0", "request": "GetFeature", "SRSNAME": "EPSG:3003",
+    # Geometrie nel sistema del servizio, riproiettate in EPSG:3003 qui (chiederle già in EPSG:3003 al server allarga
+    # gli scarti rispetto alla scheda PRC da 0,002 a 0,01 ha).
+    params = {"map": mapname, "service": "WFS", "version": "2.0.0", "request": "GetFeature",
               "OUTPUTFORMAT": "application/shapefile", "filename": "lotto11", "typename": layer}
     url = WFS + "?" + urllib.parse.urlencode(params)
     raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "OsservatorioVersilia/1.0"}), timeout=600).read()
@@ -387,7 +389,7 @@ def build_prc(work: Path) -> dict[str, Any]:
             "tuscany": {"hectares": hectares, "sharePct": {k: v / area_ha * 100 for k, v in hectares.items()},
                         "counts": {k: int((deposits["var"].astype(str).str.strip() == c).sum()) for k, c in PRC_CATEGORIES.items()}},
             "sources": {"deposits": dep_src, "municipalities": com_src},
-            "qualityGate": {"status": "PASS", "checks": ["ettari G, GP e ACC dei sette Comuni uguali allo snapshot pubblicato (arrotondamento a 0,001 ha)",
+            "qualityGate": {"status": "PASS", "checks": ["ettari G, GP e ACC dei sette Comuni uguali allo snapshot pubblicato entro 0,005 ha (riproiezione dei confini, decisione di Ema)",
                                                          "Toscana: unione dei Comuni toscani dello stesso strato degli ambiti amministrativi"]},
             "createdAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
 
@@ -492,7 +494,7 @@ def _prc_entries(metric: dict[str, Any], prc: dict[str, Any]) -> tuple[dict[str,
     note = (f"Quota del territorio coperta dalle geometrie PRC, stessa regola dei Comuni (unione per categoria, ambiti "
             f"amministrativi regionali). Toscana: giacimenti {_it(prc['tuscany']['hectares']['g'], 0)} ha, giacimenti potenziali "
             f"{_it(prc['tuscany']['hectares']['gp'], 0)} ha, aree contigue {_it(prc['tuscany']['hectares']['acc'], 0)} ha su "
-            f"{_it(prc['region']['areaHa'] / 100, 0)} km².")
+            f"{_it(prc['region']['areaHa'] / 100, 0)} km²; i sette Comuni ricalcolati coincidono con la scheda entro 0,005 ha.")
     return out, "g_pct", note
 
 
