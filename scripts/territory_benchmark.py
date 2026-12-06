@@ -325,3 +325,74 @@ def run() -> Path:
     path = ROOT / BENCHMARK
     path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return path
+
+
+PRC_BENCHMARK = "data/source-snapshots/prc-toscana-benchmark-2026.json"
+PRC_CATEGORIES = {"g": "G", "gp": "GP", "acc": "ACC"}
+TUSCAN_PROVINCES = {"045", "046", "047", "048", "049", "050", "051", "052", "053", "100"}
+PRC_HA_TOL = 0.0006  # lo snapshot comunale riporta gli ettari arrotondati a tre decimali
+
+
+def _wfs_frame(mapname: str, layer: str, work: Path):
+    import io
+    import urllib.parse
+    import zipfile
+    import geopandas as gpd
+    params = {"map": mapname, "service": "WFS", "version": "2.0.0", "request": "GetFeature",
+              "OUTPUTFORMAT": "application/shapefile", "filename": "lotto11", "typename": layer}
+    url = WFS + "?" + urllib.parse.urlencode(params)
+    raw = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "OsservatorioVersilia/1.0"}), timeout=600).read()
+    folder = work / layer
+    folder.mkdir()
+    with zipfile.ZipFile(io.BytesIO(raw)) as z:
+        z.extractall(folder)
+    frame = gpd.read_file(next(folder.rglob("*.shp")), engine="pyogrio")
+    if frame.crs is None:
+        raise TerritoryError(f"{layer}: CRS assente")
+    return frame.to_crs(3003), {"typeName": layer, "map": mapname, "sizeBytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest()}
+
+
+def build_prc(work: Path) -> dict[str, Any]:
+    """Piano regionale cave: stessa regola dei Comuni (unione per categoria G/GP/ACC, intersezione con gli ambiti
+    amministrativi regionali in EPSG:3003); la Toscana è l'unione dei Comuni toscani dello stesso strato."""
+    import generate_territorio_v137_snapshot as g
+    published = json.loads((ROOT / EXTRACTIVE).read_text(encoding="utf-8"))["prc"]["towns"]
+    deposits, dep_src = _wfs_frame("wmscave", "rt_piano_cave.giacimenti.rt", work)
+    comuni, com_src = _wfs_frame("wmsambamm", "rt_ambamm.idcomuni.rt.poly", work)
+    comuni["CODCOM"] = comuni["CODCOM"].astype(str).str.zfill(6)
+    comuni["CODPROV"] = comuni["CODPROV"].astype(str).str.zfill(3)
+    unions = {key: g.union_frame(deposits[deposits["var"].astype(str).str.strip() == code]) for key, code in PRC_CATEGORIES.items()}
+    errors = []
+    for code, want in published.items():
+        part = comuni[comuni["CODCOM"] == code]
+        if len(part) != 1:
+            errors.append(f"PRC: Comune {code} non univoco negli ambiti amministrativi")
+            continue
+        mask = g.safe_geom(part.geometry.iloc[0])
+        for key in PRC_CATEGORIES:
+            ha = 0.0 if unions[key] is None else unions[key].intersection(mask).area / 10_000
+            if not _close(ha, want[key][1], PRC_HA_TOL):
+                errors.append(f"PRC {want['town']} {key}: {ha:.4f} ha invece di {want[key][1]}")
+    if errors:
+        raise TerritoryError("; ".join(errors))
+    tuscany = comuni[comuni["CODPROV"].isin(TUSCAN_PROVINCES)]
+    region = g.safe_geom(__import__("shapely.ops", fromlist=["unary_union"]).unary_union(list(tuscany.geometry)))
+    area_ha = region.area / 10_000
+    hectares = {key: (0.0 if u is None else u.intersection(region).area / 10_000) for key, u in unions.items()}
+    return {"schemaVersion": 1, "metric": "extractivePlanning", "year": "PRC vigente",
+            "region": {"source": "Regione Toscana — Ambiti amministrativi, Comuni areali", "municipalities": len(tuscany),
+                       "excluded": sorted(set(comuni["CODCOM"]) - set(tuscany["CODCOM"])), "areaHa": area_ha, "crs": "EPSG:3003"},
+            "tuscany": {"hectares": hectares, "sharePct": {k: v / area_ha * 100 for k, v in hectares.items()},
+                        "counts": {k: int((deposits["var"].astype(str).str.strip() == c).sum()) for k, c in PRC_CATEGORIES.items()}},
+            "sources": {"deposits": dep_src, "municipalities": com_src},
+            "qualityGate": {"status": "PASS", "checks": ["ettari G, GP e ACC dei sette Comuni uguali allo snapshot pubblicato (arrotondamento a 0,001 ha)",
+                                                         "Toscana: unione dei Comuni toscani dello stesso strato degli ambiti amministrativi"]},
+            "createdAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+
+
+def run_prc() -> Path:
+    with tempfile.TemporaryDirectory(prefix="lotto11-prc-") as tmp:
+        snapshot = build_prc(Path(tmp))
+    path = ROOT / PRC_BENCHMARK
+    path.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return path
