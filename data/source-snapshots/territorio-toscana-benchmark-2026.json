@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "metrics": [
+    "managedReticulumLength",
+    "roadNetworkProfile",
+    "protectedNaturalAreas",
+    "extractiveSites"
+  ],
+  "year": "2026",
+  "region": {
+    "source": "Istat — Confini amministrativi al 1° gennaio 2026, generalizzati",
+    "layer": "Reg01012026_g_WGS84.shp",
+    "crs": "EPSG:3003",
+    "areaKm2": 22991.775699194237
+  },
+  "tuscany": {
+    "reticulum": {
+      "fullNetworkKm": 66339.47238474058,
+      "managedNetworkKm": 36110.11849272752,
+      "fullNetworkDensity": 2.8853566271988944,
+      "managedNetworkDensity": 1.5705667524406575
+    },
+    "roads": {
+      "graphKm": 67561.7498338976,
+      "graphDensity": 2.938518134389479
+    },
+    "protected": {
+      "municipalAreaHa": 2299177.5699194237,
+      "totalUnionHa": 468655.28595178673,
+      "categoriesHa": {
+        "parksReserves": 200193.4910545608,
+        "anpil": 90965.33400715185,
+        "natura2000": 326283.59201485745,
+        "zsc": 311340.1380958175,
+        "zps": 131423.71181879815,
+        "ramsar": 18608.501270390545
+      },
+      "totalSharePct": 20.383605515437033,
+      "categorySharesPct": {
+        "parksReserves": 8.707178326447258,
+        "anpil": 3.956429255281044,
+        "natura2000": 14.191317638258463,
+        "zsc": 13.541369843249152,
+        "zps": 5.7161183867761896,
+        "ramsar": 0.8093546802930359
+      }
+    },
+    "rtcave": {
+      "records": 668,
+      "counts": {
+        "total": 668,
+        "state_active": 227,
+        "state_inactive": 28,
+        "state_suspended": 20,
+        "state_expired": 18,
+        "state_restoration": 11,
+        "state_closed": 362,
+        "state_nd": 2,
+        "type_ordinary": 625,
+        "type_restoreworks": 8,
+        "type_recovery": 18,
+        "prod_ornamental": 452,
+        "prod_industrial": 60,
+        "prod_construction": 155
+      },
+      "per100Km2": {
+        "total": 2.905386729322566,
+        "state_active": 0.987309562209914,
+        "state_inactive": 0.12178267727699378,
+        "state_suspended": 0.08698762662642413,
+        "state_expired": 0.07828886396378172,
+        "state_restoration": 0.04784319464453327,
+        "state_closed": 1.5744760419382768,
+        "state_nd": 0.008698762662642414,
+        "type_ordinary": 2.718363332075754,
+        "type_restoreworks": 0.034795050650569655,
+        "type_recovery": 0.07828886396378172,
+        "prod_ornamental": 1.9659203617571854,
+        "prod_industrial": 0.2609628798792724,
+        "prod_construction": 0.674154106354787
+      },
+      "rawSnapshot": "data/source-snapshots/rtcave-public-2026-12-06.json.gz.b64",
+      "sha256": "6ef043e04eb2a1691f65a8a859ec48d88c17753886e1035b360208245180bc95",
+      "versiliaMatchesPublished": false,
+      "versiliaDifferences": [
+        [
+          "09046030001",
+          "046030",
+          "Attiva",
+          "Cava Ordinaria",
+          "ORNAMENTALE"
+        ],
+        [
+          "09046030001",
+          "046030",
+          null,
+          "Cava Ordinaria",
+          "ORNAMENTALE"
+        ]
+      ]
+    },
+    "landCover": {
+      "source": {
+        "url": "http://www502.regione.toscana.it/geoscopio/download/tematici/ucs_rt/USO_E_COPERTURA_DEL_SUOLO_REGIONE_TOSCANA.zip",
+        "sizeBytes": 273116248,
+        "sha256": "0cc9527546e6220b99632a9cedc2e908d775e729e4e97de00ebb417fadde8a9d",
+        "layer": "UCS_07_19.shp",
+        "areaMethod": "area",
+        "polygons": 998328
+      },
+      "valueOrder": [
+        "artificialized",
+        "agricultural",
+        "forest_seminatural_total",
+        "wetlands",
+        "water",
+        "forest",
+        "seminativi",
+        "permanent_crops",
+        "seminatural_nonforest",
+        "urban_green_cartographic"
+      ],
+      "totalHa": 2299098.5008838563,
+      "hectares": {
+        "2007": {
+          "artificialized": 192173.422135108,
+          "agricultural": 884183.2558906688,
+          "forest_seminatural_total": 1200963.246372658,
+          "wetlands": 4810.752440892999,
+          "water": 16967.824044528003,
+          "forest": 1062185.275409251,
+          "seminativi": 604473.9732326609,
+          "permanent_crops": 198797.906361963,
+          "seminatural_nonforest": 138777.970963407,
+          "urban_green_cartographic": 5970.282708739
+        },
+        "2010": {
+          "artificialized": 195290.988260644,
+          "agricultural": 880407.5491121599,
+          "forest_seminatural_total": 1201505.001983737,
+          "wetlands": 4783.846255572,
+          "water": 17111.115271743,
+          "forest": 1062145.7897525039,
+          "seminativi": 597023.437362154,
+          "permanent_crops": 202730.57434970103,
+          "seminatural_nonforest": 139359.212231233,
+          "urban_green_cartographic": 6000.806189602999
+        },
+        "2013": {
+          "artificialized": 197063.796530638,
+          "agricultural": 878718.673055054,
+          "forest_seminatural_total": 1201269.066348859,
+          "wetlands": 4856.506094745,
+          "water": 17190.458854559998,
+          "forest": 1061011.107485938,
+          "seminativi": 594980.1024903951,
+          "permanent_crops": 202327.927439363,
+          "seminatural_nonforest": 140257.958862921,
+          "urban_green_cartographic": 6012.578527314
+        },
+        "2016": {
+          "artificialized": 197902.357621369,
+          "agricultural": 878658.0442238179,
+          "forest_seminatural_total": 1200352.2484566448,
+          "wetlands": 4917.8903854519995,
+          "water": 17267.960196572,
+          "forest": 1059836.327005974,
+          "seminativi": 591527.998879703,
+          "permanent_crops": 203614.23146573798,
+          "seminatural_nonforest": 140515.921450671,
+          "urban_green_cartographic": 6042.300535454001
+        },
+        "2019": {
+          "artificialized": 198555.298352737,
+          "agricultural": 878159.4428471779,
+          "forest_seminatural_total": 1200219.253965704,
+          "wetlands": 4909.623157401,
+          "water": 17254.882560836002,
+          "forest": 1058414.415972014,
+          "seminativi": 587127.325178755,
+          "permanent_crops": 207555.243147638,
+          "seminatural_nonforest": 141804.83799369,
+          "urban_green_cartographic": 6027.717460773
+        }
+      },
+      "sharesPct": {
+        "2007": {
+          "artificialized": 8.35864240097715,
+          "agricultural": 38.45782403628017,
+          "forest_seminatural_total": 52.236267646251974,
+          "wetlands": 0.2092451645305137,
+          "water": 0.7380207519601687,
+          "forest": 46.20007689974609,
+          "seminativi": 26.291782322518127,
+          "permanent_crops": 8.646776390204156,
+          "seminatural_nonforest": 6.03619074650589,
+          "urban_green_cartographic": 0.25967929196786516
+        },
+        "2010": {
+          "artificialized": 8.4942419033185,
+          "agricultural": 38.2935985027914,
+          "forest_seminatural_total": 52.25983147402494,
+          "wetlands": 0.2080748716826581,
+          "water": 0.7442532481824885,
+          "forest": 46.198359458899944,
+          "seminativi": 25.967718961698978,
+          "permanent_crops": 8.81782900000866,
+          "seminatural_nonforest": 6.061472015124984,
+          "urban_green_cartographic": 0.26100692020355254
+        },
+        "2013": {
+          "artificialized": 8.57135074703757,
+          "agricultural": 38.22014031661727,
+          "forest_seminatural_total": 52.24956938065281,
+          "wetlands": 0.21123523384830983,
+          "water": 0.7477043218440343,
+          "forest": 46.149006102959355,
+          "seminativi": 25.878843479810165,
+          "permanent_crops": 8.800315748176116,
+          "seminatural_nonforest": 6.100563277693443,
+          "urban_green_cartographic": 0.261518961671392
+        },
+        "2016": {
+          "artificialized": 8.607824220897374,
+          "agricultural": 38.21750324686089,
+          "forest_seminatural_total": 52.209692103021524,
+          "wetlands": 0.21390516254790234,
+          "water": 0.751075266672288,
+          "forest": 46.09790866283174,
+          "seminativi": 25.728693166138743,
+          "permanent_crops": 8.85626393942936,
+          "seminatural_nonforest": 6.111783440189781,
+          "urban_green_cartographic": 0.2628117296031955
+        },
+        "2019": {
+          "artificialized": 8.636224079847175,
+          "agricultural": 38.195816425854815,
+          "forest_seminatural_total": 52.2039074665264,
+          "wetlands": 0.21354557690823445,
+          "water": 0.7505064508633538,
+          "forest": 46.03606220286435,
+          "seminativi": 25.537284503166873,
+          "permanent_crops": 9.027679460790665,
+          "seminatural_nonforest": 6.167845263662044,
+          "urban_green_cartographic": 0.2621774342619826
+        }
+      }
+    }
+  },
+  "sources": {
+    "boundaries": {
+      "url": "https://www.istat.it/storage/cartografia/confini_amministrativi/generalizzati/2026/Limiti01012026_g.zip",
+      "sizeBytes": 10450609,
+      "sha256": "b011a590656c3a3ebc297fba80726a376aa843b6f164641cf6a4a990021a81d6"
+    },
+    "reticulum": {
+      "url": "https://www.regione.toscana.it/documents/d/guest/infrastruttura_rev25-zip",
+      "sizeBytes": 48706934,
+      "sha256": "68d6bb2986c056e1c041009a21e3b9eb89de81d02830d412354c5770d7d9b122"
+    },
+    "roads": {
+      "url": "https://www502.regione.toscana.it/geoscopio/download/grafo_stradale/iternet.zip",
+      "sizeBytes": 460484895,
+      "sha256": "1720f9271a1e294b1801cfe34b007781bde0f3a0390ddfee1c25f14c42321a17"
+    },
+    "protectedLayers": {
+      "parksNational": {
+        "typeName": "rt_arprot.idparnaz.rt.poly",
+        "sizeBytes": 1180907,
+        "sha256": "06fcde61ae92d7db2c5231af321f382363c2b92f0759575ba7b41f73421a0a24"
+      },
+      "reservesNational": {
+        "typeName": "rt_arprot.idrisnatstat.rt.poly",
+        "sizeBytes": 223409,
+        "sha256": "01f08419cbc989d694ad0ad9b5c1c96d9e51f70aef45232bfe08bc1e87238f7f"
+      },
+      "parksRegional": {
+        "typeName": "rt_arprot.idparreg.rt.poly",
+        "sizeBytes": 1505015,
+        "sha256": "d5efdd03412d6dd481477fddff413e5e61b0cede77294802fe7163422473f60d"
+      },
+      "parksProvincial": {
+        "typeName": "rt_arprot.idparprov.rt.poly",
+        "sizeBytes": 164991,
+        "sha256": "dee6a7189ba21c66cbf4a14358fb4b65e27299c5c5cbca315158402062c20482"
+      },
+      "reservesRegional": {
+        "typeName": "rt_arprot.idrisnatreg.rt.poly",
+        "sizeBytes": 981396,
+        "sha256": "0ace90d25cf20c8ca6f71c7b2245088a5fca7652ef4a7112aef1916c10228353"
+      },
+      "anpil": {
+        "typeName": "rt_arprot.idanpil.rt.poly",
+        "sizeBytes": 1046114,
+        "sha256": "744158ff15998254b804e547128072807b721f6a4572ecaa845f03a0737a7bd2"
+      },
+      "zsc": {
+        "typeName": "rt_arprot.idnat2000_sic.rt.poly",
+        "sizeBytes": 3031308,
+        "sha256": "f4c55066318a9797be7a4a3a7f312480ee0a4fc48165b30b0c9a7cd86eb9b548"
+      },
+      "zps": {
+        "typeName": "rt_arprot.idnat2000_zps.rt.poly",
+        "sizeBytes": 1108761,
+        "sha256": "93bcf50323161ee1c507cc1306734adc22e8a59af6ccaea2008230f83449a45d"
+      },
+      "zscZps": {
+        "typeName": "rt_arprot.idnat2000_sic_zps.rt.poly",
+        "sizeBytes": 1606500,
+        "sha256": "6fc617f36b8361e49dfbb75857dde98b52d69dcbd0345583941362fa043a6b16"
+      },
+      "ramsar": {
+        "typeName": "rt_arprot.idramsar.rt.poly",
+        "sizeBytes": 211467,
+        "sha256": "45b2cfd73e889a845c86515fdae8676fbfe963f93e578fb9098c961d912a3327"
+      }
+    },
+    "rtcave": "https://cave.regione.toscana.it/api/v1/cave_public",
+    "ucs": {
+      "url": "http://www502.regione.toscana.it/geoscopio/download/tematici/ucs_rt/USO_E_COPERTURA_DEL_SUOLO_REGIONE_TOSCANA.zip",
+      "sizeBytes": 273116248,
+      "sha256": "0cc9527546e6220b99632a9cedc2e908d775e729e4e97de00ebb417fadde8a9d",
+      "layer": "UCS_07_19.shp",
+      "areaMethod": "area",
+      "polygons": 998328
+    },
+    "changedSinceMunicipalSnapshot": []
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "sette Comuni ricalcolati uguali allo snapshot pubblicato (reticolo e grafo entro 3 m, aree protette entro 0,01 ha)",
+      "UCS: ettari per Comune, anno e classe uguali allo snapshot pubblicato entro 0,01 ha",
+      "RTCave: confronto applicabile solo se i record dei sette Comuni coincidono con la scheda pubblicata",
+      "Toscana con la stessa regola sul confine regionale Istat (UCS: tutti i poligoni dell'archivio regionale)"
+    ]
+  },
+  "createdAt": "2026-12-06T11:08:44Z"
+}
