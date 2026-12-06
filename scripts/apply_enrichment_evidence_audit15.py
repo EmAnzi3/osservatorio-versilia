@@ -365,6 +365,67 @@ for metric_id in ("pabCompletedOperationalGrossValue", "pabInProgressOperational
         "attributi di quello stato e la fonte non archivia gli stati precedenti, quindi una serie dell'indicatore non esiste "
         "alla fonte.", PMO_REF)
 
+# Lotto 10, costa protetta (verifica del 6/12/2026): le tabelle ISPRA «Costa protetta» (2000, 2006, 2020) sono solo
+# nazionali e regionali; nel Portale Coste solo il servizio 2020 contiene lo strato delle opere di difesa, quelli del
+# 2000 e del 2006 no. Una serie comunale non si può costruire dalla fonte.
+ISPRA_PROTECTED_REF = "https://indicatoriambientali.isprambiente.it/it/coste/costa-protetta"
+(_revise_metric if "serie_storica" in METRIC_EVIDENCE.get("rigidDefenceProtectedCoast", {}) else _add_metric)(
+    "rigidDefenceProtectedCoast", "serie_storica", UNAVAILABLE,
+    "Le tabelle ISPRA della costa protetta (2000, 2006, 2020) sono pubblicate solo per regione e per l'Italia; nel "
+    "Portale Coste lo strato delle opere di difesa esiste solo nel servizio 2020, non in quelli del 2000 e del 2006. "
+    "Una serie comunale non esiste alla fonte.", ISPRA_PROTECTED_REF)
+
+# Lotto 9, PAB (verifica del 5/12/2026): le lunghezze degli interventi vengono dagli export del portale del Consorzio
+# (solo anno in corso); l'Allegato A-1 dei PAB riporta codici e importi ma non lunghezze, e gli allegati 2024 e
+# precedenti sono oscurati dalla Regione.
+PAB_REF = "https://www.regione.toscana.it/-/manutenzione-del-reticolo-idrografico-piani-delle-attivita-di-bonifica"
+(_revise_metric if "serie_storica" in METRIC_EVIDENCE.get("pabProgrammedInterventionLength", {}) else _add_metric)(
+    "pabProgrammedInterventionLength", "serie_storica", UNAVAILABLE,
+    "Le lunghezze degli interventi sono pubblicate solo dal portale del Consorzio 1 Toscana Nord per il piano in corso; "
+    "l'Allegato A-1 dei PAB (2025 e 2026) riporta codici e importi ma non lunghezze, e gli allegati del 2024 e precedenti "
+    "sono oscurati dalla Regione. Una serie delle lunghezze non esiste alla fonte.", PAB_REF)
+
+# Lotto 11, produzione estrattiva (decisione di Ema, 6/12/2026): metri cubi estratti nei soli bacini apuani attribuiti
+# a Seravezza e Stazzema (2/7 Comuni con dato); un totale toscano o un rapporto sulla superficie misurerebbe la
+# geografia dei bacini, non un livello confrontabile.
+PRC_MONITOR_REF = "https://www.regione.toscana.it/it/-/monitoraggio-del-piano-regionale-cave"
+(_revise_metric if "benchmark_toscana_italia" in METRIC_EVIDENCE.get("extractiveProduction", {}) else _add_metric)(
+    "extractiveProduction", "benchmark_toscana_italia", NOT_APPLICABLE,
+    "Il valore è il volume estratto nei bacini attribuiti dal PRC a Seravezza e Stazzema (dato per 2 Comuni su 7): un "
+    "totale toscano o un volume per superficie misurerebbero la distribuzione dei bacini estrattivi, non un livello "
+    "confrontabile. Il confronto Toscana è pubblicato per i siti RTCave e per le superfici del PRC.", PRC_MONITOR_REF)
+
+# Lotto 11, classificazione territoriale (decisione di Ema, 6/12/2026): DEGURBA, litoraneità e zona costiera sono
+# classi del singolo Comune; non esiste una classe media della Toscana o dell'Italia.
+GEO_FUNC_REF = "https://www.istat.it/comunicato-stampa/geografie-funzionali-per-lanalisi-territoriale/"
+(_revise_metric if "benchmark_toscana_italia" in METRIC_EVIDENCE.get("territorialClassification", {}) else _add_metric)(
+    "territorialClassification", "benchmark_toscana_italia", NOT_APPLICABLE,
+    "Grado di urbanizzazione, litoraneità e zona costiera sono classi attribuite al singolo Comune: una classe media "
+    "della Toscana o dell'Italia non è una misura confrontabile.", GEO_FUNC_REF)
+
+# Lotto 11, reticolo di gestione (verifica del 6/12/2026): la Regione mette a disposizione soltanto lo shapefile del
+# reticolo vigente (DCRT 24/2025, «infrastruttura_rev25»); gli aggiornamenti precedenti (DCRT 101/2016, 28/2020,
+# 103/2022, 25/2024) sono pubblicati solo come delibere in PDF, senza geometrie scaricabili.
+RETICULUM_REF = "https://www.regione.toscana.it/-/reticolo-idrografico-e-di-gestione"
+(_revise_metric if "serie_storica" in METRIC_EVIDENCE.get("managedReticulumLength", {}) else _add_metric)(
+    "managedReticulumLength", "serie_storica", UNAVAILABLE,
+    "La Regione pubblica in formato geografico soltanto il reticolo vigente (DCRT 24/2025); le versioni precedenti "
+    "(DCRT 101/2016, 28/2020, 103/2022, 25/2024) sono disponibili solo come delibere in PDF, senza geometrie. Una serie "
+    "delle lunghezze con la stessa regola non si può costruire dalla fonte.", RETICULUM_REF)
+
+# Lotto 11, superficie comunale (verifica del 6/12/2026): Istat pubblica le superfici comunali calcolate sulle Basi
+# territoriali del censimento 2021 (riferimento 31/12/2021). Le superfici precedenti derivano da un'altra base
+# cartografica (Massarosa 68,27 km² nei file LAU Eurostat 2014–2019, 68,25 km² oggi) e i sette Comuni non hanno avuto
+# variazioni di confine: una serie misurerebbe solo il cambio di base cartografica.
+ISTAT_GEO_REF = "https://www.istat.it/classificazione/principali-statistiche-geografiche-sui-comuni/"
+(_revise_metric if "serie_storica" in METRIC_EVIDENCE.get("municipalSurface", {}) else _add_metric)(
+    "municipalSurface", "serie_storica", UNAVAILABLE,
+    "Istat pubblica la superficie comunale calcolata sulle Basi territoriali del censimento 2021 (riferimento 31/12/2021). "
+    "Le superfici delle edizioni precedenti derivano da un'altra base cartografica e i sette Comuni non hanno avuto "
+    "variazioni di confine: le differenze tra gli anni sono solo di misura, quindi una serie che descriva cambiamenti "
+    "reali non esiste alla fonte.", ISTAT_GEO_REF)
+
+
 def main() -> None:
     ns["main"]()
 

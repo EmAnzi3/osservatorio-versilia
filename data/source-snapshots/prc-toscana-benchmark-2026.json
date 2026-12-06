@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "metric": "extractivePlanning",
+  "year": "PRC vigente",
+  "region": {
+    "source": "Regione Toscana — Ambiti amministrativi, Comuni areali",
+    "municipalities": 273,
+    "excluded": [
+      "036016"
+    ],
+    "areaHa": 2298869.563390562,
+    "crs": "EPSG:3003"
+  },
+  "tuscany": {
+    "hectares": {
+      "g": 7356.436893693111,
+      "gp": 3858.2012958085215,
+      "acc": 1602.3184934967685
+    },
+    "sharePct": {
+      "g": 0.3200023616321769,
+      "gp": 0.1678303700762443,
+      "acc": 0.0697002787375869
+    },
+    "counts": {
+      "g": 229,
+      "gp": 205,
+      "acc": 45
+    }
+  },
+  "sources": {
+    "deposits": {
+      "typeName": "rt_piano_cave.giacimenti.rt",
+      "map": "wmscave",
+      "sizeBytes": 786507,
+      "sha256": "1dcc1e3713c80b06caf256e3dc2e11089a04f82542559c118f23095d0e5d6f03"
+    },
+    "municipalities": {
+      "typeName": "rt_ambamm.idcomuni.rt.poly",
+      "map": "wmsambamm",
+      "sizeBytes": 10795667,
+      "sha256": "9fca74555f1b9b64d699cdd6569738bc27b31967541edddbb04ce1d062f2f39a"
+    }
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "ettari G, GP e ACC dei sette Comuni uguali allo snapshot pubblicato entro 0,005 ha (riproiezione dei confini, decisione di Ema)",
+      "Toscana: unione dei Comuni toscani dello stesso strato degli ambiti amministrativi"
+    ]
+  },
+  "createdAt": "2026-12-06T14:56:02Z"
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "metric": "territorialClassification",
+  "years": [
+    2011,
+    2021
+  ],
+  "files": {
+    "2011": {
+      "url": "https://ec.europa.eu/eurostat/documents/345175/501971/EU-28-LAU-2018-NUTS-2016.xlsx",
+      "label": "LAU 2018 (popolazione 2011)",
+      "sha256": "1770b6b3798b19d44b7a225d6e7b318b8b660f0770e596b6a8e5be723a638a78"
+    },
+    "2021": {
+      "url": "https://ec.europa.eu/eurostat/documents/345175/501971/EU-27-LAU-2021-Census-NUTS-2021.xlsx",
+      "label": "LAU 2021 Census (popolazione 2021)",
+      "sha256": "f1f8b26c69ab07065e264796ce9fbbe2ac411c294960d60b7dabe93cf4b475f8"
+    }
+  },
+  "towns": {
+    "046005": {
+      "town": "Camaiore",
+      "degurba": [
+        2,
+        2
+      ],
+      "coastal": [
+        true,
+        true
+      ]
+    },
+    "046013": {
+      "town": "Forte dei Marmi",
+      "degurba": [
+        2,
+        2
+      ],
+      "coastal": [
+        true,
+        true
+      ]
+    },
+    "046018": {
+      "town": "Massarosa",
+      "degurba": [
+        2,
+        2
+      ],
+      "coastal": [
+        true,
+        true
+      ]
+    },
+    "046024": {
+      "town": "Pietrasanta",
+      "degurba": [
+        2,
+        2
+      ],
+      "coastal": [
+        true,
+        true
+      ]
+    },
+    "046028": {
+      "town": "Seravezza",
+      "degurba": [
+        2,
+        2
+      ],
+      "coastal": [
+        true,
+        true
+      ]
+    },
+    "046030": {
+      "town": "Stazzema",
+      "degurba": [
+        3,
+        3
+      ],
+      "coastal": [
+        false,
+        false
+      ]
+    },
+    "046033": {
+      "town": "Viareggio",
+      "degurba": [
+        2,
+        2
+      ],
+      "coastal": [
+        true,
+        true
+      ]
+    }
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "popolazione 2021: DEGURBA e zona costiera uguali alla classificazione pubblicata 7/7"
+    ]
+  },
+  "createdAt": "2026-12-06T11:14:14Z"
+}

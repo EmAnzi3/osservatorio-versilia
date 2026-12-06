@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "metric": "remediationProceedings",
+  "snapshotDate": "2026-10-11",
+  "populationReference": "2026-01-01",
+  "raw": {
+    "path": "data/source-snapshots/sisbon-public-2026-10-11.csv.gz.b64",
+    "sha256": "b75c63fffa94fb2088d5bbee39d7154df295d8798e039bf563e3fc883e41bf4c"
+  },
+  "rule": "Iter attivi e chiusi per codice regionale univoco ogni 10.000 residenti; stati 20, 30 e 90 tra gli attivi, 300 escluso.",
+  "tuscany": {
+    "active": 2349,
+    "closed": 3608,
+    "superseded": 14,
+    "records": 5971,
+    "residents": 3659222,
+    "per10k": {
+      "active": 6.419397347304974,
+      "closed": 9.860019424894144
+    }
+  },
+  "versilia": {
+    "active": 58,
+    "closed": 96,
+    "residents": 158520,
+    "per10k": {
+      "active": 3.658844309866263,
+      "closed": 6.056018168054504
+    }
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "checks": [
+      "sette Comuni ricalcolati uguali ai conteggi pubblicati (attivi e chiusi)",
+      "ogni stato regionale classificato; codici regionali univoci"
+    ]
+  }
+}

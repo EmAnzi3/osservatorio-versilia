@@ -862,8 +862,6 @@ jobs:
               ('libraryLoansPerResident', 'categorie_specifiche'),
               ('libraryWeeklyOpeningHours', 'categorie_specifiche'),
               ('landCoverProfile', 'dettaglio_territoriale'),
-              ('landCoverProfile', 'benchmark_toscana_italia'),
-              ('extractiveSites', 'benchmark_toscana_italia'),
               ('outsideMunicipality', 'assoluto_normalizzato'),
               ('selfContainment', 'assoluto_normalizzato'),
           }
@@ -894,6 +892,9 @@ jobs:
               # Lotto 6: boscosità Toscana/Italia dallo stesso file Foreste in Comune (UNCEM).
               ('forestCoverIndex', 'benchmark_toscana_italia'): 'structured:meta.benchmark',
               ('forestCoverIndex', 'dettaglio_territoriale'): 'structured:meta.benchmark.italy',
+              # Lotto 11: confronti Toscana per lettura dagli archivi regionali (Italia senza fonte con la stessa regola).
+              ('landCoverProfile', 'benchmark_toscana_italia'): 'structured:meta.benchmark',
+              ('extractiveSites', 'benchmark_toscana_italia'): 'structured:meta.benchmark',
           }
           frame_sbs_acquired_expected = {
               ('businessTurnover', 'categorie_specifiche'): 'frameSbsCategories',
@@ -920,9 +921,9 @@ jobs:
           final_available_missing_expected = {
               ('incomeVsInflation', 'numeratore_denominatore'),
               ('erpArrears', 'dettaglio_territoriale'),
-              ('municipalSurface', 'serie_storica'),
           }
           final_source_unavailable_expected = {
+              ('municipalSurface', 'serie_storica'),
               ('incomeVsInflation', 'sesso'),
               ('incomeVsInflation', 'eta'),
               ('incomeVsInflation', 'categorie_specifiche'),

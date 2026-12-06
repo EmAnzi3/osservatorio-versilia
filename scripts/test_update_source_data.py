@@ -2940,6 +2940,102 @@ def pab_history_cases() -> None:
         raise AssertionError("Comune assente dal PAB 2025")
 
 
+def lotto11_territory_cases() -> None:
+    """Lotto 11: confronti Toscana (reticolo, grafo, aree protette, RTCave, UCS, SISBON) e storico DEGURBA."""
+    import copy
+    import io
+    import territory_benchmark as tb
+    import remediation_benchmark as rb
+    import degurba_history as dh
+    from openpyxl import Workbook
+
+    root = Path(__file__).resolve().parents[1]
+    snap = json.loads((root / tb.BENCHMARK).read_text(encoding="utf-8"))
+    assert snap["qualityGate"]["status"] == "PASS" and snap["sources"]["changedSinceMunicipalSnapshot"] == []
+    t = snap["tuscany"]
+    # densità = km / superficie regionale; quote = ettari / superficie
+    area = snap["region"]["areaKm2"]
+    assert 22_900 < area < 23_100
+    assert abs(t["reticulum"]["fullNetworkDensity"] - t["reticulum"]["fullNetworkKm"] / area) < 1e-9
+    assert abs(t["roads"]["graphDensity"] - t["roads"]["graphKm"] / area) < 1e-9
+    assert abs(t["protected"]["totalSharePct"] - t["protected"]["totalUnionHa"] / (area * 100) * 100) < 1e-9
+    assert t["protected"]["totalUnionHa"] >= max(t["protected"]["categoriesHa"].values()) - 1e-6, "unione minore di una categoria"
+    # RTCave: conteggi indipendenti dal file grezzo congelato (stessi valori originali del JSON)
+    import base64, gzip
+    raw = json.loads(gzip.decompress(base64.b64decode((root / t["rtcave"]["rawSnapshot"]).read_bytes())))["data"]
+    assert t["rtcave"]["records"] == len(raw) == t["rtcave"]["counts"]["total"]
+    assert t["rtcave"]["counts"]["state_active"] == sum(1 for r in raw if r.get("stato") == "Attiva")
+    assert t["rtcave"]["counts"]["prod_ornamental"] == sum(1 for r in raw if r.get("tipo_produzione") == "ORNAMENTALE")
+    # UCS: le macroclassi coprono il totale, la regola dei Comuni sugli attributi riproduce i valori pubblicati (cancello del bot)
+    lc = t["landCover"]
+    for year, row in lc["sharesPct"].items():
+        macro = sum(row[k] for k in ("artificialized", "agricultural", "forest_seminatural_total", "wetlands", "water"))
+        assert abs(macro - 100) < 0.01, (year, macro)
+    try:
+        import pandas as pd
+    except ImportError:  # i test offline del bot girano senza pandas: la regola UCS si prova dove c'è
+        pd = None
+    if pd is not None:
+      frame = pd.DataFrame({"codistat": ["046018"] * 3, "area": [10_000.0, 20_000.0, 30_000.0],
+                          **{f"c1_{y}": ["1", "2", "3"] for y in ("07", "10", "13", "16", "19")},
+                          **{f"c2_{y}": ["14", "21", "31"] for y in ("07", "10", "13", "16", "19")},
+                          **{f"c3_{y}": ["141", "211", "311"] for y in ("07", "10", "13", "16", "19")}})
+      h = tb.ucs_hectares(frame, "area")
+      assert h["totalHa"] == 6 and h["rows"]["2019"]["artificialized"] == 1 and h["rows"]["2019"]["urban_green_cartographic"] == 1 and h["rows"]["2019"]["forest"] == 3
+    # gate dei sette Comuni: uno scarto oltre la tolleranza viene segnalato
+    errs = tb.check_towns("Prova", {"A": {"km": 1.004}}, {"A": {"km": 1.0}}, {"km": tb.KM_TOL})
+    assert errs and not tb.check_towns("Prova", {"A": {"km": 1.002}}, {"A": {"km": 1.0}}, {"km": tb.KM_TOL})
+    # apply: densità e quote per lettura; RTCave non applicato con fotografie diverse
+    metric = {"meta": {"year": "2022"}, "aggregate": {"parts": [{"key": "length", "label": "L", "value": 2029.655081, "unit": "km"},
+                                                               {"key": "density", "label": "D", "value": 5.689283, "unit": "km_per_km2"}]}}
+    tb.apply_benchmark("roadNetworkProfile", metric, snap, tb.BENCHMARK)
+    b = metric["meta"]["benchmark"]
+    assert b["italy"] is None and b["byPart"]["length"]["tuscany"] == b["byPart"]["density"]["tuscany"] == t["roads"]["graphDensity"]
+    sites = {"meta": {"year": "5 novembre 2026"}, "aggregate": {"parts": [{"key": "total", "label": "Siti", "value": 90}]}}
+    other = copy.deepcopy(snap); other["tuscany"]["rtcave"]["versiliaMatchesPublished"] = False; other["tuscany"]["rtcave"]["sha256"] = "0" * 64
+    tb.apply_benchmark("extractiveSites", sites, other, tb.BENCHMARK)
+    assert "benchmark" not in sites["meta"], "RTCave applicato con fotografie diverse"
+
+    # SISBON: stessa regola dei Comuni sull'elenco regionale. Conteggi indipendenti per stato (trascritti dal CSV del
+    # 11/10/2026): attivi 10+40+50+60+70+120+135+140 = 2.308, più 20, 30 e 90 = 41 → 2.349; chiusi 200..280 = 3.608; 300 = 14.
+    rsnap = json.loads((root / rb.BENCHMARK).read_text(encoding="utf-8"))
+    reg = rb.regional(rb.raw_csv())
+    assert (reg["active"], reg["closed"], reg["superseded"], reg["records"]) == (2349, 3608, 14, 5971) == (rsnap["tuscany"]["active"], rsnap["tuscany"]["closed"], rsnap["tuscany"]["superseded"], rsnap["tuscany"]["records"])
+    assert rsnap["tuscany"]["residents"] == 3659222 and (rsnap["versilia"]["active"], rsnap["versilia"]["closed"], rsnap["versilia"]["residents"]) == (58, 96, 158520)
+    bad = rb.raw_csv().decode("utf-8-sig").replace("10-Notifica attivazione", "999-Stato nuovo", 1).encode()
+    try:
+        rb.regional(bad)
+        raise AssertionError("stato SISBON non classificato accettato")
+    except rb.RemediationError:
+        pass
+    rem = {"meta": {}, "aggregate": {"parts": [{"key": "active", "value": 57}, {"key": "closed", "value": 96}]}}
+    try:
+        rb.apply_benchmark("remediationProceedings", rem, rsnap, rb.BENCHMARK)
+        raise AssertionError("aggregato SISBON diverso accettato")
+    except rb.RemediationError:
+        pass
+
+    # DEGURBA: file LAU sintetici con la stessa struttura; il 2021 diverso dalla classificazione pubblicata è rifiutato
+    def lau(rows, coastal):
+        wb = Workbook(); ws = wb.active; ws.title = "IT"
+        ws.append(["NUTS3", "LAU CODE", "LAU NAME", "DEGURBA", "COASTAL AREA"])
+        for code, deg in rows.items():
+            ws.append(["ITI12", code, "x", deg, coastal(code)])
+        buf = io.BytesIO(); wb.save(buf); return buf.getvalue()
+    deg = {c: (3 if c == "046030" else 2) for c in dh.CODES}
+    published = {c: {"degurba": deg[c], "coastalZone": c != "046030"} for c in dh.CODES}
+    raws = {2011: lau(deg, lambda c: "no" if c == "046030" else "yes"), 2021: lau(deg, lambda c: 0 if c == "046030" else 1)}
+    built = dh.build(raws, published)
+    assert built["towns"]["046033"]["degurba"] == [2, 2] and built["towns"]["046030"]["coastal"] == [False, False]
+    wrong = dict(deg); wrong["046033"] = 1
+    try:
+        dh.build({2011: raws[2011], 2021: lau(wrong, lambda c: 1)}, published)
+        raise AssertionError("DEGURBA 2021 diverso dalla classificazione pubblicata accettato")
+    except dh.DegurbaError:
+        pass
+    print("Lotto 11: confronti Toscana ricalcolati (densità, quote, RTCave dal grezzo, UCS 100%, SISBON 2.349/3.608/14), fotografie RTCave diverse rifiutate, DEGURBA 2021 verificato")
+
+
 def main() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         ars_cases(Path(tmp))
@@ -2996,6 +3092,7 @@ def main() -> None:
     agri2010_territory_cases()
     pab_history_cases()
     shoreline_history_cases()
+    lotto11_territory_cases()
     bathing_quality_cases()
     climate_reference_cases()
     pharmacy_history_cases()

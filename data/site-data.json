@@ -33963,7 +33963,7 @@
         "shortLabel": "Siti RTCave",
         "description": "Siti presenti nella banca dati pubblica RTCave alla data dello snapshot. La card mantiene separati stato, tipologia e classe produttiva e conserva l’anagrafica pubblica di ciascun record.",
         "unit": "number",
-        "year": "5 novembre 2026",
+        "year": "6 dicembre 2026",
         "source": "Regione Toscana — RTCave",
         "polarity": "neutral",
         "detailGroup": "extractive",
@@ -36131,7 +36131,7 @@
               "label": "Siti attivi",
               "selectorLabel": "Stato · Attivi",
               "unit": "number",
-              "value": 10
+              "value": 11
             },
             {
               "key": "state_inactive",
@@ -36173,7 +36173,7 @@
               "label": "Stato non disponibile",
               "selectorLabel": "Stato · n.d.",
               "unit": "number",
-              "value": 1
+              "value": 0
             },
             {
               "key": "type_ordinary",
@@ -36227,7 +36227,7 @@
               },
               {
                 "label": "Attiva",
-                "count": 10
+                "count": 11
               },
               {
                 "label": "Scaduta",
@@ -36235,10 +36235,6 @@
               },
               {
                 "label": "Inattiva",
-                "count": 1
-              },
-              {
-                "label": "n.d.",
                 "count": 1
               }
             ],
@@ -37433,7 +37429,7 @@
                 "id_comprensorio": 9,
                 "id_comune": 84,
                 "id_giacimento": 76,
-                "id_stato": null,
+                "id_stato": 1,
                 "id_tipo_prestito": null,
                 "id_tipo_prima_prod": 3,
                 "id_tipologia": 1,
@@ -37446,7 +37442,7 @@
                 "nome_giacimento": "ACC Bacino Monte Macina",
                 "nome_provincia": "Lucca",
                 "sigla_provincia": "LU",
-                "stato": null,
+                "stato": "Attiva",
                 "tipo_produzione": "ORNAMENTALE",
                 "tipologia": "Cava Ordinaria"
               },
@@ -37524,7 +37520,7 @@
             "label": "Siti attivi",
             "selectorLabel": "Stato · Attivi",
             "unit": "number",
-            "value": 16
+            "value": 17
           },
           {
             "key": "state_inactive",
@@ -37566,7 +37562,7 @@
             "label": "Stato non disponibile",
             "selectorLabel": "Stato · n.d.",
             "unit": "number",
-            "value": 1
+            "value": 0
           },
           {
             "key": "type_ordinary",
