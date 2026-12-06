@@ -84,7 +84,10 @@ def town_rtcave(page: Page, base: str) -> None:
     assert "TOMBACCIO" in text
     assert "Piano di recupero" in text
     assert "COSTRUZIONE" in text
-    assert "n.d." in text
+    # Fotografia RTCave del 6/12/2026: TOMBACCIO, prima senza stato (n.d.), è «Attiva»; nessun record dei sette
+    # Comuni è più senza stato, quindi la riga deve mostrare lo stato pubblicato e non un n.d. residuo.
+    row = detail.locator("tr", has_text="TOMBACCIO").first
+    assert "Attiva" in row.inner_text() and "n.d." not in row.inner_text()
     no_page_overflow(page, "RTCave Stazzema")
 
 
