@@ -920,9 +920,9 @@ jobs:
           final_available_missing_expected = {
               ('incomeVsInflation', 'numeratore_denominatore'),
               ('erpArrears', 'dettaglio_territoriale'),
-              ('municipalSurface', 'serie_storica'),
           }
           final_source_unavailable_expected = {
+              ('municipalSurface', 'serie_storica'),
               ('incomeVsInflation', 'sesso'),
               ('incomeVsInflation', 'eta'),
               ('incomeVsInflation', 'categorie_specifiche'),
