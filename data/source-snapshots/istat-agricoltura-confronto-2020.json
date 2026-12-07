@@ -1,0 +1,213 @@
+{
+ "schemaVersion": 1,
+ "source": "Istat — 7° Censimento generale dell’agricoltura 2020",
+ "sourceUrl": "https://www.istat.it/statistiche-per-temi/censimenti/agricoltura/7-censimento-generale/risultati/",
+ "year": "2020",
+ "inputs": {
+  "rules": "data/source-snapshots/istat-agricoltura-ii-benchmark-2020.json",
+  "farms": "data/source-snapshots/a3-istat-agriculture-benchmark-2020.json",
+  "territory": "data/source-snapshots/istat-agricoltura-territorio-2020.json",
+  "crops": "https://esploradati.istat.it/SDMXWS/rest/data/DF_DCAT_CENSAGRIC2020_UA_CROPS_2/A.ITE1+IT.ARU../IT1?format=csvfile",
+  "cropsSha256": "188450babb426f572be1f7fe807aa6c5a05fc36e822805eaed67df38010c65da"
+ },
+ "parts": {
+  "youngManagers": {
+   "tuscany": {
+    "numerator": 4389.0,
+    "denominator": 52300.0,
+    "value": 8.391969407265774
+   },
+   "italy": {
+    "numerator": 104885.0,
+    "denominator": 1130513.0,
+    "value": 9.277646519765806
+   },
+   "rule": [
+    "age",
+    {
+     "DATA_TYPE": "HO_FM",
+     "AGE": "Y_UN40"
+    }
+   ]
+  },
+  "femaleHolders": {
+   "tuscany": {
+    "numerator": 16474.0,
+    "denominator": 50564.0,
+    "value": 32.58049204967961
+   },
+   "italy": {
+    "numerator": 355627.0,
+    "denominator": 1114117.0,
+    "value": 31.920076616728764
+   },
+   "rule": [
+    "genderHolder",
+    {
+     "DATA_TYPE": "HO_FM",
+     "LABOUR_FORCE_CATEG": "HOL",
+     "SEX": "2"
+    }
+   ]
+  },
+  "informatization": {
+   "tuscany": {
+    "numerator": 12239.0,
+    "denominator": 52300.0,
+    "value": 23.40152963671128
+   },
+   "italy": {
+    "numerator": 178973.0,
+    "denominator": 1130513.0,
+    "value": 15.831131530552945
+   },
+   "rule": [
+    "informatization",
+    {
+     "DATA_TYPE": "HO_FM_IT",
+     "AGE": "TOTAL",
+     "INFORM_TECH_LEVEL": "HWC"
+    }
+   ]
+  },
+  "innovation": {
+   "tuscany": {
+    "numerator": 7335.0,
+    "denominator": 52300.0,
+    "value": 14.024856596558315
+   },
+   "italy": {
+    "numerator": 124901.0,
+    "denominator": 1130513.0,
+    "value": 11.048170166994984
+   },
+   "rule": [
+    "innovation",
+    {
+     "DATA_TYPE": "HO_FM_INV",
+     "INVEST_SECTOR": "ALL"
+    }
+   ]
+  },
+  "connectedActivities": {
+   "tuscany": {
+    "numerator": 7723.0,
+    "denominator": 52337,
+    "value": 14.756290960505952
+   },
+   "italy": {
+    "numerator": 65125.0,
+    "denominator": 1133006,
+    "value": 5.747983682345901
+   },
+   "rule": [
+    "gainful",
+    {
+     "DATA_TYPE": "HO_GAIN",
+     "GAINFUL_ACTIVITIES": "ALL"
+    }
+   ],
+   "denominatorRule": "DF_DCAT_CENSAGRIC2020_SURF_ALL HO (aziende per centro aziendale)"
+  }
+ },
+ "crops": {
+  "ARLAND": {
+   "tuscany": {
+    "cropHa": 459800.26,
+    "sauHa": 667001.03,
+    "value": 68.93546476232578
+   },
+   "italy": {
+    "cropHa": 7184998.08,
+    "sauHa": 12431785.2,
+    "value": 57.795384688596464
+   },
+   "versilia": {
+    "cropHa": 1717.39,
+    "sauHa": 2868.44,
+    "value": 59.87191644238682,
+    "coverage": "7/7"
+   }
+  },
+  "OLIVOOILTR": {
+   "tuscany": {
+    "cropHa": 75316.95,
+    "sauHa": 667001.03,
+    "value": 11.291879114489522
+   },
+   "italy": {
+    "cropHa": 973498.76,
+    "sauHa": 12431785.2,
+    "value": 7.830723780523492
+   },
+   "versilia": {
+    "cropHa": 420.85,
+    "sauHa": 2868.44,
+    "value": 14.671737948153005,
+    "coverage": "7/7"
+   }
+  },
+  "OLIVTTR": {
+   "tuscany": {
+    "cropHa": 489.89,
+    "sauHa": 667001.03,
+    "value": 0.0734466631933087
+   },
+   "italy": {
+    "cropHa": 11980.07,
+    "sauHa": 12431785.2,
+    "value": 0.09636644944605383
+   },
+   "versilia": {
+    "cropHa": 1.63,
+    "sauHa": 2376.05,
+    "value": 0.06860124997369585,
+    "coverage": "4/7"
+   }
+  },
+  "VINEY": {
+   "tuscany": {
+    "cropHa": 60081.06,
+    "sauHa": 667001.03,
+    "value": 9.007641262562966
+   },
+   "italy": {
+    "cropHa": 629514.21,
+    "sauHa": 12431785.2,
+    "value": 5.063747481737377
+   },
+   "versilia": {
+    "cropHa": 24.37,
+    "sauHa": 2849.15,
+    "value": 0.8553428215432674,
+    "coverage": "6/7"
+   }
+  },
+  "PGRAPM": {
+   "tuscany": {
+    "cropHa": 53275.09,
+    "sauHa": 667001.03,
+    "value": 7.987257530921653
+   },
+   "italy": {
+    "cropHa": 3068531.35,
+    "sauHa": 12431785.2,
+    "value": 24.6829502009092
+   },
+   "versilia": {
+    "cropHa": 541.5,
+    "sauHa": 2868.44,
+    "value": 18.877856953605445,
+    "coverage": "7/7"
+   }
+  }
+ },
+ "qualityGate": {
+  "status": "PASS",
+  "checks": [
+   "4 letture: combinazione univoca sui sette Comuni, stessi valori per ITE1 e IT",
+   "attività connesse: denominatore dei Comuni = aziende SURF_ALL 7/7; Toscana e Italia dallo snapshot del numero di aziende (gate PASS)",
+   "colture: quote positive, somma delle cinque colture ≤ 100% della SAU per Toscana e Italia"
+  ]
+ }
+}

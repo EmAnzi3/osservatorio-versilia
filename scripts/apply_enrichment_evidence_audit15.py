@@ -474,6 +474,24 @@ ARERA_TARI_REF = "https://www.arera.it/fileadmin/allegati/relaz_ann/25/VOLUME_1_
     "le medie Cittadinanzattiva riguardano solo i capoluoghi.", ARERA_TARI_REF)
 
 
+# Lotto 13, agricoltura (decisioni di Ema, 7/12/2026). Ricambio e conduzione: nel 2010 i capi azienda sono pubblicati in
+# classi quinquennali (fino a 39 anni), nel 2020 fino a 40; nel 2010 il sesso è quello del capo azienda, nel 2020 quello
+# del conduttore. Diversificazione e modernizzazione: nel 2010 non esistono gli investimenti in innovazione e le
+# attività connesse non sono pubblicate per Comune (le tavole regionali si fermano alla provincia).
+AGRI_2010_REF = "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_CAPOAZ-data.zip"
+RT_AGRI_2010_REF = ("http://www.regione.toscana.it/documents/10180/479267/Censimento%20agricoltura%202010%20tavole%20dati/"
+                    "0234a63a-2749-4537-8cef-e3e88f4d11ef")
+(_revise_metric if "serie_storica" in METRIC_EVIDENCE.get("agriculturalRenewalAndLeadership", {}) else _add_metric)(
+    "agriculturalRenewalAndLeadership", "serie_storica", UNAVAILABLE,
+    "Il censimento 2010 non ha le stesse letture del 2020: l'età del capo azienda è pubblicata in classi quinquennali "
+    "(fino a 39 anni, non fino a 40) e il sesso è quello del capo azienda, non del conduttore. Un secondo punto con la "
+    "stessa definizione non esiste alla fonte.", AGRI_2010_REF)
+(_revise_metric if "serie_storica" in METRIC_EVIDENCE.get("agriculturalDiversificationAndModernization", {}) else _add_metric)(
+    "agriculturalDiversificationAndModernization", "serie_storica", UNAVAILABLE,
+    "Nel censimento 2010 gli investimenti finalizzati all'innovazione non sono rilevati e le aziende con attività "
+    "connesse non sono pubblicate per Comune (le tavole della Regione Toscana si fermano alla provincia): le tre letture "
+    "non hanno un secondo punto comunale confrontabile.", RT_AGRI_2010_REF)
+
 def main() -> None:
     ns["main"]()
 
