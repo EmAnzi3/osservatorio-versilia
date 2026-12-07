@@ -462,6 +462,17 @@ CENSUS_SECTIONS_REF = "https://www.istat.it/notizia/dati-per-sezioni-di-censimen
     "2023: il tracciato 2021 non la contiene e nel 2011 lo stesso codice (PF9) indica i componenti delle famiglie con 6 "
     "e più componenti. Una serie comunale con la stessa definizione non esiste alla fonte.", CENSUS_SECTIONS_REF)
 
+# Lotto 12, TARI della famiglia tipo (verifica del 7/12/2026, decisione di Ema): la sola stima pubblica con la stessa
+# famiglia (3 componenti, 100 m²) è dell'ARERA, Relazione annuale 2025, vol. 1, fig. 6.41: anno 2023, senza TEFA, panel
+# di 1.535 ambiti tariffari (35% della popolazione italiana, 55% nel Centro), dati per macroarea e Italia, non per regione.
+ARERA_TARI_REF = "https://www.arera.it/fileadmin/allegati/relaz_ann/25/VOLUME_1_definitivo.pdf"
+(_revise_metric if "benchmark_toscana_italia" in METRIC_EVIDENCE.get("tariStandardHousehold", {}) else _add_metric)(
+    "tariStandardHousehold", "benchmark_toscana_italia", UNAVAILABLE,
+    "Non esiste una stima ufficiale della TARI della famiglia tipo per Toscana e Italia con copertura di almeno il 90% dei "
+    "residenti. La stima più vicina (ARERA, Relazione annuale 2025, fig. 6.41) usa la stessa famiglia di 3 componenti in "
+    "100 m², ma è riferita al 2023, esclude la TEFA, copre il 35% della popolazione italiana e non ha dettaglio regionale; "
+    "le medie Cittadinanzattiva riguardano solo i capoluoghi.", ARERA_TARI_REF)
+
 
 def main() -> None:
     ns["main"]()
