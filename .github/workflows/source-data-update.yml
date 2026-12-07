@@ -180,6 +180,8 @@ jobs:
           commands += [["lotto11-ucs-probe"]] if request.get("lotto11UcsProbe") else []
           commands += [["lotto11-prc-probe"]] if request.get("lotto11PrcProbe") else []
           commands += [["lotto11-prc"]] if request.get("lotto11Prc") else []
+          commands += [["lotto12-census-probe"]] if request.get("lotto12CensusProbe") else []
+          commands += [["lotto12-arera-probe"]] if request.get("lotto12AreraProbe") else []
           commands += [["mim-school-sites-history"]] if request.get("mimSchoolSitesHistory") else []
           commands += [["tpl-gtfs", "--date", str(r["date"]), "--label", str(r["label"])] for r in request.get("tplGtfs", [])]
           commands += [["omi-history"]] if request.get("omiHistory") else []
