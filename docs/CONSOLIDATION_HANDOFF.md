@@ -1,5 +1,15 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Chiusura definitiva di storici e confronti: lotto 12, indicatori singoli (7 dicembre 2026)
+
+- Decisioni di Ema (7/12): confronto OMI non disponibile (nessuna media regionale o nazionale, consultazione non riproducibile per 273 Comuni); confronti PAB non applicabili (quantità assolute del piano consortile); TARI: cercare ancora, poi chiusura citando ARERA.
+- Sonde del bot (`lotto12_probe.py`, flag `lotto12CensusProbe` e `lotto12AreraProbe`, a riposo): `data/source-probes/lotto12-census.json` e `lotto12-arera.json`.
+- Famiglie coabitanti: PF9 «Famiglie residenti coabitanti» esiste solo nei dati per sezione 2023; il tracciato 2021 si ferma a PF8, nel 2011 PF9 = «Componenti delle famiglie residenti di 6 e oltre componenti». Storico non disponibile.
+- TARI famiglia tipo: ARERA, Relazione annuale 2025, vol. 1, fig. 6.41 (pp. 520–521): stessa famiglia (3 componenti, 100 m²), Italia 311 €, Centro 332 € nel 2023, senza TEFA, panel di 1.535 ambiti (35% della popolazione, Centro 55%), nessun dato regionale. Confronto non disponibile; `materialize_tari_note.py` cita la stima nella nota. Il volume 2026 non è agli indirizzi provati.
+- Colonnine: dei 22 livelli ArcGIS pubblici della PUN, `Comuni_Italiani` ha un solo conteggio corrente, `Installazioni_storico` è nazionale. Storico non disponibile.
+- Classificati con evidenza (audit-15): storico di colonnine e famiglie coabitanti, confronti di OMI e TARI (non disponibili), confronti dei due indicatori PAB (non applicabili).
+- Restano, in attesa di bdap-opendata (in manutenzione straordinaria il 7/12): storico e confronto delle opere pubbliche (BDAP-MOP) e storico del recupero tributario (SIOPE, flag `siopeFiscalRecoveryHistory`).
+
 ## Chiusura definitiva di storici e confronti: lotto 11, territorio e ambiente (6 dicembre 2026)
 
 - Decisioni di Ema (6/12): reticolo e grafo in km/km²; siti RTCave per 100 km² e giacimenti PRC in % del territorio, produzione estrattiva senza confronto; bonifiche SISBON ogni 10.000 residenti; classificazione territoriale senza confronto, storico DEGURBA a due punti con lo stesso metodo; scheda RTCave aggiornata alla stessa fotografia del confronto. L'Italia non ha fonti con la stessa regola (archivi regionali): `benchmark.italy` nullo.

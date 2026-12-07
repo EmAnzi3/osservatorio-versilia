@@ -425,6 +425,54 @@ ISTAT_GEO_REF = "https://www.istat.it/classificazione/principali-statistiche-geo
     "variazioni di confine: le differenze tra gli anni sono solo di misura, quindi una serie che descriva cambiamenti "
     "reali non esiste alla fonte.", ISTAT_GEO_REF)
 
+# Lotto 12, colonnine (verifica del 7/12/2026): fra i 22 livelli ArcGIS pubblici della PUN, `Comuni_Italiani` ha un solo
+# conteggio per Comune (data corrente) e `Installazioni_storico` è solo nazionale. Una serie comunale non esiste.
+PUN_REF = "https://www.piattaformaunicanazionale.it/territory-idr"
+(_revise_metric if "serie_storica" in METRIC_EVIDENCE.get("evPoints", {}) else _add_metric)(
+    "evPoints", "serie_storica", UNAVAILABLE,
+    "La Piattaforma Unica Nazionale pubblica i punti di ricarica per Comune solo alla data corrente (livello "
+    "`Comuni_Italiani`, un unico campo di conteggio); lo storico delle installazioni (`Installazioni_storico`) è "
+    "nazionale e nessuno dei livelli pubblici ha date per Comune. Una serie comunale non esiste alla fonte.", PUN_REF)
+
+# Lotto 12, OMI (decisione di Ema, 7/12/2026): l'Agenzia pubblica quotazioni per zona e per Comune, nessuna media
+# regionale o nazionale; la consultazione regge a fatica i sette Comuni dai runner (2 semestri in 50 minuti).
+OMI_REF = "https://www.agenziaentrate.gov.it/portale/web/guest/schede/fabbricatiterreni/omi/banche-dati/quotazioni-immobiliari"
+(_revise_metric if "benchmark_toscana_italia" in METRIC_EVIDENCE.get("omiResidential", {}) else _add_metric)(
+    "omiResidential", "benchmark_toscana_italia", UNAVAILABLE,
+    "L'Agenzia delle Entrate pubblica le quotazioni OMI per zona e per Comune, senza un valore medio regionale o "
+    "nazionale. Un riferimento Toscana con la stessa regola dei Comuni richiederebbe le zone di tutti i 273 Comuni, "
+    "e la consultazione pubblica non consente di acquisirle in modo riproducibile.", OMI_REF)
+
+# Lotto 12, PAB (decisione di Ema, 7/12/2026): numero di interventi e valore programmato sono quantità assolute del
+# piano di un Consorzio di bonifica attribuite al Comune; senza una normalizzazione non c'è un livello confrontabile.
+for metric_id in ("pabProgrammedInterventions", "pabProgrammedMaintenanceValue"):
+    (_revise_metric if "benchmark_toscana_italia" in METRIC_EVIDENCE.get(metric_id, {}) else _add_metric)(
+        metric_id, "benchmark_toscana_italia", NOT_APPLICABLE,
+        "Interventi e importi programmati sono quantità assolute del Piano delle attività di bonifica del Consorzio 1 "
+        "Toscana Nord attribuite ai sette Comuni: un totale toscano dei sei Consorzi misurerebbe la dimensione dei "
+        "comprensori, non un livello confrontabile con il singolo Comune.", PAB_REF)
+
+# Lotto 12, famiglie coabitanti (sonda del bot, 7/12/2026): nei dati per sezione di censimento la variabile «Famiglie
+# residenti coabitanti» (PF9) esiste solo nel file 2023; il tracciato 2021 si ferma a PF8 e nel 2011 PF9 è «Componenti
+# delle famiglie residenti di 6 e oltre componenti». Una serie con la stessa definizione non esiste alla fonte.
+CENSUS_SECTIONS_REF = "https://www.istat.it/notizia/dati-per-sezioni-di-censimento/"
+(_revise_metric if "serie_storica" in METRIC_EVIDENCE.get("cohabitingHouseholds", {}) else _add_metric)(
+    "cohabitingHouseholds", "serie_storica", UNAVAILABLE,
+    "Nei dati Istat per sezione di censimento la variabile «Famiglie residenti coabitanti» è pubblicata solo per il "
+    "2023: il tracciato 2021 non la contiene e nel 2011 lo stesso codice (PF9) indica i componenti delle famiglie con 6 "
+    "e più componenti. Una serie comunale con la stessa definizione non esiste alla fonte.", CENSUS_SECTIONS_REF)
+
+# Lotto 12, TARI della famiglia tipo (verifica del 7/12/2026, decisione di Ema): la sola stima pubblica con la stessa
+# famiglia (3 componenti, 100 m²) è dell'ARERA, Relazione annuale 2025, vol. 1, fig. 6.41: anno 2023, senza TEFA, panel
+# di 1.535 ambiti tariffari (35% della popolazione italiana, 55% nel Centro), dati per macroarea e Italia, non per regione.
+ARERA_TARI_REF = "https://www.arera.it/fileadmin/allegati/relaz_ann/25/VOLUME_1_definitivo.pdf"
+(_revise_metric if "benchmark_toscana_italia" in METRIC_EVIDENCE.get("tariStandardHousehold", {}) else _add_metric)(
+    "tariStandardHousehold", "benchmark_toscana_italia", UNAVAILABLE,
+    "Non esiste una stima ufficiale della TARI della famiglia tipo per Toscana e Italia con copertura di almeno il 90% dei "
+    "residenti. La stima più vicina (ARERA, Relazione annuale 2025, fig. 6.41) usa la stessa famiglia di 3 componenti in "
+    "100 m², ma è riferita al 2023, esclude la TEFA, copre il 35% della popolazione italiana e non ha dettaglio regionale; "
+    "le medie Cittadinanzattiva riguardano solo i capoluoghi.", ARERA_TARI_REF)
+
 
 def main() -> None:
     ns["main"]()
