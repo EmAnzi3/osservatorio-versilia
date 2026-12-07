@@ -25,6 +25,8 @@ attesa o i Comuni non sono 7/7, si ferma senza scrivere.
     python scripts/update_source_data.py gaia-water --period 2026-S1
     python scripts/update_source_data.py mim-schools --year 2026 [--file SCUANAGRAFESTAT20262720260901.csv]
     python scripts/update_source_data.py ispra-coast-layers
+    python scripts/update_source_data.py lotto11-territory
+    python scripts/update_source_data.py lotto11-ucs-probe
     python scripts/update_source_data.py source-probe --name NOME --url URL [--follow REGEX] [--post URL::CAMPI ...]
 
 Con `--dry-run` mostra le differenze senza scrivere. I server GitHub raggiungono
@@ -2500,6 +2502,10 @@ def main() -> int:
     sub.add_parser("lotto7-agriculture", help="lotto 7: censimento dell'agricoltura 2010, aziende e dimensione media").add_argument("--dry-run", action="store_true")
     sub.add_parser("lotto8-agriculture", help="lotto 8: censimento dell'agricoltura 2010, SAU territoriale e superficie irrigata").add_argument("--dry-run", action="store_true")
     sub.add_parser("ispra-coast-layers", help="lotto 10: sonda dei tratti di costa ISPRA 2000, 2006 e 2020 (non modifica il catalogo)")
+    sub.add_parser("lotto11-territory", help="lotto 11: confronto Toscana di reticolo, grafo stradale, aree protette e siti RTCave")
+    sub.add_parser("lotto11-prc", help="lotto 11: confronto Toscana delle superfici del piano regionale cave")
+    sub.add_parser("lotto11-prc-probe", help="lotto 11: sonda del piano cave e degli ambiti amministrativi regionali (non modifica il catalogo)")
+    sub.add_parser("lotto11-ucs-probe", help="lotto 11: sonda dell'archivio UCS della Regione Toscana (non modifica il catalogo)")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
     sub.add_parser("salute-hospitals", help="stabilimenti ospedalieri e posti letto 2010–2023 con confronto (Ministero della Salute)").add_argument("--dry-run", action="store_true")
     ih_p.add_argument("--dry-run", action="store_true")
@@ -2586,6 +2592,23 @@ def main() -> int:
 
             print("Lotto 10 costa (sonda):")
             probe_ispra_coast_layers.run()
+        elif args.updater == "lotto11-territory":
+            import territory_benchmark
+
+            print("Lotto 11 territorio:", territory_benchmark.run().relative_to(ROOT))
+        elif args.updater == "lotto11-prc":
+            import territory_benchmark
+
+            print("Lotto 11 piano cave:", territory_benchmark.run_prc().relative_to(ROOT))
+        elif args.updater == "lotto11-prc-probe":
+            import territory_benchmark
+
+            print("Lotto 11 piano cave (sonda):", territory_benchmark.probe_prc().relative_to(ROOT))
+        elif args.updater == "lotto11-ucs-probe":
+            import probe_ucs_rt
+
+            print("Lotto 11 UCS (sonda):")
+            probe_ucs_rt.run()
         elif args.updater == "mim-school-sites-history":
             update_school_sites_history(args.dry_run).report("Sedi scolastiche:")
         elif args.updater == "salute-hospitals":

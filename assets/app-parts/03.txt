@@ -597,6 +597,34 @@
     return benchmarkMarkup(metric,{ label:`Versilia · ${part.label}`, value:part.value, note:metric.aggregate.note || '' },part.unit || metric.meta.unit,null);
   }
 
+  // Profili territoriali con confronto Toscana per lettura (meta.benchmark.byPart): il riquadro segue la lettura scelta
+  // e usa sempre l'unità del confronto (densità, quota del territorio, ogni 100 km² o ogni 10.000 residenti).
+  function partBenchmarkKey(metric,view={}) {
+    const type=metric.meta.compositeType;
+    if (type === 'landCoverProfile') return (view.landCoverUnit || 'percent') === 'percent' ? (view.landCoverCategory || 'artificialized') : '';
+    if (type === 'protectedAreasProfile' && view.scale === 'hectares') return '';
+    if (type === 'securityMeasures') { const index=Math.max(0,Number(String(view.choice || 'part-0').replace('part-',''))||0); return metric.rows?.[0]?.parts?.[index]?.key || ''; }
+    return view.choice || metric.meta.benchmark?.defaultPart || '';
+  }
+
+  function partBenchmarkMarkup(metric,view={}) {
+    const b=metric.meta.benchmark, entry=b?.byPart?.[partBenchmarkKey(metric,view)];
+    if (!entry) return '';
+    const year=String(view.landCoverYear || ''), byYear=year && entry.tuscanyByYear?.[year] !== undefined;
+    const tuscany=byYear ? entry.tuscanyByYear[year] : entry.tuscany, versilia=byYear ? entry.versiliaByYear?.[year] : entry.versilia;
+    return benchmarkMarkup({ ...metric, meta:{ ...metric.meta, benchmark:{ ...b, byPart:null, year:byYear ? year : b.year, tuscany, italy:null } } },{ label:`Versilia · ${entry.label}`, value:versilia, note:entry.versiliaNote || metric.aggregate?.note || '' },entry.unit,null);
+  }
+
+  // Pagina del Comune: il confronto per lettura vale solo se il Comune ha la stessa lettura con la stessa unità (townPart).
+  function townPartBenchmarkMarkup(metric,row,town,pilot) {
+    const b=metric.meta.benchmark, entry=b?.byPart?.[b.defaultPart];
+    const part=entry?.townPart ? (row.parts || []).find(item=>item.key===entry.townPart) : null;
+    if (!part || !Number.isFinite(Number(part.value))) return '';
+    const scoped={ ...metric, meta:{ ...metric.meta, unit:entry.unit, benchmark:{ ...b, byPart:null, tuscany:entry.tuscany, italy:null } } };
+    const local={ ...row, benchmarkValue:part.value };
+    return pilot ? benchmarkMarkup(scoped,{ label:`Versilia · ${entry.label}`, value:entry.versilia, note:'' },entry.unit,local) : townBenchmarkMarkup(scoped,local,town);
+  }
+
   // Rischio idrogeologico: confronto Toscana/Italia sullo scenario e sulla lettura scelti (residenti o territorio),
   // dagli stessi campi IdroGEO delle righe comunali (benchmark.parts e benchmark.areaParts nell'ordine degli scenari).
   function hydroRiskBenchmarkMarkup(metric,view,aggregate,unit) {
@@ -1160,6 +1188,7 @@
     if (compositeType === 'financialProfile') benchmark.innerHTML = financialProfileBenchmarkMarkup(metric,view.choice);
     if (compositeType === 'securityMeasures' && metric.meta.benchmark?.part) benchmark.innerHTML = securityMeasuresBenchmarkMarkup(metric,view.choice);
     if (compositeType === 'hydroRisk' && metric.meta.benchmark?.parts) benchmark.innerHTML = hydroRiskBenchmarkMarkup(metric,view,aggregate,unit);
+    if (metric.meta.benchmark?.byPart) benchmark.innerHTML = partBenchmarkMarkup(metric,view);
     // Boscosità: confronto solo sull'Indice di Boscosità (%), non sugli ettari.
     if (compositeType === 'forestCoverIndex' && metric.meta.benchmark && (view.forestCoverUnit || 'percent') === 'percent') benchmark.innerHTML = benchmarkMarkup(metric,{ label:'Versilia · Indice di Boscosità', value:metric.aggregate?.forestCoverPct, note:'Σ ha forestali / Σ ha comunali' },'percent',null);
     tools.innerHTML = `${libraryHistoryTableMarkup(metric)}${currentMethod}<div class="data-actions"><a href="${indicatorHref(metric)}">Scheda indicatore</a>${metricKey.startsWith('slowMobility') ? `<a class="a5-map-action" href="${route('percorsi/')}" aria-label="Esplora la cartografia dei percorsi"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M9 18 3.8 20.3A1 1 0 0 1 2.4 19.4V6.2a1 1 0 0 1 .6-.9L9 2.7m0 15.3 6 3.3m-6-3.3V2.7m6 18.6 6-2.7a1 1 0 0 0 .6-.9V4.5a1 1 0 0 0-1.4-.9L15 6m0 15.3V6m0 0L9 2.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Esplora la cartografia</span></a>` : ''}<button type="button" data-download>Scarica CSV</button><button type="button" data-print>Stampa / PDF</button></div>`;
@@ -1512,6 +1541,7 @@
 
   function benchmarkMarkup(metric, aggregate, unit, localRow) {
     const b = metric.meta.benchmark;
+    if (b?.byPart && localRow) return townPartBenchmarkMarkup(metric, localRow, null, true);
     if (!b) return `<section class="benchmark-unavailable"><span class="overline">Confronto esterno</span><h2>Dato non perfettamente comparabile</h2><p>Per questo indicatore non è disponibile un confronto omogeneo con Toscana e Italia. Il sito evita di affiancare valori con perimetri o anni incompatibili.</p></section>`;
     const firstLabel = localRow ? localRow.town : aggregate.label.replace(/^(?:Valore|Media|Quota|Tasso) (?=\p{Lu})/u, '');
     const firstValue = localRow ? (localRow.benchmarkValue ?? localRow.value) : aggregate.value;
@@ -1941,6 +1971,7 @@
 
   function townBenchmarkMarkup(metric, row, town) {
     const b = metric.meta.benchmark;
+    if (b?.byPart) return townPartBenchmarkMarkup(metric, row, town, false);
     if (!b) return `<section class="benchmark-unavailable town-benchmark"><span class="overline">Confronto esterno</span><h2>Dato non perfettamente comparabile</h2><p>Per questo indicatore non è disponibile un confronto omogeneo con Toscana e Italia.</p></section>`;
     const localValue = row.benchmarkValue ?? row.value;
     return `<section class="town-benchmark"><div><div><span class="overline">Confronto omogeneo · ${html(b.year)}</span><h3>${html(town.name)}, Toscana${b.italy !== null && b.italy !== undefined ? ' e Italia' : ''}</h3></div><p>${html(b.note || '')}</p></div>

@@ -50,6 +50,19 @@ def regressions(path):
             else:ref['sha256']='0'*64
             g.files[x.NATIVE]=(s,ref);reason='classification_frozen_input_changed'
         rejected(g,request('compare',x.KEYS[0]),reason)
+    # Storico DEGURBA (popolazione 2011 e 2021, metodo Eurostat rivisto): trascrizione indipendente dei file LAU 2018 e
+    # 2021 Census (foglio IT, colonna DEGURBA); Stazzema classe 3, gli altri sei classe 2 in entrambe le griglie.
+    e2=QueryEngine(path,layer='effective')
+    assert {r['code']:r['series']['values'] for r in e2._catalog['metrics'][x.KEYS[0]]['rows']}=={c:([3,3] if c=='046030' else [2,2]) for c in ('046005','046013','046018','046024','046028','046030','046033')}
+    for mode in ['oldMethod','historyHash','historyTown']:
+        g=QueryEngine(path,layer='effective');r=g._catalog['metrics'][x.KEYS[0]]['rows'][6];reason='classification_public_native_mismatch'
+        if mode=='oldMethod':r['series']={'years':[2011,2021],'values':[1,2]}
+        else:
+            h,ref=g.file(x.HISTORY);h=copy.deepcopy(h);ref=copy.deepcopy(ref)
+            if mode=='historyHash':ref['sha256']='0'*64;reason='classification_frozen_input_changed'
+            else:h['towns'][r['code']]['degurba']=[1,2]
+            g.files[x.HISTORY]=(h,ref)
+        rejected(g,request('compare',x.KEYS[0]),reason)
     g=QueryEngine(path,layer='effective');assert g.query(request('compare',x.KEYS[0]))['status']=='computed'
     g.file(x.NATIVE)[0]['scope']='mutated';rejected(g,request('compare',x.KEYS[0]),'classification_frozen_input_changed')
     assert checked==28

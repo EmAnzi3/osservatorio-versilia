@@ -8,6 +8,8 @@ NATIVE = 'data/source-snapshots/territorio-ucs-v136.json'
 URL = 'https://www.istat.it/comunicato-stampa/geografie-funzionali-per-lanalisi-territoriale/'
 FILE_SHA = _pin('classification#1')
 STRUCTURE_SHA = _pin('classification#2')
+HISTORY = 'data/source-snapshots/eurostat-lau-degurba-2011-2021.json'
+HISTORY_SHA = _pin('classification#3')
 FIELDS = ('degurba', 'littoral', 'coastalZone')
 
 def dimensions(key):
@@ -34,6 +36,18 @@ def context(metric, key, dimension):
         frequency='snapshot', periodBasis='reference 2021; functional-geographies publication 2026-03-17, not a 2026 reclassification',
         adapter='classification/'+f+'/v1')
 
+def history_matches(engine, row, native):
+    """Serie DEGURBA (popolazione 2011 e 2021, stesso metodo): deve essere quella dello snapshot Eurostat congelato,
+    con l'ultimo punto uguale alla classificazione Istat pubblicata. Le operazioni storiche restano chiuse."""
+    series = row.get('series')
+    hist, ref = engine.file(HISTORY)
+    if ref.get('sha256') != HISTORY_SHA or hist.get('qualityGate', {}).get('status') != 'PASS':
+        raise ValueError('classification_frozen_input_changed')
+    town = hist['towns'].get(row['code'])
+    return (series == {'years': [2011, 2021], 'values': town['degurba']} and town['degurba'][1] == native['degurba']
+            and town['coastal'][1] == native['coastalZone'] and town['town'] == row['town'])
+
+
 def observation(engine, key, index, dimension, period, historical):
     metric = engine._catalog['metrics'][key]
     row = metric['rows'][index]
@@ -50,7 +64,7 @@ def observation(engine, key, index, dimension, period, historical):
         raise ValueError('classification_identity_or_availability_changed')
     native = snap['classifications'][row['town']]
     expected = {f:native[f] for f in (*FIELDS, 'degurbaLabel')}
-    if row.get('classification') != expected or any(type(row['classification'].get(f)) is not bool for f in ('littoral','coastalZone')) or type(row.get('value')) is not int or row['value'] != native['degurba'] or type(row['classification']['degurba']) is not int or row.get('series') is not None:
+    if row.get('classification') != expected or any(type(row['classification'].get(f)) is not bool for f in ('littoral','coastalZone')) or type(row.get('value')) is not int or row['value'] != native['degurba'] or type(row['classification']['degurba']) is not int or not history_matches(engine, row, native):
         raise ValueError('classification_public_native_mismatch')
     f = field(dimension)
     source_value = native[f]
