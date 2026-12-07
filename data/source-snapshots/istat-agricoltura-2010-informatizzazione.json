@@ -1,0 +1,15 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-07T20:19:47Z",
+ "url": "https://esploradati.istat.it/databrowser/DWL/censtatv5db/Agricoltura/DICA_NOTGEN-data.zip",
+ "sha256": "84055154f009fd7e344296ac04be528534d3fb9dff9530f5eb273d2fee2efcb4",
+ "member": "CSV - DATI SOLO CODICI - DATA ONLY CODES/DICA_NOTGEN-data.csv",
+ "cells": {},
+ "areas": {},
+ "gate": {
+  "farmsItaly": null,
+  "expected": 1620884,
+  "pass": false,
+  "towns": 0
+ }
+}
