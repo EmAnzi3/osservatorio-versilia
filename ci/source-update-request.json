@@ -40,7 +40,7 @@
   "rgsStaffHistory": false,
   "agcomFtthHistory": false,
   "punEvPoints": false,
-  "pass": "lotto12-2",
+  "pass": "lotto13-1",
   "tplGtfs": [],
   "istatPosasHistory": false,
   "mimSchoolSitesHistory": false,
@@ -56,5 +56,6 @@
   "lotto11PrcProbe": false,
   "lotto11Prc": false,
   "lotto12CensusProbe": false,
-  "lotto12AreraProbe": false
+  "lotto12AreraProbe": false,
+  "lotto13AgriProbe": true
 }
