@@ -7,7 +7,7 @@
       "publisher": "European City Facility · CINEA / ManagEnergy",
       "territory": "Unione europea",
       "family": "energy-climate-environment",
-      "urls": ["https://managenergy.ec.europa.eu/managenergy-discover/managenergy-news/get-ready-eucfs-8th-call-opens-october-2026-08-17_en"],
+      "urls": ["https://www.eucityfacility.eu/calls/call-8"],
       "fetchTimeoutSeconds": 18,
       "includeTerms": ["EUCF", "call", "municipalities", "local authorities", "energy", "climate", "funding"],
       "municipalTerms": ["cities", "municipalities", "local authorities", "local authority"]

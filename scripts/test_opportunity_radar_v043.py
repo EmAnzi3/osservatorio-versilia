@@ -138,16 +138,40 @@ class RadarV043Test(unittest.TestCase):
             self.assertEqual(item["municipality_eligibility"][town]["status"], "conditional", town)
         self.assertEqual(item["municipality_eligibility"]["Stazzema"]["status"], "not_eligible")
 
-    def test_eucf_eighth_call_is_upcoming_for_all_towns_conditionally(self):
-        entry = next(
-            x for x in v043._load(v043.VERIFIED_V043).get("entries") or []
-            if x.get("coverage_id") == "eu-eucf-call-8-2026"
-        )
-        item = v043.build_seed_item(entry, date(2026, 8, 23), "live")
-        self.assertEqual(item["lifecycle_stage"], "announced_upcoming")
-        self.assertIsNone(item["deadline_at"])
-        self.assertFalse(item["actionable_for_municipality"])
+    def test_eucf_final_call_updates_the_existing_conditional_card(self):
+        from opportunity_daily_refresh import _annotate_first_seen
+        from opportunity_continuity import reconcile_final_continuity
+
+        day = date(2026, 12, 7)
+        coverage_id = "eu-eucf-call-8-2026"
+        entry = next(x for x in v043._load(v043.VERIFIED_V043)["entries"]
+                     if x["coverage_id"] == coverage_id)
+        prior = {"id": "opp-1f49bff006acbe", "coverage_id": coverage_id,
+                 "first_seen_at": "2026-08-25", "status": "open",
+                 "deadline_at": "2026-12-21"}
+        result = {"opportunities": [], "continuityHold": [prior]}
+        detail = ("Call 8 offers support to 62 local beneficiaries. "
+                  "Running from 26 October until the 21st of December 2026 17:00. "
+                  "Fixed grant: 60 000 EUR. Southern Europe: 23.")
+        for _ in range(2):
+            resolved = v043.inject_verified_v04(result, day, detail_payloads={entry["url"]: detail}, live=False)
+            self.assertIn(coverage_id, resolved)
+        rows = [item for item in result["opportunities"] if item.get("coverage_id") == coverage_id]
+        self.assertEqual(len(rows), 1)
+        item = rows[0]
+        self.assertEqual(item["url"], "https://www.eucityfacility.eu/calls/call-8")
+        self.assertEqual(item["lifecycle_stage"], "application_open")
+        self.assertEqual((item["opens_at"], item["deadline_at"], item["deadline_time"]),
+                         ("2026-10-26", "2026-12-21", "17:00"))
+        self.assertTrue(item["actionable_for_municipality"])
+        self.assertIn("62 contributi", item["summary"])
+        self.assertIn("23 per tutto il Sud Europa", item["summary"])
+        self.assertIn("non la realizzazione delle opere", item["project_requirements"])
         self.assertTrue(all(row["status"] == "conditional" for row in item["municipality_eligibility"].values()))
+        self.assertIn("obiettivi al 2020", item["municipality_eligibility"]["Massarosa"]["reason"])
+        self.assertNotIn(item, _annotate_first_seen(result, {"opportunities": [prior]}, day))
+        self.assertEqual(item["first_seen_at"], prior["first_seen_at"])
+        self.assertEqual(reconcile_final_continuity(result)["continuityReconciliation"]["remaining"], 0)
 
     def test_current_broad_eu_calls_stay_in_review_until_municipal_fit_is_proven(self):
         cases = v043._load(v043.SENTINELS_V043).get("cases") or []
@@ -158,7 +182,7 @@ class RadarV043Test(unittest.TestCase):
         self.assertIn("eu-eui", current)
         self.assertIn("eu-eucf", current)
         self.assertEqual(current["eu-eui"].get("lifecycle_stage"), "rolling_open")
-        self.assertEqual(current["eu-eucf"].get("lifecycle_stage"), "announced_upcoming")
+        self.assertEqual(current["eu-eucf"].get("lifecycle_stage"), "application_open")
         self.assertEqual(review["eu-cef"].get("deadline_at"), "2026-10-06")
 
     def test_historical_sentinels_cover_programmes_that_closed_before_v043(self):
