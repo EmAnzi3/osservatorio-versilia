@@ -36,7 +36,9 @@ CENSUS = {
 }
 ARERA = (
     "https://www.arera.it/fileadmin/allegati/relaz_ann/25/VOLUME_1_definitivo.pdf",
-    "https://www.arera.it/fileadmin/allegati/relaz_ann/26/VOLUME_1_definitivo.pdf",
+    "https://www.arera.it/fileadmin/allegati/relaz_ann/26/RA26_Volume1.pdf",
+    "https://www.arera.it/fileadmin/allegati/relaz_ann/26/VOLUME_1.pdf",
+    "https://www.arera.it/relazione-annuale",
     "https://www.arera.it/comunicati-operatore/dettaglio/raccolta-dati-ricognizione-delle-articolazioni-dei-corrispettivi-del-settore-rifiuti-anni-2024-25",
     "https://www.arera.it/comunicati-operatore/dettaglio/ricognizione-delle-articolazioni-dei-corrispettivi-rifiuti-24",
 )
@@ -193,6 +195,15 @@ def arera() -> Path:
                     if re.search(r"toscana", text, re.I) and re.search(r"utenz[ae] domestic|famiglia tipo", text, re.I):
                         hits.append({"page": n, "toscanaContext": re.sub(r"\s+", " ", text)[:1500]})
                 item["hits"] = hits[:250]
+                # Testo integrale delle pagine sulla spesa dell'utenza domestica «tipo» (definizione, panel, dettaglio
+                # regionale), individuate dalle didascalie.
+                pages = {}
+                for n, page in enumerate(reader.pages, 1):
+                    text = page.extract_text() or ""
+                    if re.search(r"utenza domestica .{0,3}tipo|utenze domestiche .{0,3}tipo", text, re.I) and n > 30:
+                        for k in range(max(1, n - 1), min(len(reader.pages), n + 1) + 1):
+                            pages[k] = re.sub(r"[ \t]+", " ", reader.pages[k - 1].extract_text() or "")[:9000]
+                item["typicalHouseholdPages"] = pages
             else:
                 html = raw.decode("utf-8", "replace")
                 item["title"] = (re.search(r"<title>(.*?)</title>", html, re.S) or [None, ""])[1].strip()[:200]
