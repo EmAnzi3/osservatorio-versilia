@@ -151,6 +151,7 @@ def run_ucs() -> Path:
         "municipalities": towns,
         "tuscany": {"scope": "tutti i poligoni dell'archivio regionale",
                     "rows": {y: {k: round(v, 6) for k, v in r.items()} for y, r in tus.items()}},
+        "qualityGate": {"status": "PASS"},
     }
     return write(UCS_OUT, payload)
 
@@ -167,31 +168,6 @@ def dicsit(where: str, fields: str) -> list[dict]:
     return [f["attributes"] for f in data["features"]]
 
 
-def dicsit_sum(where: str) -> dict[str, float]:
-    stats = [{"statisticType": "sum", "onStatisticField": f, "outStatisticFieldName": f} for f in ("csuolo1", "careep2", "ccidri2")]
-    params = {"where": where, "outStatistics": json.dumps(stats), "f": "json"}
-    req = urllib.request.Request(DICSIT + "?" + urllib.parse.urlencode(params), headers=UA)
-    with urllib.request.urlopen(req, timeout=120) as r:
-        data = json.load(r)
-    if "error" in data:
-        raise SoilBreakdownError(f"DICSIT: {data['error']}")
-    return {k: float(v) for k, v in data["features"][0]["attributes"].items()}
-
-
-def sheet_rows(wb, name: str, key: str) -> tuple[list[str], dict[int, dict[str, Any]]]:
-    if name not in wb.sheetnames:
-        raise SoilBreakdownError(f"foglio {name} assente; fogli: {wb.sheetnames[:40]}")
-    rows = wb[name].iter_rows(values_only=True)
-    headers = [str(h) if h is not None else "" for h in next(rows)]
-    out = {}
-    for raw in rows:
-        try:
-            out[int(raw[headers.index(key)])] = dict(zip(headers, raw))
-        except (TypeError, ValueError, IndexError):
-            continue
-    return headers, out
-
-
 def num(value: Any, label: str) -> float:
     if value is None or isinstance(value, bool):
         raise SoilBreakdownError(f"{label}: valore assente")
@@ -201,89 +177,82 @@ def num(value: Any, label: str) -> float:
     return x
 
 
-def run_ispra() -> Path:
-    import openpyxl
-    import generate_territorio_v137_snapshot as g
+def dicsit_sums(where: str) -> dict[str, float]:
+    fields = ("csuolo1", "csuolo2", "careep2", "ccidri2")
+    stats = [{"statisticType": "sum", "onStatisticField": f, "outStatisticFieldName": f} for f in fields]
+    stats.append({"statisticType": "count", "onStatisticField": "objectid", "outStatisticFieldName": "n"})
+    params = {"where": where, "outStatistics": json.dumps(stats), "f": "json"}
+    req = urllib.request.Request(DICSIT + "?" + urllib.parse.urlencode(params), headers=UA)
+    with urllib.request.urlopen(req, timeout=120) as r:
+        data = json.load(r)
+    if "error" in data:
+        raise SoilBreakdownError(f"DICSIT: {data['error']}")
+    return {k: float(v) for k, v in data["features"][0]["attributes"].items()}
 
+
+def run_ispra() -> Path:
+    """Fonte: banca dati DICSIT (SNPA, Rapporto 2026), servizio ArcGIS pubblico di ARPA Piemonte.
+
+    La libreria ISPRA dell'archivio comunale risponde 404 dal 7 dicembre 2026; DICSIT pubblica gli stessi
+    indicatori comunali della stessa edizione. Ancore: suolo consumato dei sette Comuni uguale al pubblicato
+    (archivio ISPRA, sha256 nello snapshot del suolo) per tutte le annualità, quota della Toscana e dell'Italia
+    uguale al confronto pubblicato.
+    """
     frozen = json.loads(SOIL_FROZEN.read_text(encoding="utf-8"))
-    acq = frozen["sources"]["ispraSoil"]["acquisition"]
+    bench = json.loads((ROOT / "data/source-snapshots/a3-ispra-soil-benchmark-2025.json").read_text(encoding="utf-8"))["benchmarks"]["landUse"]
     published = frozen["landUse"]["municipalities"]
     years = [int(y) for y in frozen["landUse"]["years"]]
     last = max(years)
-    with tempfile.TemporaryDirectory(prefix="ispra-sens-") as tmp:
-        path = Path(tmp) / "ispra.xlsx"
-        source = g.download(acq["url"], path)
-        if source["sha256"] != acq["sha256"]:
-            raise SoilBreakdownError(f"archivio ISPRA cambiato: sha256 {source['sha256']} invece di {acq['sha256']}")
-        wb = openpyxl.load_workbook(path, read_only=True, data_only=True)
-        errors: list[str] = []
-        towns: dict[str, Any] = {}
-        sheets = {y: sheet_rows(wb, f"Comuni_{y}", "pro_com") for y in years}
-        missing = {y: [f for f in ("careep2", "ccidri2", "csuolo1") if f not in h] for y, (h, _) in sheets.items()}
-        if any(missing.values()):
-            raise SoilBreakdownError(f"campi assenti: {missing}; intestazioni {last}: {sheets[last][0]}")
-        for town, code in TOWNS.items():
-            rows = {}
-            for y in years:
-                r = sheets[y][1].get(int(code))
-                if r is None:
-                    raise SoilBreakdownError(f"{town}: assente in Comuni_{y}")
-                consumed = num(r["csuolo1"], f"{town} {y}")
-                want = published[town]["rows"][str(y)]["consumedHa"]
-                if not close(consumed, want, 0.005):
-                    errors.append(f"{town} {y}: suolo consumato {consumed} invece di {want}")
-                rows[str(y)] = {"consumedHa": round(consumed, 6),
-                                "protectedAreasHa": round(num(r["careep2"], f"{town} {y} careep2"), 6),
-                                "waterBuffer150mHa": round(num(r["ccidri2"], f"{town} {y} ccidri2"), 6)}
-            towns[town] = {"code": code, "rows": rows}
-        _, regions = sheet_rows(wb, f"Regioni_{last}", "cod_reg")
-        _, national = sheet_rows(wb, f"Nazionale_{last}", "cod_naz")
-        if 9 not in regions or 0 not in national:
-            raise SoilBreakdownError("righe Toscana/Italia assenti")
-        bench = {}
-        for label, r in (("tuscany", regions[9]), ("italy", national[0])):
-            bench[label] = {"consumedHa": num(r["csuolo1"], label), "protectedAreasHa": num(r.get("careep2"), f"{label} careep2"),
-                            "waterBuffer150mHa": num(r.get("ccidri2"), f"{label} ccidri2")}
-        wb.close()
-    # Ancora indipendente: banca dati DICSIT (SNPA), stessa edizione.
-    anchor: dict[str, Any] = {"service": DICSIT, "rows": {}}
+    errors: list[str] = []
+    towns: dict[str, Any] = {t: {"code": c, "rows": {}} for t, c in TOWNS.items()}
     codes = ",".join(f"'{c}'" for c in TOWNS.values())
     for a in dicsit(f"pro_com_t IN ({codes})", "pro_com_t,anno,csuolo1,careep2,ccidri2"):
         town = next(t for t, c in TOWNS.items() if c == a["pro_com_t"])
-        y = str(int(a["anno"]))
-        if y not in towns[town]["rows"]:
+        y = int(a["anno"])
+        if y not in years:
             continue
-        mine = towns[town]["rows"][y]
-        for field, key in (("csuolo1", "consumedHa"), ("careep2", "protectedAreasHa"), ("ccidri2", "waterBuffer150mHa")):
-            if not close(float(a[field]), mine[key], 0.005):
-                errors.append(f"DICSIT {town} {y} {field}: {a[field]} invece di {mine[key]}")
-        anchor["rows"].setdefault(town, []).append(y)
-    for label, where in (("tuscany", f"cod_reg=9 AND anno={last}"), ("italy", f"anno={last}")):
-        s = dicsit_sum(where)
-        anchor[label] = s
-        for field, key in (("csuolo1", "consumedHa"), ("careep2", "protectedAreasHa"), ("ccidri2", "waterBuffer150mHa")):
-            if not close(s[field], bench[label][key], max(2.0, bench[label][key] * 2e-4)):
-                errors.append(f"DICSIT {label} {last} {field}: somma comuni {s[field]} invece di {bench[label][key]}")
-    if any(len(v) != len(years) for v in anchor["rows"].values()) or len(anchor["rows"]) != len(TOWNS):
-        errors.append("DICSIT: copertura dei sette Comuni incompleta")
+        if str(y) in towns[town]["rows"]:
+            errors.append(f"{town} {y}: riga duplicata")
+        consumed = num(a["csuolo1"], f"{town} {y}")
+        want = published[town]["rows"][str(y)]["consumedHa"]
+        if not close(consumed, want, 0.005):
+            errors.append(f"{town} {y}: suolo consumato {consumed} invece di {want}")
+        towns[town]["rows"][str(y)] = {"consumedHa": round(consumed, 6),
+                                       "protectedAreasHa": round(num(a["careep2"], f"{town} {y} careep2"), 6),
+                                       "waterBuffer150mHa": round(num(a["ccidri2"], f"{town} {y} ccidri2"), 6)}
+    for town, t in towns.items():
+        if len(t["rows"]) != len(years):
+            errors.append(f"{town}: {len(t['rows'])} annualità su {len(years)}")
+        t["rows"] = dict(sorted(t["rows"].items()))
+    scopes = {}
+    for label, where, n in (("tuscany", f"cod_reg=9 AND anno={last}", (270, 280)), ("italy", f"anno={last}", (7800, 7950))):
+        s = dicsit_sums(where)
+        share = s["csuolo1"] / (s["csuolo1"] + s["csuolo2"]) * 100
+        if not close(share, bench[label], 0.01):
+            errors.append(f"{label} {last}: quota {share:.4f}% invece di {bench[label]:.4f}% pubblicato")
+        if not n[0] <= s["n"] <= n[1]:
+            errors.append(f"{label}: {s['n']:.0f} Comuni")
+        scopes[label] = {"municipalities": int(s["n"]), "consumedHa": round(s["csuolo1"], 2),
+                         "protectedAreasHa": round(s["careep2"], 2), "waterBuffer150mHa": round(s["ccidri2"], 2),
+                         "consumedPct": round(share, 6)}
     if errors:
         raise SoilBreakdownError("ISPRA: " + "; ".join(errors[:30]))
     payload = {
         "schemaVersion": 1, "createdAt": now(),
         "scope": "Suolo consumato in aree protette EUAP ed entro 150 m dai corpi idrici, sette Comuni, Toscana e Italia",
-        "source": {"publisher": "ISPRA — SNPA", "reference": frozen["sources"]["ispraSoil"]["reference"],
-                   "page": frozen["sources"]["ispraSoil"]["page"], **source, "license": "CC BY 4.0",
+        "source": {"publisher": "ISPRA — SNPA", "database": "DICSIT — Indicatori consumo di suolo in Italia (Rapporto 2026)",
+                   "service": DICSIT, "reference": frozen["sources"]["ispraSoil"]["reference"],
+                   "page": frozen["sources"]["ispraSoil"]["page"], "license": "CC BY 4.0",
                    "fields": {"careep2": "Suolo consumato in aree protette EUAP [ha]",
                               "ccidri2": "Suolo consumato entro 150 m dai corpi idrici [ha]",
                               "csuolo1": "Suolo consumato [ha]"}},
         "years": years,
-        "checks": ["archivio identico a quello del suolo consumato pubblicato (sha256)",
-                   "suolo consumato dei sette Comuni uguale al pubblicato entro 0,005 ha",
-                   "valori dei sette Comuni uguali alla banca dati DICSIT (SNPA) entro 0,005 ha",
-                   f"Toscana e Italia {last} uguali alla somma dei Comuni DICSIT"],
+        "checks": ["suolo consumato dei sette Comuni uguale al pubblicato (archivio ISPRA 2026) entro 0,005 ha per ogni annualità",
+                   f"quota di suolo consumato di Toscana e Italia {last} uguale al confronto pubblicato entro 0,01 punti",
+                   "Toscana e Italia come somma dei Comuni DICSIT dello stesso anno"],
         "municipalities": towns,
-        "benchmark": {"year": str(last), **bench},
-        "anchor": anchor,
+        "benchmark": {"year": str(last), **scopes},
+        "qualityGate": {"status": "PASS"},
     }
     return write(SOIL_OUT, payload)
 
