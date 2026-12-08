@@ -1,6 +1,6 @@
 # Programma dei dossier territoriali — evidenze verificate
 
-Esito **PASS**; catalogo `22646ad4f7d8107a708d2d047aed7db760c2df6fe95fff742dc702e7c7e44914`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
+Esito **PASS**; catalogo `ebb04e1d88ca3952f3aa29165a1c048374fcb3d795caa32b7909edd84d62c65b`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
 
 Le 20 domande A6 originarie sono riusate per riferimento, senza riscriverle. Le domande centrali orientano un programma amministrativo: i risultati di contesto non risolvono automaticamente bisogni, efficacia o causalità.
 
@@ -612,8 +612,8 @@ Quali esposizioni e trasformazioni richiedono verifiche di protezione e adattame
 | coast_protection_tuscany_gap | benchmark_gap / rigidDefenceProtectedCoast / total | 2020 / percent | 046005: 7.193891103366538; tuscany: 12.834394367190818 | PASS |
 | coast_rigidDefenceProtectedCoast_na_refused | compare / rigidDefenceProtectedCoast / total | 2020 / percent | partial_coverage_requires_opt_in | PASS |
 | water_quality_compare_refused | compare / drinkingWaterQuality / parameter:5 |  /  | water_quality_arithmetic_or_association_not_supported | PASS |
-| remediation_total | compare / remediationProceedings / total | 2026-10-11 / number | 046005: 10; 046013: 10; 046018: 6; 046024: 10; 046028: 3; 046030: 4; 046033: 15 | PASS |
-| remediation_pooled | weighted_ratio / remediationProceedings / share:active | 2026-10-11 / percent | 046005: 31.25; 046013: 47.61904761904761; 046018: 37.5; 046024: 43.47826086956522; 046028: 33.33333333333333; 046030: 50.0; 046033: 33.33333333333333 | PASS |
+| remediation_total | compare / remediationProceedings / total | 2026-12-08 / number | 046005: 10; 046013: 9; 046018: 6; 046024: 11; 046028: 3; 046030: 4; 046033: 15 | PASS |
+| remediation_pooled | weighted_ratio / remediationProceedings / share:active | 2026-12-08 / percent | 046005: 31.25; 046013: 42.857142857142854; 046018: 37.5; 046024: 45.83333333333333; 046028: 33.33333333333333; 046030: 50.0; 046033: 33.33333333333333 | PASS |
 | remediation_history_refused | series / remediationProceedings / total |  /  | remediation_history_not_frozen | PASS |
 | environment_water_current | compare / waterNetworkLosses / total | 2018 / percent | 046018: 41.98586835254742; 046033: 35.929021850711244 | PASS |
 | environment_waste_current | compare / wastePerResident / total | 2024 / kg | 046018: 603; 046033: 707 | PASS |

@@ -31631,7 +31631,7 @@
         "shortLabel": "Procedimenti di bonifica",
         "description": "Procedimenti SISBON localizzati nei sette Comuni, distinti tra iter attivi e chiusi. Un procedimento non equivale automaticamente a un sito attualmente contaminato.",
         "unit": "number",
-        "year": "2026-10-11",
+        "year": "2026-12-08",
         "source": "Regione Toscana — SISBON 2.0",
         "polarity": "neutral",
         "context": "Acqua e bonifiche",
@@ -32855,7 +32855,7 @@
           "town": "Pietrasanta",
           "code": "046024",
           "slug": "pietrasanta",
-          "value": 10,
+          "value": 11,
           "formatted": "10",
           "parts": [
             {
@@ -32863,7 +32863,7 @@
               "label": "Iter attivi",
               "selectorLabel": "Iter attivi",
               "unit": "number",
-              "value": 10
+              "value": 11
             },
             {
               "key": "closed",
@@ -33149,11 +33149,23 @@
               "status": "closed",
               "lat": null,
               "lon": null
+            },
+            {
+              "townCode": "046024",
+              "id": "LU-2020",
+              "name": "PTP DX30-2-496213 BEL COLLE VIA BEL COLLE LOC. CAPRIGLIA",
+              "address": "Via Bel Monte, loc. Capriglia c/o PTP 496213 BEL COLLE",
+              "contamination": "In attesa di accertamenti analitici",
+              "procedureState": "10-Notifica attivazione procedimento ai sensi del DLgs152/06",
+              "stateCode": "10",
+              "status": "active",
+              "lat": null,
+              "lon": null
             }
           ],
           "series": null,
           "normalized": null,
-          "benchmarkValue": 10
+          "benchmarkValue": 11
         },
         {
           "town": "Seravezza",
@@ -33295,7 +33307,7 @@
           "town": "Forte dei Marmi",
           "code": "046013",
           "slug": "forte-dei-marmi",
-          "value": 10,
+          "value": 9,
           "formatted": "10",
           "parts": [
             {
@@ -33303,14 +33315,14 @@
               "label": "Iter attivi",
               "selectorLabel": "Iter attivi",
               "unit": "number",
-              "value": 10
+              "value": 9
             },
             {
               "key": "closed",
               "label": "Iter chiusi",
               "selectorLabel": "Iter chiusi",
               "unit": "number",
-              "value": 11
+              "value": 12
             }
           ],
           "procedures": [
@@ -33319,10 +33331,10 @@
               "id": "LU-2010",
               "name": "VIA CADUTI SUL LAVORO",
               "address": "VIA CADUTI SUL LAVORO 33",
-              "contamination": "In attesa di accertamenti analitici",
-              "procedureState": "10-Notifica attivazione procedimento ai sensi del DLgs152/06",
-              "stateCode": "10",
-              "status": "active",
+              "contamination": "Non contaminato",
+              "procedureState": "200-Non contaminato con non necessità di intervento (a seguito di indagini preliminari, C < CSC)",
+              "stateCode": "200",
+              "status": "closed",
               "lat": null,
               "lon": null
             },
@@ -33569,7 +33581,7 @@
           ],
           "series": null,
           "normalized": null,
-          "benchmarkValue": 10
+          "benchmarkValue": 9
         },
         {
           "town": "Stazzema",
@@ -33710,17 +33722,17 @@
             "key": "closed",
             "label": "Iter chiusi",
             "unit": "number",
-            "value": 96
+            "value": 97
           }
         ],
-        "note": "154 procedimenti univoci: 58 attivi e 96 chiusi."
+        "note": "155 procedimenti univoci: 58 attivi e 97 chiusi."
       },
       "normalizedAggregate": null,
       "method": {
         "type": "Conteggio dello snapshot pubblico SISBON",
         "formula": "Conteggio dei codici regionali univoci per Comune e stato dell’iter.",
         "caveat": "Lo stato procedurale non è una classificazione diretta della contaminazione attuale del sito.",
-        "coverage": "7/7 · 154/154 codici regionali univoci",
+        "coverage": "7/7 · 155/155 codici regionali univoci",
         "snapshot": "data/source-snapshots/ambiente-acqua-v124-data.json"
       }
     },

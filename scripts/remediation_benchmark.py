@@ -5,7 +5,8 @@ Lo snapshot pubblico SISBON già nel repository (`sisbon-public-<data>.csv.gz.b6
 Stessa regola dei Comuni (`update_sisbon_public.procedures`): un procedimento per codice regionale, attivo o chiuso
 secondo il codice dello stato. Nell'elenco regionale ci sono quattro stati che nei sette Comuni non compaiono:
 20 (siti nella perimetrazione degli ex SIN), 30 (notifica ex DM 471/99) e 90 (progetto di bonifica approvato) sono
-procedimenti aperti e contano tra gli attivi; 300 (procedimento sostituito da altri) non conta, perché i
+procedimenti aperti e contano tra gli attivi; 250 (bonifica conclusa) e 260 (MISP conclusa), comparsi
+nell'elenco dell'8/12/2026, sono iter conclusi e contano tra i chiusi; 300 (procedimento sostituito da altri) non conta, perché i
 procedimenti che lo sostituiscono sono già nell'elenco. Residenti Istat POSAS al 1° gennaio dell'anno dello
 snapshot SISBON (Toscana dallo snapshot POSAS, Versilia dall'indicatore della popolazione).
 
@@ -27,16 +28,28 @@ from typing import Any
 import update_sisbon_public as sisbon
 
 ROOT = Path(__file__).resolve().parents[1]
-DATE = "2026-10-11"
+DATE = "2026-12-08"  # prima 2026-10-11
 RAW = f"data/source-snapshots/sisbon-public-{DATE}.csv.gz.b64"
 POPULATION = "data/source-snapshots/istat-posas-eta-serie.json"
 BENCHMARK = f"data/source-snapshots/sisbon-toscana-benchmark-{DATE}.json"
 METRIC = "remediationProceedings"
 METRICS = (METRIC,)
 EXTRA_ACTIVE = {"20", "30", "90"}
+# Comparsi nell'elenco dell'8/12/2026, un procedimento ciascuno, fuori dai sette Comuni: 250 «Bonifica conclusa
+# (certificazione avvenuta bonifica)» e 260 «MISP conclusa (certificazione MISP)» sono iter conclusi, quindi chiusi.
+EXTRA_CLOSED = {"250", "260"}
 SUPERSEDED = {"300"}
 PER = 10_000
 LABELS = {"active": "Iter attivi ogni 10.000 residenti", "closed": "Iter chiusi ogni 10.000 residenti"}
+
+
+MONTHS = ("gennaio", "febbraio", "marzo", "aprile", "maggio", "giugno", "luglio", "agosto", "settembre", "ottobre",
+          "novembre", "dicembre")
+
+
+def italian_date(iso: str) -> str:
+    y, m, d = (int(x) for x in iso.split("-"))
+    return f"{d} {MONTHS[m - 1]} {y}"
 
 
 class RemediationError(RuntimeError):
@@ -55,7 +68,7 @@ def regional(raw: bytes) -> dict[str, int]:
     out = {"active": 0, "closed": 0, "superseded": 0, "records": len(rows)}
     for r in rows:
         state = r["d_stato_proc"].split("-", 1)[0]
-        if state in sisbon.CLOSED:
+        if state in sisbon.CLOSED | EXTRA_CLOSED:
             out["closed"] += 1
         elif state in sisbon.ACTIVE | EXTRA_ACTIVE:
             out["active"] += 1
@@ -80,7 +93,7 @@ def build(raw: bytes, residents_tuscany: int, towns: list[dict[str, Any]], publi
     return {
         "schemaVersion": 1, "metric": METRIC, "snapshotDate": DATE, "populationReference": f"{DATE[:4]}-01-01",
         "raw": {"path": RAW, "sha256": hashlib.sha256(raw).hexdigest()},
-        "rule": "Iter attivi e chiusi per codice regionale univoco ogni 10.000 residenti; stati 20, 30 e 90 tra gli attivi, 300 escluso.",
+        "rule": "Iter attivi e chiusi per codice regionale univoco ogni 10.000 residenti; stati 20, 30 e 90 tra gli attivi, 250 e 260 tra i chiusi, 300 escluso.",
         "tuscany": {**tus, "residents": residents_tuscany, "per10k": {k: tus[k] / residents_tuscany * PER for k in ("active", "closed")}},
         "versilia": {**v, "residents": v_res, "per10k": {k: v[k] / v_res * PER for k in ("active", "closed")}},
         "qualityGate": {"status": "PASS", "checks": ["sette Comuni ricalcolati uguali ai conteggi pubblicati (attivi e chiusi)",
@@ -96,7 +109,7 @@ def apply_benchmark(key: str, metric: dict[str, Any], snap: dict[str, Any], path
     entries = {k: {"label": LABELS[k], "unit": "per10k", "tuscany": t["per10k"][k], "versilia": v["per10k"][k],
                    "versiliaNote": f"{v[k]} iter / {v['residents']:,} residenti dei sette Comuni × 10.000".replace(",", ".")} for k in ("active", "closed")}
     metric["meta"]["benchmark"] = {
-        "year": "11 ottobre 2026" if snap["snapshotDate"] == "2026-10-11" else snap["snapshotDate"], "tuscany": t["per10k"]["active"], "italy": None, "unit": "per10k",
+        "year": italian_date(snap["snapshotDate"]), "tuscany": t["per10k"]["active"], "italy": None, "unit": "per10k",
         "source": "Regione Toscana — SISBON, elenco pubblico regionale; Istat POSAS", "url": sisbon.URL,
         "sourceSnapshot": path, "defaultPart": "active", "byPart": entries,
         "note": (f"Procedimenti per codice regionale ogni 10.000 residenti al 1° gennaio {snap['populationReference'][:4]}, "

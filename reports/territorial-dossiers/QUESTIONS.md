@@ -1664,7 +1664,7 @@ Richiesta `coast_protection_current` — `compare`; esito `computed`.
 
 Richiesta `remediation_total` — `compare`; esito `computed`.
 
-**Risultati:** Camaiore 2026-10-11: 10,0 number; Forte dei Marmi 2026-10-11: 10,0 number; Massarosa 2026-10-11: 6,0 number; Pietrasanta 2026-10-11: 10,0 number; Seravezza 2026-10-11: 3,0 number; Stazzema 2026-10-11: 4,0 number; Viareggio 2026-10-11: 15,0 number
+**Risultati:** Camaiore 2026-12-08: 10,0 number; Forte dei Marmi 2026-12-08: 9,0 number; Massarosa 2026-12-08: 6,0 number; Pietrasanta 2026-12-08: 11,0 number; Seravezza 2026-12-08: 3,0 number; Stazzema 2026-12-08: 4,0 number; Viareggio 2026-12-08: 15,0 number
 
 **Universi e definizioni:** distinct regional SISBON proceedings assigned to municipality in frozen snapshot — active administrative proceedings; not currently contaminated sites, risk or remediation effectiveness
 

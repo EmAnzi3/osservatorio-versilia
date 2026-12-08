@@ -2594,7 +2594,7 @@
       "contentLength": "2984800",
       "etag": "",
       "lastModified": "",
-      "contentSha256": "3c6dc71bb85a7d2d982a982ce7b4dd5dc51f9279399bd629dbb8695c1b635c09",
+      "contentSha256": "60e261c2dac3421f7a4b28c3f0fd7bb48bf975f3a470385a36bd7c906a19484e",
       "contentHashMode": "raw",
       "contentChangePolicy": "",
       "contentChangeReason": "",
@@ -2627,9 +2627,9 @@
       "endpointRole": "data_export",
       "acquisition": {
         "method": "public_csv",
-        "path": "data/source-snapshots/sisbon-public-2026-10-11.csv.gz.b64",
+        "path": "data/source-snapshots/sisbon-public-2026-12-08.csv.gz.b64",
         "materializer": "scripts/update_sisbon_public.py",
-        "publishedReference": "2026-10-11"
+        "publishedReference": "2026-12-08"
       },
       "releaseCheck": "Compare regional IDs and procedure states in the public CSV; a proceeding is not confirmed contamination.",
       "releaseVerification": "not_performed",
@@ -2648,9 +2648,9 @@
       ],
       "lastSuccessfulCheck": "2026-11-05T13:17:29+00:00",
       "lastSuccessfulContent": {
-        "contentSha256": "3c6dc71bb85a7d2d982a982ce7b4dd5dc51f9279399bd629dbb8695c1b635c09",
+        "contentSha256": "60e261c2dac3421f7a4b28c3f0fd7bb48bf975f3a470385a36bd7c906a19484e",
         "contentHashMode": "raw",
-        "checkedAt": "2026-11-05T13:17:29+00:00"
+        "checkedAt": "2026-12-08T13:10:00+00:00"
       }
     },
     "https://situas.istat.it/": {
@@ -7998,11 +7998,11 @@
       "periodVerifiedAt": "2026-08-29T12:22:42+00:00"
     },
     "remediationProceedings": {
-      "publishedPeriod": "2026-10-11",
+      "publishedPeriod": "2026-12-08",
       "checkedAt": "2026-11-05T13:17:29+00:00",
-      "observedLatestPeriod": "29 agosto 2026",
+      "observedLatestPeriod": "2026-12-08",
       "status": "source_checked",
-      "periodVerifiedAt": "2026-08-29T12:22:42+00:00"
+      "periodVerifiedAt": "2026-12-08T13:10:00+00:00"
     },
     "organicAgriculturalAreaShare": {
       "publishedPeriod": "2024",
