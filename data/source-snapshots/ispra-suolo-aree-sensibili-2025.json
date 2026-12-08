@@ -1,0 +1,550 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-08T21:52:08Z",
+ "scope": "Suolo consumato in aree protette EUAP ed entro 150 m dai corpi idrici, sette Comuni, Toscana e Italia",
+ "source": {
+  "publisher": "ISPRA — SNPA",
+  "database": "DICSIT — Indicatori consumo di suolo in Italia (Rapporto 2026)",
+  "service": "https://webgis.arpa.piemonte.it/server/rest/services/suolo/DICSIT_ITA/MapServer/0/query",
+  "reference": "Consumo di suolo, ecosistemi urbani e stato del territorio · edizione 2026 · dati comunali 2006–2025",
+  "page": "https://www.isprambiente.gov.it/it/attivita/suolo-e-territorio/suolo/il-consumo-di-suolo/i-dati-sul-consumo-di-suolo",
+  "license": "CC BY 4.0",
+  "fields": {
+   "careep2": "Suolo consumato in aree protette EUAP [ha]",
+   "ccidri2": "Suolo consumato entro 150 m dai corpi idrici [ha]",
+   "csuolo1": "Suolo consumato [ha]"
+  }
+ },
+ "years": [
+  2006,
+  2012,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "checks": [
+  "suolo consumato dei sette Comuni uguale al pubblicato (archivio ISPRA 2026) entro 0,005 ha per ogni annualità",
+  "quota di suolo consumato di Toscana e Italia 2025 uguale al confronto pubblicato entro 0,01 punti",
+  "Toscana e Italia come somma dei Comuni DICSIT dello stesso anno"
+ ],
+ "municipalities": {
+  "Camaiore": {
+   "code": "046005",
+   "rows": {
+    "2006": {
+     "consumedHa": 1183.33,
+     "protectedAreasHa": 11.92,
+     "waterBuffer150mHa": 98.77
+    },
+    "2012": {
+     "consumedHa": 1194.33,
+     "protectedAreasHa": 11.98,
+     "waterBuffer150mHa": 100.34
+    },
+    "2015": {
+     "consumedHa": 1195.69,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 100.51
+    },
+    "2016": {
+     "consumedHa": 1195.81,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 100.51
+    },
+    "2017": {
+     "consumedHa": 1195.95,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 100.55
+    },
+    "2018": {
+     "consumedHa": 1196.79,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 100.55
+    },
+    "2019": {
+     "consumedHa": 1197.83,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 100.7
+    },
+    "2020": {
+     "consumedHa": 1197.87,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 100.7
+    },
+    "2021": {
+     "consumedHa": 1198.01,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 100.7
+    },
+    "2022": {
+     "consumedHa": 1199.32,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 100.7
+    },
+    "2023": {
+     "consumedHa": 1199.65,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 100.82
+    },
+    "2024": {
+     "consumedHa": 1200.65,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 101.43
+    },
+    "2025": {
+     "consumedHa": 1202.86,
+     "protectedAreasHa": 12.01,
+     "waterBuffer150mHa": 101.45
+    }
+   }
+  },
+  "Forte dei Marmi": {
+   "code": "046013",
+   "rows": {
+    "2006": {
+     "consumedHa": 414.3,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.76
+    },
+    "2012": {
+     "consumedHa": 418.42,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.76
+    },
+    "2015": {
+     "consumedHa": 419.69,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.76
+    },
+    "2016": {
+     "consumedHa": 419.7,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.76
+    },
+    "2017": {
+     "consumedHa": 422.78,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.76
+    },
+    "2018": {
+     "consumedHa": 423.48,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.76
+    },
+    "2019": {
+     "consumedHa": 424.87,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.76
+    },
+    "2020": {
+     "consumedHa": 422.57,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.76
+    },
+    "2021": {
+     "consumedHa": 422.93,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.8
+    },
+    "2022": {
+     "consumedHa": 423.33,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.8
+    },
+    "2023": {
+     "consumedHa": 423.14,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.8
+    },
+    "2024": {
+     "consumedHa": 423.3,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 22.8
+    },
+    "2025": {
+     "consumedHa": 425.39,
+     "protectedAreasHa": 0.44,
+     "waterBuffer150mHa": 23.03
+    }
+   }
+  },
+  "Massarosa": {
+   "code": "046018",
+   "rows": {
+    "2006": {
+     "consumedHa": 894.03,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 158.49
+    },
+    "2012": {
+     "consumedHa": 894.81,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 158.18
+    },
+    "2015": {
+     "consumedHa": 897.04,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 158.87
+    },
+    "2016": {
+     "consumedHa": 897.9,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 159.43
+    },
+    "2017": {
+     "consumedHa": 898.44,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 159.44
+    },
+    "2018": {
+     "consumedHa": 899.17,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 159.44
+    },
+    "2019": {
+     "consumedHa": 902.52,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 161.49
+    },
+    "2020": {
+     "consumedHa": 904.84,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 163.67
+    },
+    "2021": {
+     "consumedHa": 908.68,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 167.02
+    },
+    "2022": {
+     "consumedHa": 910.27,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 168.47
+    },
+    "2023": {
+     "consumedHa": 910.63,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 168.69
+    },
+    "2024": {
+     "consumedHa": 910.63,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 168.69
+    },
+    "2025": {
+     "consumedHa": 910.89,
+     "protectedAreasHa": 4.36,
+     "waterBuffer150mHa": 168.49
+    }
+   }
+  },
+  "Pietrasanta": {
+   "code": "046024",
+   "rows": {
+    "2006": {
+     "consumedHa": 1021.07,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 119.56
+    },
+    "2012": {
+     "consumedHa": 1035.8,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.65
+    },
+    "2015": {
+     "consumedHa": 1035.9,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.65
+    },
+    "2016": {
+     "consumedHa": 1036.35,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.65
+    },
+    "2017": {
+     "consumedHa": 1036.44,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.65
+    },
+    "2018": {
+     "consumedHa": 1037.21,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.67
+    },
+    "2019": {
+     "consumedHa": 1038.09,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.67
+    },
+    "2020": {
+     "consumedHa": 1040.15,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.67
+    },
+    "2021": {
+     "consumedHa": 1040.58,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.8
+    },
+    "2022": {
+     "consumedHa": 1043.41,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.9
+    },
+    "2023": {
+     "consumedHa": 1043.72,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.9
+    },
+    "2024": {
+     "consumedHa": 1043.95,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.9
+    },
+    "2025": {
+     "consumedHa": 1047.53,
+     "protectedAreasHa": 10.74,
+     "waterBuffer150mHa": 120.77
+    }
+   }
+  },
+  "Seravezza": {
+   "code": "046028",
+   "rows": {
+    "2006": {
+     "consumedHa": 480.65,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 101.33
+    },
+    "2012": {
+     "consumedHa": 481.32,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 101.36
+    },
+    "2015": {
+     "consumedHa": 483.93,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 102.9
+    },
+    "2016": {
+     "consumedHa": 484.59,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 102.9
+    },
+    "2017": {
+     "consumedHa": 480.71,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 102.9
+    },
+    "2018": {
+     "consumedHa": 480.86,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 103.05
+    },
+    "2019": {
+     "consumedHa": 481.32,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 103.05
+    },
+    "2020": {
+     "consumedHa": 478.9,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 103.05
+    },
+    "2021": {
+     "consumedHa": 479.74,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 103.58
+    },
+    "2022": {
+     "consumedHa": 481.31,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 103.88
+    },
+    "2023": {
+     "consumedHa": 481.98,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 103.88
+    },
+    "2024": {
+     "consumedHa": 482.13,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 103.98
+    },
+    "2025": {
+     "consumedHa": 480.81,
+     "protectedAreasHa": 17.32,
+     "waterBuffer150mHa": 103.68
+    }
+   }
+  },
+  "Stazzema": {
+   "code": "046030",
+   "rows": {
+    "2006": {
+     "consumedHa": 243.39,
+     "protectedAreasHa": 32.95,
+     "waterBuffer150mHa": 35.14
+    },
+    "2012": {
+     "consumedHa": 243.47,
+     "protectedAreasHa": 33.03,
+     "waterBuffer150mHa": 35.14
+    },
+    "2015": {
+     "consumedHa": 243.47,
+     "protectedAreasHa": 33.03,
+     "waterBuffer150mHa": 35.14
+    },
+    "2016": {
+     "consumedHa": 243.94,
+     "protectedAreasHa": 33.5,
+     "waterBuffer150mHa": 35.14
+    },
+    "2017": {
+     "consumedHa": 243.94,
+     "protectedAreasHa": 33.5,
+     "waterBuffer150mHa": 35.14
+    },
+    "2018": {
+     "consumedHa": 243.99,
+     "protectedAreasHa": 33.5,
+     "waterBuffer150mHa": 35.14
+    },
+    "2019": {
+     "consumedHa": 243.99,
+     "protectedAreasHa": 33.5,
+     "waterBuffer150mHa": 35.14
+    },
+    "2020": {
+     "consumedHa": 243.99,
+     "protectedAreasHa": 33.5,
+     "waterBuffer150mHa": 35.14
+    },
+    "2021": {
+     "consumedHa": 243.99,
+     "protectedAreasHa": 33.5,
+     "waterBuffer150mHa": 35.14
+    },
+    "2022": {
+     "consumedHa": 243.99,
+     "protectedAreasHa": 33.5,
+     "waterBuffer150mHa": 35.14
+    },
+    "2023": {
+     "consumedHa": 243.99,
+     "protectedAreasHa": 33.5,
+     "waterBuffer150mHa": 35.14
+    },
+    "2024": {
+     "consumedHa": 243.99,
+     "protectedAreasHa": 33.5,
+     "waterBuffer150mHa": 35.14
+    },
+    "2025": {
+     "consumedHa": 244.03,
+     "protectedAreasHa": 33.5,
+     "waterBuffer150mHa": 35.14
+    }
+   }
+  },
+  "Viareggio": {
+   "code": "046033",
+   "rows": {
+    "2006": {
+     "consumedHa": 1239.98,
+     "protectedAreasHa": 42.79,
+     "waterBuffer150mHa": 201.1
+    },
+    "2012": {
+     "consumedHa": 1248.76,
+     "protectedAreasHa": 42.83,
+     "waterBuffer150mHa": 201.64
+    },
+    "2015": {
+     "consumedHa": 1249.25,
+     "protectedAreasHa": 42.83,
+     "waterBuffer150mHa": 202.02
+    },
+    "2016": {
+     "consumedHa": 1249.25,
+     "protectedAreasHa": 42.83,
+     "waterBuffer150mHa": 202.02
+    },
+    "2017": {
+     "consumedHa": 1249.31,
+     "protectedAreasHa": 42.83,
+     "waterBuffer150mHa": 202.02
+    },
+    "2018": {
+     "consumedHa": 1252.79,
+     "protectedAreasHa": 42.83,
+     "waterBuffer150mHa": 204.18
+    },
+    "2019": {
+     "consumedHa": 1253.57,
+     "protectedAreasHa": 42.83,
+     "waterBuffer150mHa": 204.3
+    },
+    "2020": {
+     "consumedHa": 1253.72,
+     "protectedAreasHa": 42.83,
+     "waterBuffer150mHa": 204.3
+    },
+    "2021": {
+     "consumedHa": 1254.14,
+     "protectedAreasHa": 42.87,
+     "waterBuffer150mHa": 204.31
+    },
+    "2022": {
+     "consumedHa": 1254.9,
+     "protectedAreasHa": 42.87,
+     "waterBuffer150mHa": 203.96
+    },
+    "2023": {
+     "consumedHa": 1256.96,
+     "protectedAreasHa": 42.87,
+     "waterBuffer150mHa": 203.99
+    },
+    "2024": {
+     "consumedHa": 1257.45,
+     "protectedAreasHa": 42.87,
+     "waterBuffer150mHa": 203.99
+    },
+    "2025": {
+     "consumedHa": 1259.84,
+     "protectedAreasHa": 42.87,
+     "waterBuffer150mHa": 204.46
+    }
+   }
+  }
+ },
+ "benchmark": {
+  "year": "2025",
+  "tuscany": {
+   "municipalities": 273,
+   "consumedHa": 142491.02,
+   "protectedAreasHa": 2331.83,
+   "waterBuffer150mHa": 17585.26,
+   "consumedPct": 6.215467
+  },
+  "italy": {
+   "municipalities": 7896,
+   "consumedHa": 2164359.1,
+   "protectedAreasHa": 58259.87,
+   "waterBuffer150mHa": 241312.49,
+   "consumedPct": 7.192596
+  }
+ },
+ "qualityGate": {
+  "status": "PASS"
+ }
+}
