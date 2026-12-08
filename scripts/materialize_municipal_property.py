@@ -94,7 +94,7 @@ def build_metric(snapshot: dict, rows_meta: list[dict], path: str) -> dict:
         "sourceUrl": PAGE,
         "rows": rows,
         "aggregate": {"value": pct(tot[ORDER[0]], owned), "label": "Versilia · quota sui beni dei sette Comuni",
-                      "note": f"Quote calcolate sul totale dei {owned:,} beni posseduti dai sette Comuni, non come media delle quote comunali.".replace(",", "."),
+                      "note": f"Quote calcolate sul totale dei {owned:,} beni posseduti dai sette Comuni".replace(",", ".") + ", non come media delle quote comunali.",
                       "parts": parts(tot, owned), "summaryValue": owned, "summaryLabel": "Beni posseduti dai sette Comuni",
                       "summaryNote": "Somma dei beni posseduti dichiarati dai sette Comuni."},
         "normalizedAggregate": None,
