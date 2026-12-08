@@ -2532,6 +2532,7 @@ def main() -> int:
     oc_p.add_argument("--dry-run", action="store_true")
     ocf = sub.add_parser("opencivitas-functions", help="fabbisogni standard dei Comuni per funzione fondamentale (snapshot)")
     ocf.add_argument("--year", type=int, required=True)
+    ocf.add_argument("--dir", type=Path, help="cartella con i sei CSV e l'anagrafica enti scaricati dai link ufficiali")
     x = sub.add_parser("sdmx-probe", help="sonda di un flusso SDMX Istat (non modifica il catalogo)")
     x.add_argument("--name", required=True)
     x.add_argument("--flow", help="identificativo del flusso (oppure --find)")
@@ -2656,7 +2657,7 @@ def main() -> int:
         elif args.updater == "opencivitas-functions":
             import opencivitas_functions
 
-            print("OpenCivitas per funzione:", opencivitas_functions.run(args.year).relative_to(ROOT))
+            print("OpenCivitas per funzione:", opencivitas_functions.run(args.year, args.dir).relative_to(ROOT))
         elif args.updater == "bdi-branches-probe":
             import probe_bdi_branches
 

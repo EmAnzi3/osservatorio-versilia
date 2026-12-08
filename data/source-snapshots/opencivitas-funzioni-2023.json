@@ -1,0 +1,798 @@
+{
+ "schemaVersion": 1,
+ "version": "opencivitas-funzioni-2023-v1",
+ "retrieved": "2026-12-09",
+ "publisher": "OpenCivitas (SOSE — MEF) — Fabbisogni standard dei Comuni",
+ "sourceUrl": "https://www.opencivitas.it/portale/open-data",
+ "year": 2023,
+ "license": "CC BY 4.0",
+ "entiUrl": "https://www.opencivitas.it/portale/documents/20118/60275/Metadati_Enti_2023_IT.xlsx/9af2749a-d3a5-cc6f-c78d-08593c7dbc32",
+ "entiArchive": {
+  "bytes": 541519,
+  "sha256": "6376a370ae4e3c45532d00094b349833bc601bf8e28a81479f9e86ff2fd148c4",
+  "municipalities": 6948
+ },
+ "acquisition": "file scaricati a mano da un browser dai link ufficiali (portale in timeout dai runner)",
+ "totalSnapshot": "data/source-snapshots/opencivitas-fabbisogni-2023.json",
+ "rule": "Per ogni funzione fondamentale: spesa storica e spesa standard (fabbisogno standard riproporzionato) e scostamento dei servizi svolti dal livello standard (DIFF_OUT_PERC) come pubblicati. Aggregati sui Comuni valutabili della funzione: Σ spesa storica / Σ spesa standard; servizi come media ponderata sulla spesa standard.",
+ "functions": {
+  "administration": {
+   "label": "Amministrazione generale",
+   "code": "AMMINISTR",
+   "dataUrl": "https://www.opencivitas.it/portale/documents/20118/60275/2023_Ind_AMMINISTR_01_IT.csv/45e7ec1b-d282-278d-de7b-73af1b374255",
+   "archive": {
+    "bytes": 13827444,
+    "sha256": "5a42d9bd418188a684974c5ae2ac942dacadc391b8516318a7b0bfb1b631a31a",
+    "entities": 6587
+   },
+   "towns": {
+    "046005": {
+     "spesaStorica": 5701134.0008,
+     "spesaStandard": 7330223.1795,
+     "spesaStoricaProAb": 178.92085114,
+     "spesaStandardProAb": 230.04717485,
+     "serviceGapPct": 15.391437294,
+     "spendingLevel": 3.0,
+     "serviceLevel": 8.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046013": {
+     "spesaStorica": 6674413.6898,
+     "spesaStandard": 2898319.1925,
+     "spesaStoricaProAb": 984.86257781,
+     "spesaStandardProAb": 427.66994134,
+     "serviceGapPct": 254.89784098,
+     "spendingLevel": 10.0,
+     "serviceLevel": 10.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046018": {
+     "spesaStorica": 2864142.2644,
+     "spesaStandard": 2971125.7445,
+     "spesaStoricaProAb": 130.9920999,
+     "spesaStandardProAb": 135.88501004,
+     "serviceGapPct": -6.115557831,
+     "spendingLevel": 5.0,
+     "serviceLevel": 5.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046024": {
+     "spesaStorica": 6100863.2384,
+     "spesaStandard": 5787911.5901,
+     "spesaStoricaProAb": 267.72262763,
+     "spesaStandardProAb": 253.98945015,
+     "serviceGapPct": 99.50314734,
+     "spendingLevel": 7.0,
+     "serviceLevel": 10.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046028": {
+     "spesaStorica": 2435845.6372,
+     "spesaStandard": 2120458.4045,
+     "spesaStoricaProAb": 195.88625953,
+     "spesaStandardProAb": 170.52339401,
+     "serviceGapPct": 0.2319678655,
+     "spendingLevel": 8.0,
+     "serviceLevel": 6.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046030": {
+     "spesaStorica": 809200.2474,
+     "spesaStandard": 727945.70668,
+     "spesaStoricaProAb": 278.74620992,
+     "spesaStandardProAb": 250.7563578,
+     "serviceGapPct": -0.432686629,
+     "spendingLevel": 7.0,
+     "serviceLevel": 5.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046033": {
+     "spesaStorica": 12741999.606,
+     "spesaStandard": 8314332.2125,
+     "spesaStoricaProAb": 209.72758795,
+     "spesaStandardProAb": 136.85017221,
+     "serviceGapPct": 16.178091665,
+     "spendingLevel": 10.0,
+     "serviceLevel": 8.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    }
+   },
+   "scopes": {
+    "tuscany": {
+     "municipalities": 273,
+     "evaluable": 263,
+     "spesaStorica": 658183367.67,
+     "spesaStandard": 655224671.91,
+     "serviceGapWeightedSum": 14218706793.5209,
+     "serviceGapWeight": 655224671.91
+    },
+    "italy": {
+     "municipalities": 6557,
+     "evaluable": 6220,
+     "spesaStorica": 8897295336.51,
+     "spesaStandard": 8920660323.51,
+     "serviceGapWeightedSum": 49139177642.386,
+     "serviceGapWeight": 8920660323.51
+    }
+   }
+  },
+  "local_police": {
+   "label": "Polizia locale",
+   "code": "POLIZIA",
+   "dataUrl": "https://www.opencivitas.it/portale/documents/20118/0/2023_Ind_POLIZIA_01_IT.csv/175d849b-35f1-c439-c869-fe48959a24ce",
+   "archive": {
+    "bytes": 21217127,
+    "sha256": "9a3a07891a18a952fea863ac0f70bf3d5b14036b4731afc956cd0372197d39cf",
+    "entities": 6587
+   },
+   "towns": {
+    "046005": {
+     "spesaStorica": 1703108.84,
+     "spesaStandard": 1879186.5913,
+     "spesaStoricaProAb": 53.449310821,
+     "spesaStandardProAb": 58.975225686,
+     "serviceGapPct": 38.982847677,
+     "spendingLevel": 5.0,
+     "serviceLevel": 7.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046013": {
+     "spesaStorica": 1784666.5,
+     "spesaStandard": 862851.05255,
+     "spesaStoricaProAb": 263.34167036,
+     "spesaStandardProAb": 127.32050355,
+     "serviceGapPct": 821.26261522,
+     "spendingLevel": 10.0,
+     "serviceLevel": 10.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046018": {
+     "spesaStorica": 641372.69,
+     "spesaStandard": 748969.09066,
+     "spesaStoricaProAb": 29.33330391,
+     "spesaStandardProAb": 34.254246086,
+     "serviceGapPct": -27.80000738,
+     "spendingLevel": 5.0,
+     "serviceLevel": 5.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046024": {
+     "spesaStorica": 2419224.44,
+     "spesaStandard": 1412898.8031,
+     "spesaStoricaProAb": 106.16220994,
+     "spesaStandardProAb": 62.001878319,
+     "serviceGapPct": 133.53572503,
+     "spendingLevel": 9.0,
+     "serviceLevel": 9.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046028": {
+     "spesaStorica": 690226.84,
+     "spesaStandard": 343697.43068,
+     "spesaStoricaProAb": 55.506782469,
+     "spesaStandardProAb": 27.639519958,
+     "serviceGapPct": 154.25667858,
+     "spendingLevel": 10.0,
+     "serviceLevel": 9.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046030": {
+     "spesaStorica": 47831.28,
+     "spesaStandard": 121433.15872,
+     "spesaStoricaProAb": 16.476500172,
+     "spesaStandardProAb": 41.830230353,
+     "serviceGapPct": 84.747943356,
+     "spendingLevel": 2.0,
+     "serviceLevel": 8.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046033": {
+     "spesaStorica": 5386954.65,
+     "spesaStandard": 4957763.1676,
+     "spesaStoricaProAb": 88.666852934,
+     "spesaStandardProAb": 81.602553988,
+     "serviceGapPct": 64.508893192,
+     "spendingLevel": 6.0,
+     "serviceLevel": 8.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    }
+   },
+   "scopes": {
+    "tuscany": {
+     "municipalities": 273,
+     "evaluable": 244,
+     "spesaStorica": 232273736.41,
+     "spesaStandard": 190159948.63,
+     "serviceGapWeightedSum": 12082228055.9192,
+     "serviceGapWeight": 190159948.63
+    },
+    "italy": {
+     "municipalities": 6557,
+     "evaluable": 4680,
+     "spesaStorica": 2727544523.04,
+     "spesaStandard": 2688577573.9,
+     "serviceGapWeightedSum": 86791027824.485,
+     "serviceGapWeight": 2688577573.9
+    }
+   }
+  },
+  "education": {
+   "label": "Istruzione",
+   "code": "ISTRUZ",
+   "dataUrl": "https://www.opencivitas.it/portale/documents/20118/60275/2023_Ind_ISTRUZ_01_IT.csv/c9b4ea9e-d2c1-9ae4-3587-ceea43985da3",
+   "archive": {
+    "bytes": 19945238,
+    "sha256": "0779d1886328773ab4805cc3c33109cbf9b0d57d802536533f3f34a816dcf9b0",
+    "entities": 6587
+   },
+   "towns": {
+    "046005": {
+     "spesaStorica": 3330252.57,
+     "spesaStandard": 2440758.8211,
+     "spesaStoricaProAb": 104.51457978,
+     "spesaStandardProAb": 76.599260014,
+     "serviceGapPct": 21.478792052,
+     "spendingLevel": 9.0,
+     "serviceLevel": 7.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046013": {
+     "spesaStorica": 2372651.84,
+     "spesaStandard": 857697.41106,
+     "spesaStoricaProAb": 350.10356205,
+     "spesaStandardProAb": 126.56004295,
+     "serviceGapPct": 227.41778009,
+     "spendingLevel": 10.0,
+     "serviceLevel": 10.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046018": {
+     "spesaStorica": 2209065.11,
+     "spesaStandard": 1722565.7761,
+     "spesaStoricaProAb": 101.03201967,
+     "spesaStandardProAb": 78.781878624,
+     "serviceGapPct": 12.696523529,
+     "spendingLevel": 8.0,
+     "serviceLevel": 6.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046024": {
+     "spesaStorica": 3107307.1,
+     "spesaStandard": 1820693.354,
+     "spesaStoricaProAb": 136.35716605,
+     "spesaStandardProAb": 79.897022732,
+     "serviceGapPct": 37.731154874,
+     "spendingLevel": 10.0,
+     "serviceLevel": 8.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046028": {
+     "spesaStorica": 970164.48,
+     "spesaStandard": 917003.40126,
+     "spesaStoricaProAb": 78.018856454,
+     "spesaStandardProAb": 73.743739547,
+     "serviceGapPct": 7.5377715866,
+     "spendingLevel": 6.0,
+     "serviceLevel": 6.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046030": {
+     "spesaStorica": 379364.94,
+     "spesaStandard": 284055.7495,
+     "spesaStoricaProAb": 130.68031002,
+     "spesaStandardProAb": 97.849035308,
+     "serviceGapPct": 56.850552082,
+     "spendingLevel": 9.0,
+     "serviceLevel": 9.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046033": {
+     "spesaStorica": 4010071.95,
+     "spesaStandard": 6663104.6062,
+     "spesaStoricaProAb": 66.003982388,
+     "spesaStandardProAb": 109.67170778,
+     "serviceGapPct": 7.433121852,
+     "spendingLevel": 3.0,
+     "serviceLevel": 6.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    }
+   },
+   "scopes": {
+    "tuscany": {
+     "municipalities": 273,
+     "evaluable": 263,
+     "spesaStorica": 383966857.88,
+     "spesaStandard": 344348440.69,
+     "serviceGapWeightedSum": 13616789945.3953,
+     "serviceGapWeight": 344348440.69
+    },
+    "italy": {
+     "municipalities": 6557,
+     "evaluable": 6000,
+     "spesaStorica": 4652300098.62,
+     "spesaStandard": 4619346239.97,
+     "serviceGapWeightedSum": 48431824631.5143,
+     "serviceGapWeight": 4619346239.97
+    }
+   }
+  },
+  "roads_territory": {
+   "label": "Viabilità e territorio",
+   "code": "TERR_VIAB",
+   "dataUrl": "https://www.opencivitas.it/portale/documents/20118/60275/2023_Ind_TERR_VIAB_01_IT.csv/5565663a-6434-27e1-1b7a-273e87b02635",
+   "archive": {
+    "bytes": 25611280,
+    "sha256": "5d42445779027c21de03bc23a62a9faeb998cc39e0664b3d18fa1f4023eff727",
+    "entities": 6587
+   },
+   "towns": {
+    "046005": {
+     "spesaStorica": 3988305.49,
+     "spesaStandard": 3785799.6578,
+     "spesaStoricaProAb": 125.16650421,
+     "spesaStandardProAb": 118.81118685,
+     "serviceGapPct": 50.035316977,
+     "spendingLevel": 6.0,
+     "serviceLevel": 9.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046013": {
+     "spesaStorica": 3299554.76,
+     "spesaStandard": 1040161.7418,
+     "spesaStoricaProAb": 486.8754257,
+     "spesaStandardProAb": 153.48409942,
+     "serviceGapPct": 451.94484569,
+     "spendingLevel": 10.0,
+     "serviceLevel": 10.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046018": {
+     "spesaStorica": 870163.18,
+     "spesaStandard": 1729471.2031,
+     "spesaStoricaProAb": 39.79708118,
+     "spesaStandardProAb": 79.097699661,
+     "serviceGapPct": -52.68248179,
+     "spendingLevel": 2.0,
+     "serviceLevel": 2.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046024": {
+     "spesaStorica": 6607119.99,
+     "spesaStandard": 2914844.6188,
+     "spesaStoricaProAb": 289.93856372,
+     "spesaStandardProAb": 127.91138401,
+     "serviceGapPct": 434.95778292,
+     "spendingLevel": 10.0,
+     "serviceLevel": 10.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046028": {
+     "spesaStorica": 1878405.86,
+     "spesaStandard": 1210840.6264,
+     "spesaStoricaProAb": 151.05797025,
+     "spesaStandardProAb": 97.373592792,
+     "serviceGapPct": -10.33844441,
+     "spendingLevel": 10.0,
+     "serviceLevel": 5.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046030": {
+     "spesaStorica": 1272199.34,
+     "spesaStandard": 480829.99391,
+     "spesaStoricaProAb": 438.23607992,
+     "spesaStandardProAb": 165.63210262,
+     "serviceGapPct": 59.979805149,
+     "spendingLevel": 10.0,
+     "serviceLevel": 9.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046033": {
+     "spesaStorica": 7354318.51,
+     "spesaStandard": 5460504.1219,
+     "spesaStoricaProAb": 121.04877804,
+     "spesaStandardProAb": 89.877444193,
+     "serviceGapPct": -24.90000596,
+     "spendingLevel": 9.0,
+     "serviceLevel": 4.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    }
+   },
+   "scopes": {
+    "tuscany": {
+     "municipalities": 273,
+     "evaluable": 262,
+     "spesaStorica": 392906203.91,
+     "spesaStandard": 364108403.87,
+     "serviceGapWeightedSum": 22454600993.7683,
+     "serviceGapWeight": 364108403.87
+    },
+    "italy": {
+     "municipalities": 6557,
+     "evaluable": 6083,
+     "spesaStorica": 4697953377.72,
+     "spesaStandard": 4644697192.44,
+     "serviceGapWeightedSum": 36512151597.8329,
+     "serviceGapWeight": 4644697192.44
+    }
+   }
+  },
+  "waste": {
+   "label": "Rifiuti",
+   "code": "RIFIUTI",
+   "dataUrl": "https://www.opencivitas.it/portale/documents/20118/60275/2023_Ind_RIFIUTI_01_IT.csv/34fd224a-5cac-7676-3016-7c55fe5d6450",
+   "archive": {
+    "bytes": 14635430,
+    "sha256": "4963a608db74aa923c8de7a1de6f43bcb32ee28d616c4d578a82a1945e336e12",
+    "entities": 6587
+   },
+   "towns": {
+    "046005": {
+     "spesaStorica": 9995291.0,
+     "spesaStandard": 10120929.07696,
+     "spesaStoricaProAb": 313.68600929,
+     "spesaStandardProAb": 317.62895672,
+     "serviceGapPct": 12.155762483,
+     "spendingLevel": 5.0,
+     "serviceLevel": 8.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046013": {
+     "spesaStorica": 6255053.28,
+     "spesaStandard": 3720244.56023,
+     "spesaStoricaProAb": 922.98262948,
+     "spesaStandardProAb": 548.95153611,
+     "serviceGapPct": 4.4292041491,
+     "spendingLevel": 10.0,
+     "serviceLevel": 6.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046018": {
+     "spesaStorica": 5219319.4,
+     "spesaStandard": 4952524.31219,
+     "spesaStoricaProAb": 238.70658129,
+     "spesaStandardProAb": 226.5046564,
+     "serviceGapPct": 22.704358316,
+     "spendingLevel": 6.0,
+     "serviceLevel": 9.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046024": {
+     "spesaStorica": 8244016.64,
+     "spesaStandard": 8057115.92365,
+     "spesaStoricaProAb": 361.7700825,
+     "spesaStandardProAb": 353.56836597,
+     "serviceGapPct": 14.574639954,
+     "spendingLevel": 6.0,
+     "serviceLevel": 8.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046028": {
+     "spesaStorica": 3605911.0,
+     "spesaStandard": 3409546.5402,
+     "spesaStoricaProAb": 289.98078006,
+     "spesaStandardProAb": 274.18950866,
+     "serviceGapPct": 15.046070014,
+     "spendingLevel": 6.0,
+     "serviceLevel": 8.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046030": {
+     "spesaStorica": 836370.0,
+     "spesaStandard": 523732.95096,
+     "spesaStoricaProAb": 288.1054082,
+     "spesaStandardProAb": 180.41093729,
+     "serviceGapPct": -30.6413464,
+     "spendingLevel": 10.0,
+     "serviceLevel": 2.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046033": {
+     "spesaStorica": 22207466.7,
+     "spesaStandard": 20071377.02332,
+     "spesaStoricaProAb": 365.52492305,
+     "spesaStandardProAb": 330.36584682,
+     "serviceGapPct": 10.252267678,
+     "spendingLevel": 7.0,
+     "serviceLevel": 7.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    }
+   },
+   "scopes": {
+    "tuscany": {
+     "municipalities": 273,
+     "evaluable": 273,
+     "spesaStorica": 952587216.63,
+     "spesaStandard": 836582928.92,
+     "serviceGapWeightedSum": -2616210004.5954,
+     "serviceGapWeight": 836582928.92
+    },
+    "italy": {
+     "municipalities": 6557,
+     "evaluable": 6512,
+     "spesaStorica": 10032871094.76,
+     "spesaStandard": 10032115121.55,
+     "serviceGapWeightedSum": -46106704172.9433,
+     "serviceGapWeight": 10032115121.55
+    }
+   }
+  },
+  "social_childcare": {
+   "label": "Sociale e asili nido",
+   "code": "SOCNID",
+   "dataUrl": "https://www.opencivitas.it/portale/documents/20118/60275/2023_Ind_SOCNID_01_IT.csv/cfedc2c9-b05d-07cb-da97-decaf9190f5f",
+   "archive": {
+    "bytes": 30409575,
+    "sha256": "e0928104c9a1b4733bb3c7691172782124997f926ec6b8c628e9394be3447727",
+    "entities": 6587
+   },
+   "towns": {
+    "046005": {
+     "spesaStorica": 4383818.08,
+     "spesaStandard": 5088221.9269,
+     "spesaStoricaProAb": 137.57902586,
+     "spesaStandardProAb": 159.68559901,
+     "serviceGapPct": -11.80734425,
+     "spendingLevel": 5.0,
+     "serviceLevel": 5.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046013": {
+     "spesaStorica": 2963072.31,
+     "spesaStandard": 1057918.938,
+     "spesaStoricaProAb": 437.22477645,
+     "spesaStandardProAb": 156.1043143,
+     "serviceGapPct": 299.8337125,
+     "spendingLevel": 10.0,
+     "serviceLevel": 10.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046018": {
+     "spesaStorica": 2553882.98,
+     "spesaStandard": 2999158.5095,
+     "spesaStoricaProAb": 116.80233158,
+     "spesaStandardProAb": 137.16709396,
+     "serviceGapPct": -22.86557249,
+     "spendingLevel": 5.0,
+     "serviceLevel": 4.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046024": {
+     "spesaStorica": 3473714.51,
+     "spesaStandard": 3725826.7304,
+     "spesaStoricaProAb": 152.4361291,
+     "spesaStandardProAb": 163.49950546,
+     "serviceGapPct": 51.783120963,
+     "spendingLevel": 5.0,
+     "serviceLevel": 8.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046028": {
+     "spesaStorica": 1970651.08,
+     "spesaStandard": 1439999.9422,
+     "spesaStoricaProAb": 158.47616244,
+     "spesaStandardProAb": 115.80216665,
+     "serviceGapPct": -71.25671894,
+     "spendingLevel": 8.0,
+     "serviceLevel": 2.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046030": {
+     "spesaStorica": 278327.72,
+     "spesaStandard": 265769.59636,
+     "spesaStoricaProAb": 95.875893903,
+     "spesaStandardProAb": 91.549981522,
+     "serviceGapPct": -60.28320998,
+     "spendingLevel": 6.0,
+     "serviceLevel": 2.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    },
+    "046033": {
+     "spesaStorica": 15751365.57,
+     "spesaStandard": 11520551.69,
+     "spesaStoricaProAb": 259.26039947,
+     "spesaStandardProAb": 189.62310411,
+     "serviceGapPct": 36.114250102,
+     "spendingLevel": 8.0,
+     "serviceLevel": 7.0,
+     "notEvaluable": 0,
+     "notEvaluableSpending": 0,
+     "notEvaluableOutput": 0
+    }
+   },
+   "scopes": {
+    "tuscany": {
+     "municipalities": 273,
+     "evaluable": 259,
+     "spesaStorica": 624835098.65,
+     "spesaStandard": 600819720.05,
+     "serviceGapWeightedSum": 7432383175.7816,
+     "serviceGapWeight": 600819720.05
+    },
+    "italy": {
+     "municipalities": 6557,
+     "evaluable": 5918,
+     "spesaStorica": 7960889016.02,
+     "spesaStandard": 7275340059.0,
+     "serviceGapWeightedSum": 83555068134.7151,
+     "serviceGapWeight": 7275340059.0
+    }
+   }
+  }
+ },
+ "reconciliation": {
+  "046005": {
+   "spesaStorica": {
+    "sumOfFunctions": 29101909.98,
+    "total": 29101909.98,
+    "diff": 0.0
+   },
+   "spesaStandard": {
+    "sumOfFunctions": 30645119.25,
+    "total": 31185682.46,
+    "diff": -540563.21
+   }
+  },
+  "046013": {
+   "spesaStorica": {
+    "sumOfFunctions": 23349412.38,
+    "total": 23349412.38,
+    "diff": -0.0
+   },
+   "spesaStandard": {
+    "sumOfFunctions": 10437192.9,
+    "total": 10590362.97,
+    "diff": -153170.07
+   }
+  },
+  "046018": {
+   "spesaStorica": {
+    "sumOfFunctions": 14357945.62,
+    "total": 14357945.62,
+    "diff": 0.0
+   },
+   "spesaStandard": {
+    "sumOfFunctions": 15123814.64,
+    "total": 15508425.97,
+    "diff": -384611.33
+   }
+  },
+  "046024": {
+   "spesaStorica": {
+    "sumOfFunctions": 29952245.92,
+    "total": 29952245.92,
+    "diff": -0.0
+   },
+   "spesaStandard": {
+    "sumOfFunctions": 23719291.02,
+    "total": 24129575.89,
+    "diff": -410284.87
+   }
+  },
+  "046028": {
+   "spesaStorica": {
+    "sumOfFunctions": 11551204.9,
+    "total": 11551204.9,
+    "diff": -0.0
+   },
+   "spesaStandard": {
+    "sumOfFunctions": 9441546.35,
+    "total": 9647934.301,
+    "diff": -206387.96
+   }
+  },
+  "046030": {
+   "spesaStorica": {
+    "sumOfFunctions": 3623293.53,
+    "total": 3623293.527,
+    "diff": 0.0
+   },
+   "spesaStandard": {
+    "sumOfFunctions": 2403767.16,
+    "total": 2409708.515,
+    "diff": -5941.36
+   }
+  },
+  "046033": {
+   "spesaStorica": {
+    "sumOfFunctions": 67452176.99,
+    "total": 67452176.99,
+    "diff": -0.0
+   },
+   "spesaStandard": {
+    "sumOfFunctions": 56987632.82,
+    "total": 58725210.89,
+    "diff": -1737578.07
+   }
+  }
+ },
+ "qualityGate": {
+  "status": "PASS",
+  "checks": [
+   "anagrafica enti identica a quella del totale delle funzioni (sha256)",
+   "USERNAME dei sette Comuni uguali al totale",
+   "per ogni Comune la somma delle sei funzioni coincide con la spesa storica del totale (0,5%); la spesa standard del totale è riproporzionata a parte (scarti in reconciliation, limite di plausibilità 5%)"
+  ]
+ }
+}

@@ -42,6 +42,19 @@ SUM_TOL = 0.02   # euro, scarto ammesso tra somma delle funzioni e totale
 MIN_EVALUABLE = {"tuscany": 120, "italy": 3000}
 
 
+# Link ufficiali dei file 2023 (pagine open data OpenCivitas, lette l'8 dicembre 2026): usati con `--dir`, quando i
+# file sono stati scaricati a mano da un browser perché il portale va in timeout dai runner.
+OFFICIAL_2023 = {
+    "administration": "https://www.opencivitas.it/portale/documents/20118/60275/2023_Ind_AMMINISTR_01_IT.csv/45e7ec1b-d282-278d-de7b-73af1b374255",
+    "local_police": "https://www.opencivitas.it/portale/documents/20118/0/2023_Ind_POLIZIA_01_IT.csv/175d849b-35f1-c439-c869-fe48959a24ce",
+    "education": "https://www.opencivitas.it/portale/documents/20118/60275/2023_Ind_ISTRUZ_01_IT.csv/c9b4ea9e-d2c1-9ae4-3587-ceea43985da3",
+    "roads_territory": "https://www.opencivitas.it/portale/documents/20118/60275/2023_Ind_TERR_VIAB_01_IT.csv/5565663a-6434-27e1-1b7a-273e87b02635",
+    "waste": "https://www.opencivitas.it/portale/documents/20118/60275/2023_Ind_RIFIUTI_01_IT.csv/34fd224a-5cac-7676-3016-7c55fe5d6450",
+    "social_childcare": "https://www.opencivitas.it/portale/documents/20118/60275/2023_Ind_SOCNID_01_IT.csv/cfedc2c9-b05d-07cb-da97-decaf9190f5f",
+    "enti": "https://www.opencivitas.it/portale/documents/20118/60275/Metadati_Enti_2023_IT.xlsx/9af2749a-d3a5-cc6f-c78d-08593c7dbc32",
+}
+
+
 class FunctionsError(RuntimeError):
     pass
 
@@ -130,11 +143,21 @@ def scope(table: dict[str, dict[str, str]], users: list[str]) -> dict[str, Any]:
             "serviceGapWeight": round(weight, 2)}
 
 
-def run(year: int) -> Path:
+def run(year: int, folder: Path | None = None) -> Path:
     total_path = ROOT / f"{oc.SNAPSHOT_PREFIX}{year}.json"
     total = json.loads(total_path.read_text(encoding="utf-8"))
-    found = discover(year)
-    enti_raw = fetch(found["entiUrl"])
+    if folder is None:
+        found = discover(year)
+        read = fetch
+        acquisition = "download automatico dalle pagine open data"
+    else:
+        if year != 2023:
+            raise FunctionsError("--dir: link ufficiali registrati solo per il 2023")
+        found = {"files": {k: v for k, v in OFFICIAL_2023.items() if k != "enti"}, "entiUrl": OFFICIAL_2023["enti"], "pages": []}
+        by_url = {v: folder / urllib.parse.unquote(v.split("/")[-2]) for v in OFFICIAL_2023.values()}
+        read = lambda url: by_url[url].read_bytes()  # noqa: E731
+        acquisition = "file scaricati a mano da un browser dai link ufficiali (portale in timeout dai runner)"
+    enti_raw = read(found["entiUrl"])
     if hashlib.sha256(enti_raw).hexdigest() != total["entiArchive"]["sha256"]:
         raise FunctionsError("anagrafica enti diversa da quella del totale delle funzioni")
     reg = oc.registry(oc.xlsx_rows(enti_raw))
@@ -142,7 +165,7 @@ def run(year: int) -> Path:
     functions: dict[str, Any] = {}
     sums = {code: {"spesaStorica": 0.0, "spesaStandard": 0.0} for code in oc.TOWNS}
     for fn in FUNCTIONS:
-        raw = fetch(found["files"][fn["key"]])
+        raw = read(found["files"][fn["key"]])
         table = oc.long_table(raw)
         towns = {}
         for code, username in oc.TOWNS.items():
@@ -179,7 +202,7 @@ def run(year: int) -> Path:
     payload = {
         "schemaVersion": 1, "version": f"opencivitas-funzioni-{year}-v1", "retrieved": date.today().isoformat(),
         "publisher": oc.PUBLISHER, "sourceUrl": oc.PAGE, "year": year, "license": "CC BY 4.0",
-        "entiUrl": found["entiUrl"], "entiArchive": total["entiArchive"], "totalSnapshot": str(total_path.relative_to(ROOT)),
+        "entiUrl": found["entiUrl"], "entiArchive": total["entiArchive"], "acquisition": acquisition, "totalSnapshot": str(total_path.relative_to(ROOT)),
         "rule": ("Per ogni funzione fondamentale: spesa storica e spesa standard (fabbisogno standard riproporzionato) e "
                  "scostamento dei servizi svolti dal livello standard (DIFF_OUT_PERC) come pubblicati. Aggregati sui Comuni "
                  "valutabili della funzione: Σ spesa storica / Σ spesa standard; servizi come media ponderata sulla spesa standard."),
