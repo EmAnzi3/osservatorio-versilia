@@ -120,33 +120,33 @@
       "anagrafica": "https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv",
       "prezzi": "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv"
     },
-    "referenceDate": "2026-11-27",
+    "referenceDate": "2026-12-07",
     "statistic": "mediana comunale impianti attivi, self-service",
     "coverage": "6/7",
     "towns": {
       "Camaiore": {
-        "benzina": 1.938,
-        "gasolio": 2.199,
+        "benzina": 1.899,
+        "gasolio": 2.195,
         "stations": 11
       },
       "Forte dei Marmi": {
-        "benzina": 1.909,
-        "gasolio": 2.194,
+        "benzina": 1.889,
+        "gasolio": 2.17,
         "stations": 4
       },
       "Massarosa": {
-        "benzina": 1.92,
-        "gasolio": 2.188,
+        "benzina": 1.88,
+        "gasolio": 2.16,
         "stations": 7
       },
       "Pietrasanta": {
-        "benzina": 1.92,
-        "gasolio": 2.189,
+        "benzina": 1.889,
+        "gasolio": 2.169,
         "stations": 15
       },
       "Seravezza": {
-        "benzina": 1.947,
-        "gasolio": 2.197,
+        "benzina": 1.902,
+        "gasolio": 2.187,
         "stations": 6
       },
       "Stazzema": {
@@ -155,8 +155,8 @@
         "stations": 0
       },
       "Viareggio": {
-        "benzina": 1.919,
-        "gasolio": 2.194,
+        "benzina": 1.879,
+        "gasolio": 2.159,
         "stations": 20
       }
     }

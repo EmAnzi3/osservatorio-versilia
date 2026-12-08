@@ -423,7 +423,7 @@ export default {
 "third_sector_no_reconstructed_2025_history_or_seat_transfers": "Non si ricostruisce la storia 2025 né i cambi di sede.",
 "third_sector_normalized_snapshot_not_original_excel_entity_replay": "I dati derivano da una copia normalizzata del registro, non dal file originale.",
 "third_sector_numeric_rank_not_quality_or_policy_priority": "L’ordine numerico non misura la qualità né indica priorità.",
-"third_sector_register_20261129_population_20260101_distinct_dates": "Il registro del Terzo settore è aggiornato al 29 novembre 2026, la popolazione al 1° gennaio 2026.",
+"third_sector_register_20261208_population_20260101_distinct_dates": "Il registro del Terzo settore è aggiornato all'8 dicembre 2026, la popolazione al 1° gennaio 2026.",
 "total_transfers_internal_plus_foreign_not_all_demographic_balance_entries": "I trasferimenti totali (interni ed esteri) non comprendono tutte le voci del bilancio demografico.",
 "tourism_arrivals_not_unique_people": "Gli arrivi contano i soggiorni, non persone distinte.",
 "tourism_capacity_2024_residents_2026_distinct": "I posti letto sono del 2024, i residenti del 2026.",

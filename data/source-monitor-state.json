@@ -2355,8 +2355,8 @@
       "endpointRole": "release_catalog",
       "acquisition": {
         "method": "validated_dated_snapshot",
-        "path": "data/source-snapshots/runts-public-2026-11-29.json",
-        "publishedReference": "2026-11-29",
+        "path": "data/source-snapshots/runts-public-2026-12-08.json",
+        "publishedReference": "2026-12-08",
         "rawSnapshot": "normalized_counts_with_official_excel_sha256",
         "materializer": "scripts/update_runts_public.py"
       },
@@ -8068,7 +8068,7 @@
       "periodVerifiedAt": ""
     },
     "thirdSector": {
-      "publishedPeriod": "2026-11-29",
+      "publishedPeriod": "2026-12-08",
       "checkedAt": "2026-11-05T13:17:29+00:00",
       "observedLatestPeriod": "",
       "status": "source_checked",
@@ -8601,41 +8601,41 @@
       "periodVerifiedAt": ""
     },
     "fuelPrices": {
-      "publishedPeriod": "2026-11-27",
+      "publishedPeriod": "2026-12-07",
       "checkedAt": "2026-11-05T13:17:29+00:00",
-      "observedLatestPeriod": "2026-11-27",
+      "observedLatestPeriod": "2026-12-07",
       "status": "current",
-      "periodVerifiedAt": "2026-11-28T14:30:00+00:00",
+      "periodVerifiedAt": "2026-12-08T09:30:00+00:00",
       "verificationEvidence": {
         "provider": "Ministero delle Imprese e del Made in Italy",
         "url": "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
-        "referenceDate": "2026-11-27",
+        "referenceDate": "2026-12-07",
         "coverage": "6/7",
         "valuesMatchPublished": true,
         "towns": {
           "Camaiore": {
-            "benzina": 1.938,
-            "gasolio": 2.199,
+            "benzina": 1.899,
+            "gasolio": 2.195,
             "stations": 11
           },
           "Forte dei Marmi": {
-            "benzina": 1.909,
-            "gasolio": 2.194,
+            "benzina": 1.889,
+            "gasolio": 2.17,
             "stations": 4
           },
           "Massarosa": {
-            "benzina": 1.92,
-            "gasolio": 2.188,
+            "benzina": 1.88,
+            "gasolio": 2.16,
             "stations": 7
           },
           "Pietrasanta": {
-            "benzina": 1.92,
-            "gasolio": 2.189,
+            "benzina": 1.889,
+            "gasolio": 2.169,
             "stations": 15
           },
           "Seravezza": {
-            "benzina": 1.947,
-            "gasolio": 2.197,
+            "benzina": 1.902,
+            "gasolio": 2.187,
             "stations": 6
           },
           "Stazzema": {
@@ -8644,8 +8644,8 @@
             "stations": 0
           },
           "Viareggio": {
-            "benzina": 1.919,
-            "gasolio": 2.194,
+            "benzina": 1.879,
+            "gasolio": 2.159,
             "stations": 20
           }
         },

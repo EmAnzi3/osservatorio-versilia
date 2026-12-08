@@ -1,5 +1,12 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Aggiornamento fonti di dicembre: carburanti, Terzo settore, RTCave, SISBON (8 dicembre 2026)
+
+- Carburanti al 7/12/2026: `prezzo_alle_8.csv` e `anagrafica_impianti_attivi.csv` scaricati dal container (MIMIT raggiungibile da qui l'8/12, non dai runner), stessa estrazione; `update_fuel_prices_mimit.py` eseguito sui file locali (fetch sostituito dalla lettura), mediane ricontrollate con un calcolo indipendente. Benzina/gasolio self: Camaiore 1,899/2,195 · Forte dei Marmi 1,889/2,170 · Massarosa 1,880/2,160 · Pietrasanta 1,889/2,169 · Seravezza 1,902/2,187 · Viareggio 1,879/2,159; Stazzema n.d. Confronto `mimit-carburanti-benchmark-2026-12-07.json`: Toscana 1,889/2,169 (1.425 impianti), Italia 1,889/2,167 (20.229). Ancore di `test_semantic_energy_adapters.py` (910 celle, 130 nulle), 21 domande `energy_fuel_*` ricalcolate dai CSV dopo aver riprodotto quelle del 27/11 (`drafts/fuel1208/regen_fuel_questions.py`, fuori dal repository), stato del monitor.
+- RUNTS all'8/12/2026 (decisione di Ema del 29/11: ripubblicare alla data dell'elenco): `runts_list.py` ha scaricato `20261208_iscritti_v1.0.xlsx` (155.398 codici fiscali). Versilia 477 (Camaiore 87, Massarosa 55, Seravezza 51, Viareggio 179; gli altri invariati), 3,01 ogni 1.000; Toscana 12.066 (3,30), Italia 155.398 (2,64). Adapter, test, registro, stato del monitor, 26 domande `thirdSector` (riprodotte prima con le ancore del 29/11).
+- Impronte A6 ripinnate: energy#1, #3, #4; municipal_tax#1–2 (stesso file snapshot dei carburanti); road#3; third_sector#1–3.
+- RTCave e SISBON: richiesta al bot (`lotto11Territory` per riscaricare RTCave con il confronto Toscana; sonda della CSV SISBON). Esito e aggiornamenti nel seguito di questa sezione.
+
 ## Stato dei dati: due fonti con indirizzo cambiato (8 dicembre 2026)
 
 - Sportelli bancari: la pagina `bancaditalia.it/statistiche/basi-dati/giava/index.html` risponde 404 (stato dei dati: «Fonte temporaneamente non verificabile»). Come fonte pubblica si usa l'applicazione GIAVA (`infostat.bancaditalia.it/GIAVAInquiry-public/ng/`), la stessa dei download già usati dal bot: `bank_branches.py` prende la pagina da `PAGE` e non dallo snapshot, che resta intatto (impronte dei pin invariate).

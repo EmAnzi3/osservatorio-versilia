@@ -86349,14 +86349,14 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              85000,
+              87000,
               31763
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/0/nativeRecordReplayAvailable",
@@ -86365,7 +86365,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86403,7 +86403,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86412,7 +86412,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86443,14 +86443,14 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              53000,
+              55000,
               21782
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86459,7 +86459,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86497,7 +86497,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86506,7 +86506,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86537,14 +86537,14 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              50000,
+              51000,
               12284
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86553,7 +86553,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86591,7 +86591,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86600,7 +86600,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86631,14 +86631,14 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              175000,
+              179000,
               60680
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -86647,7 +86647,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86702,7 +86702,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -86735,12 +86735,12 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           }
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87126,11 +87126,11 @@
         "checks": [
           {
             "path": "/observations/0/value",
-            "value": 85
+            "value": 87
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/0/nativeRecordReplayAvailable",
@@ -87139,7 +87139,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87173,7 +87173,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87182,7 +87182,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87212,11 +87212,11 @@
         "checks": [
           {
             "path": "/observations/1/value",
-            "value": 53
+            "value": 55
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87225,7 +87225,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87259,7 +87259,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87268,7 +87268,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87298,11 +87298,11 @@
         "checks": [
           {
             "path": "/observations/1/value",
-            "value": 50
+            "value": 51
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87311,7 +87311,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87345,7 +87345,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87354,7 +87354,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87384,11 +87384,11 @@
         "checks": [
           {
             "path": "/observations/1/value",
-            "value": 175
+            "value": 179
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87397,7 +87397,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87452,7 +87452,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87485,12 +87485,12 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           }
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87877,14 +87877,14 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              85000,
+              87000,
               31763
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/0/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/0/nativeRecordReplayAvailable",
@@ -87892,7 +87892,7 @@
           },
           {
             "path": "/observations/0/numeratorPeriod",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/0/denominatorPeriod",
@@ -87901,7 +87901,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87939,7 +87939,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -87947,7 +87947,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -87956,7 +87956,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -87987,14 +87987,14 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              53000,
+              55000,
               21782
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -88002,7 +88002,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -88011,7 +88011,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88049,7 +88049,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -88057,7 +88057,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -88066,7 +88066,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88097,14 +88097,14 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              50000,
+              51000,
               12284
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -88112,7 +88112,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -88121,7 +88121,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88159,7 +88159,7 @@
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -88167,7 +88167,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -88176,7 +88176,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88207,14 +88207,14 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              175000,
+              179000,
               60680
             ],
             "tolerance": 1e-12
           },
           {
             "path": "/observations/1/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/nativeRecordReplayAvailable",
@@ -88222,7 +88222,7 @@
           },
           {
             "path": "/observations/1/numeratorPeriod",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           },
           {
             "path": "/observations/1/denominatorPeriod",
@@ -88231,7 +88231,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88286,7 +88286,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88319,12 +88319,12 @@
         "checks": [
           {
             "path": "/observations/0/period",
-            "value": "2026-11-29"
+            "value": "2026-12-08"
           }
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88687,7 +88687,7 @@
           {
             "path": "/result/value",
             "fraction": [
-              468000,
+              477000,
               158520
             ],
             "tolerance": 1e-12
@@ -88695,7 +88695,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -88726,7 +88726,7 @@
           {
             "path": "/result/value",
             "fraction": [
-              138000,
+              142000,
               53545
             ],
             "tolerance": 1e-12
@@ -88734,7 +88734,7 @@
         ],
         "warnings": [
           "third_sector_legal_seat_not_activity_services_or_volunteer_count",
-          "third_sector_register_20261129_population_20260101_distinct_dates",
+          "third_sector_register_20261208_population_20260101_distinct_dates",
           "third_sector_normalized_snapshot_not_original_excel_entity_replay",
           "third_sector_all_registered_sections_not_all_local_associations",
           "third_sector_no_reconstructed_2025_history_or_seat_transfers",
@@ -103032,8 +103032,8 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              969,
-              500
+              1899,
+              1000
             ],
             "tolerance": 1e-10
           }
@@ -103063,7 +103063,7 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              1909,
+              1889,
               1000
             ],
             "tolerance": 1e-10
@@ -103094,7 +103094,7 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              48,
+              47,
               25
             ],
             "tolerance": 1e-10
@@ -103125,8 +103125,8 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              48,
-              25
+              1889,
+              1000
             ],
             "tolerance": 1e-10
           }
@@ -103156,8 +103156,8 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              1947,
-              1000
+              951,
+              500
             ],
             "tolerance": 1e-10
           }
@@ -103211,7 +103211,7 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              1919,
+              1879,
               1000
             ],
             "tolerance": 1e-10
@@ -103246,7 +103246,7 @@
           },
           {
             "path": "/result/ranking/2/geography",
-            "value": "046018"
+            "value": "046013"
           },
           {
             "path": "/result/ranking/3/geography",
@@ -103254,11 +103254,11 @@
           },
           {
             "path": "/result/ranking/4/geography",
-            "value": "046033"
+            "value": "046018"
           },
           {
             "path": "/result/ranking/5/geography",
-            "value": "046013"
+            "value": "046033"
           }
         ]
       },
@@ -103306,8 +103306,8 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              969,
-              500
+              1899,
+              1000
             ],
             "tolerance": 1e-10
           }
@@ -103337,7 +103337,7 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              1909,
+              1889,
               1000
             ],
             "tolerance": 1e-10
@@ -103368,7 +103368,7 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              48,
+              47,
               25
             ],
             "tolerance": 1e-10
@@ -103399,8 +103399,8 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              48,
-              25
+              1889,
+              1000
             ],
             "tolerance": 1e-10
           }
@@ -103430,8 +103430,8 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              1947,
-              1000
+              951,
+              500
             ],
             "tolerance": 1e-10
           }
@@ -103485,7 +103485,7 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              1919,
+              1879,
               1000
             ],
             "tolerance": 1e-10
@@ -103520,7 +103520,7 @@
           },
           {
             "path": "/result/ranking/2/geography",
-            "value": "046018"
+            "value": "046013"
           },
           {
             "path": "/result/ranking/3/geography",
@@ -103528,11 +103528,11 @@
           },
           {
             "path": "/result/ranking/4/geography",
-            "value": "046033"
+            "value": "046018"
           },
           {
             "path": "/result/ranking/5/geography",
-            "value": "046013"
+            "value": "046033"
           }
         ]
       },
@@ -103580,8 +103580,8 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              2199,
-              1000
+              439,
+              200
             ],
             "tolerance": 1e-10
           }
@@ -103611,8 +103611,8 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              1097,
-              500
+              217,
+              100
             ],
             "tolerance": 1e-10
           }
@@ -103642,8 +103642,8 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              547,
-              250
+              54,
+              25
             ],
             "tolerance": 1e-10
           }
@@ -103673,7 +103673,7 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              2189,
+              2169,
               1000
             ],
             "tolerance": 1e-10
@@ -103704,7 +103704,7 @@
           {
             "path": "/observations/0/value",
             "fraction": [
-              2197,
+              2187,
               1000
             ],
             "tolerance": 1e-10
@@ -103759,8 +103759,8 @@
           {
             "path": "/observations/1/value",
             "fraction": [
-              1097,
-              500
+              2159,
+              1000
             ],
             "tolerance": 1e-10
           }
@@ -103798,15 +103798,15 @@
           },
           {
             "path": "/result/ranking/3/geography",
-            "value": "046033"
-          },
-          {
-            "path": "/result/ranking/4/geography",
             "value": "046024"
           },
           {
-            "path": "/result/ranking/5/geography",
+            "path": "/result/ranking/4/geography",
             "value": "046018"
+          },
+          {
+            "path": "/result/ranking/5/geography",
+            "value": "046033"
           }
         ]
       },

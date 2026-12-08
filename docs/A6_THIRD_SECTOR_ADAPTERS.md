@@ -2,23 +2,23 @@
 
 Un carrier `thirdSector`, tre viste: `total` (densità pubblica non arrotondata, ogni 1.000 residenti), `registeredEntities` (conteggio) e `nativeRatio` (componenti del rapporto). La stringa formattata a due decimali non sostituisce il valore numerico. Confronto e rango sono descrittivi; il rapporto ponderato è ammesso soltanto nella vista nativa, sommando i conteggi e le popolazioni dei Comuni selezionati.
 
-La fotografia RUNTS è del 29 novembre 2026 (decisione di Ema, 29/11/2026; prima 11 ottobre 2026; file `20261129_iscritti_v1.1.xlsx` letto da `scripts/runts_list.py`), in tutte le sezioni, per codice fiscale univoco e sede legale corrente. Il denominatore Istat è del 1° gennaio 2026. `2026` è un alias della fotografia, mai una media annuale; le osservazioni conservano la data esatta e i rapporti nativi espongono separatamente le date dei componenti. Le sedi non misurano attività, servizi, persone occupate o volontari, né tutte le associazioni locali.
+La fotografia RUNTS è dell'8 dicembre 2026 (decisione di Ema, 29/11/2026: ripubblicare alla data dell'elenco; prima 29 novembre e 11 ottobre 2026; file `20261208_iscritti_v1.0.xlsx` letto da `scripts/runts_list.py`), in tutte le sezioni, per codice fiscale univoco e sede legale corrente. Il denominatore Istat è del 1° gennaio 2026. `2026` è un alias della fotografia, mai una media annuale; le osservazioni conservano la data esatta e i rapporti nativi espongono separatamente le date dei componenti. Le sedi non misurano attività, servizi, persone occupate o volontari, né tutte le associazioni locali.
 
 | Comune | Enti | Residenti 1 gennaio 2026 |
 |---|---:|---:|
-| Camaiore | 85 | 31.763 |
+| Camaiore | 87 | 31.763 |
 | Forte dei Marmi | 24 | 6.550 |
-| Massarosa | 53 | 21.782 |
+| Massarosa | 55 | 21.782 |
 | Pietrasanta | 68 | 22.678 |
-| Seravezza | 50 | 12.284 |
+| Seravezza | 51 | 12.284 |
 | Stazzema | 13 | 2.783 |
-| Viareggio | 175 | 60.680 |
+| Viareggio | 179 | 60.680 |
 
-Il rapporto Versilia è `468 / 158520 × 1000 = 2,952308856926571`. Non è la media semplice dei sette tassi. Le sedi legali attribuite una volta al Comune rendono additivi i conteggi della fotografia; ciò non dimostra una distribuzione disgiunta delle attività svolte dagli enti. I sottogruppi usano soltanto i propri componenti.
+Il rapporto Versilia è `477 / 158520 × 1000 = 3,0090840272520816`. Non è la media semplice dei sette tassi. Le sedi legali attribuite una volta al Comune rendono additivi i conteggi della fotografia; ciò non dimostra una distribuzione disgiunta delle attività svolte dagli enti. I sottogruppi usano soltanto i propri componenti.
 
 ## Evidenza e limiti
 
-`data/source-snapshots/runts-public-2026-11-29.json` congela gli aggregati normalizzati (anche per provincia) e l'hash dell'Excel ufficiale. Il workbook e i record personali individuali non sono versionati: l'adapter rigioca gli aggregati, non la deduplicazione dei codici fiscali o l'attribuzione originaria delle sedi. Le popolazioni sono congelate separatamente nei componenti; nessuna retro-derivazione da tassi arrotondati. Confronto Toscana/Italia dallo stesso file e con la stessa regola, in `meta.benchmark`: Toscana 12.044 enti (3,29 ogni 1.000), Italia 155.138 (2,63; tutte le sedi legali dell'elenco, comprese le sigle delle vecchie province sarde).
+`data/source-snapshots/runts-public-2026-12-08.json` congela gli aggregati normalizzati (anche per provincia) e l'hash dell'Excel ufficiale. Il workbook e i record personali individuali non sono versionati: l'adapter rigioca gli aggregati, non la deduplicazione dei codici fiscali o l'attribuzione originaria delle sedi. Le popolazioni sono congelate separatamente nei componenti; nessuna retro-derivazione da tassi arrotondati. Confronto Toscana/Italia dallo stesso file e con la stessa regola, in `meta.benchmark`: Toscana 12.066 enti (3,30 ogni 1.000), Italia 155.398 (2,64; tutte le sedi legali dell'elenco, comprese le sigle delle vecchie province sarde).
 
 Hash dei byte, fingerprint completo dell'oggetto e fingerprint del carrier pubblico sono verificati anche dopo la cache; tutte le identità comunali, formule e somme territoriali sono riconciliate. La provenienza conserva il puntatore pubblico, il puntatore alla riga normalizzata, l'hash del documento originario e il perimetro reale del replay. `nativeRecordReplayAvailable=false` distingue l'evidenza aggregata dai record originali.
 

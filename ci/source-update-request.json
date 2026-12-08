@@ -6,7 +6,12 @@
   "agcomFtth": false,
   "istatTourism": [],
   "mefFiscalProbe": [],
-  "sourceProbe": [],
+  "sourceProbe": [
+    {
+      "name": "sisbon-public-2026-12-08",
+      "url": "https://sisbon.regione.toscana.it/api/v1/sisbon/map_public?format=csv"
+    }
+  ],
   "ispraSoil": [],
   "aciVehicles": [],
   "omiResidential": [],
@@ -51,7 +56,7 @@
   "lotto7Agriculture": false,
   "lotto8Agriculture": false,
   "lotto10CoastProbe": false,
-  "lotto11Territory": false,
+  "lotto11Territory": true,
   "lotto11UcsProbe": false,
   "lotto11PrcProbe": false,
   "lotto11Prc": false,

@@ -39094,19 +39094,19 @@
         "theme": "comunita",
         "label": "Enti del Terzo settore ogni 1.000 residenti",
         "shortLabel": "Terzo settore",
-        "description": "Enti con sede legale nel Comune iscritti al RUNTS alla data 29 novembre 2026, ogni 1.000 residenti al 1° gennaio 2026.",
+        "description": "Enti con sede legale nel Comune iscritti al RUNTS alla data 8 dicembre 2026, ogni 1.000 residenti al 1° gennaio 2026.",
         "unit": "per1000",
-        "year": "2026-11-29",
+        "year": "2026-12-08",
         "source": "Ministero del Lavoro — RUNTS",
         "polarity": "neutral",
         "benchmark": {
-          "year": "2026-11-29",
-          "tuscany": 3.2914100319685438,
-          "italy": 2.6320080875658016,
+          "year": "2026-12-08",
+          "tuscany": 3.297422238934943,
+          "italy": 2.636419141612954,
           "source": "RUNTS — stesso elenco dei Comuni; Istat POSAS",
           "url": "https://servizi.lavoro.gov.it/runts/it-it/Lista-enti",
-          "sourceSnapshot": "data/source-snapshots/runts-public-2026-11-29.json",
-          "note": "Stesso elenco del 29 novembre 2026 e stessa regola dei Comuni (codice fiscale univoco, sede legale, tutte le sezioni): Toscana 12.044 enti / 3.659.222 residenti, Italia 155.138 / 58.942.828, residenti al 1° gennaio 2026. Italia = tutte le sedi legali dell'elenco."
+          "sourceSnapshot": "data/source-snapshots/runts-public-2026-12-08.json",
+          "note": "Stesso elenco del 8 dicembre 2026 e stessa regola dei Comuni (codice fiscale univoco, sede legale, tutte le sezioni): Toscana 12.066 enti / 3.659.222 residenti, Italia 155.398 / 58.942.828, residenti al 1° gennaio 2026. Italia = tutte le sedi legali dell'elenco."
         }
       },
       "sourceUrl": "https://servizi.lavoro.gov.it/runts/it-it/Lista-enti",
@@ -39115,12 +39115,12 @@
           "town": "Massarosa",
           "code": "046018",
           "slug": "massarosa",
-          "value": 2.433201726195942,
-          "formatted": "2,43 ogni 1.000",
+          "value": 2.5250206592599396,
+          "formatted": "2,53 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 2.433201726195942,
-          "registeredEntities": 53,
+          "benchmarkValue": 2.5250206592599396,
+          "registeredEntities": 55,
           "residentPopulation": 21782,
           "populationReference": "2026-01-01"
         },
@@ -39128,12 +39128,12 @@
           "town": "Viareggio",
           "code": "046033",
           "slug": "viareggio",
-          "value": 2.883981542518128,
-          "formatted": "2,88 ogni 1.000",
+          "value": 2.949901120632828,
+          "formatted": "2,95 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 2.883981542518128,
-          "registeredEntities": 175,
+          "benchmarkValue": 2.949901120632828,
+          "registeredEntities": 179,
           "residentPopulation": 60680,
           "populationReference": "2026-01-01"
         },
@@ -39141,12 +39141,12 @@
           "town": "Camaiore",
           "code": "046005",
           "slug": "camaiore",
-          "value": 2.6760696407770044,
-          "formatted": "2,68 ogni 1.000",
+          "value": 2.7390359852658754,
+          "formatted": "2,74 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 2.6760696407770044,
-          "registeredEntities": 85,
+          "benchmarkValue": 2.7390359852658754,
+          "registeredEntities": 87,
           "residentPopulation": 31763,
           "populationReference": "2026-01-01"
         },
@@ -39167,12 +39167,12 @@
           "town": "Seravezza",
           "code": "046028",
           "slug": "seravezza",
-          "value": 4.0703353956366,
-          "formatted": "4,07 ogni 1.000",
+          "value": 4.151742103549332,
+          "formatted": "4,15 ogni 1.000",
           "series": null,
           "normalized": null,
-          "benchmarkValue": 4.0703353956366,
-          "registeredEntities": 50,
+          "benchmarkValue": 4.151742103549332,
+          "registeredEntities": 51,
           "residentPopulation": 12284,
           "populationReference": "2026-01-01"
         },
@@ -39204,18 +39204,18 @@
         }
       ],
       "aggregate": {
-        "value": 2.952308856926571,
+        "value": 3.0090840272520816,
         "label": "Densità Versilia",
-        "note": "468 enti con sede legale nei sette Comuni; 158.520 residenti al 1° gennaio 2026."
+        "note": "477 enti con sede legale nei sette Comuni; 158.520 residenti al 1° gennaio 2026."
       },
       "normalizedAggregate": null,
       "method": {
         "type": "Elaborazione Osservatorio su RUNTS e Istat",
         "formula": "enti RUNTS con sede legale nel Comune / residenti Istat al 1° gennaio 2026 × 1.000",
-        "caveat": "Fotografia del registro alla data 29 novembre 2026. Conteggio per codice fiscale univoco e sede legale, in tutte le sezioni. La sede non misura attività o servizi effettivamente svolti nel territorio. Popolazione al 1° gennaio 2026; nessuna variazione calcolata rispetto ai tassi 2025 non riconciliati.",
+        "caveat": "Fotografia del registro alla data 8 dicembre 2026. Conteggio per codice fiscale univoco e sede legale, in tutte le sezioni. La sede non misura attività o servizi effettivamente svolti nel territorio. Popolazione al 1° gennaio 2026; nessuna variazione calcolata rispetto ai tassi 2025 non riconciliati.",
         "coverage": "7/7",
-        "sourceSnapshot": "data/source-snapshots/runts-public-2026-11-29.json",
-        "referenceDate": "2026-11-29",
+        "sourceSnapshot": "data/source-snapshots/runts-public-2026-12-08.json",
+        "referenceDate": "2026-12-08",
         "populationReference": "2026-01-01"
       }
     },
@@ -55975,7 +55975,7 @@
         "shortLabel": "Prezzi carburanti",
         "description": "Mediana comunale dei prezzi self-service negli impianti attivi MIMIT. Stazzema è n.d. perché non risultano impianti attivi.",
         "unit": "eurliter",
-        "year": "2026-11-27",
+        "year": "2026-12-07",
         "source": "MIMIT — Osservaprezzi carburanti",
         "polarity": "neutral",
         "compositeType": "securityMeasures",
@@ -55993,7 +55993,7 @@
           "town": "Massarosa",
           "code": "046018",
           "slug": "massarosa",
-          "value": 1.92,
+          "value": 1.88,
           "formatted": "",
           "series": {
             "years": [
@@ -56003,7 +56003,8 @@
               "2026-10-03",
               "2026-10-10",
               "2026-11-12",
-              "2026-11-27"
+              "2026-11-27",
+              "2026-12-07"
             ],
             "values": [
               1.987,
@@ -56012,22 +56013,23 @@
               2.097,
               2.077,
               1.949,
-              1.92
+              1.92,
+              1.88
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.92,
+          "benchmarkValue": 1.88,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.92,
+              "value": 1.88,
               "unit": "eurliter"
             },
             {
               "label": "Gasolio self",
               "selectorLabel": "Gasolio self",
-              "value": 2.188,
+              "value": 2.16,
               "unit": "eurliter"
             }
           ],
@@ -56041,7 +56043,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 1.987,
@@ -56050,7 +56053,8 @@
                 2.097,
                 2.077,
                 1.949,
-                1.92
+                1.92,
+                1.88
               ]
             },
             "Gasolio self": {
@@ -56061,7 +56065,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 2.088,
@@ -56070,7 +56075,8 @@
                 2.299,
                 2.277,
                 2.199,
-                2.188
+                2.188,
+                2.16
               ]
             }
           }
@@ -56079,7 +56085,7 @@
           "town": "Viareggio",
           "code": "046033",
           "slug": "viareggio",
-          "value": 1.919,
+          "value": 1.879,
           "formatted": "",
           "series": {
             "years": [
@@ -56089,7 +56095,8 @@
               "2026-10-03",
               "2026-10-10",
               "2026-11-12",
-              "2026-11-27"
+              "2026-11-27",
+              "2026-12-07"
             ],
             "values": [
               1.994,
@@ -56098,22 +56105,23 @@
               1.994,
               1.994,
               1.96,
-              1.919
+              1.919,
+              1.879
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.919,
+          "benchmarkValue": 1.879,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.919,
+              "value": 1.879,
               "unit": "eurliter"
             },
             {
               "label": "Gasolio self",
               "selectorLabel": "Gasolio self",
-              "value": 2.194,
+              "value": 2.159,
               "unit": "eurliter"
             }
           ],
@@ -56127,7 +56135,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 1.994,
@@ -56136,7 +56145,8 @@
                 1.994,
                 1.994,
                 1.96,
-                1.919
+                1.919,
+                1.879
               ]
             },
             "Gasolio self": {
@@ -56147,7 +56157,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 2.099,
@@ -56156,7 +56167,8 @@
                 2.194,
                 2.254,
                 2.199,
-                2.194
+                2.194,
+                2.159
               ]
             }
           }
@@ -56165,7 +56177,7 @@
           "town": "Camaiore",
           "code": "046005",
           "slug": "camaiore",
-          "value": 1.938,
+          "value": 1.899,
           "formatted": "",
           "series": {
             "years": [
@@ -56175,7 +56187,8 @@
               "2026-10-03",
               "2026-10-10",
               "2026-11-12",
-              "2026-11-27"
+              "2026-11-27",
+              "2026-12-07"
             ],
             "values": [
               1.999,
@@ -56184,22 +56197,23 @@
               2.079,
               2.03,
               1.949,
-              1.938
+              1.938,
+              1.899
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.938,
+          "benchmarkValue": 1.899,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.938,
+              "value": 1.899,
               "unit": "eurliter"
             },
             {
               "label": "Gasolio self",
               "selectorLabel": "Gasolio self",
-              "value": 2.199,
+              "value": 2.195,
               "unit": "eurliter"
             }
           ],
@@ -56213,7 +56227,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 1.999,
@@ -56222,7 +56237,8 @@
                 2.079,
                 2.03,
                 1.949,
-                1.938
+                1.938,
+                1.899
               ]
             },
             "Gasolio self": {
@@ -56233,7 +56249,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 2.089,
@@ -56242,7 +56259,8 @@
                 2.299,
                 2.289,
                 2.199,
-                2.199
+                2.199,
+                2.195
               ]
             }
           }
@@ -56251,7 +56269,7 @@
           "town": "Pietrasanta",
           "code": "046024",
           "slug": "pietrasanta",
-          "value": 1.92,
+          "value": 1.889,
           "formatted": "",
           "series": {
             "years": [
@@ -56261,7 +56279,8 @@
               "2026-10-03",
               "2026-10-10",
               "2026-11-12",
-              "2026-11-27"
+              "2026-11-27",
+              "2026-12-07"
             ],
             "values": [
               1.999,
@@ -56270,22 +56289,23 @@
               1.999,
               2.01,
               1.949,
-              1.92
+              1.92,
+              1.889
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.92,
+          "benchmarkValue": 1.889,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.92,
+              "value": 1.889,
               "unit": "eurliter"
             },
             {
               "label": "Gasolio self",
               "selectorLabel": "Gasolio self",
-              "value": 2.189,
+              "value": 2.169,
               "unit": "eurliter"
             }
           ],
@@ -56299,7 +56319,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 1.999,
@@ -56308,7 +56329,8 @@
                 1.999,
                 2.01,
                 1.949,
-                1.92
+                1.92,
+                1.889
               ]
             },
             "Gasolio self": {
@@ -56319,7 +56341,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 2.099,
@@ -56328,7 +56351,8 @@
                 2.199,
                 2.23,
                 2.199,
-                2.189
+                2.189,
+                2.169
               ]
             }
           }
@@ -56337,7 +56361,7 @@
           "town": "Seravezza",
           "code": "046028",
           "slug": "seravezza",
-          "value": 1.947,
+          "value": 1.902,
           "formatted": "",
           "series": {
             "years": [
@@ -56347,7 +56371,8 @@
               "2026-10-03",
               "2026-10-10",
               "2026-11-12",
-              "2026-11-27"
+              "2026-11-27",
+              "2026-12-07"
             ],
             "values": [
               1.994,
@@ -56356,22 +56381,23 @@
               2.03,
               2.03,
               1.999,
-              1.947
+              1.947,
+              1.902
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.947,
+          "benchmarkValue": 1.902,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.947,
+              "value": 1.902,
               "unit": "eurliter"
             },
             {
               "label": "Gasolio self",
               "selectorLabel": "Gasolio self",
-              "value": 2.197,
+              "value": 2.187,
               "unit": "eurliter"
             }
           ],
@@ -56385,7 +56411,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 1.994,
@@ -56394,7 +56421,8 @@
                 2.03,
                 2.03,
                 1.999,
-                1.947
+                1.947,
+                1.902
               ]
             },
             "Gasolio self": {
@@ -56405,7 +56433,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 2.079,
@@ -56414,7 +56443,8 @@
                 2.23,
                 2.291,
                 2.212,
-                2.197
+                2.197,
+                2.187
               ]
             }
           }
@@ -56423,7 +56453,7 @@
           "town": "Forte dei Marmi",
           "code": "046013",
           "slug": "forte-dei-marmi",
-          "value": 1.909,
+          "value": 1.889,
           "formatted": "",
           "series": {
             "years": [
@@ -56433,7 +56463,8 @@
               "2026-10-03",
               "2026-10-10",
               "2026-11-12",
-              "2026-11-27"
+              "2026-11-27",
+              "2026-12-07"
             ],
             "values": [
               1.979,
@@ -56442,22 +56473,23 @@
               2.03,
               2.011,
               1.96,
-              1.909
+              1.909,
+              1.889
             ]
           },
           "normalized": null,
-          "benchmarkValue": 1.909,
+          "benchmarkValue": 1.889,
           "parts": [
             {
               "label": "Benzina self",
               "selectorLabel": "Benzina self",
-              "value": 1.909,
+              "value": 1.889,
               "unit": "eurliter"
             },
             {
               "label": "Gasolio self",
               "selectorLabel": "Gasolio self",
-              "value": 2.194,
+              "value": 2.17,
               "unit": "eurliter"
             }
           ],
@@ -56471,7 +56503,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 1.979,
@@ -56480,7 +56513,8 @@
                 2.03,
                 2.011,
                 1.96,
-                1.909
+                1.909,
+                1.889
               ]
             },
             "Gasolio self": {
@@ -56491,7 +56525,8 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
                 2.089,
@@ -56500,7 +56535,8 @@
                 2.215,
                 2.242,
                 2.194,
-                2.194
+                2.194,
+                2.17
               ]
             }
           }
@@ -56519,9 +56555,11 @@
               "2026-10-03",
               "2026-10-10",
               "2026-11-12",
-              "2026-11-27"
+              "2026-11-27",
+              "2026-12-07"
             ],
             "values": [
+              null,
               null,
               null,
               null,
@@ -56557,9 +56595,11 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
+                null,
                 null,
                 null,
                 null,
@@ -56577,9 +56617,11 @@
                 "2026-10-03",
                 "2026-10-10",
                 "2026-11-12",
-                "2026-11-27"
+                "2026-11-27",
+                "2026-12-07"
               ],
               "values": [
+                null,
                 null,
                 null,
                 null,
@@ -56593,20 +56635,20 @@
         }
       ],
       "aggregate": {
-        "value": 1.9255000000000002,
+        "value": 1.8896666666666666,
         "label": "Media delle mediane comunali disponibili",
         "note": "Media semplice dei sei Comuni con impianti attivi; Stazzema resta n.d.",
         "parts": [
           {
             "label": "Benzina self",
             "selectorLabel": "Benzina self",
-            "value": 1.9255000000000002,
+            "value": 1.8896666666666666,
             "unit": "eurliter"
           },
           {
             "label": "Gasolio self",
             "selectorLabel": "Gasolio self",
-            "value": 2.1935,
+            "value": 2.1733333333333333,
             "unit": "eurliter"
           }
         ]
@@ -56615,7 +56657,7 @@
       "method": {
         "type": "Elaborazione Osservatorio su open data MIMIT",
         "formula": "Mediana dei prezzi self-service degli impianti attivi per Comune e carburante.",
-        "caveat": "Ultima fotografia: 27 novembre 2026. Serie validata dal 14 agosto 2026; Stazzema non ha impianti attivi nel dataset.",
+        "caveat": "Ultima fotografia: 7 dicembre 2026. Serie validata dal 14 agosto 2026; Stazzema non ha impianti attivi nel dataset.",
         "coverage": "6/7"
       }
     },
