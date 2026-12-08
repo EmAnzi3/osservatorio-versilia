@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Patrimonio immobiliare dei Comuni: censimento MEF degli immobili pubblici (rilevazione 2023).
+"""Patrimonio immobiliare dei Comuni: censimento MEF degli immobili pubblici (ultima rilevazione pubblicata).
 
 `update_source_data.py mef-public-property` (oppure `--dir` con gli archivi già scaricati) legge i 20 archivi
 regionali «Amministrazioni Comunali» dei beni immobili e delle detenzioni a favore di terzi pubblicati dal
 Dipartimento dell'Economia del MEF (licenza CC BY 4.0) e il file di adempimento, e scrive
-`data/source-snapshots/mef-immobili-comunali-2023.json` con, per i sette Comuni, la Toscana e l'Italia:
+`data/source-snapshots/mef-immobili-comunali-AAAA.json` con, per i sette Comuni, la Toscana e l'Italia:
 
 - beni posseduti dal Comune (righe con titolo di proprietà; tipologia amministrazione «Comuni»), distinti in
   fabbricati e terreni;
@@ -23,6 +23,8 @@ import hashlib
 import io
 import json
 import re
+import time
+import urllib.error
 import urllib.request
 import zipfile
 from collections import Counter
@@ -31,14 +33,14 @@ from pathlib import Path
 from typing import Any, Iterator
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "data/source-snapshots/mef-immobili-comunali-2023.json"
-YEAR = 2023
+
+YEAR = 2024
 PAGES = {
-    "immobili": "https://www.de.mef.gov.it/it/attivita_istituzionali/patrimonio_pubblico/censimento_immobili_pubblici/open_data_immobili/dati_immobili_2023.html",
-    "detenzioni": "https://www.de.mef.gov.it/it/attivita_istituzionali/patrimonio_pubblico/censimento_immobili_pubblici/open_data_immobili/detenzioni_favore_di_terzi_2023.html",
+    "immobili": f"https://www.de.mef.gov.it/it/attivita_istituzionali/patrimonio_pubblico/censimento_immobili_pubblici/open_data_immobili/dati_immobili_{YEAR}.html",
+    "detenzioni": f"https://www.de.mef.gov.it/it/attivita_istituzionali/patrimonio_pubblico/censimento_immobili_pubblici/open_data_immobili/detenzioni_favore_di_terzi_{YEAR}.html",
 }
-BASE = "https://www.de.mef.gov.it/export/sites/sitode/modules/documenti_it/attivo_patrimonio/immobili_2023"
-ADEMPIMENTO = BASE + "/Dati_Adempimento_Anno_2023.csv"
+BASE = f"https://www.de.mef.gov.it/modules/documenti_it/attivo_patrimonio/immobili_{YEAR}"
+ADEMPIMENTO = BASE + f"/Dati_Adempimento_Anno_{YEAR}.csv"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OsservatorioVersilia-data-audit/1.0)"}
 TOWNS = {"046005": ("Camaiore", "B455"), "046013": ("Forte dei Marmi", "D730"), "046018": ("Massarosa", "F035"),
          "046024": ("Pietrasanta", "G628"), "046028": ("Seravezza", "I622"), "046030": ("Stazzema", "I942"),
@@ -61,8 +63,17 @@ class PropertyError(RuntimeError):
 
 
 def fetch(url: str) -> bytes:
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=600) as r:
-        return r.read()
+    last: Exception | None = None
+    for attempt in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=600) as r:
+                return r.read()
+        except (urllib.error.URLError, ConnectionError, TimeoutError) as error:
+            if isinstance(error, urllib.error.HTTPError) and error.code == 404:
+                raise
+            last = error
+            time.sleep(10 * (attempt + 1))
+    raise PropertyError(f"{url}: {last}")
 
 
 def archive_names(page: str, prefix: str) -> list[str]:
@@ -145,9 +156,13 @@ def build(load) -> dict[str, Any]:
                 else:
                     for acc in targets:
                         acc["contracts"] += 1
-    adem_raw = load("adempimento", "Dati_Adempimento_Anno_2023.csv")
+    adem_raw = load("adempimento", f"Dati_Adempimento_Anno_{YEAR}.csv")
     adem = {}
-    for row in csv.DictReader(io.StringIO(adem_raw.decode("utf-8-sig")), delimiter=";"):
+    try:
+        adem_text = adem_raw.decode("utf-8-sig")
+    except UnicodeDecodeError:  # il file 2024 è in Windows-1252, quello 2023 in UTF-8
+        adem_text = adem_raw.decode("cp1252")
+    for row in csv.DictReader(io.StringIO(adem_text), delimiter=";"):
         if row["Tipologia Amministrazione"] == "Comuni" and row["Cod. Comune (Amministrazione)"] in codes:
             adem[codes[row["Cod. Comune (Amministrazione)"]]] = row
     errors, out_towns = [], {}
@@ -157,12 +172,14 @@ def build(load) -> dict[str, Any]:
         if a is None:
             errors.append(f"{code}: assente nel file di adempimento")
         else:
-            if int(a["Numero beni in proprieta'"]) != rec["owned"]:
-                errors.append(f"{code}: beni {rec['owned']} invece di {a['Numero beni in proprieta' + chr(39)]}")
-            if int(a["Numero beni in detenzione"] or 0) > rec["contracts"]:
-                errors.append(f"{code}: contratti {rec['contracts']} meno dei beni in detenzione {a['Numero beni in detenzione']}")
-            rec["adempimento"] = {"beniProprieta": int(a["Numero beni in proprieta'"]),
-                                  "beniDetenzione": int(a["Numero beni in detenzione"] or 0),
+            owned_col = next(c for c in a if c.startswith("Numero beni in propriet"))
+            contracts_col = "Numero detenzioni a terzi" if "Numero detenzioni a terzi" in a else None
+            if int(a[owned_col]) != rec["owned"]:
+                errors.append(f"{code}: beni {rec['owned']} invece di {a[owned_col]}")
+            if contracts_col and int(a[contracts_col] or 0) != rec["contracts"]:
+                errors.append(f"{code}: contratti {rec['contracts']} invece di {a[contracts_col]}")
+            rec["adempimento"] = {"beniProprieta": int(a[owned_col]),
+                                  "detenzioniTerzi": int(a[contracts_col] or 0) if contracts_col else None,
                                   "comunicazione": a["Invio comunicazione"], "completezza": a["Dich. di completezza dei dati"]}
         out_towns[code] = {"town": TOWNS[code][0], "cadastral": TOWNS[code][1], **rec}
     if errors:
@@ -177,11 +194,11 @@ def build(load) -> dict[str, Any]:
         "states": [{"key": k, "label": LABELS[k], "sourceValue": v if k not in ("third_parties", "undeclared") else None} for k, v in STATES],
         "towns": out_towns,
         "scopes": {"tuscany": finish(tuscany), "italy": finish(italy)},
-        "files": files + [{"name": "Dati_Adempimento_Anno_2023.csv", "bytes": len(adem_raw), "sha256": hashlib.sha256(adem_raw).hexdigest()}],
+        "files": files + [{"name": f"Dati_Adempimento_Anno_{YEAR}.csv", "bytes": len(adem_raw), "sha256": hashlib.sha256(adem_raw).hexdigest()}],
         "qualityGate": {"status": "PASS", "checks": [
             "20 archivi regionali per beni e detenzioni",
             "beni posseduti dei sette Comuni uguali al file di adempimento",
-            "contratti dei sette Comuni non inferiori ai beni in detenzione dichiarati",
+            "contratti con terzi dei sette Comuni uguali alle detenzioni a terzi dichiarate",
             "stato d'uso e natura del bene riconosciuti per ogni riga"]},
     }
 
@@ -195,6 +212,7 @@ def run(folder: Path | None = None) -> Path:
         sub = {"immobili": "opendata_imm/", "detenzioni": "opendata_det/", "adempimento": ""}[kind]
         return fetch(f"{BASE}/{sub}{name}")
     payload = build(load)
+    OUT = ROOT / f"data/source-snapshots/mef-immobili-comunali-{YEAR}.json"
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     return OUT
 

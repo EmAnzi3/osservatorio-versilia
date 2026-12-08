@@ -9212,6 +9212,13 @@
       "observedLatestPeriod": "2023",
       "status": "current",
       "periodVerifiedAt": "2026-11-18T09:00:00+00:00"
+    },
+    "municipalPropertyUse": {
+      "publishedPeriod": "2024",
+      "checkedAt": "2026-12-08T20:30:00+00:00",
+      "observedLatestPeriod": "2024",
+      "status": "current",
+      "periodVerifiedAt": "2026-12-08T20:30:00+00:00"
     }
   },
   "depth": "deep"

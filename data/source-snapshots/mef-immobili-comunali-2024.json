@@ -1,0 +1,528 @@
+{
+ "schemaVersion": 1,
+ "version": "mef-immobili-comunali-2024-v1",
+ "retrieved": "2026-12-08",
+ "publisher": "Ministero dell'Economia e delle Finanze — Dipartimento dell'Economia, censimento degli immobili pubblici",
+ "license": "CC BY 4.0",
+ "year": 2024,
+ "pages": {
+  "immobili": "https://www.de.mef.gov.it/it/attivita_istituzionali/patrimonio_pubblico/censimento_immobili_pubblici/open_data_immobili/dati_immobili_2024.html",
+  "detenzioni": "https://www.de.mef.gov.it/it/attivita_istituzionali/patrimonio_pubblico/censimento_immobili_pubblici/open_data_immobili/detenzioni_favore_di_terzi_2024.html"
+ },
+ "rule": "Beni posseduti: righe dei beni immobili con titolo di proprietà dichiarate dai Comuni (tipologia amministrazione «Comuni»), un bene per riga. Stato d'uso come dichiarato; per i beni dati interamente a terzi la fonte non riporta lo stato. Contratti con terzi: righe del file delle detenzioni a favore di terzi.",
+ "states": [
+  {
+   "key": "direct",
+   "label": "Utilizzati direttamente",
+   "sourceValue": "Utilizzato direttamente"
+  },
+  {
+   "key": "third_parties",
+   "label": "Dati a terzi",
+   "sourceValue": null
+  },
+  {
+   "key": "unused",
+   "label": "Non utilizzati",
+   "sourceValue": "Non utilizzato"
+  },
+  {
+   "key": "unusable",
+   "label": "Inutilizzabili",
+   "sourceValue": "Inutilizzabile"
+  },
+  {
+   "key": "renovation",
+   "label": "In ristrutturazione",
+   "sourceValue": "In ristrutturazione/manutenzione"
+  },
+  {
+   "key": "undeclared",
+   "label": "Stato non dichiarato",
+   "sourceValue": null
+  }
+ ],
+ "towns": {
+  "046005": {
+   "town": "Camaiore",
+   "cadastral": "B455",
+   "owned": 1468,
+   "buildings": 356,
+   "land": 1112,
+   "contracts": 2,
+   "municipalities": 1,
+   "states": {
+    "direct": 872,
+    "third_parties": 1,
+    "unused": 526,
+    "unusable": 27,
+    "renovation": 12,
+    "undeclared": 30
+   },
+   "statesPct": {
+    "direct": 59.400545,
+    "third_parties": 0.06812,
+    "unused": 35.831063,
+    "unusable": 1.839237,
+    "renovation": 0.817439,
+    "undeclared": 2.043597
+   },
+   "adempimento": {
+    "beniProprieta": 1468,
+    "detenzioniTerzi": 2,
+    "comunicazione": "Sì",
+    "completezza": "Sì"
+   }
+  },
+  "046013": {
+   "town": "Forte dei Marmi",
+   "cadastral": "D730",
+   "owned": 472,
+   "buildings": 296,
+   "land": 176,
+   "contracts": 241,
+   "municipalities": 1,
+   "states": {
+    "direct": 184,
+    "third_parties": 237,
+    "unused": 33,
+    "unusable": 2,
+    "renovation": 2,
+    "undeclared": 14
+   },
+   "statesPct": {
+    "direct": 38.983051,
+    "third_parties": 50.211864,
+    "unused": 6.991525,
+    "unusable": 0.423729,
+    "renovation": 0.423729,
+    "undeclared": 2.966102
+   },
+   "adempimento": {
+    "beniProprieta": 472,
+    "detenzioniTerzi": 241,
+    "comunicazione": "Sì",
+    "completezza": "Sì"
+   }
+  },
+  "046018": {
+   "town": "Massarosa",
+   "cadastral": "F035",
+   "owned": 348,
+   "buildings": 95,
+   "land": 253,
+   "contracts": 7,
+   "municipalities": 1,
+   "states": {
+    "direct": 242,
+    "third_parties": 6,
+    "unused": 100,
+    "unusable": 0,
+    "renovation": 0,
+    "undeclared": 0
+   },
+   "statesPct": {
+    "direct": 69.54023,
+    "third_parties": 1.724138,
+    "unused": 28.735632,
+    "unusable": 0.0,
+    "renovation": 0.0,
+    "undeclared": 0.0
+   },
+   "adempimento": {
+    "beniProprieta": 348,
+    "detenzioniTerzi": 7,
+    "comunicazione": "Sì",
+    "completezza": "Sì"
+   }
+  },
+  "046024": {
+   "town": "Pietrasanta",
+   "cadastral": "G628",
+   "owned": 911,
+   "buildings": 430,
+   "land": 481,
+   "contracts": 331,
+   "municipalities": 1,
+   "states": {
+    "direct": 528,
+    "third_parties": 297,
+    "unused": 27,
+    "unusable": 7,
+    "renovation": 0,
+    "undeclared": 52
+   },
+   "statesPct": {
+    "direct": 57.958288,
+    "third_parties": 32.601537,
+    "unused": 2.963776,
+    "unusable": 0.768386,
+    "renovation": 0.0,
+    "undeclared": 5.708013
+   },
+   "adempimento": {
+    "beniProprieta": 911,
+    "detenzioniTerzi": 331,
+    "comunicazione": "Sì",
+    "completezza": "Sì"
+   }
+  },
+  "046028": {
+   "town": "Seravezza",
+   "cadastral": "I622",
+   "owned": 975,
+   "buildings": 441,
+   "land": 534,
+   "contracts": 5,
+   "municipalities": 1,
+   "states": {
+    "direct": 411,
+    "third_parties": 5,
+    "unused": 549,
+    "unusable": 1,
+    "renovation": 9,
+    "undeclared": 0
+   },
+   "statesPct": {
+    "direct": 42.153846,
+    "third_parties": 0.512821,
+    "unused": 56.307692,
+    "unusable": 0.102564,
+    "renovation": 0.923077,
+    "undeclared": 0.0
+   },
+   "adempimento": {
+    "beniProprieta": 975,
+    "detenzioniTerzi": 5,
+    "comunicazione": "Sì",
+    "completezza": "Sì"
+   }
+  },
+  "046030": {
+   "town": "Stazzema",
+   "cadastral": "I942",
+   "owned": 251,
+   "buildings": 24,
+   "land": 227,
+   "contracts": 0,
+   "municipalities": 1,
+   "states": {
+    "direct": 232,
+    "third_parties": 0,
+    "unused": 8,
+    "unusable": 10,
+    "renovation": 1,
+    "undeclared": 0
+   },
+   "statesPct": {
+    "direct": 92.430279,
+    "third_parties": 0.0,
+    "unused": 3.187251,
+    "unusable": 3.984064,
+    "renovation": 0.398406,
+    "undeclared": 0.0
+   },
+   "adempimento": {
+    "beniProprieta": 251,
+    "detenzioniTerzi": 0,
+    "comunicazione": "Sì",
+    "completezza": "Sì"
+   }
+  },
+  "046033": {
+   "town": "Viareggio",
+   "cadastral": "L833",
+   "owned": 3401,
+   "buildings": 2829,
+   "land": 572,
+   "contracts": 1477,
+   "municipalities": 1,
+   "states": {
+    "direct": 264,
+    "third_parties": 1450,
+    "unused": 599,
+    "unusable": 3,
+    "renovation": 2,
+    "undeclared": 1083
+   },
+   "statesPct": {
+    "direct": 7.762423,
+    "third_parties": 42.634519,
+    "unused": 17.612467,
+    "unusable": 0.088209,
+    "renovation": 0.058806,
+    "undeclared": 31.843575
+   },
+   "adempimento": {
+    "beniProprieta": 3401,
+    "detenzioniTerzi": 1477,
+    "comunicazione": "Sì",
+    "completezza": "Sì"
+   }
+  }
+ },
+ "scopes": {
+  "tuscany": {
+   "owned": 162426,
+   "buildings": 86297,
+   "land": 76129,
+   "contracts": 38715,
+   "municipalities": 271,
+   "states": {
+    "direct": 95038,
+    "third_parties": 37982,
+    "unused": 18856,
+    "unusable": 2056,
+    "renovation": 889,
+    "undeclared": 7605
+   },
+   "statesPct": {
+    "direct": 58.511568,
+    "third_parties": 23.384187,
+    "unused": 11.608979,
+    "unusable": 1.265807,
+    "renovation": 0.547326,
+    "undeclared": 4.682132
+   }
+  },
+  "italy": {
+   "owned": 2273840,
+   "buildings": 928163,
+   "land": 1345677,
+   "contracts": 302375,
+   "municipalities": 7335,
+   "states": {
+    "direct": 1187208,
+    "third_parties": 332189,
+    "unused": 539202,
+    "unusable": 36236,
+    "renovation": 10125,
+    "undeclared": 168880
+   },
+   "statesPct": {
+    "direct": 52.211589,
+    "third_parties": 14.609163,
+    "unused": 23.713278,
+    "unusable": 1.593604,
+    "renovation": 0.445282,
+    "undeclared": 7.427084
+   }
+  }
+ },
+ "files": [
+  {
+   "name": "Imm_Amministrazioni_Comunali_ABRUZZO_2024.zip",
+   "bytes": 3323267,
+   "sha256": "37d9a5137de1bd456e1355705c459cbab79986bb3eee8b056718981dbc5382e2"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_BASILICATA_2024.zip",
+   "bytes": 1177696,
+   "sha256": "4bd7e96979115ab601b31ae6fb26101bcd5f5a6595edc076ddadb0f4d0fa0631"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_CALABRIA_2024.zip",
+   "bytes": 1713380,
+   "sha256": "280b3cc6049b7feac4275c0352d79658559a1db5d169de14cd4917ccccb10f4d"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_CAMPANIA_2024.zip",
+   "bytes": 3929267,
+   "sha256": "0d60b7bc826026c03f73fda5bdb91df95695a3d412abc7c8d1c1bb8222ee4600"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_EMILIA-ROMAGNA_2024.zip",
+   "bytes": 5929753,
+   "sha256": "e74e9ebc70f3118ef75a3ee9450a32b2cd0a3d11b6691b70d801d3971d11423f"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_FRIULI-VENEZIA-GIULIA_2024.zip",
+   "bytes": 2308055,
+   "sha256": "d35e8b9dc14863da8d5b8f270cccec9e03a150db92e98bedfc11648f0da77e5b"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_LAZIO_2024.zip",
+   "bytes": 3562637,
+   "sha256": "482dc724a2ccd211cc1c1686e6bbe20c253ee0fc46f01068e829d08d96611f3c"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_LIGURIA_2024.zip",
+   "bytes": 1673291,
+   "sha256": "5e4fb2903d30224817ffcdd72a7fea5c152a77f4c45737bae31fa4ee84ba1751"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_LOMBARDIA_2024.zip",
+   "bytes": 10073862,
+   "sha256": "be3da8c0d2d6d68954b6dfd13823a9342167e43011d085f53acfe6d3416818c2"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_MARCHE_2024.zip",
+   "bytes": 2845140,
+   "sha256": "465c587315e5ff0ffe96e5e50277832c207345aca57b3776bbdbc598f186a60d"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_MOLISE_2024.zip",
+   "bytes": 925710,
+   "sha256": "656b7c46f2a98568f4e30bdfad3d34862afd64032287211cd9a55678e4f6c136"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_PIEMONTE_2024.zip",
+   "bytes": 7969998,
+   "sha256": "dadea01e8532c8ff78248ab825dba849306103ecf222bdfdc14ddf89aa043565"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_PUGLIA_2024.zip",
+   "bytes": 3096368,
+   "sha256": "970802aaf80cac83021dd3e87a894adc08cc38f4868ddc20b1fa20289f6e106a"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_SARDEGNA_2024.zip",
+   "bytes": 2457276,
+   "sha256": "c617de7b21db4112193522c4ece86f6f00ead960fe42a39fa249176b45aef68d"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_SICILIA_2024.zip",
+   "bytes": 2221733,
+   "sha256": "8855cb6a754e4e1f16413836d383c21c887f5fe60924fd6fdd8b9866a84e6255"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_TOSCANA_2024.zip",
+   "bytes": 4878939,
+   "sha256": "439946c8289ce51aaf9d6230e4415c692d2cd9aef77948e87c3a922ea414e79f"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_TRENTINO-ALTO-ADIGE_2024.zip",
+   "bytes": 1850931,
+   "sha256": "7dcca7ffd6599cbb39c97f9b9ba3771589495cf37db36f4435d08d53eebe6fc0"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_UMBRIA_2024.zip",
+   "bytes": 1293105,
+   "sha256": "61a49bffde8bfcbd0c0c6c14fccfe26c1f6c23cea7eb179f388c6ed7695d7865"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_VALLE-D_AOSTA_2024.zip",
+   "bytes": 582428,
+   "sha256": "11e03bd2afbd448df7c50c60f8a64e05f4f74b552f6dd6499c7e09315cef7b04"
+  },
+  {
+   "name": "Imm_Amministrazioni_Comunali_VENETO_2024.zip",
+   "bytes": 5625936,
+   "sha256": "89a09dc1d79baa24bd078d1c1e665a4d896b358e6200f4caa096a6c46f1a80e7"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_ABRUZZO_2024.zip",
+   "bytes": 72747,
+   "sha256": "6653877449746b327e71c4fec87383a27600b40db24b2e7091eafb48fbf37254"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_BASILICATA_2024.zip",
+   "bytes": 15007,
+   "sha256": "f367d917f1f7314931162a3114f5652a2df4651a166c80552af38405d0cf8392"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_CALABRIA_2024.zip",
+   "bytes": 21451,
+   "sha256": "4c87409e863b1044c40b5af837adba22fad4b17a6126042eeaafae22280686db"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_CAMPANIA_2024.zip",
+   "bytes": 21451,
+   "sha256": "dbb7316d990843f1077afb878b8241d1372a75688e42f1356a676192315093fa"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_EMILIA-ROMAGNA_2024.zip",
+   "bytes": 973777,
+   "sha256": "ecfe0c92ee0396666ee5681820f906230081257edfbb71f3736bfcd1c8f4f42e"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_FRIULI-VENEZIA-GIULIA_2024.zip",
+   "bytes": 106445,
+   "sha256": "3a38a43a341397f418e28f21fe27283cbded9ff8312329c2beb8dd94f1082bc7"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_LAZIO_2024.zip",
+   "bytes": 523236,
+   "sha256": "6cedbd96a1bd650e67e9d2a81e2cde87af8c7d7b68beb908855e485f850d3a55"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_LIGURIA_2024.zip",
+   "bytes": 125778,
+   "sha256": "ba6ed0e4533b2107fd91e9208189e03df672491a922b65175adb7303012d5925"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_LOMBARDIA_2024.zip",
+   "bytes": 946293,
+   "sha256": "fc731eb228b440bd9473ddde970364562ca8f066790eb71fc7aafe85f339bb02"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_MARCHE_2024.zip",
+   "bytes": 127933,
+   "sha256": "abc53b219f05a79ecd53cbabce2d51026ecbfb8015a6efbb85cc917cc511dbba"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_MOLISE_2024.zip",
+   "bytes": 5358,
+   "sha256": "d09d96fee6d81ae68d901944b8d8437881225b02c0c99ec93175ebf43d84b5bd"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_PIEMONTE_2024.zip",
+   "bytes": 330077,
+   "sha256": "fc8230a9e299167489e386859d5d585dfd5193bcd7c4d506da0edd82d232a781"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_PUGLIA_2024.zip",
+   "bytes": 44252,
+   "sha256": "b7966cfb8056f95a04d7eba86dbee0985185660b476edb8330e6fce80e1db764"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_SARDEGNA_2024.zip",
+   "bytes": 97424,
+   "sha256": "e000cec269e9b297411c56db4902d8fea5873190bd2aeb8ab6c2b66f268ae1b9"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_SICILIA_2024.zip",
+   "bytes": 58031,
+   "sha256": "1af4297b6d2f4f4087936e8ae977212f2f873e64200ecc42e022ba4ca4e7aaa0"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_TOSCANA_2024.zip",
+   "bytes": 519002,
+   "sha256": "e8987bbbccaab44afdf6b5b34f13f3a58f3a2fdc812da6556d947bfb99286bfe"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_TRENTINO-ALTO-ADIGE_2024.zip",
+   "bytes": 80238,
+   "sha256": "2affce1bd12efa5e523e0210b202ae951cc1845d9da57d05b16f1de187f2a50d"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_UMBRIA_2024.zip",
+   "bytes": 62934,
+   "sha256": "618006d84b941eed4a4bcf56b606683382032c27432842403d6d965e43715ec0"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_VALLE-D_AOSTA_2024.zip",
+   "bytes": 39032,
+   "sha256": "4aa275d69a781eea8c430b05953c2cecb0f2bc4e54d3b6c8fe99c27f3b72f536"
+  },
+  {
+   "name": "Det_Amministrazioni_Comunali_VENETO_2024.zip",
+   "bytes": 332120,
+   "sha256": "f251942c533660745d08387dbf1cbc0f88563a915ed0ff57848bec8437aa6b50"
+  },
+  {
+   "name": "Dati_Adempimento_Anno_2024.csv",
+   "bytes": 3437848,
+   "sha256": "e7effd99bb22365021c4a5f411bfbf0d0694efd45c7fbfa64d3a3bf03addfc22"
+  }
+ ],
+ "qualityGate": {
+  "status": "PASS",
+  "checks": [
+   "20 archivi regionali per beni e detenzioni",
+   "beni posseduti dei sette Comuni uguali al file di adempimento",
+   "contratti con terzi dei sette Comuni uguali alle detenzioni a terzi dichiarate",
+   "stato d'uso e natura del bene riconosciuti per ogni riga"
+  ]
+ }
+}
