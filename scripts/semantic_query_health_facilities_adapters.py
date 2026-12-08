@@ -17,7 +17,7 @@ RSA_HISTORY = 'data/source-snapshots/toscana-rsa-accreditate-serie.json'
 RSA_YEARS = list(range(2022, 2026))
 PATHS = {PHARMACY: PHARMACY_FILE, RSA: RSA_FILE}
 UNITS = {PHARMACY: 'per1000', RSA: 'count'}
-URLS = {PHARMACY: 'https://www.dati.salute.gov.it/', RSA: 'https://servizi.toscana.it/RT/RSA/'}
+URLS = {PHARMACY: 'https://www.dati.salute.gov.it/', RSA: 'https://rsa.regione.toscana.it/'}
 HASHES = {'data/source-snapshots/a3-health-pharmacies-benchmark-2025.json': (_pin('health_facilities#1'), _pin('health_facilities#2')), 'data/source-snapshots/a3-toscana-rsa-accredited-benchmark-2025.json': (_pin('health_facilities#3'), _pin('health_facilities#4')), 'data/source-snapshots/regione-toscana-rsa-accreditate-2025-v140.json': (_pin('health_facilities#5'), _pin('health_facilities#6')), 'data/source-snapshots/istat-demography-lotto-a-2026-08.json': (_pin('health_facilities#7'), _pin('health_facilities#8')), 'data/source-snapshots/a3-istat-demography-benchmark-2026.json': (_pin('health_facilities#9'), _pin('health_facilities#10')), 'data/source-snapshots/salute-farmacie-serie.json': (_pin('health_facilities#11'), _pin('health_facilities#12')), 'data/source-snapshots/toscana-rsa-accreditate-serie.json': (_pin('health_facilities#13'), _pin('health_facilities#14'))}  # Filled from the reviewed, versioned snapshots; never generated at runtime.
 NOTES = ['health_facilities_presence_not_access_capacity_quality_or_policy_priority',
          'health_facilities_zero_is_local_presence_not_absence_of_services',

@@ -26,7 +26,7 @@ from typing import Any, Iterable
 
 METRIC = "bankBranchesPer1000"
 SNAPSHOT_PREFIX = "data/source-snapshots/bdi-sportelli-bancari-"
-PAGE = "https://www.bancaditalia.it/statistiche/basi-dati/giava/index.html"
+PAGE = "https://infostat.bancaditalia.it/GIAVAInquiry-public/ng/"
 URL = ("https://infostat.bancaditalia.it/GIAVAInquiry-public/getAreaDownloadExport.do?referenceDate="
        "&product=VFLUSSO_SEDE_BANCHE&language=IT&exportType=CSV&username=OBLIXANONYMOUS&isCompressed=S")
 LOC_URL = URL.replace("VFLUSSO_SEDE_BANCHE", "VFLUSSO_LOCALITA")
@@ -186,7 +186,7 @@ def build_metric(snapshot: dict[str, Any], rows_meta: list[dict[str, Any]], path
                                    f"al 31 dicembre {last}, con la stessa regola dei Comuni, su residenti al 1° gennaio {last + 1}.")},
             "sourceMeta": {"snapshot": path, "note": "Conteggi 2022 riconciliati 7/7 con la serie Istat «Servizi bancari - dati comunali»."},
         },
-        "sourceUrl": snapshot["sourceUrl"],
+        "sourceUrl": PAGE,  # pagina pubblica della fonte: può cambiare senza un nuovo snapshot
         "rows": rows,
         "aggregate": {"value": rate(total, residents), "label": "Densità Versilia",
                       "note": f"{total} sportelli nei sette Comuni al 31 dicembre {last} ({first_total} nel {years[0]}), ogni 1.000 residenti."},
