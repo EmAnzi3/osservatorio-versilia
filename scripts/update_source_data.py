@@ -2509,6 +2509,8 @@ def main() -> int:
     sub.add_parser("lotto12-census-probe", help="lotto 12: sonda dei dati per sezione di censimento 2011, 2021 e 2023 (non modifica il catalogo)")
     sub.add_parser("lotto12-arera-probe", help="lotto 12: sonda delle relazioni ARERA sulla spesa TARI (non modifica il catalogo)")
     sub.add_parser("sisbon-raw", help="congela la CSV pubblica SISBON 2.0 (non modifica il catalogo)")
+    sub.add_parser("ucs-artificial", help="classi delle superfici artificiali UCS 2007–2019, sette Comuni e Toscana (snapshot)")
+    sub.add_parser("ispra-soil-sensitive", help="suolo consumato in aree protette ed entro 150 m dai corpi idrici, ISPRA 2026 (snapshot)")
     sub.add_parser("lotto13-agri-probe", help="lotto 13: sonda dei censimenti dell'agricoltura 2010 e 2020 (non modifica il catalogo)")
     sub.add_parser("lotto13-agri", help="lotto 13: confronto Toscana/Italia 2020 e informatizzazione 2010 dell'agricoltura")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
@@ -2622,6 +2624,14 @@ def main() -> int:
             import lotto12_probe
 
             print("Lotto 12 ARERA (sonda):", lotto12_probe.arera().relative_to(ROOT))
+        elif args.updater == "ucs-artificial":
+            import soil_breakdown
+
+            print("UCS classi artificiali:", soil_breakdown.run_ucs().relative_to(ROOT))
+        elif args.updater == "ispra-soil-sensitive":
+            import soil_breakdown
+
+            print("ISPRA aree sensibili:", soil_breakdown.run_ispra().relative_to(ROOT))
         elif args.updater == "sisbon-raw":
             import update_sisbon_public
 
