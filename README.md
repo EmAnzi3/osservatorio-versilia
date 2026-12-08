@@ -11,7 +11,7 @@ Release corrente: **v1.40.0** — aggiornata **14 settembre 2026**.
 
 - **7 Comuni**: Camaiore, Forte dei Marmi, Massarosa, Pietrasanta, Seravezza, Stazzema e Viareggio;
 - **11 aree tematiche**;
-- **228 indicatori pubblicati**;
+- **229 indicatori pubblicati**;
 - **224 indicatori incorporati**: 222 con scheda autonoma e 2 con route dedicata;
 - **4 indicatori climatici esterni**, integrati nell'esperienza del sito con storici separati;
 - confronti territoriali, profili comunali, serie storiche e benchmark Versilia;
