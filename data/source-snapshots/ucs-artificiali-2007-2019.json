@@ -689,5 +689,8 @@
     "unclassified": 0.0
    }
   }
+ },
+ "qualityGate": {
+  "status": "PASS"
  }
 }

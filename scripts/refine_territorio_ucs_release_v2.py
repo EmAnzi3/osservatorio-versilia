@@ -88,8 +88,8 @@ def robust_patch_visual_grammar() -> None:
       const unit=container?.dataset?.landCoverUnit||'percent';
       const index=(metric?.landCoverYears||[]).indexOf(year);
       const series=row?.coverSeries?.[category]||{};
-      const values=unit==='hectares'?(series.ha||[]):(series.pct||[]);
-      return { value:index>=0?values[index]:null, unit };
+      const values=unit==='hectares'?(series.ha||[]):unit==='builtShare'?(series.builtPct||series.pct||[]):(series.pct||[]);
+      return { value:index>=0?values[index]:null, unit:unit==='builtShare'?'percent':unit };
     }
     if (type === 'forestCoverIndex') {
       const unit=container?.dataset?.forestCoverUnit||'percent';
@@ -113,7 +113,8 @@ def robust_patch_visual_grammar() -> None:
       const index=(metric?.landCoverYears||[]).indexOf(year);
       const series=metric?.aggregate?.coverSeries?.[category]||{};
       if (unit === 'hectares') return { value:null, label:'Versilia · totale mostrato separatamente', unit };
-      return { value:index>=0?(series.pct||[])[index]:null, label:'Versilia · quota ponderata', unit };
+      if (unit === 'builtShare' && series.builtPct) return { value:index>=0?series.builtPct[index]:null, label:'Versilia · quota sul costruito', unit:'percent' };
+      return { value:index>=0?(series.pct||[])[index]:null, label:'Versilia · quota ponderata', unit:unit==='builtShare'?'percent':unit };
     }
     if (type === 'forestCoverIndex') {
       const unit=container?.dataset?.forestCoverUnit||'percent';

@@ -89,7 +89,7 @@ CANONICAL_COMPARE_HELPERS = r'''  /* OV TERRITORIO UCS REVIEW v1.36.0 */
     const metric=data.metrics[metricKey];
     const category=view.landCoverCategory||'artificialized';
     const year=Number(view.landCoverYear)||2019;
-    const unit=view.landCoverUnit||'percent';
+    const unit=landCoverEffectiveUnit(metric,category,view.landCoverUnit||'percent');
     const def=landCoverCategory(metric,category),years=metric.landCoverYears||[];
     const index=Math.max(0,years.indexOf(year));
     const aggregateValues=landCoverSeriesValues(metric.aggregate,category,unit);
@@ -99,11 +99,11 @@ CANONICAL_COMPARE_HELPERS = r'''  /* OV TERRITORIO UCS REVIEW v1.36.0 */
       <div class="land-cover-controls" aria-label="Selettori del grafico">
         <label><span>Copertura</span><select data-land-cover-compare-category>${landCoverOptionsMarkup(metric,category)}</select></label>
         <label><span>Anno</span><select data-land-cover-compare-year>${years.map(item=>`<option value="${item}" ${item===year?'selected':''}>${item}</option>`).join('')}</select></label>
-        <label><span>Unità</span><select data-land-cover-compare-unit><option value="percent" ${unit==='percent'?'selected':''}>%</option><option value="hectares" ${unit==='hectares'?'selected':''}>ha</option></select></label>
+        <label><span>Unità</span><select data-land-cover-compare-unit>${landCoverUnitOptionsMarkup(metric,category,unit)}</select></label>
       </div>
       <div class="land-cover-aggregate-reading"><span>Versilia · ${html(def.shortLabel||def.label||'')}</span><strong>${html(landCoverFormat(aggregateValue,unit))}</strong><small>${html(String(year))} · aggregato da superfici</small></div>
       <div class="comparison-bars territory-canonical-comparison" data-land-cover-mode="profile" data-land-cover-category="${html(category)}" data-land-cover-year="${html(String(year))}" data-land-cover-unit="${html(unit)}">${rowsMarkup}</div>
-      <p class="composite-compare-note">La quota Versilia è calcolata come Σ ettari della categoria / Σ ettari UCS dei sette Comuni. Non viene usata la media aritmetica delle percentuali comunali.</p>
+      <p class="composite-compare-note">La quota Versilia è calcolata come Σ ettari della categoria / Σ ettari ${unit==='builtShare'?'artificializzati':'UCS'} dei sette Comuni. Non viene usata la media aritmetica delle percentuali comunali.</p>
       ${landCoverTransformationCompareMarkup(metric)}
     </div>`;
   }

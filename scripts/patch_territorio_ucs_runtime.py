@@ -160,6 +160,7 @@ def patch_renderer() -> None:
       const unitSelect=root?.querySelector('[data-land-cover-town-unit]');
       const chartHost=root?.querySelector('[data-land-cover-town-chart]');
       const applyLandCover=()=>{
+        if(unitSelect) unitSelect.innerHTML=landCoverUnitOptionsMarkup(metric,categorySelect?.value||'artificialized',unitSelect.value||'percent');
         if(chartHost) {
           chartHost.innerHTML=landCoverChartMarkup(metric,row,categorySelect?.value||'artificialized',unitSelect?.value||'percent',row.town);
           installChartInteractions(chartHost);

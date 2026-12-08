@@ -601,7 +601,7 @@
   // del confronto (densità, quota del territorio o della SAU, ogni 100 km² o ogni 10.000 residenti); Italia se la voce ce l'ha.
   function partBenchmarkKey(metric,view={}) {
     const type=metric.meta.compositeType;
-    if (type === 'landCoverProfile') return (view.landCoverUnit || 'percent') === 'percent' ? (view.landCoverCategory || 'artificialized') : '';
+    if (type === 'landCoverProfile') { const category=view.landCoverCategory || 'artificialized', unit=view.landCoverUnit || 'percent', built=(metric.categoryDefinitions || []).find(item=>item.key===category)?.level === 'artificial'; return unit === 'percent' || (unit === 'builtShare' && !built) ? category : (unit === 'builtShare' ? `${category}:built` : ''); }
     if (type === 'protectedAreasProfile' && view.scale === 'hectares') return '';
     if (type === 'securityMeasures') { const index=Math.max(0,Number(String(view.choice || 'part-0').replace('part-',''))||0); return metric.rows?.[0]?.parts?.[index]?.key || ''; }
     return view.choice || metric.meta.benchmark?.defaultPart || '';
