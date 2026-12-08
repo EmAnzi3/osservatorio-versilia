@@ -1,0 +1,393 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-07T19:51:58Z",
+ "source": "Istat — 7° Censimento generale dell'agricoltura 2020",
+ "rule": "combinazione di dimensioni che riproduce numeratore e denominatore pubblicati per 7/7 Comuni",
+ "requests": {
+  "age": {
+   "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_DCAT_CENSAGRIC2020_AGE/A.046005+046013+046018+046024+046028+046030+046033+ITE1+IT.../IT1?format=csvfile",
+   "bytes": 7385,
+   "sha256": "e9a24439d1edf9ff737a0218b58d277173c1846213fb684907f92d1d0956ee18",
+   "rows": 91
+  },
+  "gainful": {
+   "url": "https://esploradati.istat.it/SDMXWS/rest/data/DCAT_CENSAGRIC2020_GAIN/A.046005+046013+046018+046024+046028+046030+046033+ITE1+IT.../IT1?format=csvfile",
+   "bytes": 10273,
+   "sha256": "bc22a38483a946990f0df6ad79f9dc239eeb6dd901401914285e396790ee12ff",
+   "rows": 99
+  },
+  "informatization": {
+   "url": "https://esploradati.istat.it/SDMXWS/rest/data/DCAT_CENSAGRIC2020_AGE_INF/A.046005+046013+046018+046024+046028+046030+046033+ITE1+IT..../IT1?format=csvfile",
+   "bytes": 22999,
+   "sha256": "53a97b799a0cc84aa9d9e030a5e7b800c520a03afce8156267a26f283d17ae04",
+   "rows": 265
+  },
+  "innovation": {
+   "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_DCAT_CENSAGRIC2020_INV_ALL/A.046005+046013+046018+046024+046028+046030+046033+ITE1+IT.../IT1?format=csvfile",
+   "bytes": 11675,
+   "sha256": "c09b236bac32d979e7abb269b331d05e9c3a7b82bc03d729f05527f4dfc4f876",
+   "rows": 98
+  },
+  "genderHolder": {
+   "url": "https://esploradati.istat.it/SDMXWS/rest/data/DF_DCAT_CENSAGRIC2020_LABCAT_ALL/A.046005+046013+046018+046024+046028+046030+046033+ITE1+IT..../IT1?format=csvfile",
+   "bytes": 77739,
+   "sha256": "3ce01480b578927ee7f5eccaa27821c8d9ddf9a386ec43077d9fa432aea0ad24",
+   "rows": 704
+  }
+ },
+ "parts": {
+  "youngManagers": {
+   "candidates": {
+    "numerator": [
+     {
+      "key": [
+       "age",
+       {
+        "DATA_TYPE": "HO_FM",
+        "AGE": "Y_UN40"
+       }
+      ],
+      "areas": {
+       "ITE1": 4389.0,
+       "IT": 104885.0
+      }
+     },
+     {
+      "key": [
+       "informatization",
+       {
+        "DATA_TYPE": "HO_FM_IT",
+        "AGE": "Y_UN40",
+        "INFORM_TECH_LEVEL": "ALL"
+       }
+      ],
+      "areas": {
+       "ITE1": 4389.0,
+       "IT": 104885.0
+      }
+     }
+    ],
+    "denominator": [
+     {
+      "key": [
+       "age",
+       {
+        "DATA_TYPE": "HO_FM",
+        "AGE": "TOTAL"
+       }
+      ],
+      "areas": {
+       "ITE1": 52300.0,
+       "IT": 1130513.0
+      }
+     },
+     {
+      "key": [
+       "informatization",
+       {
+        "DATA_TYPE": "HO_FM_IT",
+        "AGE": "TOTAL",
+        "INFORM_TECH_LEVEL": "ALL"
+       }
+      ],
+      "areas": {
+       "ITE1": 52300.0,
+       "IT": 1130513.0
+      }
+     },
+     {
+      "key": [
+       "genderHolder",
+       {
+        "DATA_TYPE": "HO_FM",
+        "LABOUR_FORCE_CATEG": "THLF",
+        "SEX": "9"
+       }
+      ],
+      "areas": {
+       "ITE1": 52300.0,
+       "IT": 1130513.0
+      }
+     }
+    ]
+   },
+   "areas": {
+    "ITE1": {
+     "numerator": 4389.0,
+     "denominator": 52300.0,
+     "value": 8.391969407265774
+    },
+    "IT": {
+     "numerator": 104885.0,
+     "denominator": 1130513.0,
+     "value": 9.277646519765806
+    }
+   },
+   "status": "PASS"
+  },
+  "femaleHolders": {
+   "candidates": {
+    "numerator": [
+     {
+      "key": [
+       "genderHolder",
+       {
+        "DATA_TYPE": "HO_FM",
+        "LABOUR_FORCE_CATEG": "HOL",
+        "SEX": "2"
+       }
+      ],
+      "areas": {
+       "ITE1": 16474.0,
+       "IT": 355627.0
+      }
+     },
+     {
+      "key": [
+       "genderHolder",
+       {
+        "DATA_TYPE": "NUMB_LAB",
+        "LABOUR_FORCE_CATEG": "HOL",
+        "SEX": "2"
+       }
+      ],
+      "areas": {
+       "ITE1": 16474.0,
+       "IT": 355627.0
+      }
+     }
+    ],
+    "denominator": [
+     {
+      "key": [
+       "genderHolder",
+       {
+        "DATA_TYPE": "HO_FM",
+        "LABOUR_FORCE_CATEG": "HOL",
+        "SEX": "9"
+       }
+      ],
+      "areas": {
+       "ITE1": 50564.0,
+       "IT": 1114117.0
+      }
+     },
+     {
+      "key": [
+       "genderHolder",
+       {
+        "DATA_TYPE": "HO_FM",
+        "LABOUR_FORCE_CATEG": "TFLF",
+        "SEX": "9"
+       }
+      ],
+      "areas": {
+       "ITE1": 50564.0,
+       "IT": 1114117.0
+      }
+     },
+     {
+      "key": [
+       "genderHolder",
+       {
+        "DATA_TYPE": "NUMB_LAB",
+        "LABOUR_FORCE_CATEG": "HOL",
+        "SEX": "9"
+       }
+      ],
+      "areas": {
+       "ITE1": 50564.0,
+       "IT": 1114117.0
+      }
+     }
+    ]
+   },
+   "areas": {
+    "ITE1": {
+     "numerator": 16474.0,
+     "denominator": 50564.0,
+     "value": 32.58049204967961
+    },
+    "IT": {
+     "numerator": 355627.0,
+     "denominator": 1114117.0,
+     "value": 31.920076616728764
+    }
+   },
+   "status": "PASS"
+  },
+  "connectedActivities": {
+   "candidates": {
+    "numerator": [
+     {
+      "key": [
+       "gainful",
+       {
+        "DATA_TYPE": "HO_GAIN",
+        "GAINFUL_ACTIVITIES": "ALL"
+       }
+      ],
+      "areas": {
+       "ITE1": 7723.0,
+       "IT": 65125.0
+      }
+     }
+    ],
+    "denominator": []
+   },
+   "areas": {},
+   "status": "FAIL"
+  },
+  "informatization": {
+   "candidates": {
+    "numerator": [
+     {
+      "key": [
+       "informatization",
+       {
+        "DATA_TYPE": "HO_FM_IT",
+        "AGE": "TOTAL",
+        "INFORM_TECH_LEVEL": "HWC"
+       }
+      ],
+      "areas": {
+       "ITE1": 12239.0,
+       "IT": 178973.0
+      }
+     }
+    ],
+    "denominator": [
+     {
+      "key": [
+       "age",
+       {
+        "DATA_TYPE": "HO_FM",
+        "AGE": "TOTAL"
+       }
+      ],
+      "areas": {
+       "ITE1": 52300.0,
+       "IT": 1130513.0
+      }
+     },
+     {
+      "key": [
+       "informatization",
+       {
+        "DATA_TYPE": "HO_FM_IT",
+        "AGE": "TOTAL",
+        "INFORM_TECH_LEVEL": "ALL"
+       }
+      ],
+      "areas": {
+       "ITE1": 52300.0,
+       "IT": 1130513.0
+      }
+     },
+     {
+      "key": [
+       "genderHolder",
+       {
+        "DATA_TYPE": "HO_FM",
+        "LABOUR_FORCE_CATEG": "THLF",
+        "SEX": "9"
+       }
+      ],
+      "areas": {
+       "ITE1": 52300.0,
+       "IT": 1130513.0
+      }
+     }
+    ]
+   },
+   "areas": {
+    "ITE1": {
+     "numerator": 12239.0,
+     "denominator": 52300.0,
+     "value": 23.40152963671128
+    },
+    "IT": {
+     "numerator": 178973.0,
+     "denominator": 1130513.0,
+     "value": 15.831131530552945
+    }
+   },
+   "status": "PASS"
+  },
+  "innovation": {
+   "candidates": {
+    "numerator": [
+     {
+      "key": [
+       "innovation",
+       {
+        "DATA_TYPE": "HO_FM_INV",
+        "INVEST_SECTOR": "ALL"
+       }
+      ],
+      "areas": {
+       "ITE1": 7335.0,
+       "IT": 124901.0
+      }
+     }
+    ],
+    "denominator": [
+     {
+      "key": [
+       "age",
+       {
+        "DATA_TYPE": "HO_FM",
+        "AGE": "TOTAL"
+       }
+      ],
+      "areas": {
+       "ITE1": 52300.0,
+       "IT": 1130513.0
+      }
+     },
+     {
+      "key": [
+       "informatization",
+       {
+        "DATA_TYPE": "HO_FM_IT",
+        "AGE": "TOTAL",
+        "INFORM_TECH_LEVEL": "ALL"
+       }
+      ],
+      "areas": {
+       "ITE1": 52300.0,
+       "IT": 1130513.0
+      }
+     },
+     {
+      "key": [
+       "genderHolder",
+       {
+        "DATA_TYPE": "HO_FM",
+        "LABOUR_FORCE_CATEG": "THLF",
+        "SEX": "9"
+       }
+      ],
+      "areas": {
+       "ITE1": 52300.0,
+       "IT": 1130513.0
+      }
+     }
+    ]
+   },
+   "areas": {
+    "ITE1": {
+     "numerator": 7335.0,
+     "denominator": 52300.0,
+     "value": 14.024856596558315
+    },
+    "IT": {
+     "numerator": 124901.0,
+     "denominator": 1130513.0,
+     "value": 11.048170166994984
+    }
+   },
+   "status": "PASS"
+  }
+ }
+}

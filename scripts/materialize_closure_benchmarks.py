@@ -17,7 +17,7 @@ DATA = ROOT / "data" / "site-data.json"
 MODULES = ("income_distribution_benchmark", "rgs_staff_history", "fuel_benchmark", "school_sites_history", "hospital_history",
            "pnrr_toscana_benchmark", "turnout_benchmark", "social_spending_history",
            "bathing_history", "forest_benchmark", "shoreline_benchmark", "idrogeo_benchmark",
-           "climate_reference", "bathing_quality_history", "territory_benchmark", "remediation_benchmark")
+           "climate_reference", "bathing_quality_history", "territory_benchmark", "remediation_benchmark", "agri_census_benchmark")
 
 
 def main() -> None:
@@ -27,7 +27,11 @@ def main() -> None:
         module = importlib.import_module(name)
         multi = hasattr(module, "METRICS")
         for key in (module.METRICS if multi else (module.METRIC,)):
-            metric = data["metrics"][key]
+            metric = data["metrics"].get(key)
+            if metric is None and key in getattr(module, "RELEASE_ONLY", ()):
+                continue  # indicatori dell'overlay Agricoltura II: esistono solo nella build di release
+            if metric is None:
+                raise KeyError(f"{name}: indicatore {key} assente")
             rel = (module.BENCHMARK if multi else module.SNAPSHOT).format(year=metric["meta"]["year"])
             path = ROOT / rel
             if not path.exists():

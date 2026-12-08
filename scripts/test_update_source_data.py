@@ -3050,6 +3050,56 @@ def lotto11_territory_cases() -> None:
     print("Lotto 11: confronti Toscana ricalcolati (densità, quote, RTCave dal grezzo, UCS 100%, SISBON 2.349/3.608/14), fotografie RTCave diverse rifiutate, DEGURBA 2021 verificato")
 
 
+def lotto13_agri_cases() -> None:
+    """Lotto 13: confronto Toscana/Italia dei profili agricoli 2020, ricomposto solo da file del repository."""
+    import copy
+    import agri_census_benchmark as ab
+
+    root = Path(__file__).resolve().parents[1]
+    snap = json.loads((root / ab.BENCHMARK.format(year="2020")).read_text(encoding="utf-8"))
+    assert ab.compose() == snap, "snapshot del confronto agricolo diverso dalla ricomposizione"
+    assert snap["qualityGate"]["status"] == "PASS"
+    parts = snap["parts"]
+    # stessi conteggi ITE1/IT della regola verificata sui sette Comuni
+    assert (parts["youngManagers"]["tuscany"]["numerator"], parts["youngManagers"]["tuscany"]["denominator"]) == (4389, 52300)
+    assert (parts["youngManagers"]["italy"]["numerator"], parts["youngManagers"]["italy"]["denominator"]) == (104885, 1130513)
+    # attività connesse: denominatore = aziende per centro aziendale (stessa fonte del confronto del numero di aziende)
+    assert parts["connectedActivities"]["tuscany"]["denominator"] == 52337
+    assert parts["connectedActivities"]["italy"]["denominator"] == 1133006
+    for p in parts.values():
+        for area in ("tuscany", "italy"):
+            assert abs(p[area]["value"] - p[area]["numerator"] / p[area]["denominator"] * 100) < 1e-9
+    crops = snap["crops"]
+    assert abs(crops["ARLAND"]["tuscany"]["sauHa"] - 667001.03) < 1e-6 and abs(crops["ARLAND"]["italy"]["sauHa"] - 12431785.2) < 1e-6
+    assert crops["OLIVTTR"]["versilia"]["coverage"] == "4/7" and crops["VINEY"]["versilia"]["coverage"] == "6/7"
+    # una regola non univoca blocca il confronto
+    bad = json.loads(ab.RULES.read_text(encoding="utf-8"))
+    bad["parts"]["innovation"]["status"] = "FAIL"
+    original = ab._read
+    ab._read = lambda path: bad if path == ab.RULES else original(path)
+    try:
+        ab.compose()
+        raise AssertionError("regola FAIL accettata")
+    except ab.AgriBenchmarkError:
+        pass
+    finally:
+        ab._read = original
+    # materializzazione: una voce per lettura, nell'ordine della scheda; Italia presente
+    metric = {"meta": {"year": "2020"}, "aggregate": {"parts": [
+        {"key": "youngManagers", "label": "Capi azienda fino a 40 anni", "value": 7.21, "numerator": 69, "denominator": 957,
+         "aggregation": "Rapporto tra somme."},
+        {"key": "femaleHolders", "label": "Aziende con conduttrice donna", "value": 35.38, "numerator": 334, "denominator": 944,
+         "aggregation": "Rapporto tra somme."}]}}
+    ab.apply_benchmark("agriculturalRenewalAndLeadership", metric, snap, "x.json")
+    b = metric["meta"]["benchmark"]
+    assert b["defaultPart"] == "part-0" and b["byPart"]["part-1"]["townPart"] == "femaleHolders"
+    assert b["italy"] == parts["youngManagers"]["italy"]["value"] and b["byPart"]["part-1"]["italy"] == parts["femaleHolders"]["italy"]["value"]
+    crop = {"meta": {"year": "2020"}, "aggregate": {"parts": [{"key": k, "label": k} for k in ab.CROPS]}}
+    ab.apply_benchmark("cropProfile", copy.deepcopy(crop), snap, "x.json")
+    ab.apply_benchmark("cropProfile", crop, snap, "x.json")
+    e = crop["meta"]["benchmark"]["byPart"]
+    assert e["part-0"]["unit"] == "percent" and "townPart" not in e["part-0"] and "4/7" in e["part-2"]["versiliaNote"]
+
 def main() -> None:
     with tempfile.TemporaryDirectory() as tmp:
         ars_cases(Path(tmp))
@@ -3111,6 +3161,7 @@ def main() -> None:
     climate_reference_cases()
     pharmacy_history_cases()
     imu_benchmark_cases()
+    lotto13_agri_cases()
     with tempfile.TemporaryDirectory() as tmp:
         istat_famiglie_cases(Path(tmp))
     openbdap_benchmarks_cases()

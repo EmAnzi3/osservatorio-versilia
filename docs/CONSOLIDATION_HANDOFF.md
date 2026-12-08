@@ -1,5 +1,14 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Chiusura definitiva di storici e confronti: lotto 13, agricoltura (7 dicembre 2026)
+
+- Decisioni di Ema (7/12): confronto del profilo colture come quota sulla SAU; storico di capi fino a 40 anni e di conduttrici donne non disponibile (2010: classi quinquennali fino a 39 anni e sesso del capo azienda, non del conduttore).
+- Bot: sonda `lotto13-agri-probe` (`lotto13_probe.py`, righe SDMX 2020 di ITE1 e IT, archivi 2010 `censtatv5db/Agricoltura`) e aggiornatore `lotto13-agri` (`agri_lotto13.py`, flag `lotto13Agri`, a riposo). Per ogni lettura cerca fra tutte le combinazioni di dimensioni dei cinque dataflow quelle che riproducono numeratore e denominatore dei sette Comuni: univoca per capi ≤40, conduttrice donna, informatizzazione e innovazione (`istat-agricoltura-ii-benchmark-2020.json`). Informatizzazione 2010 (DICA_NOTGEN) senza righe al filtro scelto; tavole regionali 2010 solo per provincia.
+- `agri_census_benchmark.py` (in `materialize_closure_benchmarks.py`) ricompone `istat-agricoltura-confronto-2020.json` dai soli file del repository. Attività connesse: numeratore HO_GAIN univoco, denominatore dei Comuni = aziende SURF_ALL 7/7, Toscana e Italia dallo snapshot del numero di aziende (52.337 e 1.133.006). Toscana/Italia: capi ≤40 8,4%/9,3%, conduttrice donna 32,6%/31,9%, attività connesse 14,8%/5,7%, informatizzate 23,4%/15,8%, innovazione 14,0%/11,0%; seminativi 68,9%/57,8% della SAU, olivo da olio 11,3%/7,8%, vite 9,0%/5,1%, prati e pascoli 8,0%/24,7%. Versilia per le colture sulla SAU localizzata dei Comuni con il dato (olive da tavola 4/7, vite 6/7).
+- Gli indicatori «Ricambio e conduzione» e «Diversificazione e modernizzazione» esistono solo nella build di release (overlay Agricoltura II): `RELEASE_ONLY` li salta nelle build CI senza `OV_RELEASE_BUILD`.
+- Interfaccia: `partBenchmarkMarkup` e `townPartBenchmarkMarkup` mostrano l'Italia quando la voce di `byPart` ce l'ha.
+- Classificati con evidenza (audit-15): storico dei due profili compositi non disponibile.
+
 ## Chiusura definitiva di storici e confronti: lotto 12, indicatori singoli (7 dicembre 2026)
 
 - Decisioni di Ema (7/12): confronto OMI non disponibile (nessuna media regionale o nazionale, consultazione non riproducibile per 273 Comuni); confronti PAB non applicabili (quantità assolute del piano consortile); TARI: cercare ancora, poi chiusura citando ARERA.

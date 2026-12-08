@@ -1,0 +1,676 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-07T20:19:47Z",
+ "url": "http://www.regione.toscana.it/documents/10180/479267/Censimento%20agricoltura%202010%20tavole%20dati/0234a63a-2749-4537-8cef-e3e88f4d11ef",
+ "note": "Sonda: non è un dato pubblicato.",
+ "bytes": 268800,
+ "sha256": "b0b01bf4390aea867f04ff33bba1f8b93234203df0d6ef4418509b749dd46352",
+ "magic": "d0cf11e0a1b11ae1",
+ "sheets": {
+  "INDICE": {
+   "head": [
+    "Indice",
+    "",
+    "Tavola 1 - Aziende per classe di superficie agricola utilizzata (SAU) e provincia. Anno 2010 (superficie in ettari) ",
+    "Tavola 2 - Aziende per classe di superficie totale e provincia. Anno 2010 (superficie in ettari) ",
+    "Tavola 3 - Superficie agricola utilizzata (SAU) per classe di SAU e provincia. Anno 2010 (superficie in ettari)",
+    "Tavola 4 - Superficie totale per classe di superficie e provincia. Anno 2010(superficie in ettari)",
+    "Tavola 5 - Aziende per forma di conduzione e provincia. Anno 2010",
+    "Tavola 6 - Superficie agricola utilizzata (SAU) per forma di conduzione delle aziende e provincia. Anno 2010(superficie in ettari)",
+    "Tavola 7 - Superficie totale per forma di conduzione delle aziende e provincia. Anno 2010 (superficie in ettari)",
+    "Tavola 8 - Aziende per titolo di possesso dei terreni e provincia. Anno 2010",
+    "Tavola 9 - Superficie agricola utilizzata (SAU) per titolo di possesso dei terreni e provincia. Anno 2010 (superficie in ettari)",
+    "Tavola 10 - Superficie totale per titolo di possesso dei terreni e provincia. Anno 2010 (superficie in ettari)"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 38
+  },
+  "tavola1": {
+   "head": [
+    "Tavola 1 - Aziende per classe di superficie agricola utilizzata (SAU) e provincia. Anno 2010 (superficie in ettari) ",
+    "",
+    "PROVINCE | CLASSI DI SUPERFICIE AGRICOLA UTILIZZATA | Totale",
+    "Senza superficie | Fino a \n0,99 | 1 -- \n1,99 | 2 -- \n4,99 | 5 -- \n9,99 | 10 -- \n19,99 | 20 -- \n49,99 | 50 -- \n99,99 | 100 ed \noltre",
+    "Massa-Carrara | 23.0 | 1371.0 | 677.0 | 750.0 | 283.0 | 130.0 | 49.0 | 8.0 | 2.0 | 3293.0",
+    "Lucca | 32.0 | 2753.0 | 1505.0 | 1333.0 | 515.0 | 243.0 | 117.0 | 29.0 | 16.0 | 6543.0",
+    "Pistoia | 12.0 | 2609.0 | 1847.0 | 1664.0 | 481.0 | 186.0 | 60.0 | 22.0 | 16.0 | 6897.0",
+    "Firenze | 37.0 | 1963.0 | 1955.0 | 2831.0 | 1677.0 | 943.0 | 676.0 | 277.0 | 164.0 | 10523.0",
+    "Prato | 6.0 | 196.0 | 206.0 | 283.0 | 126.0 | 58.0 | 28.0 | 11.0 | 15.0 | 929.0",
+    "Livorno | 7.0 | 829.0 | 674.0 | 922.0 | 564.0 | 355.0 | 223.0 | 80.0 | 42.0 | 3696.0",
+    "Pisa | 28.0 | 1721.0 | 1330.0 | 1448.0 | 752.0 | 613.0 | 574.0 | 264.0 | 182.0 | 6912.0",
+    "Arezzo | 19.0 | 3306.0 | 2605.0 | 3444.0 | 1764.0 | 1043.0 | 655.0 | 207.0 | 103.0 | 13146.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola2": {
+   "head": [
+    "Tavola 2 - Aziende per classe di superficie totale e provincia. Anno 2010 (superficie in ettari) ",
+    "",
+    "PROVINCE | CLASSI DI SUPERFICIE TOTALE  | Totale",
+    "Senza superficie | Fino a \n0,99 | 1 -- \n1,99 | 2 -- \n4,99 | 5 -- \n9,99 | 10 -- \n19,99 | 20 -- \n49,99 | 50 -- \n99,99 | 100 ed \noltre",
+    "Massa-Carrara | 4.0 | 709.0 | 541.0 | 871.0 | 564.0 | 373.0 | 189.0 | 28.0 | 14.0 | 3293.0",
+    "Lucca | 6.0 | 1652.0 | 1382.0 | 1748.0 | 881.0 | 487.0 | 294.0 | 62.0 | 31.0 | 6543.0",
+    "Pistoia | 2.0 | 1738.0 | 1761.0 | 1923.0 | 816.0 | 394.0 | 189.0 | 37.0 | 37.0 | 6897.0",
+    "Firenze | 15.0 | 1407.0 | 1691.0 | 2590.0 | 1812.0 | 1222.0 | 1006.0 | 414.0 | 366.0 | 10523.0",
+    "Prato | 0.0 | 140.0 | 171.0 | 248.0 | 170.0 | 90.0 | 58.0 | 26.0 | 26.0 | 929.0",
+    "Livorno | 2.0 | 570.0 | 636.0 | 1000.0 | 633.0 | 412.0 | 268.0 | 106.0 | 69.0 | 3696.0",
+    "Pisa | 10.0 | 1121.0 | 1180.0 | 1641.0 | 958.0 | 678.0 | 687.0 | 351.0 | 286.0 | 6912.0",
+    "Arezzo | 3.0 | 2151.0 | 2210.0 | 3340.0 | 2150.0 | 1501.0 | 1118.0 | 396.0 | 277.0 | 13146.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola3": {
+   "head": [
+    "Tavola 3 - Superficie agricola utilizzata (SAU) per classe di SAU e provincia. Anno 2010 (superficie in ettari)",
+    "",
+    "PROVINCE | CLASSI DI SUPERFICIE AGRICOLA UTILIZZATA | Totale",
+    "Fino a \n0,99 | 1 -- \n1,99 | 2 -- \n4,99 | 5 -- \n9,99 | 10 -- \n19,99 | 20 -- \n49,99 | 50 -- \n99,99 | 100 ed \noltre",
+    "Massa-Carrara | 664.02 | 916.48 | 2285.99 | 1924.21 | 1682.7 | 1381.97 | 526.48 | 871.72 | 10253.57",
+    "Lucca | 1436.22 | 2079.86 | 4038.45 | 3472.79 | 3357.95 | 3537.19 | 1972.86 | 4448.45 | 24343.77",
+    "Pistoia | 1474.27 | 2511.93 | 4974.08 | 3203.2 | 2531.01 | 1722.36 | 1530.05 | 3323.58 | 21270.48",
+    "Firenze | 1222.89 | 2734.59 | 9015.88 | 11590.97 | 13037.54 | 20847.31 | 19331.9 | 29737.19 | 107518.27",
+    "Prato | 118.41 | 282.6 | 896.6 | 844.82 | 766.43 | 852.72 | 798.53 | 2651.36 | 7211.47",
+    "Livorno | 481.15 | 942.02 | 2935.86 | 3883.09 | 4898.35 | 6876.63 | 5508.41 | 7865.01 | 33390.52",
+    "Pisa | 999.84 | 1840.71 | 4471.98 | 5213.55 | 8551.46 | 17872.52 | 18480.85 | 38323.44 | 95754.35",
+    "Arezzo | 1960.56 | 3681.4 | 10979.62 | 12336.62 | 14348.65 | 19801.82 | 14247.84 | 19383.88 | 96740.39"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola4": {
+   "head": [
+    "Tavola 4 - Superficie totale per classe di superficie e provincia. Anno 2010(superficie in ettari)",
+    "",
+    "PROVINCE | CLASSI DI SUPERFICIE TOTALE  | Totale",
+    "Fino a \n0,99 | 1 -- \n1,99 | 2 -- \n4,99 | 5 -- \n9,99 | 10 -- \n19,99 | 20 -- \n49,99 | 50 -- \n99,99 | 100 ed \noltre",
+    "Massa-Carrara | 376.92 | 744.87 | 2749.56 | 3908.83 | 5030.04 | 5575.34 | 1893.43 | 5172.05 | 25451.04",
+    "Lucca | 937.28 | 1914.86 | 5394.26 | 5987.72 | 6651.74 | 8664.13 | 4147.49 | 13503.5 | 47200.98",
+    "Pistoia | 1040.07 | 2433.47 | 5912.2 | 5587.55 | 5268.01 | 5296.07 | 2524.57 | 18058.92 | 46120.86",
+    "Firenze | 915.19 | 2368.37 | 8342.7 | 12696.69 | 16943.28 | 31454.26 | 28893.63 | 96073.07 | 197687.19",
+    "Prato | 87.17 | 238.82 | 794.88 | 1161.81 | 1202.85 | 1848.11 | 1764.45 | 7747.56 | 14845.65",
+    "Livorno | 350.59 | 896.03 | 3227.58 | 4425.7 | 5684.24 | 8105.54 | 7290.83 | 21470.37 | 51450.88",
+    "Pisa | 691.14 | 1644.4 | 5114.38 | 6664.92 | 9556.63 | 21337.51 | 24727.77 | 88839.48 | 158576.23",
+    "Arezzo | 1374.47 | 3134.29 | 10825.02 | 14980.68 | 20764.53 | 33881.42 | 27654.02 | 80904.25 | 193518.68"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola5": {
+   "head": [
+    "Tavola 5 - Aziende per forma di conduzione e provincia. Anno 2010",
+    "",
+    "PROVINCE | CONDUZIONE DIRETTA DEL COLTIVATORE | Conduzione con salariati | Altra forma di conduzione | Totale \ngenerale",
+    "Con solo manodopera familiare | Con manodopera familiare prevalente | Con manodopera extrafamiliare prevalente | Totale",
+    "Massa-Carrara | 3153.0 | 57.0 | 27.0 | 3237.0 | 41.0 | 15.0 | 3293.0",
+    "Lucca | 6044.0 | 230.0 | 112.0 | 6386.0 | 110.0 | 47.0 | 6543.0",
+    "Pistoia | 5881.0 | 512.0 | 222.0 | 6615.0 | 252.0 | 30.0 | 6897.0",
+    "Firenze | 8725.0 | 813.0 | 297.0 | 9835.0 | 595.0 | 93.0 | 10523.0",
+    "Prato | 794.0 | 51.0 | 20.0 | 865.0 | 55.0 | 9.0 | 929.0",
+    "Livorno | 3233.0 | 228.0 | 82.0 | 3543.0 | 131.0 | 22.0 | 3696.0",
+    "Pisa | 6203.0 | 317.0 | 96.0 | 6616.0 | 249.0 | 47.0 | 6912.0",
+    "Arezzo | 11635.0 | 885.0 | 292.0 | 12812.0 | 287.0 | 47.0 | 13146.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola6": {
+   "head": [
+    "Tavola 6 - Superficie agricola utilizzata (SAU) per forma di conduzione delle aziende e provincia. Anno 2010(superficie in ettari)",
+    "",
+    "PROVINCE | CONDUZIONE DIRETTA DEL COLTIVATORE | Conduzione con salariati | Altra forma di conduzione | Totale \ngenerale",
+    "Con solo manodopera familiare | Con manodopera familiare prevalente | Con manodopera extrafamiliare prevalente | Totale",
+    "Massa-Carrara | 8176.18 | 377.33 | 187.25 | 8740.76 | 468.04 | 1044.77 | 10253.57",
+    "Lucca | 17342.39 | 1197.28 | 660.47 | 19200.14 | 2103.18 | 3040.45 | 24343.77",
+    "Pistoia | 12759.05 | 2289.77 | 1775.5 | 16824.32 | 4301.52 | 144.64 | 21270.48",
+    "Firenze | 57090.33 | 12764.38 | 6481.51 | 76336.22 | 29265.09 | 1916.96 | 107518.27",
+    "Prato | 4448.18 | 386.78 | 408.34 | 5243.3 | 1927.18 | 40.99 | 7211.47",
+    "Livorno | 20390.42 | 4395.17 | 2083.53 | 26869.12 | 5886.02 | 635.38 | 33390.52",
+    "Pisa | 65047.86 | 8794.57 | 2973.49 | 76815.92 | 17286.36 | 1652.07 | 95754.35",
+    "Arezzo | 59765.09 | 16627.35 | 6671.23 | 83063.67 | 12551.81 | 1124.91 | 96740.39"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola7": {
+   "head": [
+    "Tavola7 - Superficie totale per forma di conduzione delle aziende e provincia. Anno 2010 (superficie in ettari)",
+    "",
+    "PROVINCE | CONDUZIONE DIRETTA DEL COLTIVATORE | Conduzione con salariati | Altra forma di conduzione | Totale \ngenerale",
+    "Con solo manodopera familiare | Con manodopera familiare prevalente | Con manodopera extrafamiliare prevalente | Totale",
+    "Massa-Carrara | 19101.06 | 1002.96 | 799.42 | 20903.44 | 1403.74 | 3143.86 | 25451.04",
+    "Lucca | 30114.95 | 1954.84 | 1074.79 | 33144.58 | 5014.63 | 9041.77 | 47200.98",
+    "Pistoia | 22145.24 | 3771.14 | 2657.3 | 28573.68 | 17130.4 | 416.78 | 46120.86",
+    "Firenze | 89458.09 | 20509.18 | 12185.95 | 122153.22 | 66565.91 | 8968.06 | 197687.19",
+    "Prato | 7329.04 | 959.92 | 872.01 | 9160.97 | 5619.09 | 65.59 | 14845.65",
+    "Livorno | 25686.32 | 7186.12 | 4519.6 | 37392.04 | 12394.82 | 1664.02 | 51450.88",
+    "Pisa | 86757.88 | 13312.86 | 7251.16 | 107321.9 | 47937.77 | 3316.56 | 158576.23",
+    "Arezzo | 103578.67 | 27892.54 | 12487.48 | 143958.69 | 41236.64 | 8323.35 | 193518.68"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola8": {
+   "head": [
+    "Tavola 8 - Aziende per titolo di possesso dei terreni e provincia. Anno 2010",
+    "",
+    "PROVINCE | TITOLO DI POSSESSO DEI TERRENI | Totale",
+    "Proprietà | Affitto | Uso gratuito | Parte in proprietà e parte in affitto  | Parte in proprietà  e parte in uso gratuito |  Parte in affitto e parte in uso gratuito | Parte in proprietà, parte in affitto e parte in uso gratuito",
+    "Massa-Carrara | 2485.0 | 137.0 | 147.0 | 287.0 | 137.0 | 10.0 | 86.0 | 3289.0",
+    "Lucca | 4885.0 | 218.0 | 321.0 | 551.0 | 346.0 | 49.0 | 167.0 | 6537.0",
+    "Pistoia | 5052.0 | 432.0 | 389.0 | 643.0 | 232.0 | 42.0 | 105.0 | 6895.0",
+    "Firenze | 7274.0 | 658.0 | 1041.0 | 793.0 | 339.0 | 52.0 | 351.0 | 10508.0",
+    "Prato | 628.0 | 47.0 | 105.0 | 77.0 | 30.0 | 11.0 | 31.0 | 929.0",
+    "Livorno | 2644.0 | 227.0 | 239.0 | 355.0 | 124.0 | 18.0 | 87.0 | 3694.0",
+    "Pisa | 4986.0 | 374.0 | 416.0 | 601.0 | 211.0 | 33.0 | 281.0 | 6902.0",
+    "Arezzo | 10093.0 | 568.0 | 380.0 | 1295.0 | 370.0 | 46.0 | 391.0 | 13143.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola9": {
+   "head": [
+    "Tavola 9 - Superficie agricola utilizzata (SAU) per titolo di possesso dei terreni e provincia. Anno 2010 (superficie in ettari)",
+    "",
+    "PROVINCE | TITOLO DI POSSESSO DEI TERRENI | Totale",
+    "Proprietà | Affitto | Uso gratuito | Parte in proprietà e parte in affitto  | Parte in proprietà  e parte in uso gratuito |  Parte in affitto e parte in uso gratuito | Parte in proprietà, parte in affitto e parte in uso gratuito",
+    "Massa-Carrara | 7075.53 | 1025.54 | 524.42 | 897.75 | 323.09 | 25.61 | 381.63 | 10253.57",
+    "Lucca | 13583.57 | 1614.92 | 1959.01 | 3274.3 | 2181.61 | 247.59 | 1482.77 | 24343.77",
+    "Pistoia | 11809.29 | 1762.4 | 2202.62 | 3980.56 | 638.76 | 167.99 | 708.86 | 21270.48",
+    "Firenze | 48996.1 | 13237.54 | 16641.8 | 15343.28 | 3306.47 | 741.69 | 9251.39 | 107518.27",
+    "Prato | 2862.02 | 543.71 | 2231.42 | 479.92 | 372.72 | 474.32 | 247.36 | 7211.47",
+    "Livorno | 16559.36 | 2768.67 | 3137.24 | 6399.51 | 964.26 | 138.36 | 3423.12 | 33390.52",
+    "Pisa | 43755.28 | 11511.57 | 10008.46 | 16049.92 | 2100.55 | 2135.45 | 10193.12 | 95754.35",
+    "Arezzo | 49511.36 | 11501.3 | 5618.7 | 20213.89 | 2388.6 | 560.08 | 6946.46 | 96740.39"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola10": {
+   "head": [
+    "Tavola 10 - Superficie totale per titolo di possesso dei terreni e provincia. Anno 2010 (superficie in ettari)",
+    "",
+    "PROVINCE | TITOLO DI POSSESSO DEI TERRENI | Totale",
+    "Proprietà | Affitto | Uso gratuito | Parte in proprietà e parte in affitto  | Parte in proprietà  e parte in uso gratuito |  Parte in affitto e parte in uso gratuito | Parte in proprietà, parte in affitto e parte in uso gratuito",
+    "Massa-Carrara | 19161.24 | 1524.41 | 449.11 | 2592.39 | 661.42 | 124.35 | 938.12 | 25451.04",
+    "Lucca | 28280.23 | 2035.81 | 2696.8 | 8127.96 | 3146.34 | 386.26 | 2527.58 | 47200.98",
+    "Pistoia | 31024.42 | 2681.71 | 2144.5 | 6717.93 | 1684.02 | 508.12 | 1360.16 | 46120.86",
+    "Firenze | 96905.24 | 19462.08 | 16630.26 | 38396.78 | 7255.93 | 1661.4 | 17375.5 | 197687.19",
+    "Prato | 5530.65 | 1259.96 | 1888.95 | 3843.21 | 699.12 | 1111.54 | 512.22 | 14845.65",
+    "Livorno | 24212.83 | 4371.03 | 3390.57 | 9432.91 | 2331.3 | 226.07 | 7486.17 | 51450.88",
+    "Pisa | 81792.63 | 17132.59 | 10446.27 | 25626.7 | 2451.83 | 4443.78 | 16682.43 | 158576.23",
+    "Arezzo | 107734.83 | 19210.33 | 11924.47 | 35702.74 | 4737.55 | 1256.83 | 12951.93 | 193518.68"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola11": {
+   "head": [
+    "Tavola 11 - Superficie aziendale secondo l'utilizzazione dei terreni per provincia. Anno 2010 (superficie in ettari)",
+    "",
+    "PROVINCE | SUPERFICIE AGRICOLA UTILIZZATA  | Arbori-\ncoltura \nda legno | Boschi | Superficie \nagraria non \nutilizzata | Altra \nsuperficie | Totale",
+    "Seminativi | Coltivazioni \nlegnose \nagrarie | Orti \nfamiliari | Prati  permanenti \ne pascoli | Totale",
+    "Massa-Carrara | 951.0 | 3500.84 | 120.14 | 5681.59 | 10253.57 | 90.11 | 13136.02 | 1578.92 | 392.42 | 25451.04",
+    "Lucca | 7988.14 | 7902.82 | 250.72 | 8202.09 | 24343.77 | 394.59 | 19713.17 | 1585.7 | 1163.75 | 47200.98",
+    "Pistoia | 5978.11 | 12447.63 | 183.65 | 2661.09 | 21270.48 | 174.71 | 21276.76 | 2128.84 | 1270.07 | 46120.86",
+    "Firenze | 42844.62 | 47160.38 | 391.18 | 17122.09 | 107518.27 | 2403.88 | 71856.71 | 10921.42 | 4986.91 | 197687.19",
+    "Prato | 3525.13 | 2721.94 | 38.68 | 925.72 | 7211.47 | 14.03 | 6657.03 | 788.7 | 174.42 | 14845.65",
+    "Livorno | 23565.16 | 7908.87 | 179.23 | 1737.26 | 33390.52 | 63.1 | 12638.62 | 2531.0 | 2827.64 | 51450.88",
+    "Pisa | 75324.47 | 12037.53 | 303.52 | 8088.83 | 95754.35 | 988.4 | 46077.99 | 10553.64 | 5201.85 | 158576.23",
+    "Arezzo | 59958.28 | 21991.3 | 469.61 | 14321.2 | 96740.39 | 1499.13 | 82084.08 | 7910.88 | 5284.2 | 193518.68"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavoal12": {
+   "head": [
+    "Tavola 12 - Aziende con seminativi e relativa superficie per le principali coltivazioni praticate e provincia. Anno 2010 (superficie in ettrari)",
+    "",
+    "PROVINCE | Totale aziende | CEREALI | COLTIVAZIONI ORTIVE | COLTIVAZIONI FORAGGERE AVVICENDATE",
+    "TOTALE  | FRUMENTO",
+    "Aziende  | Superficie | Aziende  | Superficie | Aziende  | Superficie | Aziende  | Superficie",
+    "Massa-Carrara | 803.0 | 258.0 | 170.78 | 79.0 | 59.49 | 233.0 | 98.93 | 210.0 | 390.22",
+    "Lucca | 3065.0 | 996.0 | 3190.63 | 206.0 | 595.83 | 713.0 | 422.29 | 278.0 | 902.89",
+    "Pistoia | 2533.0 | 681.0 | 2355.33 | 72.0 | 668.65 | 310.0 | 291.2 | 232.0 | 821.92",
+    "Firenze | 4532.0 | 1369.0 | 12799.64 | 748.0 | 7461.65 | 562.0 | 767.99 | 1556.0 | 12564.22",
+    "Prato | 327.0 | 133.0 | 1520.83 | 80.0 | 890.75 | 57.0 | 46.42 | 134.0 | 824.85",
+    "Livorno | 2160.0 | 957.0 | 8474.33 | 845.0 | 7134.59 | 551.0 | 2582.45 | 673.0 | 4874.92",
+    "Pisa | 3822.0 | 1862.0 | 29610.78 | 1389.0 | 21700.16 | 441.0 | 615.15 | 1686.0 | 22678.43"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola13": {
+   "head": [
+    "Tavola 13 - Aziende con coltivazioni legnose agrarie e relativa superficie per le  principali coltivazioni praticate e provincia. Anno 2010",
+    "                      (superficie in ettari)",
+    "PROVINCE | Totale \naziende (1) | VITE | OLIVO | AGRUMI | FRUTTIFERI",
+    "Aziende | Superficie  | Aziende | Superficie  | Aziende | Superficie  | Aziende | Superficie ",
+    "Massa-Carrara | 2621.0 | 1622.0 | 763.03 | 1734.0 | 1207.28 | 21.0 | 8.94 | 907.0 | 1514.0",
+    "Lucca | 4744.0 | 1656.0 | 1058.04 | 3152.0 | 3219.98 | 35.0 | 10.99 | 1790.0 | 3494.22",
+    "Pistoia | 5586.0 | 1119.0 | 786.11 | 3849.0 | 6359.79 | 7.0 | 1.58 | 695.0 | 797.17",
+    "Firenze | 9380.0 | 4271.0 | 18393.39 | 8055.0 | 25093.08 | 17.0 | 16.46 | 1321.0 | 3370.05",
+    "Prato | 789.0 | 285.0 | 511.73 | 657.0 | 1915.32 | 4.0 | 1.36 | 139.0 | 235.93",
+    "Livorno | 3211.0 | 1124.0 | 2444.71 | 2992.0 | 5003.84 | 88.0 | 9.95 | 671.0 | 371.85",
+    "Pisa | 5761.0 | 2495.0 | 3187.33 | 5122.0 | 7787.35 | 12.0 | 2.91 | 846.0 | 805.53",
+    "Arezzo | 10814.0 | 5534.0 | 7046.89 | 8750.0 | 10884.0 | 6.0 | 6.45 | 1502.0 | 3453.26"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola14": {
+   "head": [
+    "Tavola 14 - Aziende che applicano il metodo di produzione biologica alle coltivazioni per tipologia di  coltivazione e provincia. Anno 2010",
+    "",
+    "PROVINCE | COLTIVAZIONI BIOLOGICHE | Totale | Di cui SAU \nin fase  di conversione \nal biologico",
+    "Cereali | Legumi \nsecchi | Patata | Barbabietola \nda zucchero | Piante da \nsemi oleosi | Ortive | Foraggere avvicendate | Prati permanenti \ne pascoli | Vite | Olivo | Agrumi | Fruttiferi | Altre coltivazioni",
+    "Massa-Carrara | 13.0 | 4.0 | 16.0 | 0.0 | 0.0 | 12.0 | 1.0 | 23.0 | 25.0 | 34.0 | 1.0 | 12.0 | 8.0 | 53.0 | 5.0",
+    "Lucca | 27.0 | 3.0 | 9.0 | 0.0 | 0.0 | 15.0 | 3.0 | 23.0 | 29.0 | 58.0 | 2.0 | 30.0 | 7.0 | 106.0 | 5.0",
+    "Pistoia | 4.0 | 4.0 | 4.0 | 0.0 | 0.0 | 9.0 | 2.0 | 10.0 | 26.0 | 98.0 | 0.0 | 15.0 | 6.0 | 113.0 | 8.0",
+    "Firenze | 86.0 | 25.0 | 22.0 | 0.0 | 9.0 | 39.0 | 18.0 | 95.0 | 200.0 | 346.0 | 1.0 | 116.0 | 24.0 | 470.0 | 29.0",
+    "Prato | 3.0 | 0.0 | 2.0 | 0.0 | 0.0 | 2.0 | 0.0 | 2.0 | 10.0 | 18.0 | 0.0 | 9.0 | 0.0 | 24.0 | 2.0",
+    "Livorno | 23.0 | 13.0 | 2.0 | 0.0 | 7.0 | 18.0 | 13.0 | 5.0 | 37.0 | 102.0 | 0.0 | 29.0 | 6.0 | 117.0 | 6.0",
+    "Pisa | 87.0 | 29.0 | 6.0 | 0.0 | 5.0 | 17.0 | 25.0 | 30.0 | 69.0 | 183.0 | 0.0 | 34.0 | 16.0 | 232.0 | 14.0",
+    "Arezzo | 73.0 | 24.0 | 6.0 | 0.0 | 12.0 | 19.0 | 25.0 | 51.0 | 128.0 | 224.0 | 0.0 | 52.0 | 18.0 | 300.0 | 14.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola15": {
+   "head": [
+    "Tavola 15 - Superficie agricola utilizzata da aziende che applicano il metodo di produzione biologica alle coltivazioni per tipologia di  coltivazione e provincia. Anno 2010 (superficie in ettari)",
+    "                       ",
+    "PROVINCE | COLTIVAZIONI BIOLOGICHE | Totale | Di cui SAU \nin fase  di conversione \nal biologico",
+    "Cereali | Legumi \nsecchi | Patata | Barbabietola \nda zucchero | Piante da \nsemi oleosi | Ortive | Foraggere avvicendate | Prati permanenti \ne pascoli | Vite | Olivo | Agrumi | Fruttiferi | Altre coltivazioni",
+    "Massa-Carrara | 15.68 | 0.53 | 3.9 | 0.0 | 0.0 | 6.71 | 0.04 | 161.31 | 22.99 | 48.87 | 0.05 | 39.59 | 5.6 | 305.27 | 9.78",
+    "Lucca | 67.06 | 0.51 | 2.58 | 0.0 | 0.0 | 9.97 | 4.53 | 50.65 | 100.86 | 184.1 | 0.41 | 79.03 | 22.42 | 522.12 | 13.3",
+    "Pistoia | 39.28 | 7.94 | 3.92 | 0.0 | 0.0 | 4.56 | 15.91 | 743.67 | 61.76 | 329.63 | 0.0 | 25.27 | 24.3 | 1256.24 | 12.58",
+    "Firenze | 1237.93 | 101.5 | 24.18 | 0.0 | 56.7 | 57.88 | 164.42 | 1973.56 | 1406.75 | 2572.81 | 0.01 | 587.98 | 91.51 | 8275.23 | 280.28",
+    "Prato | 6.5 | 0.0 | 1.88 | 0.0 | 0.0 | 4.4 | 0.0 | 3.5 | 28.33 | 132.28 | 0.0 | 10.55 | 0.0 | 187.44 | 13.15",
+    "Livorno | 441.21 | 146.88 | 0.18 | 0.0 | 141.54 | 53.18 | 236.67 | 52.39 | 118.26 | 380.15 | 0.0 | 79.83 | 4.06 | 1654.35 | 59.7",
+    "Pisa | 2197.21 | 482.78 | 1.96 | 0.0 | 45.71 | 20.59 | 630.65 | 263.67 | 208.73 | 550.27 | 0.0 | 29.03 | 113.81 | 4544.41 | 675.16",
+    "Arezzo | 673.99 | 95.0 | 2.11 | 0.0 | 84.81 | 49.46 | 472.47 | 873.68 | 634.76 | 1053.49 | 0.0 | 220.14 | 25.8 | 4185.71 | 135.43"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola16": {
+   "head": [
+    "Tavola 16 - Aziende con seminativi avvicendati e relativa superficie avvicendata per tipo di avvicendamento e provincia. Anno 2010 (superficie in ettari)",
+    "                 ",
+    "PROVINCE | TIPO DI AVVICENDAMENTO COLTURALE | Totale \naziende",
+    "MONOSUCCESSIONE | AVVICENDAMENTO LIBERO | PIANO DI ROTAZIONE",
+    "Aziende | Superficie avvicendata | Aziende | Superficie avvicendata | Aziende | Superficie avvicendata",
+    "Massa-Carrara | 69.0 | 25.0 | 349.0 | 195.56 | 82.0 | 72.53 | 498.0",
+    "Lucca | 491.0 | 1232.98 | 536.0 | 1335.58 | 323.0 | 1135.44 | 1294.0",
+    "Pistoia | 587.0 | 1328.86 | 604.0 | 852.51 | 168.0 | 1244.76 | 1278.0",
+    "Firenze | 218.0 | 973.33 | 706.0 | 5023.94 | 513.0 | 7263.6 | 1414.0",
+    "Prato | 14.0 | 63.65 | 47.0 | 760.57 | 35.0 | 671.81 | 95.0",
+    "Livorno | 175.0 | 1090.99 | 370.0 | 3703.98 | 621.0 | 8133.93 | 1145.0",
+    "Pisa | 174.0 | 1381.63 | 904.0 | 12053.0 | 728.0 | 20202.9 | 1762.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola17": {
+   "head": [
+    "Tavola 17 - Aziende con sistema di irrigazione per tipo di sistema di irrigazione e provincia. Anno 2010",
+    "",
+    "PROVINCE | SISTEMI DI IRRIGAZIONE",
+    "Scorrimento superficiale ed infiltrazione laterale | Sommersione | Aspersione \n(a pioggia) | Microirrigazione | Altro",
+    "",
+    "Massa-Carrara | 187.0 | 1.0 | 151.0 | 37.0 | 47.0",
+    "Lucca | 503.0 | 4.0 | 498.0 | 110.0 | 97.0",
+    "Pistoia | 161.0 | 6.0 | 528.0 | 469.0 | 58.0",
+    "Firenze | 146.0 | 1.0 | 223.0 | 109.0 | 40.0",
+    "Prato | 13.0 | 0.0 | 25.0 | 15.0 | 4.0",
+    "Livorno | 140.0 | 1.0 | 358.0 | 379.0 | 42.0",
+    "Pisa | 85.0 | 7.0 | 208.0 | 113.0 | 45.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola18": {
+   "head": [
+    "Tavola 18 - Superficie irrigata per tipo di sistema di irrigazione e provincia. Anno 2010 (superficie in ettari). ",
+    "",
+    "PROVINCE | SISTEMI DI IRRIGAZIONE",
+    "Scorrimento superficiale ed infiltrazione laterale | Sommersione | Aspersione \n(a pioggia) | Microirrigazione | Altro",
+    "",
+    "Massa-Carrara | 116.1 | 3.0 | 151.39 | 47.49 | 39.11",
+    "Lucca | 645.3 | 3.0 | 707.71 | 116.17 | 71.08",
+    "Pistoia | 178.14 | 3.06 | 818.55 | 1459.09 | 48.48",
+    "Firenze | 198.14 | 1.04 | 1291.73 | 319.1 | 54.9",
+    "Prato | 27.84 | 0.0 | 82.51 | 21.42 | 12.39",
+    "Livorno | 317.87 | 0.53 | 1495.91 | 1957.61 | 138.92",
+    "Pisa | 163.18 | 13.28 | 2285.82 | 333.47 | 44.78"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola19": {
+   "head": [
+    "Tavola 19 - Aziende con allevamenti e aziende con bovini, bufalini, suini e relativo numero di capi per provincia. Anno 2010",
+    "",
+    "PROVINCE | Totale aziende | BOVINI | BUFALINI | SUINI",
+    "Aziende | CAPI | Aziende | CAPI | Aziende | Capi",
+    "Totale  | Di cui vacche | Totale  | Di cui bufale ",
+    "Massa-Carrara | 887.0 | 497.0 | 2607.0 | 568.0 | 3.0 | 19.0 | 7.0 | 61.0 | 1216.0",
+    "Lucca | 1197.0 | 494.0 | 4863.0 | 678.0 | 0.0 | 0.0 | 0.0 | 143.0 | 1822.0",
+    "Pistoia | 442.0 | 127.0 | 4628.0 | 116.0 | 0.0 | 0.0 | 0.0 | 51.0 | 2238.0",
+    "Firenze | 1294.0 | 395.0 | 12034.0 | 1952.0 | 1.0 | 2.0 | 2.0 | 149.0 | 10118.0",
+    "Prato | 196.0 | 50.0 | 497.0 | 64.0 | 0.0 | 0.0 | 0.0 | 24.0 | 205.0",
+    "Livorno | 384.0 | 121.0 | 3057.0 | 571.0 | 1.0 | 332.0 | 140.0 | 43.0 | 802.0",
+    "Pisa | 959.0 | 281.0 | 7719.0 | 787.0 | 0.0 | 0.0 | 0.0 | 146.0 | 9415.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola20": {
+   "head": [
+    "Tavola 20 - Aziende con ovini, caprini, equini, allevamenti avicoli e relativo numero di capi per provincia. Anno 2010",
+    "",
+    "PROVINCE | OVINI | CAPRINI | EQUINI | ALLEVAMENTI AVICOLI",
+    "Aziende | Capi | Aziende  | Capi | Aziende | Capi | Aziende | Capi",
+    "Massa-Carrara | 130.0 | 6442.0 | 51.0 | 956.0 | 317.0 | 1215.0 | 80.0 | 56725.0",
+    "Lucca | 146.0 | 8584.0 | 136.0 | 2670.0 | 247.0 | 805.0 | 315.0 | 51618.0",
+    "Pistoia | 53.0 | 3854.0 | 45.0 | 648.0 | 175.0 | 745.0 | 83.0 | 39636.0",
+    "Firenze | 226.0 | 24550.0 | 133.0 | 1650.0 | 478.0 | 2301.0 | 334.0 | 101575.0",
+    "Prato | 26.0 | 871.0 | 23.0 | 307.0 | 57.0 | 287.0 | 76.0 | 1912.0",
+    "Livorno | 36.0 | 6796.0 | 36.0 | 635.0 | 153.0 | 805.0 | 65.0 | 4195.0",
+    "Pisa | 202.0 | 48259.0 | 90.0 | 1022.0 | 273.0 | 1524.0 | 214.0 | 171320.0",
+    "Arezzo | 274.0 | 20715.0 | 115.0 | 1320.0 | 351.0 | 1434.0 | 214.0 | 1256269.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola21": {
+   "head": [
+    "Tavola 21  - Aziende che applicano il metodo di produzione biologica agli allevamenti per specie di bestiame e provincia. Anno 2010",
+    "              ",
+    "PROVINCE | ALLEVAMENTI BIOLOGICI | Totale",
+    "Bovini | Bufalini | Equini | Ovini | Caprini | Suini | Avicoli | Conigli | Api | Altri \nalleva-menti",
+    "Massa-Carrara | 12.0 | 0.0 | 1.0 | 6.0 | 1.0 | 2.0 | 4.0 | 2.0 | 8.0 | 1.0 | 26.0",
+    "Lucca | 8.0 | 0.0 | 6.0 | 2.0 | 1.0 | 3.0 | 3.0 | 2.0 | 13.0 | 0.0 | 23.0",
+    "Pistoia | 6.0 | 0.0 | 3.0 | 1.0 | 1.0 | 3.0 | 4.0 | 1.0 | 4.0 | 0.0 | 12.0",
+    "Firenze | 26.0 | 0.0 | 15.0 | 12.0 | 13.0 | 7.0 | 13.0 | 1.0 | 7.0 | 0.0 | 56.0",
+    "Prato | 0.0 | 0.0 | 1.0 | 0.0 | 0.0 | 0.0 | 1.0 | 0.0 | 2.0 | 0.0 | 3.0",
+    "Livorno | 7.0 | 0.0 | 2.0 | 0.0 | 1.0 | 2.0 | 3.0 | 1.0 | 2.0 | 0.0 | 9.0",
+    "Pisa | 13.0 | 0.0 | 11.0 | 13.0 | 4.0 | 6.0 | 6.0 | 1.0 | 0.0 | 1.0 | 31.0",
+    "Arezzo | 14.0 | 0.0 | 11.0 | 11.0 | 5.0 | 5.0 | 2.0 | 0.0 | 10.0 | 0.0 | 37.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola22": {
+   "head": [
+    "Tavola 22 - Capi biologici certificati allevati in aziende che applicano il metodo di produzione biologica agli allevamenti per specie di bestiame e provincia. Anno 2010",
+    "                      ",
+    "PROVINCE | ALLEVAMENTI BIOLOGICI",
+    "Bovini | Bufalini | Equini | Ovini | Caprini | Suini | Avicoli | Conigli",
+    "Massa-Carrara | 195.0 | 0.0 | 6.0 | 208.0 | 13.0 | 6.0 | 1103.0 | 41.0",
+    "Lucca | 103.0 | 0.0 | 20.0 | 26.0 | 5.0 | 186.0 | 125.0 | 51.0",
+    "Pistoia | 398.0 | 0.0 | 5.0 | 9.0 | 1.0 | 142.0 | 377.0 | 60.0",
+    "Firenze | 1872.0 | 0.0 | 70.0 | 986.0 | 427.0 | 422.0 | 600.0 | 33.0",
+    "Prato | 0.0 | 0.0 | 4.0 | 0.0 | 0.0 | 0.0 | 20.0 | 0.0",
+    "Livorno | 183.0 | 0.0 | 18.0 | 0.0 | 40.0 | 29.0 | 1007.0 | 10.0",
+    "Pisa | 746.0 | 0.0 | 73.0 | 3919.0 | 48.0 | 221.0 | 9683.0 | 3.0",
+    "Arezzo | 929.0 | 0.0 | 69.0 | 1529.0 | 121.0 | 69.0 | 36.0 | 0.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola23": {
+   "head": [
+    "Tavola 23 - Persone per categoria di manodopera agricola e provincia. Anno 2010",
+    "",
+    "PROVINCE | Conduttore | FAMILIARI E PARENTI DEL CONDUTTORE | ALTRA MANODOPERA AZIENDALE | Lavoratori \nnon assunti direttamente dall'azienda | Totale generale",
+    "Coniuge | Altri familiari del conduttore | Parenti del  conduttore | Totale  | IN FORMA \nCONTINUATIVA | In forma \nsaltuaria",
+    "A tempo indeterminato | A tempo determinato",
+    "Massa-Carrara | 3259.0 | 1408.0 | 940.0 | 452.0 | 2800.0 | 71.0 | 100.0 | 151.0 | 41.0 | 6422.0",
+    "Lucca | 6441.0 | 2715.0 | 1642.0 | 1060.0 | 5417.0 | 392.0 | 243.0 | 831.0 | 103.0 | 13427.0",
+    "Pistoia | 6801.0 | 2579.0 | 1979.0 | 1772.0 | 6330.0 | 1175.0 | 369.0 | 1327.0 | 127.0 | 16129.0",
+    "Firenze | 10150.0 | 3642.0 | 3183.0 | 2473.0 | 9298.0 | 1491.0 | 1094.0 | 5165.0 | 561.0 | 27759.0",
+    "Prato | 901.0 | 261.0 | 272.0 | 197.0 | 730.0 | 95.0 | 43.0 | 211.0 | 31.0 | 2011.0",
+    "Livorno | 3590.0 | 1517.0 | 780.0 | 668.0 | 2965.0 | 408.0 | 294.0 | 1530.0 | 96.0 | 8883.0",
+    "Pisa | 6749.0 | 2734.0 | 1634.0 | 1251.0 | 5619.0 | 568.0 | 392.0 | 1412.0 | 90.0 | 14830.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 18
+  },
+  "tavola24": {
+   "head": [
+    "Tavola 24 - Giornate di lavoro aziendale per categoria di manodopera agricola e provincia. Anno 2010",
+    "",
+    "PROVINCE | Conduttore | FAMILIARI E PARENTI DEL CONDUTTORE | ALTRA MANODOPERA AZIENDALE | Lavoratori \nnon assunti direttamente dall'azienda | Totale generale",
+    "Coniuge | Altri familiari del conduttore | Parenti del  conduttore | Totale  | IN FORMA \nCONTINUATIVA | In forma \nsaltuaria",
+    "A tempo indeter-\nminato | A tempo deter-\nminato",
+    "Massa-Carrara | 326665.0 | 88999.0 | 62046.0 | 21801.0 | 172846.0 | 9658.0 | 15173.0 | 4812.0 | 1574.0 | 530728.0",
+    "Lucca | 638548.0 | 169878.0 | 109404.0 | 63432.0 | 342714.0 | 81927.0 | 28392.0 | 34574.0 | 1045.0 | 1127200.0",
+    "Pistoia | 746154.0 | 165106.0 | 157734.0 | 119170.0 | 442010.0 | 256671.0 | 50221.0 | 36689.0 | 1613.0 | 1533358.0",
+    "Firenze | 1083382.0 | 230703.0 | 232001.0 | 118371.0 | 581075.0 | 315803.0 | 129800.0 | 167538.0 | 8088.0 | 2285686.0",
+    "Prato | 90076.0 | 15889.0 | 15836.0 | 9045.0 | 40770.0 | 19453.0 | 7694.0 | 6089.0 | 724.0 | 164806.0",
+    "Livorno | 362013.0 | 100675.0 | 63793.0 | 32159.0 | 196627.0 | 85871.0 | 34368.0 | 77993.0 | 1210.0 | 758082.0",
+    "Pisa | 728351.0 | 179649.0 | 135618.0 | 74884.0 | 390151.0 | 116159.0 | 50265.0 | 56237.0 | 2855.0 | 1344018.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola25": {
+   "head": [
+    "Tavola 25 - Capi azienda per  titolo di studio e provincia. Anno 2010",
+    "",
+    "PROVINCE | TITOLI DI STUDIO | Totale",
+    "Laurea o \ndiploma \nuniversitario \nad indirizzo \nagrario | Laurea o \ndiploma \nuniversitario \ndi altro tipo | Diploma di \nscuola media \nsuperiore ad \nindirizzo \nagrario | Diploma di \nscuola media \nsuperiore di \naltro tipo | Diploma di \nqualifica ad \nindirizzo \nagrario che \nnon permette \naccesso\nuniver",
+    "Massa-Carrara | 18.0 | 206.0 | 44.0 | 739.0 | 9.0 | 164.0 | 910.0 | 1151.0 | 52.0 | 3293.0",
+    "Lucca | 38.0 | 396.0 | 130.0 | 1102.0 | 13.0 | 192.0 | 2085.0 | 2509.0 | 78.0 | 6543.0",
+    "Pistoia | 48.0 | 412.0 | 234.0 | 1206.0 | 52.0 | 196.0 | 2235.0 | 2413.0 | 101.0 | 6897.0",
+    "Firenze | 176.0 | 1074.0 | 269.0 | 1946.0 | 31.0 | 286.0 | 3573.0 | 2990.0 | 178.0 | 10523.0",
+    "Prato | 3.0 | 64.0 | 19.0 | 172.0 | . | 16.0 | 311.0 | 332.0 | 12.0 | 929.0",
+    "Livorno | 43.0 | 236.0 | 75.0 | 702.0 | 13.0 | 169.0 | 1233.0 | 1127.0 | 98.0 | 3696.0",
+    "Pisa | 90.0 | 575.0 | 102.0 | 1254.0 | 17.0 | 210.0 | 2153.0 | 2316.0 | 195.0 | 6912.0",
+    "Arezzo | 109.0 | 1005.0 | 324.0 | 2261.0 | 71.0 | 544.0 | 3746.0 | 4689.0 | 397.0 | 13146.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola26": {
+   "head": [
+    "Tavola 26 - Capi azienda per classe di età (in anni compiuti) e provincia. Anno 2010",
+    "",
+    "PROVINCE | CLASSI DI ETÀ | Totale",
+    "Fino \na 19 | 20 -- 24 | 25 -- 29 | 30 -- 34 | 35 -- 39 | 40 -- 44 | 45 -- 49 | 50 -- 54 | 55 -- 59 | 60 -- 64 | 65 ed \noltre",
+    "Massa-Carrara | 2.0 | 11.0 | 54.0 | 69.0 | 134.0 | 215.0 | 292.0 | 309.0 | 328.0 | 421.0 | 1458.0 | 3293.0",
+    "Lucca | 3.0 | 39.0 | 96.0 | 162.0 | 313.0 | 439.0 | 574.0 | 657.0 | 725.0 | 880.0 | 2655.0 | 6543.0",
+    "Pistoia | 4.0 | 46.0 | 100.0 | 232.0 | 365.0 | 527.0 | 616.0 | 673.0 | 730.0 | 894.0 | 2710.0 | 6897.0",
+    "Firenze | 6.0 | 62.0 | 133.0 | 254.0 | 477.0 | 753.0 | 906.0 | 964.0 | 1112.0 | 1435.0 | 4421.0 | 10523.0",
+    "Prato | 0.0 | 2.0 | 11.0 | 24.0 | 47.0 | 71.0 | 78.0 | 77.0 | 100.0 | 134.0 | 385.0 | 929.0",
+    "Livorno | 4.0 | 12.0 | 33.0 | 98.0 | 177.0 | 286.0 | 309.0 | 349.0 | 392.0 | 475.0 | 1561.0 | 3696.0",
+    "Pisa | 2.0 | 40.0 | 78.0 | 190.0 | 313.0 | 434.0 | 580.0 | 731.0 | 716.0 | 942.0 | 2886.0 | 6912.0",
+    "Arezzo | 8.0 | 59.0 | 155.0 | 290.0 | 497.0 | 755.0 | 1054.0 | 1234.0 | 1444.0 | 1780.0 | 5870.0 | 13146.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola27": {
+   "head": [
+    " Tavola 27 - Aziende con contoterzismo e relative giornate di lavoro svolte, tipo di operazioni effettuate e provincia. Anno 2010",
+    "",
+    "PROVINCE | CONTOTERZISMO | OPERAZIONI EFFETTUATE IN CONTOTERZISMO PASSIVO",
+    "Totale\naziende | ATTIVO | PASSIVO | Affidamento \ncompleto | Affidamento \nparziale",
+    "Aziende | Giornate di \nlavoro (1) | Aziende | Giornate di \nlavoro (1)",
+    "Massa-Carrara | 118.0 | 20.0 | 603.0 | 101.0 | 1282.0 | 14.0 | 89.0",
+    "Lucca | 1014.0 | 99.0 | 2867.0 | 927.0 | 9133.0 | 281.0 | 677.0",
+    "Pistoia | 1503.0 | 100.0 | 4749.0 | 1423.0 | 38422.0 | 508.0 | 941.0",
+    "Firenze | 1555.0 | 157.0 | 6816.0 | 1435.0 | 31546.0 | 348.0 | 1121.0",
+    "Prato | 229.0 | 32.0 | 2061.0 | 201.0 | 3400.0 | 78.0 | 126.0",
+    "Livorno | 850.0 | 66.0 | 2428.0 | 801.0 | 7781.0 | 114.0 | 697.0",
+    "Pisa | 1373.0 | 150.0 | 7240.0 | 1250.0 | 15464.0 | 296.0 | 980.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola28": {
+   "head": [
+    "Tavola 28 - Aziende con impianti di produzione di energia rinnovabile per tipologia di impianto e provincia. Anno 2010",
+    "",
+    "PROVINCE | TIPOLOGIA DI IMPIANTO | tutte le voci",
+    "impianti per la produzione di energia eolica | impianti per la produzione di biomassa | impianti per la produzione di biogas | impianti per la produzione di energia solare | impianti per la produzione di idroenegia | impianti per la produzione di altre fonti di energia rinnovabile",
+    "Massa-Carrara | 1.0 | 7.0 | .. | 53.0 | 1.0 | 15.0 | 72.0",
+    "Lucca | 3.0 | 9.0 | .. | 109.0 | 5.0 | 24.0 | 136.0",
+    "Pistoia | 4.0 | 17.0 | 2.0 | 118.0 | 2.0 | 18.0 | 145.0",
+    "Firenze | 6.0 | 57.0 | 2.0 | 281.0 | 2.0 | 41.0 | 352.0",
+    "Prato | 1.0 | 9.0 | .. | 15.0 | .. | 3.0 | 24.0",
+    "Livorno | 5.0 | 3.0 | .. | 130.0 | .. | 17.0 | 147.0",
+    "Pisa | 3.0 | 16.0 | 1.0 | 162.0 | .. | 37.0 | 202.0",
+    "Arezzo | 5.0 | 22.0 | 2.0 | 274.0 | 4.0 | 50.0 | 346.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola29": {
+   "head": [
+    "Tavola 29 - Aziende informatizzate per provincia. Anno 2010",
+    "",
+    "PROVINCE | azienda non informatizzata | azienda informatizzata | AZIENDA INFORMATIZZATA | Totale aziende",
+    "gestione informatizzata per servizi amministrativi | gestione informatizzata di coltivazioni | gestione informatizzata degli allevamenti | utilizzo della rete internet | possesso di un sito web o di una pagina internet | commercio elettronico per vendita di prodotti e servizi aziendali | commercio e",
+    "Massa-Carrara | 3195.0 | 98.0 | 86.0 | 23.0 | 19.0 | 46.0 | 105.0 | 31.0 | 33.0 | 3293.0",
+    "Lucca | 6300.0 | 243.0 | 204.0 | 75.0 | 30.0 | 105.0 | 264.0 | 66.0 | 77.0 | 6543.0",
+    "Pistoia | 6417.0 | 480.0 | 422.0 | 170.0 | 17.0 | 178.0 | 349.0 | 117.0 | 121.0 | 6897.0",
+    "Firenze | 9794.0 | 729.0 | 620.0 | 261.0 | 83.0 | 353.0 | 766.0 | 253.0 | 245.0 | 10523.0",
+    "Prato | 873.0 | 56.0 | 52.0 | 11.0 | 3.0 | 22.0 | 53.0 | 9.0 | 19.0 | 929.0",
+    "Livorno | 3433.0 | 263.0 | 230.0 | 82.0 | 16.0 | 124.0 | 257.0 | 82.0 | 86.0 | 3696.0",
+    "Pisa | 6494.0 | 418.0 | 359.0 | 146.0 | 48.0 | 198.0 | 425.0 | 143.0 | 125.0 | 6912.0",
+    "Arezzo | 12649.0 | 497.0 | 402.0 | 211.0 | 60.0 | 242.0 | 476.0 | 164.0 | 167.0 | 13146.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 19
+  },
+  "tavola 30": {
+   "head": [
+    "Tavola 30 - Numero aziende per provincia. Anni 1982,1990,200,2010",
+    "",
+    "PROVINCE | ANNI",
+    "1982.0 | 1990.0 | 2000.0 | 2010.0",
+    "",
+    "Massa-Carrara | 13014.0 | 10563.0 | 8166.0 | 3293.0",
+    "Lucca | 22658.0 | 17683.0 | 13409.0 | 6543.0",
+    "Pistoia | 13891.0 | 12483.0 | 11469.0 | 6897.0",
+    "Firenze | 19365.0 | 18063.0 | 15874.0 | 10523.0",
+    "Livorno | 6811.0 | 6329.0 | 5749.0 | 3696.0",
+    "Pisa | 17532.0 | 15718.0 | 14388.0 | 6912.0",
+    "Arezzo | 21919.0 | 21038.0 | 20296.0 | 13146.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola 31": {
+   "head": [
+    "Tavola 31 - Superficie totale per provincia. Anni 1982, 1990, 200, 2010. (superficie in ettari) ",
+    "",
+    "PROVINCE | ANNI",
+    "1982.0 | 1990.0 | 2000.0 | 2010.0",
+    "",
+    "Massa-Carrara | 73122.08 | 55713.42 | 49331.41 | 25451.04",
+    "Lucca | 104775.94 | 91058.75 | 70630.03 | 47200.98",
+    "Pistoia | 58817.96 | 58269.93 | 54158.87 | 46120.86",
+    "Firenze | 291878.83 | 268661.97 | 229656.45 | 197687.19",
+    "Prato | 24656.94 | 20765.0 | 20643.39 | 14845.65",
+    "Livorno | 68504.9 | 63670.51 | 61096.05 | 51450.88",
+    "Pisa | 190240.38 | 190369.61 | 180355.45 | 158576.23"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola 32": {
+   "head": [
+    "Tavola 32 - Superficie agricola utilizzat (SAU) per provincia. Anni 1982, 1990, 200, 2010. (superficie in ettari) ",
+    "",
+    "PROVINCE | ANNI",
+    "1982.0 | 1990.0 | 2000.0 | 2010.0",
+    "",
+    "Massa-Carrara | 39638.42 | 23433.16 | 19474.28 | 10253.57",
+    "Lucca | 46119.41 | 36540.83 | 29130.23 | 24343.77",
+    "Pistoia | 29442.6 | 26169.03 | 24955.95 | 21270.48",
+    "Firenze | 150390.63 | 140471.24 | 123797.43 | 107518.27",
+    "Prato | 11493.97 | 9129.39 | 10054.6 | 7211.47",
+    "Livorno | 43456.31 | 38800.0 | 37312.98 | 33390.52",
+    "Pisa | 115599.63 | 114320.75 | 108595.86 | 95754.35"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 20
+  },
+  "tavola 33": {
+   "head": [
+    "Tavola 33 - Superficie per utilizzazione dei terreni e provincia. Anni 1982, 1990, 200, 2010 (superficie in ettari) ",
+    "",
+    "PROVINCE | SAT | superficie totale (sat)",
+    "SAU | superficie agricola utilizzata (sau) | arboricoltura da legno annessa ad aziende agricole | boschi annessi ad aziende agricole | superficie agricola non utilizzata | altra superficie",
+    "seminativi | seminativi | coltivazioni legnose agrarie | coltivazioni legnose agrarie | fruttiferi | fruttiferi | orti familiari | prati permanenti e pascoli",
+    "cereali per la produzione di granella | cereali per la produzione di granella | legumi secchi | patata | barbabietola da zucchero | piante industriali | piante industriali | ortive | ortive | fiori e piante ornamentali | foraggere avvicendate | terreni a riposo | vite | olivo per la produzione di ol",
+    "frumento tenero e spelta | frumento duro | orzo | mais | riso | altri cereali (incluso sorgo) | tabacco | piante tessili | piante da semi oleosi | ortive in piena aria | ortive protette  | melo",
+    "2010.0",
+    "Massa-Carrara | 25424.96 | 10253.57 | 951.0 | 170.78 | 31.36 | 28.13 | 14.09 | 81.93 | .. | 15.27 | 14.41 | 93.54 | 0.1 | 5.69 | .. | 0.2 | 0.82 | 98.93 | 94.89 | 4.04 | 10.9 | 390.22 | 150.12 | 3500.84 | 763.03 | 1207.28 | 8.94 | 1514.0 | 51.33 | 4.84 | 1514.0 | 51.33 | 120.14 | 5681.59 | 90.11 | 1",
+    "Lucca | 47192.56 | 24343.77 | 7988.14 | 3190.63 | 354.69 | 241.14 | 122.1 | 2085.8 | .. | 386.9 | 93.37 | 162.63 | 0.5 | 432.31 | .. | 0.5 | 418.19 | 422.29 | 344.25 | 78.04 | 412.37 | 902.89 | 2333.86 | 7902.82 | 1058.04 | 3219.98 | 10.99 | 3494.22 | 55.03 | 90.64 | 3494.22 | 55.03 | 250.72 | 8202.",
+    "Pistoia | 46109.76 | 21270.48 | 5978.11 | 2355.33 | 117.53 | 551.12 | 34.82 | 1410.83 | .. | 241.03 | 23.14 | 76.76 | 0.51 | 165.02 | .. | .. | 163.03 | 291.2 | 275.27 | 15.93 | 399.3 | 821.92 | 1778.04 | 12447.63 | 786.11 | 6359.79 | 1.58 | 797.17 | 38.51 | 4296.09 | 797.17 | 38.51 | 183.65 | 2661.",
+    "Firenze | 197682.53 | 107518.27 | 42844.62 | 12799.64 | 2963.77 | 4497.88 | 1633.44 | 1781.11 | .. | 1923.44 | 1177.93 | 62.7 | 1.6 | 1245.23 | .. | 3.7 | 1146.92 | 767.99 | 718.66 | 49.33 | 52.46 | 12564.22 | 13901.45 | 47160.38 | 18393.39 | 25093.08 | 16.46 | 3370.05 | 86.39 | 198.12 | 3370.05 | 8"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 70
+  },
+  "tavola 34": {
+   "head": [
+    "Tavola 34 - Aziende con allevamenti e capi per tipologia e provincia. Anni 1982, 1990, 200, 2010",
+    "",
+    "",
+    "PROVINCE | Aziende con allevamenti | bovini | totale bufalini | totale equini | ovini | caprini | suini | avicoli | conigli",
+    "totale | di cui vacche da latte | totale | di cui pecore | totale | di cui capre | totale  | di cui scrofe | totale  | di cui polli da carne | di cui galline da uova | di cui altri avicoli | totale | di cui fattrici",
+    "",
+    "2010.0",
+    "Massa-Carrara | 887.0 | 2607.0 | 568.0 | 19.0 | 1215.0 | 6442.0 | 5565.0 | 956.0 | 889.0 | 1216.0 | 84.0 | 56725.0 | 1936.0 | 4642.0 | 50147.0 | 3844.0 | 1554.0",
+    "Lucca | 1197.0 | 4863.0 | 678.0 | .. | 805.0 | 8584.0 | 8414.0 | 2670.0 | 2486.0 | 1822.0 | 73.0 | 51618.0 | 14712.0 | 35441.0 | 1465.0 | 2763.0 | 498.0",
+    "Pistoia | 442.0 | 4628.0 | 116.0 | .. | 745.0 | 3854.0 | 3740.0 | 648.0 | 598.0 | 2238.0 | 34.0 | 39636.0 | 18718.0 | 12219.0 | 8699.0 | 1571.0 | 245.0",
+    "Firenze | 1294.0 | 12034.0 | 1952.0 | 2.0 | 2301.0 | 24550.0 | 23974.0 | 1650.0 | 1467.0 | 10118.0 | 990.0 | 101575.0 | 51130.0 | 27137.0 | 23308.0 | 4067.0 | 699.0",
+    "Livorno | 384.0 | 3057.0 | 571.0 | 332.0 | 805.0 | 6796.0 | 6568.0 | 635.0 | 626.0 | 802.0 | 115.0 | 4195.0 | 1057.0 | 1219.0 | 1919.0 | 2851.0 | 379.0"
+   ],
+   "connesse": [],
+   "versilia": [],
+   "rows": 69
+  }
+ }
+}

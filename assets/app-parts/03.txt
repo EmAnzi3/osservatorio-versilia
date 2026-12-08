@@ -597,8 +597,8 @@
     return benchmarkMarkup(metric,{ label:`Versilia · ${part.label}`, value:part.value, note:metric.aggregate.note || '' },part.unit || metric.meta.unit,null);
   }
 
-  // Profili territoriali con confronto Toscana per lettura (meta.benchmark.byPart): il riquadro segue la lettura scelta
-  // e usa sempre l'unità del confronto (densità, quota del territorio, ogni 100 km² o ogni 10.000 residenti).
+  // Profili con confronto per lettura (meta.benchmark.byPart): il riquadro segue la lettura scelta e usa sempre l'unità
+  // del confronto (densità, quota del territorio o della SAU, ogni 100 km² o ogni 10.000 residenti); Italia se la voce ce l'ha.
   function partBenchmarkKey(metric,view={}) {
     const type=metric.meta.compositeType;
     if (type === 'landCoverProfile') return (view.landCoverUnit || 'percent') === 'percent' ? (view.landCoverCategory || 'artificialized') : '';
@@ -612,7 +612,7 @@
     if (!entry) return '';
     const year=String(view.landCoverYear || ''), byYear=year && entry.tuscanyByYear?.[year] !== undefined;
     const tuscany=byYear ? entry.tuscanyByYear[year] : entry.tuscany, versilia=byYear ? entry.versiliaByYear?.[year] : entry.versilia;
-    return benchmarkMarkup({ ...metric, meta:{ ...metric.meta, benchmark:{ ...b, byPart:null, year:byYear ? year : b.year, tuscany, italy:null } } },{ label:`Versilia · ${entry.label}`, value:versilia, note:entry.versiliaNote || metric.aggregate?.note || '' },entry.unit,null);
+    return benchmarkMarkup({ ...metric, meta:{ ...metric.meta, benchmark:{ ...b, byPart:null, year:byYear ? year : b.year, tuscany, italy:byYear ? null : (entry.italy ?? null) } } },{ label:`Versilia · ${entry.label}`, value:versilia, note:entry.versiliaNote || metric.aggregate?.note || '' },entry.unit,null);
   }
 
   // Pagina del Comune: il confronto per lettura vale solo se il Comune ha la stessa lettura con la stessa unità (townPart).
@@ -620,7 +620,7 @@
     const b=metric.meta.benchmark, entry=b?.byPart?.[b.defaultPart];
     const part=entry?.townPart ? (row.parts || []).find(item=>item.key===entry.townPart) : null;
     if (!part || !Number.isFinite(Number(part.value))) return '';
-    const scoped={ ...metric, meta:{ ...metric.meta, unit:entry.unit, benchmark:{ ...b, byPart:null, tuscany:entry.tuscany, italy:null } } };
+    const scoped={ ...metric, meta:{ ...metric.meta, unit:entry.unit, benchmark:{ ...b, byPart:null, tuscany:entry.tuscany, italy:entry.italy ?? null } } };
     const local={ ...row, benchmarkValue:part.value };
     return pilot ? benchmarkMarkup(scoped,{ label:`Versilia · ${entry.label}`, value:entry.versilia, note:'' },entry.unit,local) : townBenchmarkMarkup(scoped,local,town);
   }
