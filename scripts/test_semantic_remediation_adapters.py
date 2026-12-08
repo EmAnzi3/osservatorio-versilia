@@ -3,16 +3,16 @@ import copy,math
 from semantic_query_engine import QueryEngine,ROOT
 from test_semantic_query_engine import request,rejected
 import semantic_query_remediation_adapters as x
-COUNTS={'046005':(10,22),'046013':(10,11),'046018':(6,10),'046024':(10,13),'046028':(3,6),'046030':(4,4),'046033':(15,30)}
+COUNTS={'046005':(10,22),'046013':(9,12),'046018':(6,10),'046024':(11,13),'046028':(3,6),'046030':(4,4),'046033':(15,30)}
 
 def regressions(path):
  # Public CSV parser fails closed before writing, including duplicates outside Versilia.
  import csv,io,base64,gzip
  from update_sisbon_public import procedures
- raw=gzip.decompress(base64.b64decode((ROOT/'data/source-snapshots/sisbon-public-2026-10-11.csv.gz.b64').read_text()))
+ raw=gzip.decompress(base64.b64decode((ROOT/'data/source-snapshots/sisbon-public-2026-12-08.csv.gz.b64').read_text()))
  source=list(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))))
  towns=[dict(name=n,code=c) for c,n in [('046005','Camaiore'),('046013','Forte dei Marmi'),('046018','Massarosa'),('046024','Pietrasanta'),('046028','Seravezza'),('046030','Stazzema'),('046033','Viareggio')]]
- assert len(procedures(raw,towns))==154
+ assert len(procedures(raw,towns))==155
  for mode in ('duplicate','state','missing'):
   rows=copy.deepcopy(source)
   if mode=='duplicate':rows.append(rows[0])
@@ -34,7 +34,7 @@ def regressions(path):
     assert len(ev['sha256'])==64
   assert e.query(request('rank',x.KEYS[0],dimension=dim))['status']=='computed'
   if dim!='share:active':rejected(e,request('weighted_ratio',x.KEYS[0],dimension=dim),'remediation_verified_ratio_required')
- r=e.query(request('weighted_ratio',x.KEYS[0],dimension='share:active'));assert r['status']=='computed' and math.isclose(r['result']['value'],58/154*100),r
+ r=e.query(request('weighted_ratio',x.KEYS[0],dimension='share:active'));assert r['status']=='computed' and math.isclose(r['result']['value'],58/155*100),r
  r=e.query(request('weighted_ratio',x.KEYS[0],dimension='share:active',towns=['046018','046033']));assert r['status']=='computed' and math.isclose(r['result']['value'],21/61*100),r
  for op in ('series','absolute_change','relative_change','percentage_points','trend'):rejected(e,request(op,x.KEYS[0],towns=['046018']),'remediation_history_not_frozen')
  rejected(e,dict(request('benchmark_gap',x.KEYS[0]),benchmark='versilia'),'remediation_benchmark_not_reviewed')

@@ -39,9 +39,9 @@
     "sisbon": {
       "publisher": "Regione Toscana / ARPAT",
       "dataset": "procedimenti_pubblici",
-      "sha256": "b75c63fffa94fb2088d5bbee39d7154df295d8798e039bf563e3fc883e41bf4c",
-      "snapshot": "2026-10-11",
-      "uniqueRegionalCodesVersilia": 154,
+      "sha256": "60e261c2dac3421f7a4b28c3f0fd7bb48bf975f3a470385a36bd7c906a19484e",
+      "snapshot": "2026-12-08",
+      "uniqueRegionalCodesVersilia": 155,
       "url": "https://sisbon.regione.toscana.it/api/v1/sisbon/map_public?format=csv"
     }
   },
@@ -154,9 +154,9 @@
         "total": 32
       },
       "046024": {
-        "active": 10,
+        "active": 11,
         "closed": 13,
-        "total": 23
+        "total": 24
       },
       "046028": {
         "active": 3,
@@ -164,8 +164,8 @@
         "total": 9
       },
       "046013": {
-        "active": 10,
-        "closed": 11,
+        "active": 9,
+        "closed": 12,
         "total": 21
       },
       "046030": {
@@ -176,8 +176,8 @@
     },
     "versilia": {
       "active": 58,
-      "closed": 96,
-      "total": 154
+      "closed": 97,
+      "total": 155
     },
     "detailPayload": "to be materialized from the verified SISBON CSV using codice_regionale as unique key"
   }

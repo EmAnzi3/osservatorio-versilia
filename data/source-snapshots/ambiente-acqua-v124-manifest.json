@@ -22,10 +22,10 @@
       "period": "2° Semestre 2025"
     },
     "sisbon": {
-      "csvSha256": "b75c63fffa94fb2088d5bbee39d7154df295d8798e039bf563e3fc883e41bf4c",
+      "csvSha256": "60e261c2dac3421f7a4b28c3f0fd7bb48bf975f3a470385a36bd7c906a19484e",
       "url": "https://sisbon.regione.toscana.it/api/v1/sisbon/map_public?format=csv",
-      "snapshot": "2026-10-11",
-      "rawSnapshot": "data/source-snapshots/sisbon-public-2026-10-11.csv.gz.b64"
+      "snapshot": "2026-12-08",
+      "rawSnapshot": "data/source-snapshots/sisbon-public-2026-12-08.csv.gz.b64"
     }
   },
   "parameterDefinitions": [
@@ -169,8 +169,8 @@
     },
     "remediationProceedings": {
       "active": 58,
-      "closed": 96,
-      "total": 154
+      "closed": 97,
+      "total": 155
     }
   },
   "deferred": [

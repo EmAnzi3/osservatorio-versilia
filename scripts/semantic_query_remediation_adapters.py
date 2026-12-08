@@ -11,7 +11,7 @@ MANIFEST='data/source-snapshots/ambiente-acqua-v124-manifest.json'
 SUMMARY='data/source-snapshots/ambiente-acqua-bonifiche-v124.json'
 URL='https://sisbon.regione.toscana.it/api/v1/sisbon/map_public?format=csv'
 SHA=_pin('remediation#1')
-PERIOD='2026-10-11'
+PERIOD='2026-12-08'
 ACTIVE=('10','40','50','60','70','120','135','140')
 CLOSED=('200','210','220','230','280')
 FIELDS={'total':'active','view:active':'active','view:closed':'closed','view:all':'all','share:active':'share'}
@@ -44,7 +44,7 @@ def native(engine,key):
     towns={t['code']:t['name'] for t in engine._catalog['towns']};rows=engine._catalog['metrics'][key]['rows']
     if len(rows)!=7 or len(towns)!=7 or {r['code'] for r in rows}!=set(towns):raise ValueError('remediation_public_cohort_changed')
     rs=s['remediationProceedings']['procedures'];ids=[r.get('id') for r in rs]
-    if len(ids)!=154 or len(set(ids))!=154 or any(not isinstance(i,str) or not i for i in ids):raise ValueError('remediation_duplicate_or_invalid_id')
+    if len(ids)!=155 or len(set(ids))!=155 or any(not isinstance(i,str) or not i for i in ids):raise ValueError('remediation_duplicate_or_invalid_id')
     counts={code:dict(active=0,closed=0,total=0) for code in towns}
     for r in rs:
         code=r.get('townCode');state=r.get('stateCode')

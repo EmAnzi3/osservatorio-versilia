@@ -1037,13 +1037,13 @@ Richiesta `demography_citizenship` — `compare`; esito `computed`.
 
 Richiesta `runts_total_046018` — `compare`; esito `computed`.
 
-**Risultati:** Camaiore 2026-11-29: 2,7 per1000; Massarosa 2026-11-29: 2,4 per1000
+**Risultati:** Camaiore 2026-12-08: 2,7 per1000; Massarosa 2026-12-08: 2,5 per1000
 
 **Universi e definizioni:** RUNTS entities assigned once by current legal municipality, all registered sections — registered entities by legal seat / resident population × 1000
 
 **Fonti:** [https://servizi.lavoro.gov.it/runts/it-it/Lista-enti](https://servizi.lavoro.gov.it/runts/it-it/Lista-enti)
 
-**Avvertenze:** third_sector_all_registered_sections_not_all_local_associations, third_sector_legal_seat_not_activity_services_or_volunteer_count, third_sector_no_reconstructed_2025_history_or_seat_transfers, third_sector_normalized_snapshot_not_original_excel_entity_replay, third_sector_numeric_rank_not_quality_or_policy_priority, third_sector_register_20261129_population_20260101_distinct_dates
+**Avvertenze:** third_sector_all_registered_sections_not_all_local_associations, third_sector_legal_seat_not_activity_services_or_volunteer_count, third_sector_no_reconstructed_2025_history_or_seat_transfers, third_sector_normalized_snapshot_not_original_excel_entity_replay, third_sector_numeric_rank_not_quality_or_policy_priority, third_sector_register_20261208_population_20260101_distinct_dates
 
 #### Controlli metodologici, separati dalle domande territoriali
 
@@ -1664,7 +1664,7 @@ Richiesta `coast_protection_current` — `compare`; esito `computed`.
 
 Richiesta `remediation_total` — `compare`; esito `computed`.
 
-**Risultati:** Camaiore 2026-10-11: 10,0 number; Forte dei Marmi 2026-10-11: 10,0 number; Massarosa 2026-10-11: 6,0 number; Pietrasanta 2026-10-11: 10,0 number; Seravezza 2026-10-11: 3,0 number; Stazzema 2026-10-11: 4,0 number; Viareggio 2026-10-11: 15,0 number
+**Risultati:** Camaiore 2026-12-08: 10,0 number; Forte dei Marmi 2026-12-08: 9,0 number; Massarosa 2026-12-08: 6,0 number; Pietrasanta 2026-12-08: 11,0 number; Seravezza 2026-12-08: 3,0 number; Stazzema 2026-12-08: 4,0 number; Viareggio 2026-12-08: 15,0 number
 
 **Universi e definizioni:** distinct regional SISBON proceedings assigned to municipality in frozen snapshot — active administrative proceedings; not currently contaminated sites, risk or remediation effectiveness
 
@@ -1866,7 +1866,7 @@ Richiesta `energy_ev_046018` — `compare`; esito `computed`.
 
 Richiesta `energy_fuel_fuel:benzina_series` — `series`; esito `computed`.
 
-**Risultati:** Massarosa 2026-08-14: 2,0 eurliter; Massarosa 2026-08-27: 2,0 eurliter; Massarosa 2026-08-28: 2,0 eurliter; Massarosa 2026-10-03: 2,1 eurliter; Massarosa 2026-10-10: 2,1 eurliter; Massarosa 2026-11-12: 1,9 eurliter; Massarosa 2026-11-27: 1,9 eurliter
+**Risultati:** Massarosa 2026-08-14: 2,0 eurliter; Massarosa 2026-08-27: 2,0 eurliter; Massarosa 2026-08-28: 2,0 eurliter; Massarosa 2026-10-03: 2,1 eurliter; Massarosa 2026-10-10: 2,1 eurliter; Massarosa 2026-11-12: 1,9 eurliter; Massarosa 2026-11-27: 1,9 eurliter; Massarosa 2026-12-07: 1,9 eurliter
 
 **Universi e definizioni:** self-service benzina reported at active MIMIT municipal stations; changing reporting universe — municipal station-price median on selected snapshot date
 
@@ -2370,13 +2370,13 @@ Associazione descrittiva e contesto non provano causalità o effetto di politica
 
 Richiesta `runts_total_046018` — `compare`; esito `computed`.
 
-**Risultati:** Camaiore 2026-11-29: 2,7 per1000; Massarosa 2026-11-29: 2,4 per1000
+**Risultati:** Camaiore 2026-12-08: 2,7 per1000; Massarosa 2026-12-08: 2,5 per1000
 
 **Universi e definizioni:** RUNTS entities assigned once by current legal municipality, all registered sections — registered entities by legal seat / resident population × 1000
 
 **Fonti:** [https://servizi.lavoro.gov.it/runts/it-it/Lista-enti](https://servizi.lavoro.gov.it/runts/it-it/Lista-enti)
 
-**Avvertenze:** third_sector_all_registered_sections_not_all_local_associations, third_sector_legal_seat_not_activity_services_or_volunteer_count, third_sector_no_reconstructed_2025_history_or_seat_transfers, third_sector_normalized_snapshot_not_original_excel_entity_replay, third_sector_numeric_rank_not_quality_or_policy_priority, third_sector_register_20261129_population_20260101_distinct_dates
+**Avvertenze:** third_sector_all_registered_sections_not_all_local_associations, third_sector_legal_seat_not_activity_services_or_volunteer_count, third_sector_no_reconstructed_2025_history_or_seat_transfers, third_sector_normalized_snapshot_not_original_excel_entity_replay, third_sector_numeric_rank_not_quality_or_policy_priority, third_sector_register_20261208_population_20260101_distinct_dates
 
 **Componente della risposta**
 

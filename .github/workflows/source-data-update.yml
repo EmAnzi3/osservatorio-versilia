@@ -183,6 +183,7 @@ jobs:
           commands += [["lotto12-census-probe"]] if request.get("lotto12CensusProbe") else []
           commands += [["lotto12-arera-probe"]] if request.get("lotto12AreraProbe") else []
           commands += [["lotto13-agri-probe"]] if request.get("lotto13AgriProbe") else []
+          commands += [["sisbon-raw"]] if request.get("sisbonRaw") else []
           commands += [["lotto13-agri"]] if request.get("lotto13Agri") else []
           commands += [["mim-school-sites-history"]] if request.get("mimSchoolSitesHistory") else []
           commands += [["tpl-gtfs", "--date", str(r["date"]), "--label", str(r["label"])] for r in request.get("tplGtfs", [])]

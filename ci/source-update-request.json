@@ -58,5 +58,6 @@
   "lotto12CensusProbe": false,
   "lotto12AreraProbe": false,
   "lotto13AgriProbe": false,
-  "lotto13Agri": false
+  "lotto13Agri": false,
+  "sisbonRaw": false
 }

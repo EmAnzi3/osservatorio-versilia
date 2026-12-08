@@ -3011,18 +3011,19 @@ def lotto11_territory_cases() -> None:
     assert pb["sourceSnapshot"] == tb.PRC_BENCHMARK and pb["byPart"]["g_ha"] is pb["byPart"]["g_pct"] and pb["byPart"]["acc_pct"]["versilia"] == 1.559
 
     # SISBON: stessa regola dei Comuni sull'elenco regionale. Conteggi indipendenti per stato (trascritti dal CSV del
-    # 11/10/2026): attivi 10+40+50+60+70+120+135+140 = 2.308, più 20, 30 e 90 = 41 → 2.349; chiusi 200..280 = 3.608; 300 = 14.
+    # 8/12/2026): attivi 10+40+50+60+70+120+135+140 = 968+513+200+169+106+292+37+50 = 2.335, più 20, 30 e 90 = 6+36+2 = 44
+    # → 2.379; chiusi 200+210+220+230+280 = 2.298+340+98+276+608 = 3.620, più 250 e 260 (uno ciascuno) = 3.622; 300 = 16.
     rsnap = json.loads((root / rb.BENCHMARK).read_text(encoding="utf-8"))
     reg = rb.regional(rb.raw_csv())
-    assert (reg["active"], reg["closed"], reg["superseded"], reg["records"]) == (2349, 3608, 14, 5971) == (rsnap["tuscany"]["active"], rsnap["tuscany"]["closed"], rsnap["tuscany"]["superseded"], rsnap["tuscany"]["records"])
-    assert rsnap["tuscany"]["residents"] == 3659222 and (rsnap["versilia"]["active"], rsnap["versilia"]["closed"], rsnap["versilia"]["residents"]) == (58, 96, 158520)
+    assert (reg["active"], reg["closed"], reg["superseded"], reg["records"]) == (2379, 3622, 16, 6017) == (rsnap["tuscany"]["active"], rsnap["tuscany"]["closed"], rsnap["tuscany"]["superseded"], rsnap["tuscany"]["records"])
+    assert rsnap["tuscany"]["residents"] == 3659222 and (rsnap["versilia"]["active"], rsnap["versilia"]["closed"], rsnap["versilia"]["residents"]) == (58, 97, 158520)
     bad = rb.raw_csv().decode("utf-8-sig").replace("10-Notifica attivazione", "999-Stato nuovo", 1).encode()
     try:
         rb.regional(bad)
         raise AssertionError("stato SISBON non classificato accettato")
     except rb.RemediationError:
         pass
-    rem = {"meta": {}, "aggregate": {"parts": [{"key": "active", "value": 57}, {"key": "closed", "value": 96}]}}
+    rem = {"meta": {}, "aggregate": {"parts": [{"key": "active", "value": 57}, {"key": "closed", "value": 97}]}}
     try:
         rb.apply_benchmark("remediationProceedings", rem, rsnap, rb.BENCHMARK)
         raise AssertionError("aggregato SISBON diverso accettato")
@@ -3047,7 +3048,7 @@ def lotto11_territory_cases() -> None:
         raise AssertionError("DEGURBA 2021 diverso dalla classificazione pubblicata accettato")
     except dh.DegurbaError:
         pass
-    print("Lotto 11: confronti Toscana ricalcolati (densità, quote, RTCave dal grezzo, UCS 100%, SISBON 2.349/3.608/14), fotografie RTCave diverse rifiutate, DEGURBA 2021 verificato")
+    print("Lotto 11: confronti Toscana ricalcolati (densità, quote, RTCave dal grezzo, UCS 100%, SISBON 2.379/3.622/16), fotografie RTCave diverse rifiutate, DEGURBA 2021 verificato")
 
 
 def lotto13_agri_cases() -> None:

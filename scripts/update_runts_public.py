@@ -13,7 +13,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = 'https://servizi.lavoro.gov.it/runts/it-it/Lista-enti'
-SNAPSHOT = 'data/source-snapshots/runts-public-2026-11-29.json'
+SNAPSHOT = 'data/source-snapshots/runts-public-2026-12-08.json'
 
 
 def apply(data, snapshot, snapshot_path=SNAPSHOT):

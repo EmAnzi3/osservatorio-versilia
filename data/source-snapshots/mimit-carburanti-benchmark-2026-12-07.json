@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "version": "mimit-carburanti-benchmark-2026-12-07-v1",
+  "retrieved": "2026-12-08",
+  "year": "2026-12-07",
+  "publisher": "MIMIT — Osservaprezzi carburanti",
+  "sources": {
+    "anagrafica": {
+      "url": "https://www.mimit.gov.it/images/exportCSV/anagrafica_impianti_attivi.csv",
+      "sha256": "17d4204644d2abdd389ad85ebe79ee8ce194dfa359cf53dda86cb4673cf7a3f8",
+      "bytes": 3582433
+    },
+    "prezzi": {
+      "url": "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
+      "sha256": "dd71856bac0ec48ac2130539ab36e1ac02708e20e287890a61872516b7958cc0",
+      "bytes": 3941414
+    }
+  },
+  "rule": "Mediana dei prezzi self-service degli impianti attivi del territorio (Toscana: province AR, FI, GR, LI, LU, MS, PI, PO, PT, SI; Italia: tutti), stessi filtri e stessa estrazione dei valori comunali.",
+  "benchmarks": {
+    "tuscany": {
+      "benzina": {
+        "median": 1.889,
+        "stations": 1425
+      },
+      "gasolio": {
+        "median": 2.169,
+        "stations": 1429
+      }
+    },
+    "italy": {
+      "benzina": {
+        "median": 1.889,
+        "stations": 20229
+      },
+      "gasolio": {
+        "median": 2.167,
+        "stations": 20202
+      }
+    }
+  },
+  "qualityGate": {
+    "status": "PASS",
+    "note": "Mediane 2026-12-07 dei sette Comuni ricalcolate identiche alle pubblicate."
+  },
+  "acquisitionEvidence": {
+    "script": "scripts/fuel_benchmark.py (file MIMIT scaricati dal container il 2026-12-08)",
+    "where": "fuori dalla CI: il sito MIMIT non risponde ai runner GitHub"
+  }
+}

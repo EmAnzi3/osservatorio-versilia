@@ -14,11 +14,11 @@
       "url": "https://www.gaia-spa.it/analisiweb_v2/"
     },
     "sisbon": {
-      "validatedCsvSha256": "b75c63fffa94fb2088d5bbee39d7154df295d8798e039bf563e3fc883e41bf4c",
-      "fetchedSha256": "b75c63fffa94fb2088d5bbee39d7154df295d8798e039bf563e3fc883e41bf4c",
+      "validatedCsvSha256": "60e261c2dac3421f7a4b28c3f0fd7bb48bf975f3a470385a36bd7c906a19484e",
+      "fetchedSha256": "60e261c2dac3421f7a4b28c3f0fd7bb48bf975f3a470385a36bd7c906a19484e",
       "url": "https://sisbon.regione.toscana.it/api/v1/sisbon/map_public?format=csv",
-      "acquiredAt": "2026-10-11",
-      "rawSnapshot": "data/source-snapshots/sisbon-public-2026-10-11.csv.gz.b64"
+      "acquiredAt": "2026-12-08",
+      "rawSnapshot": "data/source-snapshots/sisbon-public-2026-12-08.csv.gz.b64"
     }
   },
   "waterNetworkLosses": {
@@ -2627,10 +2627,10 @@
         "id": "LU-2010",
         "name": "VIA CADUTI SUL LAVORO",
         "address": "VIA CADUTI SUL LAVORO 33",
-        "contamination": "In attesa di accertamenti analitici",
-        "procedureState": "10-Notifica attivazione procedimento ai sensi del DLgs152/06",
-        "stateCode": "10",
-        "status": "active",
+        "contamination": "Non contaminato",
+        "procedureState": "200-Non contaminato con non necessità di intervento (a seguito di indagini preliminari, C < CSC)",
+        "stateCode": "200",
+        "status": "closed",
         "lat": null,
         "lon": null
       },
@@ -3339,6 +3339,18 @@
         "procedureState": "280-Altro - bonifica e/o MISP e/o MISO conclusa/e e certificata/e",
         "stateCode": "280",
         "status": "closed",
+        "lat": null,
+        "lon": null
+      },
+      {
+        "townCode": "046024",
+        "id": "LU-2020",
+        "name": "PTP DX30-2-496213 BEL COLLE VIA BEL COLLE LOC. CAPRIGLIA",
+        "address": "Via Bel Monte, loc. Capriglia c/o PTP 496213 BEL COLLE",
+        "contamination": "In attesa di accertamenti analitici",
+        "procedureState": "10-Notifica attivazione procedimento ai sensi del DLgs152/06",
+        "stateCode": "10",
+        "status": "active",
         "lat": null,
         "lon": null
       },

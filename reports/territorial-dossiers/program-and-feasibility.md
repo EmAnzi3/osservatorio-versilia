@@ -1,6 +1,6 @@
 # Programma dei dossier territoriali — evidenze verificate
 
-Esito **PASS**; catalogo `262d2b44e96cf1b2834f5ff71e416c166f234269a321cb3c1143ce3ab8afbcad`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
+Esito **PASS**; catalogo `ebb04e1d88ca3952f3aa29165a1c048374fcb3d795caa32b7909edd84d62c65b`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
 
 Le 20 domande A6 originarie sono riusate per riferimento, senza riscriverle. Le domande centrali orientano un programma amministrativo: i risultati di contesto non risolvono automaticamente bisogni, efficacia o causalità.
 
@@ -337,8 +337,8 @@ Come collegare fragilità, accesso ai servizi e risorse senza dedurre gli esiti 
 | regional_disability064Per1000_absolute_change_refused | absolute_change / disability064Per1000 / total |  /  | regional_temporal_continuity_not_reviewed | PASS |
 | demography_citizenship | compare / foreignResidents / total | 2025 / percent | 046018: 4.723470604420801; 046033: 8.291266620475767 | PASS |
 | demography_stock_flow_refused | correlation / foreignResidents / total | 2024, 2025 / per1000, percent | paired_period_mismatch | PASS |
-| runts_total_046018 | compare / thirdSector / total | 2026-11-29 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
-| runts_pooled_subset | weighted_ratio / thirdSector / nativeRatio | 2026-11-29 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
+| runts_total_046018 | compare / thirdSector / total | 2026-12-08 / per1000 | 046005: 2.7390359852658754; 046018: 2.5250206592599396 | PASS |
+| runts_pooled_subset | weighted_ratio / thirdSector / nativeRatio | 2026-12-08 / per1000 | 046005: 2.7390359852658754; 046018: 2.5250206592599396 | PASS |
 | runts_total_series_refused | series / thirdSector / total |  /  | third_sector_legal_seat_history_not_frozen | PASS |
 
 **Fonti effettivamente lette:** https://demo.istat.it/; https://servizi.lavoro.gov.it/runts/it-it/Lista-enti; https://www.istat.it/comunicato-stampa/la-fragilita-dei-comuni-italiani-anno-2022/; https://www.istat.it/comunicato-stampa/la-spesa-dei-comuni-per-i-servizi-sociali-anno-2022/; https://www.istat.it/storage/misura-comune/10a-Servizi-sociali-per-tipologia-di-utenza.xlsx; https://www.istat.it/storage/misura-comune/10b-Servizi-sociali-per-abitante.xlsx; https://www.regione.toscana.it/it/statistiche/indicatori-comunali-per-le-politiche-locali
@@ -612,8 +612,8 @@ Quali esposizioni e trasformazioni richiedono verifiche di protezione e adattame
 | coast_protection_tuscany_gap | benchmark_gap / rigidDefenceProtectedCoast / total | 2020 / percent | 046005: 7.193891103366538; tuscany: 12.834394367190818 | PASS |
 | coast_rigidDefenceProtectedCoast_na_refused | compare / rigidDefenceProtectedCoast / total | 2020 / percent | partial_coverage_requires_opt_in | PASS |
 | water_quality_compare_refused | compare / drinkingWaterQuality / parameter:5 |  /  | water_quality_arithmetic_or_association_not_supported | PASS |
-| remediation_total | compare / remediationProceedings / total | 2026-10-11 / number | 046005: 10; 046013: 10; 046018: 6; 046024: 10; 046028: 3; 046030: 4; 046033: 15 | PASS |
-| remediation_pooled | weighted_ratio / remediationProceedings / share:active | 2026-10-11 / percent | 046005: 31.25; 046013: 47.61904761904761; 046018: 37.5; 046024: 43.47826086956522; 046028: 33.33333333333333; 046030: 50.0; 046033: 33.33333333333333 | PASS |
+| remediation_total | compare / remediationProceedings / total | 2026-12-08 / number | 046005: 10; 046013: 9; 046018: 6; 046024: 11; 046028: 3; 046030: 4; 046033: 15 | PASS |
+| remediation_pooled | weighted_ratio / remediationProceedings / share:active | 2026-12-08 / percent | 046005: 31.25; 046013: 42.857142857142854; 046018: 37.5; 046024: 45.83333333333333; 046028: 33.33333333333333; 046030: 50.0; 046033: 33.33333333333333 | PASS |
 | remediation_history_refused | series / remediationProceedings / total |  /  | remediation_history_not_frozen | PASS |
 | environment_water_current | compare / waterNetworkLosses / total | 2018 / percent | 046018: 41.98586835254742; 046033: 35.929021850711244 | PASS |
 | environment_waste_current | compare / wastePerResident / total | 2024 / kg | 046018: 603; 046033: 707 | PASS |
@@ -715,9 +715,9 @@ Che cosa sappiamo della transizione energetica e dei suoi costi per le famiglie?
 |---|---|---|---|---|
 | energy_ev_046018 | compare / evPoints / total | 2025-10-01 / per1000 | 046018: 0.4131851987879901; 046033: 0.9063941990771259 | PASS |
 | energy_ev_series_refused | series / evPoints / total |  /  | energy_ev_history_not_frozen | PASS |
-| energy_fuel_total_046018 | compare / fuelPrices / total | 2026-11-27 / eurliter | 046018: 1.92; 046033: 1.919 | PASS |
-| energy_fuel_fuel:benzina_series | series / fuelPrices / fuel:benzina | 2026-08-14, 2026-08-27, 2026-08-28, 2026-10-03, 2026-10-10, 2026-11-12, 2026-11-27 / eurliter | 046018: 1.987; 046018: 2.018; 046018: 2.018; 046018: 2.097; 046018: 2.077; 046018: 1.949; 046018: 1.92 | PASS |
-| fuel_adapter_missing | compare / fuelPrices / total | 2026-11-27 / eurliter | partial_coverage_requires_opt_in | PASS |
+| energy_fuel_total_046018 | compare / fuelPrices / total | 2026-12-07 / eurliter | 046018: 1.88; 046033: 1.879 | PASS |
+| energy_fuel_fuel:benzina_series | series / fuelPrices / fuel:benzina | 2026-08-14, 2026-08-27, 2026-08-28, 2026-10-03, 2026-10-10, 2026-11-12, 2026-11-27, 2026-12-07 / eurliter | 046018: 1.987; 046018: 2.018; 046018: 2.018; 046018: 2.097; 046018: 2.077; 046018: 1.949; 046018: 1.92 | PASS |
+| fuel_adapter_missing | compare / fuelPrices / total | 2026-12-07 / eurliter | partial_coverage_requires_opt_in | PASS |
 | mef_incomeDistribution_total | compare / incomeDistribution / total | 2024 / percent | 046005: 37.207501720578115; 046013: 33.40779853777417; 046018: 34.4734529935986; 046024: 37.160751565762006; 046028: 36.95273360923546; 046030: 40.49665711556829; 046033: 34.64680229340536 | PASS |
 | mef_incomeDistribution_macro_0_pooled | weighted_ratio / incomeDistribution / macro:0 | 2024 / percent | 046005: 37.207501720578115; 046013: 33.40779853777417; 046018: 34.4734529935986; 046024: 37.160751565762006; 046028: 36.95273360923546; 046030: 40.49665711556829; 046033: 34.64680229340536 | PASS |
 | mef_incomeDistribution_absolute_change_refused | absolute_change / incomeDistribution / total |  /  | mef_temporal_change_not_reviewed | PASS |
@@ -931,8 +931,8 @@ Quali forme di partecipazione e accesso culturale sono osservabili? **Risposta p
 | library_libraryWeeklyOpeningHours_history | series / libraryWeeklyOpeningHours / total | 2022, 2023, 2024 / hours | 046018: 7.0; 046018: None; 046018: None | PASS |
 | library_libraryWeeklyOpeningHours_tuscany | benchmark_gap / libraryWeeklyOpeningHours / total | 2024 / hours | 046005: 56.04; tuscany: 33.16 | PASS |
 | library_libraryWeeklyOpeningHours_strict | compare / libraryWeeklyOpeningHours / total | 2024 / hours | partial_coverage_requires_opt_in | PASS |
-| runts_total_046018 | compare / thirdSector / total | 2026-11-29 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
-| runts_pooled_subset | weighted_ratio / thirdSector / nativeRatio | 2026-11-29 / per1000 | 046005: 2.6760696407770044; 046018: 2.433201726195942 | PASS |
+| runts_total_046018 | compare / thirdSector / total | 2026-12-08 / per1000 | 046005: 2.7390359852658754; 046018: 2.5250206592599396 | PASS |
+| runts_pooled_subset | weighted_ratio / thirdSector / nativeRatio | 2026-12-08 / per1000 | 046005: 2.7390359852658754; 046018: 2.5250206592599396 | PASS |
 | runts_total_series_refused | series / thirdSector / total |  /  | third_sector_legal_seat_history_not_frozen | PASS |
 | dossier_primary_cultureSportMissionExpenditurePerResident | compare / cultureSportMissionExpenditurePerResident / total | 2025 / currency | 046005: 103.85184468459411; 046013: 341.66930093009296; 046018: 29.380317343850315; 046024: 135.41357648507233; 046028: 49.28866892819643; 046030: 37.8754633471646; 046033: 68.28854465670263 | PASS |
 | slow_slowMobilityRoutes_total_046005 | compare / slowMobilityRoutes / total | 2026-08-12 / count | 046005: 11; 046018: 5 | PASS |

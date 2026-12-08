@@ -67,8 +67,8 @@ def main() -> None:
     active = sum(next(part["value"] for part in row["parts"] if part["key"] == "active") for row in remediation["rows"])
     closed = sum(next(part["value"] for part in row["parts"] if part["key"] == "closed") for row in remediation["rows"])
     procedures = [item for row in remediation["rows"] for item in row["procedures"]]
-    require((active, closed, len(procedures)) == (58, 96, 154), "SISBON: conteggi attesi 58/96/154")
-    require(len({item["id"] for item in procedures}) == 154, "SISBON: codice regionale non univoco")
+    require((active, closed, len(procedures)) == (58, 97, 155), "SISBON: conteggi attesi 58/97/155")
+    require(len({item["id"] for item in procedures}) == 155, "SISBON: codice regionale non univoco")
 
     camaiore = next(row for row in remediation["rows"] if row["slug"] == "camaiore")
     camaiore_active = next(part["value"] for part in camaiore["parts"] if part["key"] == "active")

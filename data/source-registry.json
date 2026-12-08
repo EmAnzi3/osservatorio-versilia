@@ -939,8 +939,8 @@
       ],
       "acquisition": {
         "method": "validated_dated_snapshot",
-        "path": "data/source-snapshots/runts-public-2026-11-29.json",
-        "publishedReference": "2026-11-29",
+        "path": "data/source-snapshots/runts-public-2026-12-08.json",
+        "publishedReference": "2026-12-08",
         "rawSnapshot": "normalized_counts_with_official_excel_sha256",
         "materializer": "scripts/update_runts_public.py"
       },
@@ -1142,9 +1142,9 @@
       "role": "data_export",
       "acquisition": {
         "method": "public_csv",
-        "path": "data/source-snapshots/sisbon-public-2026-10-11.csv.gz.b64",
+        "path": "data/source-snapshots/sisbon-public-2026-12-08.csv.gz.b64",
         "materializer": "scripts/update_sisbon_public.py",
-        "publishedReference": "2026-10-11"
+        "publishedReference": "2026-12-08"
       },
       "releaseCheck": "Compare regional IDs and procedure states in the public CSV; a proceeding is not confirmed contamination."
     },
@@ -1161,8 +1161,8 @@
       "role": "release_catalog",
       "acquisition": {
         "method": "validated_dated_snapshot",
-        "path": "data/source-snapshots/runts-public-2026-11-29.json",
-        "publishedReference": "2026-11-29",
+        "path": "data/source-snapshots/runts-public-2026-12-08.json",
+        "publishedReference": "2026-12-08",
         "rawSnapshot": "normalized_counts_with_official_excel_sha256",
         "materializer": "scripts/update_runts_public.py"
       },

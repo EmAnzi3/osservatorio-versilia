@@ -374,7 +374,7 @@
       "contentLength": "416984",
       "etag": "",
       "lastModified": "",
-      "contentSha256": "51e27af42c70a34e9c93011e78c157d1a0c623b26cebc5739bbd3bdf866b01a6",
+      "contentSha256": "6ef043e04eb2a1691f65a8a859ec48d88c17753886e1035b360208245180bc95",
       "contentHashMode": "raw",
       "contentChangePolicy": "",
       "contentChangeReason": "",
@@ -426,9 +426,9 @@
       ],
       "lastSuccessfulCheck": "2026-11-05T13:17:29+00:00",
       "lastSuccessfulContent": {
-        "contentSha256": "51e27af42c70a34e9c93011e78c157d1a0c623b26cebc5739bbd3bdf866b01a6",
+        "contentSha256": "6ef043e04eb2a1691f65a8a859ec48d88c17753886e1035b360208245180bc95",
         "contentHashMode": "raw",
-        "checkedAt": "2026-11-05T13:17:29+00:00"
+        "checkedAt": "2026-12-08T11:46:27+00:00"
       }
     },
     "https://cbtoscananord.it/comunicazione/pmo-manutenzione-mappa-navigabile/": {
@@ -2355,8 +2355,8 @@
       "endpointRole": "release_catalog",
       "acquisition": {
         "method": "validated_dated_snapshot",
-        "path": "data/source-snapshots/runts-public-2026-11-29.json",
-        "publishedReference": "2026-11-29",
+        "path": "data/source-snapshots/runts-public-2026-12-08.json",
+        "publishedReference": "2026-12-08",
         "rawSnapshot": "normalized_counts_with_official_excel_sha256",
         "materializer": "scripts/update_runts_public.py"
       },
@@ -2371,9 +2371,9 @@
         "error": "",
         "finalUrl": "https://servizi.lavoro.gov.it/runts/it-it/Lista-enti",
         "markers": [
-          "05/11/2026"
+          "08/12/2026"
         ],
-        "fingerprint": "cc09d362635379df22b937e2cbae097bb9ac13909987b2b60a99bc9670cc797f"
+        "fingerprint": "e3306b6f4dff8f02a957f66a3121ef06278629d1d49331bb230fe558bfe29bba"
       },
       "metrics": [
         "thirdSector"
@@ -2396,9 +2396,9 @@
         "error": "",
         "finalUrl": "https://servizi.lavoro.gov.it/runts/it-it/Lista-enti",
         "markers": [
-          "05/11/2026"
+          "08/12/2026"
         ],
-        "fingerprint": "cc09d362635379df22b937e2cbae097bb9ac13909987b2b60a99bc9670cc797f"
+        "fingerprint": "e3306b6f4dff8f02a957f66a3121ef06278629d1d49331bb230fe558bfe29bba"
       }
     },
     "https://servizi.toscana.it/RT/RSA/": {
@@ -2594,7 +2594,7 @@
       "contentLength": "2984800",
       "etag": "",
       "lastModified": "",
-      "contentSha256": "3c6dc71bb85a7d2d982a982ce7b4dd5dc51f9279399bd629dbb8695c1b635c09",
+      "contentSha256": "60e261c2dac3421f7a4b28c3f0fd7bb48bf975f3a470385a36bd7c906a19484e",
       "contentHashMode": "raw",
       "contentChangePolicy": "",
       "contentChangeReason": "",
@@ -2627,9 +2627,9 @@
       "endpointRole": "data_export",
       "acquisition": {
         "method": "public_csv",
-        "path": "data/source-snapshots/sisbon-public-2026-10-11.csv.gz.b64",
+        "path": "data/source-snapshots/sisbon-public-2026-12-08.csv.gz.b64",
         "materializer": "scripts/update_sisbon_public.py",
-        "publishedReference": "2026-10-11"
+        "publishedReference": "2026-12-08"
       },
       "releaseCheck": "Compare regional IDs and procedure states in the public CSV; a proceeding is not confirmed contamination.",
       "releaseVerification": "not_performed",
@@ -2648,9 +2648,9 @@
       ],
       "lastSuccessfulCheck": "2026-11-05T13:17:29+00:00",
       "lastSuccessfulContent": {
-        "contentSha256": "3c6dc71bb85a7d2d982a982ce7b4dd5dc51f9279399bd629dbb8695c1b635c09",
+        "contentSha256": "60e261c2dac3421f7a4b28c3f0fd7bb48bf975f3a470385a36bd7c906a19484e",
         "contentHashMode": "raw",
-        "checkedAt": "2026-11-05T13:17:29+00:00"
+        "checkedAt": "2026-12-08T13:10:00+00:00"
       }
     },
     "https://situas.istat.it/": {
@@ -7998,11 +7998,11 @@
       "periodVerifiedAt": "2026-08-29T12:22:42+00:00"
     },
     "remediationProceedings": {
-      "publishedPeriod": "2026-10-11",
+      "publishedPeriod": "2026-12-08",
       "checkedAt": "2026-11-05T13:17:29+00:00",
-      "observedLatestPeriod": "29 agosto 2026",
+      "observedLatestPeriod": "2026-12-08",
       "status": "source_checked",
-      "periodVerifiedAt": "2026-08-29T12:22:42+00:00"
+      "periodVerifiedAt": "2026-12-08T13:10:00+00:00"
     },
     "organicAgriculturalAreaShare": {
       "publishedPeriod": "2024",
@@ -8068,7 +8068,7 @@
       "periodVerifiedAt": ""
     },
     "thirdSector": {
-      "publishedPeriod": "2026-11-29",
+      "publishedPeriod": "2026-12-08",
       "checkedAt": "2026-11-05T13:17:29+00:00",
       "observedLatestPeriod": "",
       "status": "source_checked",
@@ -8601,41 +8601,41 @@
       "periodVerifiedAt": ""
     },
     "fuelPrices": {
-      "publishedPeriod": "2026-11-27",
+      "publishedPeriod": "2026-12-07",
       "checkedAt": "2026-11-05T13:17:29+00:00",
-      "observedLatestPeriod": "2026-11-27",
+      "observedLatestPeriod": "2026-12-07",
       "status": "current",
-      "periodVerifiedAt": "2026-11-28T14:30:00+00:00",
+      "periodVerifiedAt": "2026-12-08T09:30:00+00:00",
       "verificationEvidence": {
         "provider": "Ministero delle Imprese e del Made in Italy",
         "url": "https://www.mimit.gov.it/images/exportCSV/prezzo_alle_8.csv",
-        "referenceDate": "2026-11-27",
+        "referenceDate": "2026-12-07",
         "coverage": "6/7",
         "valuesMatchPublished": true,
         "towns": {
           "Camaiore": {
-            "benzina": 1.938,
-            "gasolio": 2.199,
+            "benzina": 1.899,
+            "gasolio": 2.195,
             "stations": 11
           },
           "Forte dei Marmi": {
-            "benzina": 1.909,
-            "gasolio": 2.194,
+            "benzina": 1.889,
+            "gasolio": 2.17,
             "stations": 4
           },
           "Massarosa": {
-            "benzina": 1.92,
-            "gasolio": 2.188,
+            "benzina": 1.88,
+            "gasolio": 2.16,
             "stations": 7
           },
           "Pietrasanta": {
-            "benzina": 1.92,
-            "gasolio": 2.189,
+            "benzina": 1.889,
+            "gasolio": 2.169,
             "stations": 15
           },
           "Seravezza": {
-            "benzina": 1.947,
-            "gasolio": 2.197,
+            "benzina": 1.902,
+            "gasolio": 2.187,
             "stations": 6
           },
           "Stazzema": {
@@ -8644,8 +8644,8 @@
             "stations": 0
           },
           "Viareggio": {
-            "benzina": 1.919,
-            "gasolio": 2.194,
+            "benzina": 1.879,
+            "gasolio": 2.159,
             "stations": 20
           }
         },
