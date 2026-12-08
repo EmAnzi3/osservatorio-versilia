@@ -374,7 +374,7 @@
       "contentLength": "416984",
       "etag": "",
       "lastModified": "",
-      "contentSha256": "51e27af42c70a34e9c93011e78c157d1a0c623b26cebc5739bbd3bdf866b01a6",
+      "contentSha256": "6ef043e04eb2a1691f65a8a859ec48d88c17753886e1035b360208245180bc95",
       "contentHashMode": "raw",
       "contentChangePolicy": "",
       "contentChangeReason": "",
@@ -426,9 +426,9 @@
       ],
       "lastSuccessfulCheck": "2026-11-05T13:17:29+00:00",
       "lastSuccessfulContent": {
-        "contentSha256": "51e27af42c70a34e9c93011e78c157d1a0c623b26cebc5739bbd3bdf866b01a6",
+        "contentSha256": "6ef043e04eb2a1691f65a8a859ec48d88c17753886e1035b360208245180bc95",
         "contentHashMode": "raw",
-        "checkedAt": "2026-11-05T13:17:29+00:00"
+        "checkedAt": "2026-12-08T11:46:27+00:00"
       }
     },
     "https://cbtoscananord.it/comunicazione/pmo-manutenzione-mappa-navigabile/": {
@@ -2371,9 +2371,9 @@
         "error": "",
         "finalUrl": "https://servizi.lavoro.gov.it/runts/it-it/Lista-enti",
         "markers": [
-          "05/11/2026"
+          "08/12/2026"
         ],
-        "fingerprint": "cc09d362635379df22b937e2cbae097bb9ac13909987b2b60a99bc9670cc797f"
+        "fingerprint": "e3306b6f4dff8f02a957f66a3121ef06278629d1d49331bb230fe558bfe29bba"
       },
       "metrics": [
         "thirdSector"
@@ -2396,9 +2396,9 @@
         "error": "",
         "finalUrl": "https://servizi.lavoro.gov.it/runts/it-it/Lista-enti",
         "markers": [
-          "05/11/2026"
+          "08/12/2026"
         ],
-        "fingerprint": "cc09d362635379df22b937e2cbae097bb9ac13909987b2b60a99bc9670cc797f"
+        "fingerprint": "e3306b6f4dff8f02a957f66a3121ef06278629d1d49331bb230fe558bfe29bba"
       }
     },
     "https://servizi.toscana.it/RT/RSA/": {

@@ -100,6 +100,16 @@ def update(raw, acquired):
         save(path, value)
     return total
 
+def freeze_raw(acquired=None):
+    """Solo sui runner (SISBON non risponde al container): scarica la CSV, la valida come `update` e la congela.
+    Non tocca il catalogo; `update(--csv)` si esegue poi sul file congelato."""
+    acquired = acquired or date.today().isoformat()
+    raw = urllib.request.urlopen(URL, timeout=120).read()
+    procedures(raw, load('data/site-data.json')['towns'])
+    raw_path = f'data/source-snapshots/sisbon-public-{acquired}.csv.gz.b64'
+    (ROOT / raw_path).write_text(base64.b64encode(gzip.compress(raw, mtime=0)).decode() + '\n')
+    return raw_path, hashlib.sha256(raw).hexdigest()
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('--csv', type=Path)

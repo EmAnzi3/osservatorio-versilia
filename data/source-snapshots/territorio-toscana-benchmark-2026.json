@@ -4,9 +4,7 @@
     "managedReticulumLength",
     "roadNetworkProfile",
     "protectedNaturalAreas",
-    "extractiveSites",
-    "landCoverProfile",
-    "extractivePlanning"
+    "extractiveSites"
   ],
   "year": "2026",
   "region": {
@@ -81,10 +79,25 @@
         "prod_industrial": 0.2609628798792724,
         "prod_construction": 0.674154106354787
       },
-      "rawSnapshot": "data/source-snapshots/rtcave-public-2026-12-08.json.gz.b64",
+      "rawSnapshot": "data/source-snapshots/rtcave-public-2026-12-06.json.gz.b64",
       "sha256": "6ef043e04eb2a1691f65a8a859ec48d88c17753886e1035b360208245180bc95",
-      "versiliaMatchesPublished": true,
-      "versiliaDifferences": []
+      "versiliaMatchesPublished": false,
+      "versiliaDifferences": [
+        [
+          "09046030001",
+          "046030",
+          "Attiva",
+          "Cava Ordinaria",
+          "ORNAMENTALE"
+        ],
+        [
+          "09046030001",
+          "046030",
+          null,
+          "Cava Ordinaria",
+          "ORNAMENTALE"
+        ]
+      ]
     },
     "landCover": {
       "source": {
@@ -253,53 +266,53 @@
     "protectedLayers": {
       "parksNational": {
         "typeName": "rt_arprot.idparnaz.rt.poly",
-        "sizeBytes": 1180906,
-        "sha256": "28267852e3d3cc1e96e63073e465232b62700d1578194cd6ca179b2faa9389bc"
+        "sizeBytes": 1180907,
+        "sha256": "06fcde61ae92d7db2c5231af321f382363c2b92f0759575ba7b41f73421a0a24"
       },
       "reservesNational": {
         "typeName": "rt_arprot.idrisnatstat.rt.poly",
         "sizeBytes": 223409,
-        "sha256": "a2709eff3fa73a307f9a65b2ed357c8f421aa908bc585d23f1a5aa88753a0ddc"
+        "sha256": "01f08419cbc989d694ad0ad9b5c1c96d9e51f70aef45232bfe08bc1e87238f7f"
       },
       "parksRegional": {
         "typeName": "rt_arprot.idparreg.rt.poly",
-        "sizeBytes": 1505014,
-        "sha256": "81f9ce39e2f4574ec4b3134659147d5e108d2236dba982ac2d10f90f9ee96e75"
+        "sizeBytes": 1505015,
+        "sha256": "d5efdd03412d6dd481477fddff413e5e61b0cede77294802fe7163422473f60d"
       },
       "parksProvincial": {
         "typeName": "rt_arprot.idparprov.rt.poly",
         "sizeBytes": 164991,
-        "sha256": "2fd4432f53d3a5374fca7aaec07dfb2b21b0c5fa9a5efa7ce1b83618c759f95b"
+        "sha256": "dee6a7189ba21c66cbf4a14358fb4b65e27299c5c5cbca315158402062c20482"
       },
       "reservesRegional": {
         "typeName": "rt_arprot.idrisnatreg.rt.poly",
         "sizeBytes": 981396,
-        "sha256": "d1c49064e746edcca430ee860090c8da993343ccdae51abcefdf436a448b0f20"
+        "sha256": "0ace90d25cf20c8ca6f71c7b2245088a5fca7652ef4a7112aef1916c10228353"
       },
       "anpil": {
         "typeName": "rt_arprot.idanpil.rt.poly",
-        "sizeBytes": 1046113,
-        "sha256": "9af1a1225fdce0e8fa10fef19988abff47a5d232dff6832d0ed6d649013e85e1"
+        "sizeBytes": 1046114,
+        "sha256": "744158ff15998254b804e547128072807b721f6a4572ecaa845f03a0737a7bd2"
       },
       "zsc": {
         "typeName": "rt_arprot.idnat2000_sic.rt.poly",
-        "sizeBytes": 3031307,
-        "sha256": "8a83fbf664c11abcbe15f288fe2a26c3bc9aac9e761030339ab229b6d9a5bc03"
+        "sizeBytes": 3031308,
+        "sha256": "f4c55066318a9797be7a4a3a7f312480ee0a4fc48165b30b0c9a7cd86eb9b548"
       },
       "zps": {
         "typeName": "rt_arprot.idnat2000_zps.rt.poly",
-        "sizeBytes": 1108760,
-        "sha256": "a034d27fd2a65e1ff7f0a9244e80f321199af520b5b2aa94e352d0111423d77d"
+        "sizeBytes": 1108761,
+        "sha256": "93bcf50323161ee1c507cc1306734adc22e8a59af6ccaea2008230f83449a45d"
       },
       "zscZps": {
         "typeName": "rt_arprot.idnat2000_sic_zps.rt.poly",
-        "sizeBytes": 1606499,
-        "sha256": "70953b691370da951f761c34fe8c654cd91d22d8e5f0cebca90fe5a0d2516f8b"
+        "sizeBytes": 1606500,
+        "sha256": "6fc617f36b8361e49dfbb75857dde98b52d69dcbd0345583941362fa043a6b16"
       },
       "ramsar": {
         "typeName": "rt_arprot.idramsar.rt.poly",
-        "sizeBytes": 211466,
-        "sha256": "fed3bcc0258b6a13040315c0bf49b9a876ef7ef0fa3dc28963a505376a732e30"
+        "sizeBytes": 211467,
+        "sha256": "45b2cfd73e889a845c86515fdae8676fbfe963f93e578fb9098c961d912a3327"
       }
     },
     "rtcave": "https://cave.regione.toscana.it/api/v1/cave_public",
@@ -322,5 +335,5 @@
       "Toscana con la stessa regola sul confine regionale Istat (UCS: tutti i poligoni dell'archivio regionale)"
     ]
   },
-  "createdAt": "2026-12-08T11:46:27Z"
+  "createdAt": "2026-12-06T11:08:44Z"
 }

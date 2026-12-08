@@ -2508,6 +2508,7 @@ def main() -> int:
     sub.add_parser("lotto11-ucs-probe", help="lotto 11: sonda dell'archivio UCS della Regione Toscana (non modifica il catalogo)")
     sub.add_parser("lotto12-census-probe", help="lotto 12: sonda dei dati per sezione di censimento 2011, 2021 e 2023 (non modifica il catalogo)")
     sub.add_parser("lotto12-arera-probe", help="lotto 12: sonda delle relazioni ARERA sulla spesa TARI (non modifica il catalogo)")
+    sub.add_parser("sisbon-raw", help="congela la CSV pubblica SISBON 2.0 (non modifica il catalogo)")
     sub.add_parser("lotto13-agri-probe", help="lotto 13: sonda dei censimenti dell'agricoltura 2010 e 2020 (non modifica il catalogo)")
     sub.add_parser("lotto13-agri", help="lotto 13: confronto Toscana/Italia 2020 e informatizzazione 2010 dell'agricoltura")
     sub.add_parser("mim-school-sites-history", help="serie e confronto Toscana/Italia delle sedi scolastiche statali (MIM)").add_argument("--dry-run", action="store_true")
@@ -2621,6 +2622,10 @@ def main() -> int:
             import lotto12_probe
 
             print("Lotto 12 ARERA (sonda):", lotto12_probe.arera().relative_to(ROOT))
+        elif args.updater == "sisbon-raw":
+            import update_sisbon_public
+
+            print("SISBON congelato: %s (sha256 %s)" % update_sisbon_public.freeze_raw())
         elif args.updater == "lotto13-agri-probe":
             import lotto13_probe
 
