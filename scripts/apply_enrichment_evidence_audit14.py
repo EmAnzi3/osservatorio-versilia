@@ -192,7 +192,7 @@ for dimension, evidence in (
 # non ha una normalizzazione ufficiale equivalente e l'elenco non costituisce una
 # serie infra-annuale regolare.
 RSA_REF = "https://www.regione.toscana.it/residenze-sanitarie-assistenziali"
-RSA_PORTAL_REF = "https://servizi.toscana.it/RT/RSA/"
+RSA_PORTAL_REF = "https://rsa.regione.toscana.it/"
 _add_profile(
     "regione-toscana-rsa",
     "dettaglio_territoriale",

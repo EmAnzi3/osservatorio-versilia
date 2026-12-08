@@ -1,5 +1,11 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Stato dei dati: due fonti con indirizzo cambiato (8 dicembre 2026)
+
+- Sportelli bancari: la pagina `bancaditalia.it/statistiche/basi-dati/giava/index.html` risponde 404 (stato dei dati: «Fonte temporaneamente non verificabile»). Come fonte pubblica si usa l'applicazione GIAVA (`infostat.bancaditalia.it/GIAVAInquiry-public/ng/`), la stessa dei download già usati dal bot: `bank_branches.py` prende la pagina da `PAGE` e non dallo snapshot, che resta intatto (impronte dei pin invariate).
+- RSA accreditate: `servizi.toscana.it/RT/RSA/` reindirizza (302) a `rsa.regione.toscana.it`; il cambio di reindirizzamento faceva scattare «Verifica necessaria». Indirizzo aggiornato nel catalogo, nel registro e nell'adattatore; snapshot e prove di acquisizione restano com'erano (sono la registrazione storica); conteggi invariati (gli elenchi regionali al 31 dicembre restano la fonte dei valori).
+- Restano fuori: clima LaMMA/ERA5 (timeout) e concessioni demaniali (portale MIT 503), temporanei.
+
 ## Chiusura definitiva di storici e confronti: lotto 13, agricoltura (7 dicembre 2026)
 
 - Decisioni di Ema (7/12): confronto del profilo colture come quota sulla SAU; storico di capi fino a 40 anni e di conduttrici donne non disponibile (2010: classi quinquennali fino a 39 anni e sesso del capo azienda, non del conduttore).
