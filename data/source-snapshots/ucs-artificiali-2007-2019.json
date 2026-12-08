@@ -1,0 +1,693 @@
+{
+ "schemaVersion": 1,
+ "createdAt": "2026-12-08T19:01:43Z",
+ "scope": "Classi delle superfici artificiali UCS (gruppo 1) per i sette Comuni e la Toscana, 2007–2019",
+ "source": {
+  "publisher": "Regione Toscana",
+  "dataset": "Uso e copertura del suolo (UCS) 2007–2019",
+  "page": "https://dati.toscana.it/dataset/ucs",
+  "url": "http://www502.regione.toscana.it/geoscopio/download/tematici/ucs_rt/USO_E_COPERTURA_DEL_SUOLO_REGIONE_TOSCANA.zip",
+  "sizeBytes": 273116248,
+  "sha256": "0cc9527546e6220b99632a9cedc2e908d775e729e4e97de00ebb417fadde8a9d",
+  "layer": "UCS_07_19.shp",
+  "areaField": "area",
+  "classFields": "c1_AA, c2_AA, c3_AA",
+  "license": null
+ },
+ "classes": [
+  {
+   "key": "residential",
+   "label": "Tessuto residenziale",
+   "ucs": "111+112",
+   "level": 2
+  },
+  {
+   "key": "industrial_commercial",
+   "label": "Aree industriali, commerciali e dei servizi",
+   "ucs": "121",
+   "level": 3
+  },
+  {
+   "key": "road_rail",
+   "label": "Reti stradali, ferroviarie e infrastrutture",
+   "ucs": "122",
+   "level": 3
+  },
+  {
+   "key": "ports",
+   "label": "Aree portuali",
+   "ucs": "123",
+   "level": 3
+  },
+  {
+   "key": "airports",
+   "label": "Aeroporti",
+   "ucs": "124",
+   "level": 3
+  },
+  {
+   "key": "extraction",
+   "label": "Aree estrattive",
+   "ucs": "131",
+   "level": 3
+  },
+  {
+   "key": "dumps",
+   "label": "Discariche e depositi",
+   "ucs": "132",
+   "level": 3
+  },
+  {
+   "key": "construction",
+   "label": "Cantieri",
+   "ucs": "133",
+   "level": 3
+  },
+  {
+   "key": "urban_green",
+   "label": "Verde urbano",
+   "ucs": "141",
+   "level": 3
+  },
+  {
+   "key": "sport_leisure",
+   "label": "Aree ricreative e sportive",
+   "ucs": "142",
+   "level": 3
+  }
+ ],
+ "years": [
+  2007,
+  2010,
+  2013,
+  2016,
+  2019
+ ],
+ "checks": [
+  "archivio identico a quello dello snapshot v1.36 (sha256)",
+  "artificializzato e verde urbano di ogni Comune e anno uguali allo snapshot pubblicato entro 0,01 ha",
+  "somma delle classi uguale all'artificializzato entro 0,01 ha, nessuna superficie artificiale fuori classe"
+ ],
+ "municipalities": {
+  "Camaiore": {
+   "code": "046005",
+   "rows": {
+    "2007": {
+     "artificialized": 1456.032228,
+     "residential": 913.888537,
+     "industrial_commercial": 130.543102,
+     "road_rail": 251.724733,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 2.496166,
+     "dumps": 2.424382,
+     "construction": 9.036203,
+     "urban_green": 89.841217,
+     "sport_leisure": 56.077889,
+     "unclassified": 0.0
+    },
+    "2010": {
+     "artificialized": 1486.753195,
+     "residential": 934.226673,
+     "industrial_commercial": 138.671743,
+     "road_rail": 255.122547,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 2.496166,
+     "dumps": 2.424382,
+     "construction": 9.130534,
+     "urban_green": 84.763257,
+     "sport_leisure": 59.917893,
+     "unclassified": 0.0
+    },
+    "2013": {
+     "artificialized": 1492.22761,
+     "residential": 940.937301,
+     "industrial_commercial": 138.991452,
+     "road_rail": 255.122547,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 2.496166,
+     "dumps": 2.681008,
+     "construction": 7.894481,
+     "urban_green": 82.868507,
+     "sport_leisure": 61.23615,
+     "unclassified": 0.0
+    },
+    "2016": {
+     "artificialized": 1499.263575,
+     "residential": 949.477313,
+     "industrial_commercial": 139.591616,
+     "road_rail": 255.982064,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 2.496166,
+     "dumps": 3.047831,
+     "construction": 4.463136,
+     "urban_green": 82.53538,
+     "sport_leisure": 61.670069,
+     "unclassified": 0.0
+    },
+    "2019": {
+     "artificialized": 1501.148142,
+     "residential": 951.176319,
+     "industrial_commercial": 139.850527,
+     "road_rail": 255.982064,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 2.496166,
+     "dumps": 3.047831,
+     "construction": 5.177488,
+     "urban_green": 81.471859,
+     "sport_leisure": 61.945888,
+     "unclassified": 0.0
+    }
+   }
+  },
+  "Forte dei Marmi": {
+   "code": "046013",
+   "rows": {
+    "2007": {
+     "artificialized": 750.136985,
+     "residential": 508.436855,
+     "industrial_commercial": 16.318311,
+     "road_rail": 102.735793,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 0.0,
+     "dumps": 0.0,
+     "construction": 5.901015,
+     "urban_green": 77.341659,
+     "sport_leisure": 39.403352,
+     "unclassified": 0.0
+    },
+    "2010": {
+     "artificialized": 752.314178,
+     "residential": 516.798607,
+     "industrial_commercial": 17.231096,
+     "road_rail": 102.735793,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 0.0,
+     "dumps": 0.0,
+     "construction": 4.297747,
+     "urban_green": 71.847584,
+     "sport_leisure": 39.403352,
+     "unclassified": 0.0
+    },
+    "2013": {
+     "artificialized": 752.457842,
+     "residential": 520.654424,
+     "industrial_commercial": 17.231096,
+     "road_rail": 103.070106,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 0.0,
+     "dumps": 0.0,
+     "construction": 2.288334,
+     "urban_green": 68.930574,
+     "sport_leisure": 40.283307,
+     "unclassified": 0.0
+    },
+    "2016": {
+     "artificialized": 753.758382,
+     "residential": 524.140994,
+     "industrial_commercial": 17.348148,
+     "road_rail": 103.070106,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 0.0,
+     "dumps": 0.0,
+     "construction": 2.308528,
+     "urban_green": 66.09689,
+     "sport_leisure": 40.793715,
+     "unclassified": 0.0
+    },
+    "2019": {
+     "artificialized": 754.545901,
+     "residential": 524.140994,
+     "industrial_commercial": 17.246029,
+     "road_rail": 103.070106,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 0.0,
+     "dumps": 0.0,
+     "construction": 4.061415,
+     "urban_green": 65.158824,
+     "sport_leisure": 40.868533,
+     "unclassified": 0.0
+    }
+   }
+  },
+  "Massarosa": {
+   "code": "046018",
+   "rows": {
+    "2007": {
+     "artificialized": 948.55224,
+     "residential": 542.034049,
+     "industrial_commercial": 112.45466,
+     "road_rail": 191.818313,
+     "ports": 2.241813,
+     "airports": 0.0,
+     "extraction": 19.87448,
+     "dumps": 1.065429,
+     "construction": 15.79236,
+     "urban_green": 42.906497,
+     "sport_leisure": 20.36464,
+     "unclassified": 0.0
+    },
+    "2010": {
+     "artificialized": 953.791337,
+     "residential": 553.397996,
+     "industrial_commercial": 113.342969,
+     "road_rail": 193.771971,
+     "ports": 2.241813,
+     "airports": 0.0,
+     "extraction": 19.87448,
+     "dumps": 1.065429,
+     "construction": 5.500556,
+     "urban_green": 42.252261,
+     "sport_leisure": 22.343863,
+     "unclassified": 0.0
+    },
+    "2013": {
+     "artificialized": 970.639841,
+     "residential": 556.155016,
+     "industrial_commercial": 119.842917,
+     "road_rail": 194.359344,
+     "ports": 2.241813,
+     "airports": 0.0,
+     "extraction": 20.039007,
+     "dumps": 1.065429,
+     "construction": 13.760923,
+     "urban_green": 40.831529,
+     "sport_leisure": 22.343863,
+     "unclassified": 0.0
+    },
+    "2016": {
+     "artificialized": 975.480722,
+     "residential": 561.136118,
+     "industrial_commercial": 121.929085,
+     "road_rail": 199.558334,
+     "ports": 2.241813,
+     "airports": 0.0,
+     "extraction": 20.039007,
+     "dumps": 1.207597,
+     "construction": 5.553687,
+     "urban_green": 39.65192,
+     "sport_leisure": 24.16316,
+     "unclassified": 0.0
+    },
+    "2019": {
+     "artificialized": 979.778635,
+     "residential": 562.457855,
+     "industrial_commercial": 121.494777,
+     "road_rail": 199.558334,
+     "ports": 2.241813,
+     "airports": 0.0,
+     "extraction": 20.039007,
+     "dumps": 1.065429,
+     "construction": 9.754128,
+     "urban_green": 39.004132,
+     "sport_leisure": 24.16316,
+     "unclassified": 0.0
+    }
+   }
+  },
+  "Pietrasanta": {
+   "code": "046024",
+   "rows": {
+    "2007": {
+     "artificialized": 1620.494339,
+     "residential": 905.794983,
+     "industrial_commercial": 175.414777,
+     "road_rail": 245.439604,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 32.004409,
+     "dumps": 0.0,
+     "construction": 27.629323,
+     "urban_green": 137.111054,
+     "sport_leisure": 97.100189,
+     "unclassified": 0.0
+    },
+    "2010": {
+     "artificialized": 1641.161243,
+     "residential": 922.368026,
+     "industrial_commercial": 207.447317,
+     "road_rail": 245.348744,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 32.004409,
+     "dumps": 0.0,
+     "construction": 8.0563,
+     "urban_green": 128.624058,
+     "sport_leisure": 97.312388,
+     "unclassified": 0.0
+    },
+    "2013": {
+     "artificialized": 1644.357349,
+     "residential": 927.51686,
+     "industrial_commercial": 210.070342,
+     "road_rail": 245.348744,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 32.004409,
+     "dumps": 0.0,
+     "construction": 6.369052,
+     "urban_green": 125.480641,
+     "sport_leisure": 97.567301,
+     "unclassified": 0.0
+    },
+    "2016": {
+     "artificialized": 1652.395139,
+     "residential": 936.212432,
+     "industrial_commercial": 212.178165,
+     "road_rail": 245.683382,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 32.170683,
+     "dumps": 0.257075,
+     "construction": 3.784656,
+     "urban_green": 124.180236,
+     "sport_leisure": 97.928511,
+     "unclassified": 0.0
+    },
+    "2019": {
+     "artificialized": 1652.660246,
+     "residential": 937.104125,
+     "industrial_commercial": 212.412302,
+     "road_rail": 245.683382,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 32.170683,
+     "dumps": 0.257075,
+     "construction": 3.057863,
+     "urban_green": 123.946098,
+     "sport_leisure": 98.028719,
+     "unclassified": 0.0
+    }
+   }
+  },
+  "Seravezza": {
+   "code": "046028",
+   "rows": {
+    "2007": {
+     "artificialized": 619.914883,
+     "residential": 300.167033,
+     "industrial_commercial": 87.528849,
+     "road_rail": 94.77292,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 111.300624,
+     "dumps": 0.0,
+     "construction": 1.238859,
+     "urban_green": 16.596759,
+     "sport_leisure": 8.309839,
+     "unclassified": 0.0
+    },
+    "2010": {
+     "artificialized": 628.897624,
+     "residential": 304.184087,
+     "industrial_commercial": 88.59791,
+     "road_rail": 94.77292,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 114.763735,
+     "dumps": 0.179148,
+     "construction": 1.964425,
+     "urban_green": 16.920366,
+     "sport_leisure": 7.515034,
+     "unclassified": 0.0
+    },
+    "2013": {
+     "artificialized": 643.466601,
+     "residential": 305.232266,
+     "industrial_commercial": 95.150599,
+     "road_rail": 94.77292,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 116.557962,
+     "dumps": 0.179148,
+     "construction": 2.789702,
+     "urban_green": 17.036638,
+     "sport_leisure": 11.747367,
+     "unclassified": 0.0
+    },
+    "2016": {
+     "artificialized": 643.963139,
+     "residential": 306.65008,
+     "industrial_commercial": 96.063695,
+     "road_rail": 95.037285,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 117.020981,
+     "dumps": 0.179148,
+     "construction": 3.143282,
+     "urban_green": 17.546748,
+     "sport_leisure": 8.321921,
+     "unclassified": 0.0
+    },
+    "2019": {
+     "artificialized": 643.616663,
+     "residential": 306.855912,
+     "industrial_commercial": 96.063695,
+     "road_rail": 95.037285,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 117.020981,
+     "dumps": 0.179148,
+     "construction": 2.590973,
+     "urban_green": 17.546748,
+     "sport_leisure": 8.321921,
+     "unclassified": 0.0
+    }
+   }
+  },
+  "Stazzema": {
+   "code": "046030",
+   "rows": {
+    "2007": {
+     "artificialized": 318.938923,
+     "residential": 133.833129,
+     "industrial_commercial": 2.842541,
+     "road_rail": 94.508516,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 82.061509,
+     "dumps": 0.171312,
+     "construction": 0.948273,
+     "urban_green": 3.227646,
+     "sport_leisure": 1.345995,
+     "unclassified": 0.0
+    },
+    "2010": {
+     "artificialized": 316.458222,
+     "residential": 134.325665,
+     "industrial_commercial": 2.842541,
+     "road_rail": 94.508516,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 78.769638,
+     "dumps": 0.171312,
+     "construction": 1.266907,
+     "urban_green": 3.227646,
+     "sport_leisure": 1.345995,
+     "unclassified": 0.0
+    },
+    "2013": {
+     "artificialized": 316.310121,
+     "residential": 134.532518,
+     "industrial_commercial": 2.956315,
+     "road_rail": 94.508516,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 78.444556,
+     "dumps": 0.171312,
+     "construction": 1.123261,
+     "urban_green": 3.227646,
+     "sport_leisure": 1.345995,
+     "unclassified": 0.0
+    },
+    "2016": {
+     "artificialized": 319.445311,
+     "residential": 135.028476,
+     "industrial_commercial": 2.956315,
+     "road_rail": 94.508516,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 82.037475,
+     "dumps": 0.171312,
+     "construction": 0.169575,
+     "urban_green": 3.227646,
+     "sport_leisure": 1.345995,
+     "unclassified": 0.0
+    },
+    "2019": {
+     "artificialized": 316.567491,
+     "residential": 135.136329,
+     "industrial_commercial": 2.956315,
+     "road_rail": 94.508516,
+     "ports": 0.0,
+     "airports": 0.0,
+     "extraction": 79.172004,
+     "dumps": 0.171312,
+     "construction": 0.049373,
+     "urban_green": 3.227646,
+     "sport_leisure": 1.345995,
+     "unclassified": 0.0
+    }
+   }
+  },
+  "Viareggio": {
+   "code": "046033",
+   "rows": {
+    "2007": {
+     "artificialized": 1503.993653,
+     "residential": 753.297919,
+     "industrial_commercial": 149.263524,
+     "road_rail": 223.330642,
+     "ports": 42.723856,
+     "airports": 0.0,
+     "extraction": 9.073663,
+     "dumps": 14.752034,
+     "construction": 18.879937,
+     "urban_green": 168.123046,
+     "sport_leisure": 124.549032,
+     "unclassified": 0.0
+    },
+    "2010": {
+     "artificialized": 1519.987337,
+     "residential": 756.636309,
+     "industrial_commercial": 164.302645,
+     "road_rail": 233.333994,
+     "ports": 43.894437,
+     "airports": 0.0,
+     "extraction": 9.073663,
+     "dumps": 14.752034,
+     "construction": 3.230416,
+     "urban_green": 162.75252,
+     "sport_leisure": 132.011319,
+     "unclassified": 0.0
+    },
+    "2013": {
+     "artificialized": 1526.069117,
+     "residential": 757.809542,
+     "industrial_commercial": 165.538382,
+     "road_rail": 234.320745,
+     "ports": 43.894437,
+     "airports": 0.0,
+     "extraction": 9.073663,
+     "dumps": 14.244381,
+     "construction": 8.401278,
+     "urban_green": 159.699262,
+     "sport_leisure": 133.087427,
+     "unclassified": 0.0
+    },
+    "2016": {
+     "artificialized": 1523.995865,
+     "residential": 760.314669,
+     "industrial_commercial": 167.674578,
+     "road_rail": 235.519915,
+     "ports": 43.894437,
+     "airports": 0.0,
+     "extraction": 9.073663,
+     "dumps": 14.244381,
+     "construction": 0.377303,
+     "urban_green": 159.595584,
+     "sport_leisure": 133.301335,
+     "unclassified": 0.0
+    },
+    "2019": {
+     "artificialized": 1527.040649,
+     "residential": 760.314669,
+     "industrial_commercial": 168.731931,
+     "road_rail": 237.225372,
+     "ports": 43.847344,
+     "airports": 0.0,
+     "extraction": 9.073663,
+     "dumps": 14.244381,
+     "construction": 1.433519,
+     "urban_green": 158.868435,
+     "sport_leisure": 133.301335,
+     "unclassified": 0.0
+    }
+   }
+  }
+ },
+ "tuscany": {
+  "scope": "tutti i poligoni dell'archivio regionale",
+  "rows": {
+   "2007": {
+    "artificialized": 192173.422135,
+    "residential": 91106.51241,
+    "industrial_commercial": 24753.930665,
+    "road_rail": 50282.662385,
+    "ports": 607.177422,
+    "airports": 990.332576,
+    "extraction": 6474.908009,
+    "dumps": 458.759452,
+    "construction": 4340.581432,
+    "urban_green": 5970.282709,
+    "sport_leisure": 7188.275075,
+    "unclassified": 0.0
+   },
+   "2010": {
+    "artificialized": 195290.988261,
+    "residential": 93063.185433,
+    "industrial_commercial": 25899.555138,
+    "road_rail": 50568.904513,
+    "ports": 621.863425,
+    "airports": 997.672099,
+    "extraction": 6297.08404,
+    "dumps": 463.960378,
+    "construction": 3893.563198,
+    "urban_green": 6000.80619,
+    "sport_leisure": 7484.393846,
+    "unclassified": 0.0
+   },
+   "2013": {
+    "artificialized": 197063.796531,
+    "residential": 94211.466319,
+    "industrial_commercial": 27370.860042,
+    "road_rail": 50792.163261,
+    "ports": 627.969298,
+    "airports": 964.322228,
+    "extraction": 6195.198793,
+    "dumps": 489.061602,
+    "construction": 2586.520161,
+    "urban_green": 6012.578527,
+    "sport_leisure": 7813.6563,
+    "unclassified": 0.0
+   },
+   "2016": {
+    "artificialized": 197902.357621,
+    "residential": 94832.360211,
+    "industrial_commercial": 27882.260173,
+    "road_rail": 50969.754436,
+    "ports": 682.488274,
+    "airports": 997.57176,
+    "extraction": 6281.548273,
+    "dumps": 513.06234,
+    "construction": 1781.243509,
+    "urban_green": 6042.300535,
+    "sport_leisure": 7919.768109,
+    "unclassified": 0.0
+   },
+   "2019": {
+    "artificialized": 198555.298353,
+    "residential": 95256.33808,
+    "industrial_commercial": 28230.614426,
+    "road_rail": 51136.869767,
+    "ports": 683.484224,
+    "airports": 1002.471686,
+    "extraction": 6316.774618,
+    "dumps": 526.502686,
+    "construction": 1387.512158,
+    "urban_green": 6027.717461,
+    "sport_leisure": 7987.013245,
+    "unclassified": 0.0
+   }
+  }
+ }
+}
