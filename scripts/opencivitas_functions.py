@@ -15,6 +15,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import time
 import urllib.parse
 from datetime import date
 from pathlib import Path
@@ -45,6 +46,20 @@ class FunctionsError(RuntimeError):
     pass
 
 
+def fetch(url: str) -> bytes:
+    """Il portale OpenCivitas va in timeout dai runner dopo alcuni download: più tentativi, attese lunghe."""
+    errors = []
+    for attempt in range(6):
+        try:
+            data = oc.fetch(url)
+            time.sleep(10)
+            return data
+        except oc.NeedsError as error:
+            errors.append(str(error)[-160:])
+            time.sleep(60 * (attempt + 1))
+    raise FunctionsError(f"{url}: " + " | ".join(errors))
+
+
 def data_re(code: str) -> re.Pattern:
     return re.compile(rf"""href=["']([^"']*/documents/20118/\d+/(20\d\d)_Ind_{code}_01_IT\.csv/[0-9a-f-]+)""", re.I)
 
@@ -65,7 +80,7 @@ def discover(year: int) -> dict[str, Any]:
     found: dict[str, str] = {}
     enti: str | None = None
     for url in details:
-        html = oc.fetch(url).decode("utf-8", errors="replace")
+        html = fetch(url).decode("utf-8", errors="replace")
         for fn in FUNCTIONS:
             for m in data_re(fn["code"]).finditer(html):
                 if int(m.group(2)) == year:
@@ -119,7 +134,7 @@ def run(year: int) -> Path:
     total_path = ROOT / f"{oc.SNAPSHOT_PREFIX}{year}.json"
     total = json.loads(total_path.read_text(encoding="utf-8"))
     found = discover(year)
-    enti_raw = oc.fetch(found["entiUrl"])
+    enti_raw = fetch(found["entiUrl"])
     if hashlib.sha256(enti_raw).hexdigest() != total["entiArchive"]["sha256"]:
         raise FunctionsError("anagrafica enti diversa da quella del totale delle funzioni")
     reg = oc.registry(oc.xlsx_rows(enti_raw))
@@ -127,7 +142,7 @@ def run(year: int) -> Path:
     functions: dict[str, Any] = {}
     sums = {code: {"spesaStorica": 0.0, "spesaStandard": 0.0} for code in oc.TOWNS}
     for fn in FUNCTIONS:
-        raw = oc.fetch(found["files"][fn["key"]])
+        raw = fetch(found["files"][fn["key"]])
         table = oc.long_table(raw)
         towns = {}
         for code, username in oc.TOWNS.items():
