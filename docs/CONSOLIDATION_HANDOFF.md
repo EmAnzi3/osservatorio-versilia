@@ -6,6 +6,11 @@
 - RUNTS all'8/12/2026 (decisione di Ema del 29/11: ripubblicare alla data dell'elenco): `runts_list.py` ha scaricato `20261208_iscritti_v1.0.xlsx` (155.398 codici fiscali). Versilia 477 (Camaiore 87, Massarosa 55, Seravezza 51, Viareggio 179; gli altri invariati), 3,01 ogni 1.000; Toscana 12.066 (3,30), Italia 155.398 (2,64). Adapter, test, registro, stato del monitor, 26 domande `thirdSector` (riprodotte prima con le ancore del 29/11).
 - Impronte A6 ripinnate: energy#1, #3, #4; municipal_tax#1–2 (stesso file snapshot dei carburanti); road#3; third_sector#1–3.
 - RTCave e SISBON: richiesta al bot (`lotto11Territory` per riscaricare RTCave con il confronto Toscana; sonda della CSV SISBON). Esito e aggiornamenti nel seguito di questa sezione.
+## Stato dei dati: controlli tenuti dopo un merge che cambia fonti (8 dicembre 2026)
+
+- Problema: il deploy usa l'ultimo controllo fonti (light o mensile) solo se le fonti coincidono col catalogo; bastava un indirizzo cambiato da un merge per scartare il run intero e tornare allo stato versionato (5 novembre). Così il controllo mensile del 5 dicembre era già escluso, e dopo #712 anche il light del 7 dicembre.
+- `scripts/source_monitor_runtime_snapshot.py` (`read_artifact`): con catalogo identico la copertura resta esatta; con catalogo cambiato il run si usa se copre almeno il 90% (`MIN_STALE_COVERAGE`) di fonti e indicatori attuali. Le fonti uscite dal catalogo si scartano; quelle nuove o cambiate restano senza prova (`uncheckedSources` nel report), quindi «Verifica necessaria» e nessuna data di controllo fino al run successivo. Le prove semantiche sui valori continuano a decadere.
+- Test: `scripts/test_source_monitor_runtime_snapshot.py` (caso fonte spostata, fonte uscita, copertura insufficiente, catalogo identico con fonte mancante).
 
 ## Stato dei dati: due fonti con indirizzo cambiato (8 dicembre 2026)
 
