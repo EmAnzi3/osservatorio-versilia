@@ -134,6 +134,38 @@ def main():
     assert reconciled["checkedAt"] == state["checkedAt"], "La data del controllo fonti avanza anche dopo un merge di dati"
     assert reconciled["metrics"][key]["publishedPeriod"] == published_period(catalog["metrics"][key])
     assert reconciled["metrics"][key]["status"] == "current", "Release acquisita dopo il run: nessun falso allarme"
+    # Un merge cambia l'indirizzo di una fonte dopo il run (caso #712, 8/12/2026):
+    # il run resta valido per le altre fonti, quella cambiata resta senza prova.
+    from data_status_model import canonical_url
+    from source_monitor_runtime_snapshot import MIN_STALE_COVERAGE
+    moved_key = next(k for k, m in catalog["metrics"].items() if m.get("sourceUrl") in sources)
+    moved_url = catalog["metrics"][moved_key]["sourceUrl"]
+    kept_key = next(k for k, m in catalog["metrics"].items() if m.get("sourceUrl") in sources and canonical_url(m["sourceUrl"]) != canonical_url(moved_url))
+    partial_state = copy.deepcopy(stale_state)
+    partial_state["sources"] = {url: {"ok": True} for url in sources if canonical_url(url) != canonical_url(moved_url)}
+    partial_state["sources"]["https://example.org/indirizzo-precedente"] = {"ok": True}
+    stale_only = {**report, "catalogSha256": "old-catalog"}
+    kept, partial_report = read_artifact(archive(partial_state, stale_only), run, "light", catalog, registry, now)
+    assert partial_report["uncheckedSources"] == [canonical_url(moved_url)], "La fonte cambiata è dichiarata non controllata"
+    assert "https://example.org/indirizzo-precedente" not in kept["sources"], "Le fonti uscite dal catalogo non entrano nello stato"
+    partial = reconcile(catalog, repo_state, kept, partial_report)
+    assert partial["metrics"][moved_key]["status"] == "verification_required", "Fonte nuova senza controllo: verifica necessaria"
+    assert partial["metrics"][moved_key]["checkedAt"] == "", "Nessuna data di controllo inventata per la fonte nuova"
+    assert partial["metrics"][kept_key]["checkedAt"] == state["checkedAt"], "Le fonti invariate tengono il controllo del run"
+    assert canonical_url(moved_url) not in {canonical_url(u) for u in partial["sources"]}, "Nessuna prova ereditata dallo stato versionato"
+    # Copertura insufficiente o catalogo identico con fonti mancanti: run escluso.
+    few = sorted(sources)[: int(len(sources) * MIN_STALE_COVERAGE) - 1]
+    rejected = [
+        archive({**partial_state, "sources": {url: {"ok": True} for url in few}}, stale_only),
+        archive(partial_state, report),
+    ]
+    for raw in rejected:
+        try:
+            read_artifact(raw, run, "light", catalog, registry, now)
+        except ValueError:
+            pass
+        else:
+            raise AssertionError("Run con copertura insufficiente accettato")
     pages = (root / ".github/workflows/pages.yml").read_text()
     radar = (root / ".github/workflows/opportunity-radar-daily.yml").read_text()
     assert 'workflows: ["Controllo mensile dati", "Controllo frequente fonti"]' in pages
