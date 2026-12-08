@@ -1,5 +1,11 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Stato dei dati: controlli tenuti dopo un merge che cambia fonti (8 dicembre 2026)
+
+- Problema: il deploy usa l'ultimo controllo fonti (light o mensile) solo se le fonti coincidono col catalogo; bastava un indirizzo cambiato da un merge per scartare il run intero e tornare allo stato versionato (5 novembre). Così il controllo mensile del 5 dicembre era già escluso, e dopo #712 anche il light del 7 dicembre.
+- `scripts/source_monitor_runtime_snapshot.py` (`read_artifact`): con catalogo identico la copertura resta esatta; con catalogo cambiato il run si usa se copre almeno il 90% (`MIN_STALE_COVERAGE`) di fonti e indicatori attuali. Le fonti uscite dal catalogo si scartano; quelle nuove o cambiate restano senza prova (`uncheckedSources` nel report), quindi «Verifica necessaria» e nessuna data di controllo fino al run successivo. Le prove semantiche sui valori continuano a decadere.
+- Test: `scripts/test_source_monitor_runtime_snapshot.py` (caso fonte spostata, fonte uscita, copertura insufficiente, catalogo identico con fonte mancante).
+
 ## Stato dei dati: due fonti con indirizzo cambiato (8 dicembre 2026)
 
 - Sportelli bancari: la pagina `bancaditalia.it/statistiche/basi-dati/giava/index.html` risponde 404 (stato dei dati: «Fonte temporaneamente non verificabile»). Come fonte pubblica si usa l'applicazione GIAVA (`infostat.bancaditalia.it/GIAVAInquiry-public/ng/`), la stessa dei download già usati dal bot: `bank_branches.py` prende la pagina da `PAGE` e non dallo snapshot, che resta intatto (impronte dei pin invariate).
