@@ -34,6 +34,19 @@ SELECTOR = {"unused": "Non utilizzati", "direct": "Utilizzati direttamente", "th
             "unusable": "Inutilizzabili", "renovation": "In ristrutturazione", "undeclared": "Stato non dichiarato"}
 
 
+def _enrichment() -> dict:
+    ref = PAGE
+    return {
+        "serie_storica": {"state": "AVAILABLE_MISSING", "evidence": "Il MEF pubblica gli open data del censimento anche per le rilevazioni 2015–2019, 2022 e 2023, con lo stesso formato per regione: la serie non è ancora acquisita.", "sourceReference": ref},
+        "sesso": {"state": "NOT_APPLICABLE", "evidence": "I beni appartengono al Comune come ente: la disaggregazione per sesso non ha significato.", "sourceReference": ref},
+        "eta": {"state": "NOT_APPLICABLE", "evidence": "I beni appartengono al Comune come ente: la disaggregazione per età non ha significato.", "sourceReference": ref},
+        "assoluto_normalizzato": {"state": "AVAILABLE_MISSING", "evidence": "Il numero dei beni per stato d'uso è nello snapshot e nelle parti della metrica; superfici e cubature sono nei file MEF ma non sono acquisite.", "sourceReference": ref},
+        "numeratore_denominatore": {"state": "AVAILABLE_MISSING", "evidence": "Numeratore (beni con lo stato d'uso) e denominatore (beni posseduti) sono nello snapshot e nelle parti della metrica, non come campi strutturati separati.", "sourceReference": ref},
+        "frequenza_infra_annuale": {"state": "NOT_APPLICABLE", "evidence": "Il censimento rileva i beni una volta l'anno: non esiste una misura infra-annuale.", "sourceReference": ref},
+        "categorie_specifiche": {"state": "AVAILABLE_MISSING", "evidence": "I file MEF distinguono la tipologia del bene (abitazione, terreno agricolo, scuola…) e il tipo di contratto con terzi; la metrica usa solo lo stato d'uso.", "sourceReference": ref},
+    }
+
+
 def load(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -129,7 +142,7 @@ def apply(data: dict, registry: dict) -> dict:
     registry.setdefault("sourceProfiles", {})[PROFILE] = PROFILE_SPEC
     registry.setdefault("sourceProfileByUrl", {})[PAGE] = PROFILE
     registry.setdefault("sourceUrlProfiles", {})[PAGE] = PROFILE
-    registry.setdefault("metricOverrides", {})[KEY] = {"profile": PROFILE}
+    registry.setdefault("metricOverrides", {})[KEY] = {"profile": PROFILE, "enrichmentDimensions": _enrichment()}
     registry["expectedMetricCount"] = len(data["metrics"])
     registry["expectedExternalMetricCount"] = int(registry.get("expectedExternalMetricCount", 4))
     registry["expectedInlineMetricCount"] = registry["expectedMetricCount"] - registry["expectedExternalMetricCount"]
