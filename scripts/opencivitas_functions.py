@@ -38,6 +38,7 @@ FIELDS = {"spesaStorica": "SPESA_STORICA", "spesaStandard": "FST_RIPROPORZIONATO
           "notEvaluableSpending": "NON_VALUTABILE_SPESA", "notEvaluableOutput": "NON_VALUTABILE_OUT"}
 REQUIRED = ("spesaStorica", "spesaStandard")
 SUM_TOL = 0.02   # euro, scarto ammesso tra somma delle funzioni e totale
+MIN_EVALUABLE = {"tuscany": 120, "italy": 3000}
 
 
 class FunctionsError(RuntimeError):
@@ -139,9 +140,10 @@ def run(year: int) -> Path:
         present = [u for u in reg if u in table]
         tuscany = [u for u in present if reg[u]["regione"] == "TOSCANA"]
         scopes = {"tuscany": scope(table, tuscany), "italy": scope(table, present)}
-        if not oc.TUSCANY_RANGE[0] <= scopes["tuscany"]["evaluable"] <= oc.TUSCANY_RANGE[1]:
+        # Per funzione i Comuni valutabili sono meno che nel totale (es. polizia locale gestita in unione): soglie minime.
+        if not MIN_EVALUABLE["tuscany"] <= scopes["tuscany"]["evaluable"] <= oc.TUSCANY_RANGE[1]:
             raise FunctionsError(f"{fn['label']}: Comuni toscani valutabili fuori intervallo {scopes['tuscany']}")
-        if not oc.ITALY_RANGE[0] <= scopes["italy"]["evaluable"] <= oc.ITALY_RANGE[1]:
+        if not MIN_EVALUABLE["italy"] <= scopes["italy"]["evaluable"] <= oc.ITALY_RANGE[1]:
             raise FunctionsError(f"{fn['label']}: Comuni valutabili in Italia fuori intervallo {scopes['italy']}")
         functions[fn["key"]] = {"label": fn["label"], "code": fn["code"], "dataUrl": found["files"][fn["key"]],
                                 "archive": {"bytes": len(raw), "sha256": hashlib.sha256(raw).hexdigest(), "entities": len(table)},
