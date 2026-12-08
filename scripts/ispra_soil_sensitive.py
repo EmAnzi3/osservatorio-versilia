@@ -59,7 +59,8 @@ def apply(metric: dict[str, Any], snapshot: dict[str, Any], path: str) -> None:
         byp[key] = {"label": label, "unit": "percent",
                     "tuscany": sb["tuscany"][field] / sb["tuscany"]["consumedHa"] * 100,
                     "italy": sb["italy"][field] / sb["italy"]["consumedHa"] * 100,
-                    "versilia": _value(sums[sb["year"]], field, unit), "townPart": key}
+                    "versilia": _value(sums[sb["year"]], field, unit), "townPart": key,
+                    "versiliaNote": "Quota Versilia = Σ suolo consumato nella zona / Σ suolo consumato dei sette Comuni; Toscana e Italia con la stessa regola."}
     b["byPart"] = byp
     b["defaultPart"] = "percent"
     b["note"] = ((b.get("note") or "").strip() + f" Aree protette e fascia di 150 m dai corpi idrici: quota del suolo consumato, "
