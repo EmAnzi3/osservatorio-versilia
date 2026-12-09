@@ -2532,6 +2532,9 @@ def main() -> int:
     oc_p.add_argument("--year", type=int, help="annualità OpenCivitas, es. 2023 (predefinita: l'ultima pubblicata)")
     oc_p.add_argument("--dir", type=Path, help="cartella con pages/*.html, totale.csv ed enti.xlsx già scaricati")
     oc_p.add_argument("--dry-run", action="store_true")
+    ocf = sub.add_parser("opencivitas-functions", help="fabbisogni standard dei Comuni per funzione fondamentale (snapshot)")
+    ocf.add_argument("--year", type=int, required=True)
+    ocf.add_argument("--dir", type=Path, help="cartella con i sei CSV e l'anagrafica enti scaricati dai link ufficiali")
     x = sub.add_parser("sdmx-probe", help="sonda di un flusso SDMX Istat (non modifica il catalogo)")
     x.add_argument("--name", required=True)
     x.add_argument("--flow", help="identificativo del flusso (oppure --find)")
@@ -2661,6 +2664,10 @@ def main() -> int:
             update_openbdap_benchmarks(args.year, args.dry_run, oc_fetch=None).report(f"Confronto bilanci {args.year}:")
         elif args.updater == "opencivitas-needs":
             update_opencivitas_needs(args.year, args.dir, args.dry_run).report(f"Fabbisogni standard{' ' + str(args.year) if args.year else ''}{' (prova a secco)' if args.dry_run else ''}:")
+        elif args.updater == "opencivitas-functions":
+            import opencivitas_functions
+
+            print("OpenCivitas per funzione:", opencivitas_functions.run(args.year, args.dir).relative_to(ROOT))
         elif args.updater == "bdi-branches-probe":
             import probe_bdi_branches
 

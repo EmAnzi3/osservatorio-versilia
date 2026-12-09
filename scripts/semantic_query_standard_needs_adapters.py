@@ -13,6 +13,7 @@ KEYS = (SPENDING, SERVICE)
 PATH_RE = re.compile(r'data/source-snapshots/opencivitas-fabbisogni-(20[0-9]{2})[.]json')
 HASH = _pin('standard_needs#1')
 FINGERPRINT = _pin('standard_needs#2')
+FUNCTIONS_HASH = _pin('standard_needs#3')
 NOTES = ['standard_needs_estimate_not_budget_target_or_efficiency_verdict',
          'standard_needs_model_includes_tourism_per_resident_values_use_residents',
          'standard_needs_fundamental_functions_only',
@@ -79,7 +80,15 @@ def validated(engine, key):
             raise ValueError('standard_needs_native_domain_changed')
     population = engine._catalog['metrics']['population']['rows']
     # Ricostruisce entrambe le definizioni pubbliche (valori, aggregati, benchmark) dallo snapshot.
-    for k, rebuilt in build_metrics(snap, population, path).items():
+    fpath = engine._catalog['metrics'][key]['meta'].get('sourceMeta', {}).get('functionsSnapshot')
+    functions = None
+    if fpath is not None:
+        if fpath != path.replace('opencivitas-fabbisogni-', 'opencivitas-funzioni-'):
+            raise ValueError('standard_needs_frozen_input_changed')
+        functions, fref = engine.file(fpath)
+        if fref.get('sha256') != FUNCTIONS_HASH:
+            raise ValueError('standard_needs_frozen_input_changed')
+    for k, rebuilt in build_metrics(snap, population, path, functions, fpath).items():
         if fingerprint(engine._catalog['metrics'][k]) != fingerprint(rebuilt):
             raise ValueError('standard_needs_catalog_native_reconciliation_changed')
     return snap, ref
