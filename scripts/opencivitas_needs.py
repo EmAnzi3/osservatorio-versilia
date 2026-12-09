@@ -240,7 +240,8 @@ def euro(value: float) -> str:
     return f"{value:,.0f}".replace(",", ".") + " €"
 
 
-def build_metrics(snapshot: dict[str, Any], rows_meta: list[dict[str, Any]], path: str) -> dict[str, dict[str, Any]]:
+def build_metrics(snapshot: dict[str, Any], rows_meta: list[dict[str, Any]], path: str,
+                  functions: dict[str, Any] | None = None, functions_path: str | None = None) -> dict[str, dict[str, Any]]:
     year = str(snapshot["year"])
     towns = snapshot["towns"]
     sc = snapshot["scopes"]
@@ -324,4 +325,64 @@ def build_metrics(snapshot: dict[str, Any], rows_meta: list[dict[str, Any]], pat
             "coverage": f"7/7 ({period})",
         },
     }
+    if functions is not None:
+        add_functions(spending, service, snapshot, functions, functions_path)
     return {SPENDING: spending, SERVICE: service}
+
+
+# OpenCivitas pubblica per «Amministrazione generale» lo stesso scostamento dei servizi del totale delle funzioni
+# (verificato 7/7 sul 2023): non è una misura della singola funzione e resta fuori dalla lettura dei servizi.
+SERVICE_EXCLUDED = ("administration",)
+
+
+def add_functions(spending: dict[str, Any], service: dict[str, Any], snapshot: dict[str, Any],
+                  functions: dict[str, Any], functions_path: str | None) -> None:
+    """Letture per funzione fondamentale: i due indicatori diventano profili selezionabili (totale + funzioni)."""
+    if functions.get("year") != snapshot["year"] or functions.get("qualityGate", {}).get("status") != "PASS":
+        raise NeedsError("funzioni: annualità diversa dal totale o snapshot senza controllo di qualità")
+    fns = functions["functions"]
+    for metric, is_spending in ((spending, True), (service, False)):
+        keys = [k for k in fns if is_spending or k not in SERVICE_EXCLUDED]
+        def value(rec: dict[str, Any]) -> float | None:
+            if rec.get("notEvaluable"):
+                return None
+            return spending_gap(rec["spesaStorica"], rec["spesaStandard"]) if is_spending else rec["serviceGapPct"]
+        for row in metric["rows"]:
+            parts = [{"key": "total", "label": "Totale funzioni fondamentali", "selectorLabel": "Totale funzioni", "value": row["value"], "unit": "percent"}]
+            for k in keys:
+                parts.append({"key": k, "label": fns[k]["label"], "selectorLabel": fns[k]["label"],
+                              "value": value(fns[k]["towns"][row["code"]]), "unit": "percent"})
+            row["parts"] = parts
+        agg_parts = [{"key": "total", "label": "Totale funzioni fondamentali", "selectorLabel": "Totale funzioni",
+                      "value": metric["aggregate"]["value"], "unit": "percent"}]
+        byp = {"total": {"label": "Totale funzioni fondamentali", "unit": "percent", "tuscany": metric["meta"]["benchmark"]["tuscany"],
+                         "italy": metric["meta"]["benchmark"]["italy"], "versilia": metric["aggregate"]["value"], "townPart": "total"}}
+        for k in keys:
+            towns = fns[k]["towns"]
+            ok = [c for c in TOWNS if not towns[c].get("notEvaluable")]
+            tot_f = sum(towns[c]["spesaStandard"] for c in ok)
+            if is_spending:
+                v = spending_gap(sum(towns[c]["spesaStorica"] for c in ok), tot_f)
+            else:
+                v = sum(towns[c]["serviceGapPct"] * towns[c]["spesaStandard"] for c in ok) / tot_f
+            agg_parts.append({"key": k, "label": fns[k]["label"], "selectorLabel": fns[k]["label"], "value": v, "unit": "percent"})
+            sc = fns[k]["scopes"]
+            bench = {s: (spending_gap(sc[s]["spesaStorica"], sc[s]["spesaStandard"]) if is_spending
+                         else sc[s]["serviceGapWeightedSum"] / sc[s]["serviceGapWeight"]) for s in ("tuscany", "italy")}
+            byp[k] = {"label": fns[k]["label"], "unit": "percent", **bench, "versilia": v, "townPart": k,
+                      "versiliaNote": f"Comuni valutabili per la funzione: Toscana {sc['tuscany']['evaluable']}, Italia {sc['italy']['evaluable']}."}
+        metric["aggregate"]["parts"] = agg_parts
+        meta = metric["meta"]
+        meta["compositeType"] = "securityMeasures"
+        meta["selectorLabel"] = "Funzione"
+        meta["benchmark"]["byPart"] = byp
+        meta["benchmark"]["defaultPart"] = "total"
+        meta.setdefault("sourceMeta", {})["functionsSnapshot"] = functions_path
+        method = metric["method"]
+        method["formula"] += (" Per funzione: stessa regola sui file «Indicatori e determinanti» di ciascuna funzione fondamentale."
+                              if is_spending else " Per funzione: scostamento pubblicato nel file di ciascuna funzione.")
+        if not is_spending:
+            method["caveat"] += (" Per «Amministrazione generale» OpenCivitas riporta lo stesso scostamento dei servizi del totale: "
+                                 "non è una misura della funzione e non è mostrato.")
+        else:
+            method["caveat"] += (" La spesa standard del totale è riproporzionata a parte: la somma delle funzioni ne differisce di qualche punto.")
