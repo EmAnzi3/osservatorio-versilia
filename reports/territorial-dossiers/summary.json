@@ -1,8 +1,8 @@
 {
   "schemaVersion": 3,
   "status": "PASS",
-  "catalogSha256": "e2965f09fb3f32a4c4e3a15ef1727c6d1a0fb9ccf2f1af6ebcc14ecd5b192468",
-  "engineSha256": "2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7",
+  "catalogSha256": "b28e176337a8cf81a41315da4bfa26aa9b42cc16fd58fb848c721aedf7a0fbf1",
+  "engineSha256": "e4d61df808c563185072f04ae12228a5044986f36e3f44abadd334074d96666e",
   "programSha256": "c37e0defcade0ebdcb768631ba0f99d4413e5718b869e4c3ca7c66b196a2a109",
   "limits": [
     "No new acquisitions, adapters, political rankings or causal evaluation.",
@@ -17,7 +17,7 @@
   "expectedRefusals": 91,
   "unexpectedFailures": 0,
   "baselineQuestions": 20,
-  "evidenceSha256": "27f573c908008a3c20e30c165ab75b719c0204e120d084296411c8dd6b1d6e6b",
+  "evidenceSha256": "420801634efccf375302dacf8bbc110f9a52e04b0992716d7bb79be3abb7c04e",
   "evidenceHashFormat": "UTF-8, sorted JSON keys, indent 2, trailing LF; declared catalog locations addressed by matching SHA256; distinct source paths and all pointers preserved",
   "baselineQuestionsSha256": "a90db8e808a49542860fe74cc3db2c92a6372d6e3354b61f8644decfebcc92ca",
   "questionPlans": 51,

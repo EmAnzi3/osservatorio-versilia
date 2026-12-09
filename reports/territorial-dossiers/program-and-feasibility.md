@@ -1,6 +1,6 @@
 # Programma dei dossier territoriali — evidenze verificate
 
-Esito **PASS**; catalogo `e2965f09fb3f32a4c4e3a15ef1727c6d1a0fb9ccf2f1af6ebcc14ecd5b192468`; motore `2519d6290cf0fb833369f249b766097dc732ce783a062a5b012ab51a8849ceb7`.
+Esito **PASS**; catalogo `b28e176337a8cf81a41315da4bfa26aa9b42cc16fd58fb848c721aedf7a0fbf1`; motore `e4d61df808c563185072f04ae12228a5044986f36e3f44abadd334074d96666e`.
 
 Le 20 domande A6 originarie sono riusate per riferimento, senza riscriverle. Le domande centrali orientano un programma amministrativo: i risultati di contesto non risolvono automaticamente bisogni, efficacia o causalità.
 
