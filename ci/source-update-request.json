@@ -60,5 +60,7 @@
   "lotto13AgriProbe": false,
   "lotto13Agri": false,
   "sisbonRaw": false,
-  "opencivitasFunctions": []
+  "opencivitasFunctions": [],
+  "ucsArtificial": false,
+  "ispraSoilSensitive": false
 }
