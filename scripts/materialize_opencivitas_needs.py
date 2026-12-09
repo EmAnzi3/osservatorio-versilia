@@ -46,7 +46,6 @@ def _enrichment(metric: str) -> dict:
             "Spesa storica (numeratore) e spesa standard (denominatore) sono nello snapshot e il motore delle domande le restituisce, ma non sono campi strutturati della metrica pubblicata."
             if spend else "Lo scostamento dei servizi è un dato pubblicato da OpenCivitas: i servizi svolti e quelli standard per singola funzione non sono nel file «Totale funzioni»."), "sourceReference": ref},
         "frequenza_infra_annuale": {"state": "NOT_APPLICABLE", "evidence": "I fabbisogni standard si stimano per annualità: non esiste una misura infra-annuale.", "sourceReference": ref},
-        "categorie_specifiche": {"state": "AVAILABLE_MISSING", "evidence": "OpenCivitas pubblica file separati per funzione (polizia locale, istruzione, sociale e asili nido, rifiuti…); la metrica usa il totale delle funzioni.", "sourceReference": ref},
     }
 
 
@@ -83,7 +82,9 @@ def apply(data: dict, registry: dict) -> dict:
     snapshot = load(ROOT / path)
     rows = data["metrics"]["population"]["rows"]
     validate(snapshot, rows)
-    metrics = oc.build_metrics(snapshot, rows, path)
+    fpath = path.replace("opencivitas-fabbisogni-", "opencivitas-funzioni-")
+    functions = load(ROOT / fpath) if (ROOT / fpath).exists() else None
+    metrics = oc.build_metrics(snapshot, rows, path, functions, fpath if functions else None)
     data["metrics"].update(metrics)
     theme = data["themes"]["bilanci"]
     keys = theme["metrics"]
