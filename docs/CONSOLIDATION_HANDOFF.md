@@ -1,5 +1,12 @@
 # Consolidamento Osservatorio Versilia — handoff operativo
 
+## Patrimonio immobiliare dei Comuni per stato d'uso (MEF 2024, 9 dicembre 2026)
+
+- Nuovo indicatore `municipalPropertyUse` (tema Bilanci, sezione equilibri), composizione `distribution`: quote dei beni posseduti dal Comune per stato d'uso (non utilizzati, in uso diretto, dati a terzi, inutilizzabili, in ristrutturazione, stato d'uso mancante), numero dei beni come riepilogo, confronto Toscana e Italia. Materializzato in build da `materialize_municipal_property.py` (contratto di materializzazione aggiornato); 229 indicatori.
+- Snapshot `mef-immobili-comunali-2024.json` da `mef_public_property.py` (il sito del Dipartimento dell'Economia risponde dal container): 20 archivi regionali di beni e detenzioni a favore di terzi, beni posseduti e contratti dei sette Comuni riconciliati con il file di adempimento (che nel 2024 è in Windows-1252 e ha la colonna «Numero detenzioni a terzi»).
+- Compilazione non uniforme fra Comuni (Viareggio 1.083 beni su 3.401 senza stato d'uso): mostrare sempre tutte le categorie, mai la sola quota dei non utilizzati.
+- Etichette «In uso diretto» e «Stato d'uso mancante» scelte per Chiedi: l'interprete conta «non» come parola e «utilizzati» richiamava l'uso diretto.
+- Controllo mensile del periodo `mef_immobili` (pagine «dati_immobili_AAAA»), voce nel monitor, classificazione A3, adattatore A6 (`municipal_property#1–2`), conteggi a 229 in README e nei contratti A3 e Salute.
 ## Fabbisogni standard per funzione (OpenCivitas 2023, 9 dicembre 2026)
 
 - «Spesa vs fabbisogno standard» e «Servizi vs livello standard» diventano profili `securityMeasures` con selettore «Funzione»: totale + amministrazione, polizia locale, istruzione, viabilità e territorio, rifiuti, sociale e asili nido; `byPart` Toscana/Italia per funzione (`opencivitas_needs.add_functions`, chiamata da `build_metrics` quando esiste `opencivitas-funzioni-AAAA.json`).

@@ -2026,6 +2026,36 @@
    "question": "Cos'è il fabbisogno standard?",
    "kind": "definition",
    "metric": "standardNeedsSpendingGap"
+  },
+  {
+   "question": "Quanti immobili del Comune di Massarosa non sono utilizzati?",
+   "kind": "reading",
+   "metric": "municipalPropertyUse",
+   "operation": "observe",
+   "town": "046018",
+   "detail": "part:unused"
+  },
+  {
+   "question": "Quota di immobili comunali non utilizzati a Seravezza rispetto alla Toscana",
+   "kind": "reading",
+   "metric": "municipalPropertyUse",
+   "operation": "benchmark_gap",
+   "town": "046028",
+   "detail": "part:unused",
+   "benchmark": "tuscany"
+  },
+  {
+   "question": "Quale Comune dà più immobili in uso a terzi?",
+   "kind": "reading",
+   "metric": "municipalPropertyUse",
+   "operation": "rank",
+   "detail": "part:third_parties",
+   "town": null
+  },
+  {
+   "question": "Cosa vuol dire immobile comunale non utilizzato?",
+   "kind": "definition",
+   "metric": "municipalPropertyUse"
   }
  ]
 }

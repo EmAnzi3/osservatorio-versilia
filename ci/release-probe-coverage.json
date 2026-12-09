@@ -483,6 +483,11 @@
       ],
       "pattern": "(20\\d\\d)_Ind_TOT_01_IT\\.csv",
       "hint": "annualità dei fabbisogni standard nel nome del file «Indicatori — Totale funzioni» (AAAA_Ind_TOT_01_IT.csv) fra le pagine dell'elenco open data OpenCivitas, il cui ordine cambia: si leggono tutte"
+    },
+    "mef_immobili": {
+      "url": "https://www.de.mef.gov.it/it/attivita_istituzionali/patrimonio_pubblico/censimento_immobili_pubblici/open_data_immobili/index.html",
+      "pattern": "dati_immobili_(20\\d\\d)\\.html",
+      "hint": "anno della rilevazione nel nome delle pagine «Beni immobili AAAA» dell'indice open data del censimento degli immobili pubblici MEF"
     }
   },
   "metrics": {
@@ -1818,6 +1823,12 @@
       "probe": "source_period",
       "checks": [
         "opencivitas_tot"
+      ]
+    },
+    "municipalPropertyUse": {
+      "probe": "source_period",
+      "checks": [
+        "mef_immobili"
       ]
     }
   }
