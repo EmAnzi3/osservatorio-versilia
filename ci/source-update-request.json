@@ -59,5 +59,7 @@
   "lotto12AreraProbe": false,
   "lotto13AgriProbe": false,
   "lotto13Agri": false,
-  "sisbonRaw": false
+  "sisbonRaw": false,
+  "ucsArtificial": false,
+  "ispraSoilSensitive": false
 }
