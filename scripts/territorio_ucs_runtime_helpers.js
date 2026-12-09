@@ -52,14 +52,24 @@
   }
 
   function landCoverOptionsMarkup(metric,selected) {
-    const defs=landCoverDefinitions(metric),macro=defs.filter(item=>item.level==='macro'),detail=defs.filter(item=>item.level==='detail');
+    const defs=landCoverDefinitions(metric),macro=defs.filter(item=>item.level==='macro'),detail=defs.filter(item=>item.level==='detail'),built=defs.filter(item=>item.level==='artificial');
     const options=list=>list.map(item=>`<option value="${html(item.key)}" ${item.key===selected?'selected':''}>${html(item.shortLabel||item.label)}</option>`).join('');
-    return `<optgroup label="Macroclassi">${options(macro)}</optgroup><optgroup label="Dettaglio">${options(detail)}</optgroup>`;
+    return `<optgroup label="Macroclassi">${options(macro)}</optgroup><optgroup label="Dettaglio">${options(detail)}</optgroup>${built.length?`<optgroup label="Superfici artificiali per uso">${options(built)}</optgroup>`:''}`;
+  }
+
+  // «% del costruito» vale solo per le classi delle superfici artificiali; per le altre si torna alla quota del territorio.
+  function landCoverEffectiveUnit(metric,categoryKey,unit) {
+    return unit==='builtShare'&&landCoverCategory(metric,categoryKey).level!=='artificial'?'percent':unit;
+  }
+
+  function landCoverUnitOptionsMarkup(metric,categoryKey,unit) {
+    const built=landCoverCategory(metric,categoryKey).level==='artificial',current=landCoverEffectiveUnit(metric,categoryKey,unit);
+    return `<option value="percent" ${current==='percent'?'selected':''}>% del territorio</option>${built?`<option value="builtShare" ${current==='builtShare'?'selected':''}>% del costruito</option>`:''}<option value="hectares" ${current==='hectares'?'selected':''}>ha</option>`;
   }
 
   function landCoverSeriesValues(source,key,unit) {
     const series=source?.coverSeries?.[key]||{};
-    return unit==='hectares'?(series.ha||[]):(series.pct||[]);
+    return unit==='hectares'?(series.ha||[]):unit==='builtShare'?(series.builtPct||[]):(series.pct||[]);
   }
 
   function landCoverFormat(value,unit) {
@@ -75,7 +85,7 @@
     const normalized=raw/magnitude;
     const factor=normalized<=1?1:normalized<=2?2:normalized<=2.5?2.5:normalized<=5?5:10;
     const nice=factor*magnitude;
-    return unit==='percent'?Math.min(100,nice):nice;
+    return unit==='hectares'?nice:Math.min(100,nice);
   }
 
   function landCoverScaleAxisMarkup(scaleMax,unit) {
@@ -84,15 +94,18 @@
   }
 
   function landCoverChartMarkup(metric,source,categoryKey='artificialized',unit='percent',label='Territorio') {
+    unit=landCoverEffectiveUnit(metric,categoryKey,unit);
     const def=landCoverCategory(metric,categoryKey),values=landCoverSeriesValues(source,categoryKey,unit),years=metric.landCoverYears||[];
     const complete=values.length===years.length&&values.every(value=>Number.isFinite(Number(value)));
-    const chart=complete?seriesChart({years,values},unit,`${def.label||metric.meta.label} · ${label}`):'<p>Serie non disponibile.</p>';
+    const chart=complete?seriesChart({years,values},unit==='builtShare'?'percent':unit,`${def.label||metric.meta.label} · ${label}`):'<p>Serie non disponibile.</p>';
     const first=values[0],last=values.at(-1),delta=Number(last)-Number(first);
     const deltaLabel=Number.isFinite(delta)?`${delta>0?'+':''}${landCoverFormat(delta,unit)}`:'n.d.';
     const caveat=def.caveat?`<p class="aggregate-note land-cover-caveat"><b>Nota:</b> ${html(def.caveat)}</p>`:'';
     const readingNote=unit==='hectares'
       ? 'La linea mostra gli ettari cartografati nella classe selezionata per ciascuna annualità UCS.'
-      : 'La linea mostra la quota della classe selezionata sulla superficie UCS del Comune per ciascuna annualità.';
+      : unit==='builtShare'
+        ? 'La linea mostra la quota della classe sul territorio artificializzato dello stesso anno: le classi sommano al 100%.'
+        : 'La linea mostra la quota della classe selezionata sulla superficie UCS del Comune per ciascuna annualità.';
     return `<div class="land-cover-chart-content" data-land-cover-chart-content>
       <div class="land-cover-series-heading"><span class="overline">Andamento 2007–2019</span><strong>${html(def.shortLabel||def.label||'Copertura')}</strong><small>${html(readingNote)}</small></div>
       ${chart}
@@ -119,7 +132,7 @@
     return `<div class="land-cover-shell land-cover-town-shell" data-land-cover-town-shell>
       <div class="land-cover-controls" aria-label="Selettori del grafico">
         <label><span>Copertura</span><select data-land-cover-town-category>${landCoverOptionsMarkup(metric,category)}</select></label>
-        <label><span>Unità</span><select data-land-cover-town-unit><option value="percent" ${unit==='percent'?'selected':''}>%</option><option value="hectares" ${unit==='hectares'?'selected':''}>ha</option></select></label>
+        <label><span>Unità</span><select data-land-cover-town-unit>${landCoverUnitOptionsMarkup(metric,category,unit)}</select></label>
       </div>
       <div class="land-cover-chart-host" data-land-cover-town-chart>${landCoverChartMarkup(metric,row,category,unit,row.town)}</div>
       ${landCoverMacro2019Markup(metric,row)}
@@ -156,7 +169,7 @@
     const metric=data.metrics[metricKey];
     const category=view.landCoverCategory||'artificialized';
     const year=Number(view.landCoverYear)||2019;
-    const unit=view.landCoverUnit||'percent';
+    const unit=landCoverEffectiveUnit(metric,category,view.landCoverUnit||'percent');
     const def=landCoverCategory(metric,category),years=metric.landCoverYears||[];
     const index=Math.max(0,years.indexOf(year));
     const aggregateValues=landCoverSeriesValues(metric.aggregate,category,unit);
@@ -166,7 +179,7 @@
       <div class="land-cover-controls" aria-label="Selettori del grafico">
         <label><span>Copertura</span><select data-land-cover-compare-category>${landCoverOptionsMarkup(metric,category)}</select></label>
         <label><span>Anno</span><select data-land-cover-compare-year>${years.map(item=>`<option value="${item}" ${item===year?'selected':''}>${item}</option>`).join('')}</select></label>
-        <label><span>Unità</span><select data-land-cover-compare-unit><option value="percent" ${unit==='percent'?'selected':''}>%</option><option value="hectares" ${unit==='hectares'?'selected':''}>ha</option></select></label>
+        <label><span>Unità</span><select data-land-cover-compare-unit>${landCoverUnitOptionsMarkup(metric,category,unit)}</select></label>
       </div>
       <div class="land-cover-aggregate-reading"><span>Versilia · ${html(def.shortLabel||def.label||'')}</span><strong>${html(landCoverFormat(aggregateValue,unit))}</strong><small>${html(String(year))} · aggregato da superfici</small></div>
       <div class="land-cover-compare-list">${comparison.markup}</div>

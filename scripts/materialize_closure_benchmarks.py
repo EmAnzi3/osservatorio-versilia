@@ -17,7 +17,8 @@ DATA = ROOT / "data" / "site-data.json"
 MODULES = ("income_distribution_benchmark", "rgs_staff_history", "fuel_benchmark", "school_sites_history", "hospital_history",
            "pnrr_toscana_benchmark", "turnout_benchmark", "social_spending_history",
            "bathing_history", "forest_benchmark", "shoreline_benchmark", "idrogeo_benchmark",
-           "climate_reference", "bathing_quality_history", "territory_benchmark", "remediation_benchmark", "agri_census_benchmark")
+           "climate_reference", "bathing_quality_history", "territory_benchmark", "remediation_benchmark", "agri_census_benchmark",
+           "ucs_artificial_classes", "ispra_soil_sensitive")
 
 
 def main() -> None:
