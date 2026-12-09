@@ -30,8 +30,10 @@ PROFILE_SPEC = {
 }
 # Ordine delle parti: la prima è la lettura predefinita.
 ORDER = ["unused", "direct", "third_parties", "unusable", "renovation", "undeclared"]
-SELECTOR = {"unused": "Non utilizzati", "direct": "Utilizzati direttamente", "third_parties": "Dati a terzi",
-            "unusable": "Inutilizzabili", "renovation": "In ristrutturazione", "undeclared": "Stato non dichiarato"}
+# Etichette distinte anche per Chiedi: «non» non è una parola vuota per l'interprete, e «utilizzati» non deve
+# richiamare l'uso diretto quando la domanda chiede dei beni non utilizzati.
+SELECTOR = {"unused": "Non utilizzati", "direct": "In uso diretto", "third_parties": "Dati a terzi",
+            "unusable": "Inutilizzabili", "renovation": "In ristrutturazione", "undeclared": "Stato d'uso mancante"}
 
 
 def _enrichment() -> dict:

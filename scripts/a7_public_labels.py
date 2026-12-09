@@ -57,6 +57,8 @@ PART = {
     'families-minors': 'famiglie e minori', 'disability': 'disabilità', 'addictions': 'dipendenze',
     'immigration': 'immigrazione', 'poverty-hardship': 'povertà e disagio', 'multiuser': 'più utenze',
     'degurba': 'grado di urbanizzazione', 'littoral': 'comune litoraneo', 'coastalZone': 'zona costiera',
+    'unused': 'immobili non utilizzati', 'direct': 'immobili in uso diretto', 'third_parties': 'immobili dati a terzi',
+    'unusable': 'immobili inutilizzabili', 'renovation': 'immobili in ristrutturazione', 'undeclared': "immobili con stato d'uso mancante",
 }
 VIEW = {
     'normalized': 'in rapporto ai residenti', 'hectares': 'ettari', 'percent': 'percentuale',
