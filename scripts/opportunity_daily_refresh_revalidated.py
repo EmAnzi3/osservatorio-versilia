@@ -32,6 +32,12 @@ _BROWSER_UA = (
 # Evidenze istituzionali equivalenti su host alternativi. Sono usate prima del
 # trasporto primario per i casi in cui GitHub Actions ha mostrato timeout/502.
 _OFFICIAL_ALTERNATE_URLS: dict[str, tuple[str, ...]] = {
+    "auto-571b3ac4bf027071": (
+        "https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-27-novembre-2026",
+    ),
+    "mlps-dimore-2026": (
+        "https://pninclusione21-27.lavoro.gov.it/avvisi/dimore",
+    ),
     "life-2026-cet-pda": (
         "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2026-CET-PDA",
     ),
@@ -44,6 +50,14 @@ _OFFICIAL_ALTERNATE_URLS: dict[str, tuple[str, ...]] = {
         "https://bandi.regione.piemonte.it/system/files/bando%20DPO-antitratta-8_2026.pdf",
         "https://www.pariopportunita.gov.it/media/002lypuf/bando-antitratta-8_2026.pdf",
     ),
+}
+
+# Il comunicato DAIT conferma lo stesso requisito con una parola in più.
+# La sostituzione vale soltanto per questo avviso, su questo URL.
+_OFFICIAL_ALTERNATE_TERM_EQUIVALENTS = {
+    ("auto-571b3ac4bf027071", "https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-27-novembre-2026"): {
+        "completato le attività di progettazione": "completato le relative attività di progettazione",
+    },
 }
 
 # Alcuni fatti della stessa opportunità sono pubblicati su pagine ufficiali
@@ -229,9 +243,16 @@ def _verify_official_alternates(
     """Prova endpoint istituzionali equivalenti senza cambiare i gate documentali."""
     coverage_id = str(entry.get("coverage_id") or "")
     for alternate_url in _OFFICIAL_ALTERNATE_URLS.get(coverage_id, ()):
+        equivalents = _OFFICIAL_ALTERNATE_TERM_EQUIVALENTS.get((coverage_id, alternate_url), {})
+        checked_entry = entry
+        if equivalents:
+            checked_entry = {
+                **entry,
+                "required_terms": [equivalents.get(term, term) for term in entry.get("required_terms", [])],
+            }
         try:
             payload = _fetch_official_payload(alternate_url)
-            checked = _verify_fetched_payload(entry, today, payload)
+            checked = _verify_fetched_payload(checked_entry, today, payload)
             if checked[0]:
                 return True, "live", None
             if checked[2]:
@@ -243,7 +264,7 @@ def _verify_official_alternates(
             if not _is_pdf_url(alternate_url):
                 try:
                     rendered = _fetch_playwright_text(alternate_url, timeout_ms=30_000)
-                    rendered_checked = _verify_fetched_payload(entry, today, rendered)
+                    rendered_checked = _verify_fetched_payload(checked_entry, today, rendered)
                     if rendered_checked[0]:
                         return True, "live", None
                     if rendered_checked[2]:

@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+import json
 from datetime import date
+from pathlib import Path
+from unittest.mock import patch
 
 import opportunity_daily_refresh_revalidated as revalidation
 
@@ -262,6 +265,55 @@ def _test_verified_detail_does_not_weaken_required_terms() -> None:
     assert text is None
 
 
+def _test_dimore_official_alternate_rechecks_same_terms() -> None:
+    catalog_path = Path(__file__).resolve().parents[1] / "data/opportunity-audit-fixes-v1.json"
+    catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+    entry = next(row for row in catalog["verifiedEntries"] if row["coverage_id"] == "mlps-dimore-2026")
+    alternate = "https://pninclusione21-27.lavoro.gov.it/avvisi/dimore"
+    today = date(2026, 12, 12)
+    complete = "<p>D.I.Mo.R.E.</p><p>Comuni e Ambiti Territoriali Sociali</p><p>23:59 del 5 marzo 2027</p>"
+
+    with patch.object(revalidation, "_fetch_official_payload", return_value=complete) as fetch:
+        assert revalidation.verify_entry_resilient(entry, today) == (True, "live", None)
+        fetch.assert_called_once_with(alternate)
+
+    for missing in entry["required_terms"]:
+        incomplete = complete.replace(missing, "")
+        with (
+            patch.object(revalidation, "_fetch_official_payload", return_value=incomplete),
+            patch.object(revalidation, "_fetch_playwright_text", return_value=incomplete),
+        ):
+            errors: list[str] = []
+            assert revalidation._verify_official_alternates(entry, today, errors) is None, missing
+            assert errors
+
+
+def _test_design_fund_official_alternate_rechecks_same_facts() -> None:
+    catalog_path = Path(__file__).resolve().parents[1] / "data/opportunity-audit-fixes-v1.json"
+    catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+    entry = next(row for row in catalog["verifiedEntries"] if row["coverage_id"] == "auto-571b3ac4bf027071")
+    alternate = "https://dait.interno.gov.it/finanza-locale/notizie/comunicato-del-27-novembre-2026"
+    today = date(2026, 12, 13)
+    terms = ["23:59 del 15 gennaio 2027", "completato le relative attività di progettazione", "26 novembre 2026"]
+    complete = "<p>" + "</p><p>".join(terms) + "</p>"
+
+    with patch.object(revalidation, "_fetch_official_payload", return_value=complete) as fetch:
+        assert revalidation.verify_entry_resilient(entry, today) == (True, "live", None)
+        fetch.assert_called_once_with(alternate)
+
+    for missing in terms:
+        incomplete = complete.replace(missing, "")
+        with (
+            patch.object(revalidation, "_fetch_official_payload", return_value=incomplete),
+            patch.object(revalidation, "_fetch_playwright_text", return_value=incomplete),
+        ):
+            errors: list[str] = []
+            assert revalidation._verify_official_alternates(entry, today, errors) is None, missing
+            assert errors
+
+    assert entry["required_terms"] == [terms[0], "completato le attività di progettazione", terms[2]]
+
+
 def _test_no_gate_weakening() -> None:
     entry = _entry("https://example.test/bando")
     original_verify = revalidation._ORIGINAL_VERIFY
@@ -326,6 +378,8 @@ def main() -> int:
     _test_pcm_pdf_alternate_rechecks_same_terms()
     _test_verified_detail_uses_direct_evidence_after_listing_loss()
     _test_verified_detail_does_not_weaken_required_terms()
+    _test_dimore_official_alternate_rechecks_same_terms()
+    _test_design_fund_official_alternate_rechecks_same_facts()
     _test_no_gate_weakening()
     _test_entrypoint_delegation()
     print("Riconferma fonti primarie Radar: PASS")
