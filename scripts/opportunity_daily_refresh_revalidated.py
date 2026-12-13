@@ -32,6 +32,9 @@ _BROWSER_UA = (
 # Evidenze istituzionali equivalenti su host alternativi. Sono usate prima del
 # trasporto primario per i casi in cui GitHub Actions ha mostrato timeout/502.
 _OFFICIAL_ALTERNATE_URLS: dict[str, tuple[str, ...]] = {
+    "mlps-dimore-2026": (
+        "https://pninclusione21-27.lavoro.gov.it/avvisi/dimore",
+    ),
     "life-2026-cet-pda": (
         "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2026-CET-PDA",
     ),
