@@ -29,6 +29,14 @@ _BROWSER_UA = (
     "(KHTML, like Gecko) Chrome/151.0 Safari/537.36"
 )
 
+# L'avviso D.I.Mo.R.E. ha 49 pagine: la scadenza è a p. 32 (§ 6).
+# Entrambi i link sono pubblicati dai due portali ministeriali. L'endpoint
+# Trasparenza consegna il PDF tramite query, non tramite un path .pdf.
+_DIMORE_PDF_URLS = (
+    "https://pninclusione21-27.lavoro.gov.it/sites/default/files/2026-12/Avviso_DIMoRE_dicembre_2026.pdf",
+    "https://trasparenza.lavoro.gov.it/moduli/downloadFile.php?file=oggetto_allegati%2F2633415563655693170O__Oavviso_dimore_dicembre_2026.pdf",
+)
+
 # Evidenze istituzionali equivalenti su host alternativi. Sono usate prima del
 # trasporto primario per i casi in cui GitHub Actions ha mostrato timeout/502.
 _OFFICIAL_ALTERNATE_URLS: dict[str, tuple[str, ...]] = {
@@ -37,6 +45,7 @@ _OFFICIAL_ALTERNATE_URLS: dict[str, tuple[str, ...]] = {
     ),
     "mlps-dimore-2026": (
         "https://pninclusione21-27.lavoro.gov.it/avvisi/dimore",
+        *_DIMORE_PDF_URLS,
     ),
     "life-2026-cet-pda": (
         "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2026-CET-PDA",
@@ -72,7 +81,7 @@ _OFFICIAL_EVIDENCE_SETS: dict[str, tuple[str, ...]] = {
 
 
 def _is_pdf_url(url: str) -> bool:
-    return urlsplit(url).path.casefold().endswith(".pdf")
+    return url in _DIMORE_PDF_URLS or urlsplit(url).path.casefold().endswith(".pdf")
 
 
 def _fetch_browser_html(url: str, timeout: int = 30, attempts: int = 3) -> str:
@@ -153,6 +162,8 @@ def _verify_fetched_payload(
 
 def _fetch_official_payload(url: str) -> str:
     """Scarica una singola evidenza istituzionale con trasporti brevi e robusti."""
+    if url in _DIMORE_PDF_URLS:
+        return pdf_evidence.fetch_pdf_text(url, max_pages=49, max_chars=180000)
     if _is_pdf_url(url):
         return pdf_evidence.fetch_pdf_text(url, max_pages=24, max_chars=120000)
     try:
