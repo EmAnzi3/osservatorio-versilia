@@ -288,6 +288,46 @@ def _test_dimore_official_alternate_rechecks_same_terms() -> None:
             assert errors
 
 
+def _test_dimore_pdf_fallback_uses_full_notice_and_preserves_gate() -> None:
+    catalog_path = Path(__file__).resolve().parents[1] / "data/opportunity-audit-fixes-v1.json"
+    entry = next(row for row in json.loads(catalog_path.read_text(encoding="utf-8"))["verifiedEntries"]
+                 if row["coverage_id"] == "mlps-dimore-2026")
+    today = date(2026, 12, 26)
+    pn_pdf, ministerial_pdf = revalidation._DIMORE_PDF_URLS
+    assert revalidation._is_pdf_url(pn_pdf)
+    assert revalidation._is_pdf_url(ministerial_pdf)
+    assert not revalidation._is_pdf_url("https://example.test/download.php?file=other.pdf")
+    complete = "D.I.Mo.R.E. Comuni e Ambiti Territoriali Sociali. 23:59 del 5 marzo 2027."
+    incomplete_html = "Accesso negato"
+
+    def check_payload(text):
+        def loader(url, *, max_pages, max_chars):
+            assert max_pages >= 32 and max_chars >= 100000
+            if url == pn_pdf:
+                raise OSError("HTTP 403 sul PDF PN")
+            assert url == ministerial_pdf
+            return text
+        with (
+            patch.object(revalidation, "_fetch_browser_html", return_value=incomplete_html),
+            patch.object(revalidation, "_fetch_playwright_text", return_value=incomplete_html),
+            patch.object(revalidation.pdf_evidence, "fetch_pdf_text", side_effect=loader) as fetch,
+        ):
+            errors = []
+            result = revalidation._verify_official_alternates(entry, today, errors)
+            assert [call.args[0] for call in fetch.call_args_list] == [pn_pdf, ministerial_pdf]
+            return result
+
+    assert check_payload(complete) == (True, "live", None)
+    for term in entry["required_terms"]:
+        assert check_payload(complete.replace(term, "")) is None, term
+    assert check_payload(incomplete_html) is None
+
+    # La finestra estesa resta limitata all'avviso, non agli altri PDF.
+    with patch.object(revalidation.pdf_evidence, "fetch_pdf_text", return_value="") as fetch:
+        revalidation._fetch_official_payload("https://example.test/other.pdf")
+        fetch.assert_called_once_with("https://example.test/other.pdf", max_pages=24, max_chars=120000)
+
+
 def _test_design_fund_official_alternate_rechecks_same_facts() -> None:
     catalog_path = Path(__file__).resolve().parents[1] / "data/opportunity-audit-fixes-v1.json"
     catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
@@ -379,6 +419,7 @@ def main() -> int:
     _test_verified_detail_uses_direct_evidence_after_listing_loss()
     _test_verified_detail_does_not_weaken_required_terms()
     _test_dimore_official_alternate_rechecks_same_terms()
+    _test_dimore_pdf_fallback_uses_full_notice_and_preserves_gate()
     _test_design_fund_official_alternate_rechecks_same_facts()
     _test_no_gate_weakening()
     _test_entrypoint_delegation()
