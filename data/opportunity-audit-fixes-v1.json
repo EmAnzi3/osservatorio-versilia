@@ -1522,6 +1522,29 @@
       "reasonCode": "outside_municipal_call",
       "reason": "Progetti semplici 2026 di cooperazione internazionale (decreto 24799 del 6 novembre 2026, Allegato A): capofila solo soggetti privati senza scopo di lucro (art. 8 d.lgs. 117/2017) con sede operativa in Toscana; gli enti locali possono essere solo partner (al massimo 8), contributo fino a 10.000 euro e al 50%, progetti conclusi entro il 31/12/2026. Nessun percorso di candidatura concreto per i Comuni della Versilia (decisione di Ema del 30/11/2026, come per l'avviso Kiev).",
       "reviewed_at": "2026-11-30"
+    },
+    {
+      "coverage_id": "rt-rievocazioni-storiche-2027-outside-versilia",
+      "url": "https://www.regione.toscana.it/it/-/sostegno-alle-manifestazioni-di-rievocazione-storica-anno-2026",
+      "matchTitle": "Sostegno alle manifestazioni di rievocazione storica anno 2027",
+      "matchDeadline": "2027-02-01",
+      "reasonCode": "outside_municipal_call",
+      "reason": "Decreto 28033/2026, Allegato A, art. 3: entrambe le linee finanziano progetti relativi a manifestazioni già iscritte nel Calendario regionale 2027; la Linea 1 prevede co-progettazione con almeno un'associazione iscritta all'Elenco regionale, la Linea 2 l'organizzazione di manifestazioni iscritte. Il Calendario approvato con DGR 799/2026, Allegato A, p. 3, n. 75-90, contiene per la provincia di Lucca esclusivamente manifestazioni nel Comune di Lucca. Nessuno dei sette Comuni del Radar è presente nel calendario integrale; non è documentato un progetto concreto o un ruolo di candidatura per la Versilia. Esclusione territoriale circoscritta all'edizione 2027 e al termine verificato, non divieto generale di partenariato con altri enti.",
+      "reviewed_at": "2026-12-27",
+      "documents": [
+        {
+          "url": "https://www.regione.toscana.it/documents/d/guest/parte-iii-n-51-del-23-12-2026",
+          "sha256": "ee7bbbe36516f379906e07f768d03a45cf818410ef5a8f0938970546f735fd14",
+          "pages": 297,
+          "relevantPages": "74-75 (Allegato A, art. 3)"
+        },
+        {
+          "url": "https://www.regione.toscana.it/documents/d/guest/allegato-a-calendario-regionale-delle-manifestazioni-di-rievocazione-storica-anno-2027",
+          "sha256": "4c387371afc9519a53975ccbcccd4c70ae961f44dd36189ff2d37b80c3dcc5e3",
+          "pages": 5,
+          "relevantPages": "3 (provincia di Lucca; esaminato calendario integrale)"
+        }
+      ]
     }
   ]
 }
