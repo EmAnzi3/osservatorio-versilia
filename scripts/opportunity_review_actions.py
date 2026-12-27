@@ -80,6 +80,15 @@ def publication_exclusion(item):
     """Exact reviewed calls excluded by the owner's territorial publication scope."""
     path = Path(__file__).resolve().parents[1] / "data/opportunity-audit-fixes-v1.json"
     for entry in json.loads(path.read_text(encoding="utf-8")).get("publicationExclusions", []):
+        # Alcuni portali riutilizzano lo stesso permalink a ogni annualità.
+        # Per le esclusioni con perimetro documentale esplicito, non basta
+        # l'URL/coverage_id: devono coincidere anche titolo e termine verificati.
+        if entry.get("matchTitle"):
+            title = lambda value: " ".join(str(value or "").casefold().split())
+            if title(item.get("title")) != title(entry["matchTitle"]):
+                continue
+        if entry.get("matchDeadline") and item.get("deadline_at") != entry["matchDeadline"]:
+            continue
         if (item.get("coverage_id") == entry["coverage_id"] or
                 any(normalized_url(item.get(field)) == normalized_url(entry["url"])
                     for field in ("url", "discovery_url") if item.get(field))):

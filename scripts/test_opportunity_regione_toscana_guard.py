@@ -284,6 +284,38 @@ def test_nidi_gratis_comuni_rule_clears_overdue_regional_hold() -> None:
     assert result["coverageHold"] == []
 
 
+def test_rievocazioni_2027_documented_exclusion_is_edition_scoped() -> None:
+    import opportunity_review_actions as review_actions
+    candidate = {
+        "title": "Sostegno alle manifestazioni di rievocazione storica anno 2027",
+        "url": "https://www.regione.toscana.it/it/-/sostegno-alle-manifestazioni-di-rievocazione-storica-anno-2026",
+        "published_at": "2026-12-23",
+        "deadline_at": "2027-02-01",
+        "age_days": 4,
+    }
+    external_hold = {"coverage_id": "other-quality-gate", "reason": "must survive"}
+    result = {"opportunities": [], "reviewQueue": [copy.deepcopy(candidate)],
+              "discoveryQueue": [], "coverageHold": [external_hold], "counts": {}}
+    guard.apply(result, date(2026, 12, 27), candidates=[copy.deepcopy(candidate)])
+    regional = result["regionalCompleteness"]
+    assert regional["status"] == "pass", regional
+    assert regional["overdue"] == []
+    assert result["coverageHold"] == [external_hold]
+    assert regional["documentedExcluded"][0]["rule_id"] == "rt-rievocazioni-storiche-2027-outside-versilia"
+    assert review_actions.publication_exclusion({**candidate, "url": candidate["url"].replace("/it/-/", "/-/")})
+
+    # Il permalink storico (2026) viene riusato. Un'altra edizione o un
+    # termine diverso non deve ereditare l'esclusione, nemmeno a stesso URL.
+    for changed in ({"title": candidate["title"].replace("2027", "2028"), "deadline_at": "2028-02-01"},
+                    {"deadline_at": "2027-02-15"}, {"title": ""}, {"deadline_at": None}):
+        other = {**candidate, **changed}
+        assert review_actions.publication_exclusion(other) is None
+        result = {"opportunities": [], "discoveryQueue": [], "coverageHold": [], "counts": {}}
+        guard.apply(result, date(2026, 12, 27), candidates=[other])
+        assert result["regionalCompleteness"]["status"] == "fail"
+        assert len(result["coverageHold"]) == 1
+
+
 def main() -> int:
     test_audience_detection()
     test_recent_burt_date_wins_over_stale_editorial_date()
@@ -297,6 +329,7 @@ def main() -> int:
     test_existing_review_becomes_overdue_without_duplicate_discovery()
     test_final_reconciliation_removes_stale_regional_hold()
     test_nidi_gratis_comuni_rule_clears_overdue_regional_hold()
+    test_rievocazioni_2027_documented_exclusion_is_edition_scoped()
     assert audit_fixes.main() == 0
     print("Regione Toscana guard: 11 test PASS + audit gap contracts PASS")
     return 0
